@@ -330,6 +330,13 @@ def close_trade(state, mk, exit_price, reason):
                "closed_at": dt.datetime.now(CET).isoformat(timespec="seconds")})
     state["trades"].append(op)
     state["open"] = None
+    if pnl > 0 and not DRY:                            # trophy cabinet: every winning trade, with the running tally
+        wins_path = os.path.join(ROOT, "trader", "wins.json")
+        w = load(wins_path, {"wins": []})
+        w["wins"].append({"run": os.environ.get("AUTOPILOT_TAG", "autopilot"), "ticker": op["ticker"], "date": op["date"],
+                          "entry": op["entry"], "exit": exit_price, "pnl_eur": round(pnl, 2), "reason": reason})
+        w["total_won_eur"] = round(sum(x["pnl_eur"] for x in w["wins"]), 2)
+        save(wins_path, w)
     log("TRADE CLOSED", ticker=op["ticker"], reason=reason, entry=op["entry"], exit=exit_price,
         qty=op["qty"], pnl_eur=round(pnl, 2))
 
@@ -420,7 +427,7 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
         if left < cfg.get("min_risk_eur", 0.5):
             return "loss cap nearly reached - stopping"
         cfg = {**cfg, "risk_per_trade_eur": min(cfg["risk_per_trade_eur"], left)}
-    if SW and not state["open"]:
+    if SW and not state["open"] and state["day_entries"].get(today, 0) < max_trades:
         res = SW.entry(state, cfg, now, pos)
         if res:
             return res

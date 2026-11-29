@@ -1,12 +1,12 @@
 {
- "_about": "Week challenge approved by the user on Nov 29 2026: EUR 72 max in the market (fees included), real trades placed automatically, Mon 30 Nov - Fri 4 Dec 2026. Nov 29 update from the user: 'your only limit is you can use 72 euro after that do whatever' - no per-trade or weekly loss limits beyond the EUR 72 itself. Kept by Claude's own judgment: a stop-loss on every trade, one position at a time, everything sold by Friday close. Never NVDA, never the user's own holdings.",
+ "_about": "Week challenge approved by the user on Nov 29 2026: EUR 72 max in the market (fees included), real trades placed automatically, Mon 30 Nov - Fri 4 Dec 2026. Nov 29 update from the user: 'your only limit is you can use 72 euro after that do whatever' - no per-trade or weekly loss limits beyond the EUR 72 itself. Kept by Claude's own judgment: a stop-loss on every trade, one position at a time, everything sold by Friday close. Never NVDA, never the user's own holdings. Nov 29 late: the user set ONE EUR 72 trade per day (day trade or multi-day dip-buy entry).",
  "enabled": true,
  "start_date": "2026-11-30",
  "end_date": "2026-12-04",
  "budget_eur": 72,
  "risk_per_trade_eur": 72,
  "min_risk_eur": 0.5,
- "max_trades_per_day": 3,
+ "max_trades_per_day": 1,
  "loss_cap_eur": 72,
  "loss_cap_window_days": 31,
  "never_trade": [

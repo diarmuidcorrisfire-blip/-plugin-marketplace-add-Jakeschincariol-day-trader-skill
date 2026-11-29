@@ -97,6 +97,7 @@ def entry(state, cfg, now, pos):
         ap.log("DRY RUN: would buy swing", ticker=ticker, qty=qty, px=px, rsi=round(r, 1))
         return "dry"
     s, d = ap.t212("POST", "/orders/market", {"ticker": ticker, "quantity": qty})
+    state["day_entries"][today] = state["day_entries"].get(today, 0) + 1   # one EUR 72 trade a day, swing included
     if s != 200:
         ap.log("SWING BUY REJECTED", status=s, resp=d, ticker=ticker, qty=qty)
         return "swing buy rejected"
