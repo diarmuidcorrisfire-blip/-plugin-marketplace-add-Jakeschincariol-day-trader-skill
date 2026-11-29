@@ -29,7 +29,7 @@ PROFIT_EUR, LOSS_EUR = 5.0, 10.0
 
 def bot_tickers():
     out = set()
-    for f in ("autopilot_state.json", "today_us_state.json"):
+    for f in ("autopilot_state.json", "today_us_state.json", "week72_state.json"):
         s = ap.load(os.path.join(ROOT, "trader", f), {})
         if s.get("open"):
             out.add(s["open"]["ticker"])

@@ -1,3 +1,4 @@
 trader/autopilot_log.jsonl
 __pycache__/
 *.pyc
+trader/.w72_log_offset

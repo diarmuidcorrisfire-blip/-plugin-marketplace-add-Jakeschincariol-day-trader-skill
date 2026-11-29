@@ -1,0 +1,68 @@
+{
+ "_about": "Week challenge approved by the user on Nov 29 2026: EUR 72 max (fees included), real trades placed automatically, Mon 30 Nov - Fri 4 Dec 2026. Limits chosen by the user: lose at most EUR 7 in the week, at most EUR 3 per trade, holding up to 5 days allowed, EU and US stocks, everything sold by Friday's close. Never NVDA, never the user's own holdings.",
+ "enabled": true,
+ "start_date": "2026-11-30",
+ "end_date": "2026-12-04",
+ "budget_eur": 72,
+ "risk_per_trade_eur": 3,
+ "min_risk_eur": 0.5,
+ "max_trades_per_day": 2,
+ "loss_cap_eur": 7,
+ "loss_cap_window_days": 31,
+ "protect_from_eur": 4.0,
+ "protect_profit_eur": 1.0,
+ "_protect_note": "once the week is up EUR 4, only the part above +EUR 1 is risked, so a good week can't turn into a losing one",
+ "never_trade": [
+  "NVDA_US_EQ",
+  "NVDd_EQ",
+  "NVDA",
+  "NVD.DE"
+ ],
+ "markets": {
+  "EU": {
+   "universe": "autopilot/eu_universe.json",
+   "tz": "Europe/Berlin",
+   "currency": "EUR",
+   "or": [
+    "09:05",
+    "09:30"
+   ],
+   "entry": [
+    "09:45",
+    "15:30"
+   ],
+   "flat_by": "17:05",
+   "min_price": 5,
+   "min_target_pct": 0,
+   "fx_fee_pct": 0
+  },
+  "US": {
+   "universe": "autopilot/us_universe.json",
+   "tz": "America/New_York",
+   "currency": "USD",
+   "or": [
+    "09:30",
+    "09:45"
+   ],
+   "entry": [
+    "10:00",
+    "14:30"
+   ],
+   "flat_by": "15:10",
+   "min_price": 5,
+   "min_target_pct": 1.5,
+   "fx_fee_pct": 0.15
+  }
+ },
+ "swing": {
+  "universe": "autopilot/eu_universe.json",
+  "window": [
+   "17:08",
+   "17:25"
+  ],
+  "rsi_below": 15,
+  "exit_ma": 3,
+  "max_days": 5,
+  "stop_pct": 4.0
+ }
+}

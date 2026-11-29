@@ -33,7 +33,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = os.environ.get("AUTOPILOT_CFG") or os.path.join(ROOT, "trader", "autopilot.json")
-STATE = os.path.join(ROOT, "trader", "autopilot_state.json")
+STATE = os.environ.get("AUTOPILOT_STATE") or os.path.join(ROOT, "trader", "autopilot_state.json")
+AVOID = os.path.join(ROOT, "trader", "avoid.json")   # tickers flagged by the daily news / forum check
 LOG = os.path.join(ROOT, "trader", "autopilot_log.jsonl")
 T212 = "https://live.trading212.com/api/v0/equity"
 CET = ZoneInfo("Europe/Berlin")
@@ -186,7 +187,7 @@ def find_setups(cfg, mk, now, held):
     tz = ZoneInfo(mk["tz"])
     now_l = now.astimezone(tz)
     universe = load(os.path.join(ROOT, mk["universe"]), {})
-    never = set(cfg.get("never_trade", []))
+    never = set(cfg.get("never_trade", [])) | set(load(AVOID, {}).get("avoid", []))
     or_a, or_b = hm(mk["or"][0]), hm(mk["or"][1])
     picks = []
     for ysym, ticker in universe.items():
@@ -374,12 +375,19 @@ def manage_open(state, cfg, now, pos):
 # ---------------------------------------------------------------- one pass
 def realised_in_window(state, cfg, today):
     start = today - dt.timedelta(days=cfg["loss_cap_window_days"])
+    start = max(start, dt.date.fromisoformat(cfg.get("start_date", "2000-01-01")) - dt.timedelta(days=1))
     return round(sum(t.get("pnl_eur", 0) for t in state["trades"]
                      if dt.date.fromisoformat(t["date"]) > start), 2)
 
 
 def one_pass(cfg, state, now, max_trades, day_cap=None):
     pos = positions()
+    SW = None
+    if cfg.get("swing"):
+        import swing as SW                            # multi-day dip-buy, same state / budget / one position
+        SW.ap = sys.modules[__name__]
+        if state["open"] and state["open"].get("kind") == "swing":
+            return SW.manage(state, cfg, now, pos)
     if state["open"]:
         manage_open(state, cfg, now, pos)
         if state["open"]:
@@ -391,6 +399,25 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
         save(CFG, cfg)
         log("LOSS CAP HIT - autopilot switched off", realised_eur=realised)
         return "switched off (loss cap)"
+    if cfg.get("end_date") and now.date() > dt.date.fromisoformat(cfg["end_date"]):
+        return "challenge over - no new entries"
+    lock = cfg.get("protect_profit_eur")
+    if lock is not None and realised >= cfg.get("protect_from_eur", lock):
+        # once the week is up by `lock`, only risk what is above it, so the week can't end below +lock
+        room = round(realised - lock, 2)
+        if room < cfg.get("min_risk_eur", 0.5):
+            return "profit locked for the week"
+        cfg = {**cfg, "risk_per_trade_eur": min(cfg["risk_per_trade_eur"], room)}
+    elif cfg.get("loss_cap_eur") is not None:
+        # never risk more than what is left before the loss cap
+        left = round(cfg["loss_cap_eur"] + realised, 2)
+        if left < cfg.get("min_risk_eur", 0.5):
+            return "loss cap nearly reached - stopping"
+        cfg = {**cfg, "risk_per_trade_eur": min(cfg["risk_per_trade_eur"], left)}
+    if SW and not state["open"]:
+        res = SW.entry(state, cfg, now, pos)
+        if res:
+            return res
     day_pnl = sum(t.get("pnl_eur", 0) for t in state["trades"] if t["date"] == today)
     if day_cap is not None and day_pnl <= -day_cap:
         return "day loss cap reached"
@@ -436,6 +463,7 @@ def main():
     max_trades = int(args[0]) if loop and args else (cfg or {}).get("max_trades_per_day", 1)
     day_cap = float(args[1]) if loop and len(args) > 1 else None
     status = "idle"
+    t_end = time.time() + 60 * float(os.environ.get("LOOP_MINUTES", "100000"))   # end cleanly before a runner time limit
     try:
         if not cfg or not cfg.get("enabled"):
             status = "disabled"
@@ -446,10 +474,13 @@ def main():
                 now = dt.datetime.now(CET)
                 status = one_pass(cfg, state, now, max_trades, day_cap)
                 save(STATE, state)
-                if not loop:
+                if not loop or (time.time() > t_end and not state["open"]):
                     break
-                if not state["open"] and status in ("done for today", "day loss cap reached",
-                                                    "switched off (loss cap)", "no market in its entry window"):
+                if time.time() > t_end + 600:
+                    break                                  # holding: broker stop stays on; next run resumes
+                if not state["open"] and status in ("done for today", "day loss cap reached", "profit locked for the week",
+                                                    "loss cap nearly reached - stopping", "challenge over - no new entries",
+                                                    "switched off (loss cap)"):
                     break
                 time.sleep(20 if state["open"] else 240)   # watch a position closely, rescan every 4 min
     except Exception as e:  # never crash silently

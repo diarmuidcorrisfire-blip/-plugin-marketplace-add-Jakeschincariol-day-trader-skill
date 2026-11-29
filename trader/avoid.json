@@ -1,0 +1,54 @@
+{
+ "date": "2026-11-29",
+ "avoid": [
+  "AAPL",
+  "AMD",
+  "DELL",
+  "MRVL",
+  "ORCL"
+ ],
+ "news": {
+  "AAPL": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Apple\u2019s COO Has Now Filed to Sell $39 Million of Stock in 3 Days"
+   }
+  ],
+  "AMD": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "\u201cDemand Is Higher Than Supply\u201d: AMD Just Dropped 24% in a Month. Is It Time to Sell, or Load Up?"
+   }
+  ],
+  "DELL": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Dell Technologies (DELL) Pauses AI Server Shipments To Southeast Asia"
+   }
+  ],
+  "MRVL": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell Stock Heads Into Tuesday\u2019s Earnings on Pace for Its Worst November Since 2000"
+   }
+  ],
+  "ORCL": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk."
+   }
+  ]
+ },
+ "manual": [],
+ "errors": []
+}
