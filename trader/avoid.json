@@ -1,27 +1,19 @@
 {
  "date": "2026-11-29",
  "avoid": [
-  "AAPL",
-  "AMD",
+  "CRM",
   "DELL",
   "MRVL",
-  "ORCL"
+  "ORCL",
+  "SBUX"
  ],
  "news": {
-  "AAPL": [
+  "CRM": [
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "Apple\u2019s COO Has Now Filed to Sell $39 Million of Stock in 3 Days"
-   }
-  ],
-  "AMD": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "\u201cDemand Is Higher Than Supply\u201d: AMD Just Dropped 24% in a Month. Is It Time to Sell, or Load Up?"
+    "title": "Jobs Report, Huang\u2019s Testimony, Salesforce Earnings, and More to Watch This Week"
    }
   ],
   "DELL": [
@@ -46,6 +38,14 @@
      "risk"
     ],
     "title": "The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk."
+   }
+  ],
+  "SBUX": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Starbucks (SBUX) Reported Earnings on Oct. 29. Here's What a $10,000 Investment Could Be Worth by the End of 2027."
    }
   ]
  },

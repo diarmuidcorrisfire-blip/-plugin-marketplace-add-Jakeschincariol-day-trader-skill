@@ -218,7 +218,11 @@ def find_setups(cfg, mk, now, held):
                       "or_high": round(hi, 4), "or_low": round(lo, 4), "stop": stop,
                       "bar": done[-1][0].strftime("%H:%M"), "chg_pct": round(100 * (close / b["prev"] - 1), 2),
                       "traded_value": sum(r[4] * r[5] for r in rows)})
-    picks.sort(key=lambda p: (-p["chg_pct"], -p["traded_value"]))
+    # overnight research (autopilot/overnight.py): stocks where this breakout worked lately come first;
+    # each still needs its own live breakout and a positive replay check
+    focus = load(os.path.join(ROOT, "trader", "focus.json"), {}).get("focus", [])
+    rank = {s: i for i, s in enumerate(focus)}
+    picks.sort(key=lambda p: (rank.get(p["yahoo"], 10_000), -p["chg_pct"], -p["traded_value"]))
     return picks
 
 
