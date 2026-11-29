@@ -46,6 +46,8 @@ NYSE_EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26", "2027-12-24"}
 # ---------------------------------------------------------------- plumbing
 def log(msg, quiet=False, **kw):
     rec = {"ts": dt.datetime.now(CET).isoformat(timespec="seconds"), "msg": msg, **kw}
+    if os.environ.get("AUTOPILOT_TAG"):
+        rec["run"] = os.environ["AUTOPILOT_TAG"]          # which challenge wrote this line
     if not quiet:
         EVENTS.append(rec)
     print(json.dumps(rec), flush=True)
