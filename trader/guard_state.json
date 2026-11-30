@@ -81,6 +81,16 @@
   "PEP_US_EQ": 0.07054239,
   "JNJ_US_EQ": 0.0197948
  },
- "watched": {},
+ "watched": {
+  "RWEd_EQ": {
+   "name": "RWE",
+   "since": "2026-11-30T13:24:22.026+02:00",
+   "qty": 16.37,
+   "avg": 58.05986561,
+   "cost_eur": 950.44,
+   "profit_alert": false,
+   "loss_alert": false
+  }
+ },
  "created": "2026-11-27T16:38:53+01:00"
 }
