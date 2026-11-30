@@ -1,0 +1,9 @@
+{
+ "ticker": "DBKd_EQ",
+ "target_eur": 5.0,
+ "active": true,
+ "limit_id": 61211385381,
+ "limit_price": 30.55,
+ "qty": 181.41284403,
+ "placed": "2026-11-30T16:29:54+01:00"
+}
