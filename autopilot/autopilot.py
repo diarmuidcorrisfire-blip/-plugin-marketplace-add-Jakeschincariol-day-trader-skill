@@ -476,6 +476,8 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
     day_pnl = sum(t.get("pnl_eur", 0) for t in state["trades"] if t["date"] == today)
     if day_cap is not None and day_pnl <= -day_cap:
         return "day loss cap reached"
+    if cfg.get("stop_after_loss") and any(t["date"] == today and t.get("pnl_eur", 0) <= 0 for t in state["trades"]):
+        return "done for today"                       # winning streak rule: keep trading after wins, stop at the first loss
     if state["day_entries"].get(today, 0) >= max_trades:
         return "done for today"
     traded_today = {t["ticker"] for t in state["trades"] if t["date"] == today}

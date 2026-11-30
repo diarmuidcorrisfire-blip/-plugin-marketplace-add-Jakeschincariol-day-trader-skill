@@ -5,4 +5,4 @@ cd "$(dirname "$0")/.."
 exec 9>trader/.big1000.lock
 flock -n 9 || { echo "already running"; exit 0; }
 export AUTOPILOT_TAG=big1000 AUTOPILOT_CFG=trader/big1000.json AUTOPILOT_STATE=trader/big1000_state.json LOOP_MINUTES=${LOOP_MINUTES:-55}
-exec python3 -W ignore autopilot/autopilot.py --loop 1 "$@"
+exec python3 -W ignore autopilot/autopilot.py --loop 8 "$@"

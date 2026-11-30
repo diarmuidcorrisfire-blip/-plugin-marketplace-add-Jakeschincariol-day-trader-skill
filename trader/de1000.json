@@ -1,12 +1,12 @@
 {
- "_about": "Second REAL EUR 1,000 day trade approved by the user on Mon 30 Nov 2026 around 12:15 CET: German market only (Xetra stocks, no transaction tax), 'research it thoroughly'. At most EUR 1,000 in the trade, at most EUR 10 lost at the stop-loss (same limit as the other EUR 1,000 trade), one trade, sold the same day by 17:05. Today only. Never NVDA or the user's holdings. 13:35 CET: after the RWE win (+EUR 2.95) the user offered one more German trade today; max 2 trades today, EUR 10 max loss each.",
+ "_about": "Second REAL EUR 1,000 day trade approved by the user on Mon 30 Nov 2026 around 12:15 CET: German market only (Xetra stocks, no transaction tax), 'research it thoroughly'. At most EUR 1,000 in the trade, at most EUR 10 lost at the stop-loss (same limit as the other EUR 1,000 trade), one trade, sold the same day by 17:05. Today only. Never NVDA or the user's holdings. 13:35 CET: after the RWE win (+EUR 2.95) the user offered one more German trade today; max 2 trades today, EUR 10 max loss each. Same winning-streak rule from 14:10 CET.",
  "enabled": true,
  "start_date": "2026-11-30",
  "end_date": "2026-11-30",
  "budget_eur": 1000,
  "risk_per_trade_eur": 10,
  "min_risk_eur": 0.5,
- "max_trades_per_day": 2,
+ "max_trades_per_day": 8,
  "loss_cap_eur": 20,
  "loss_cap_window_days": 31,
  "never_trade": [
@@ -33,5 +33,6 @@
    "min_target_pct": 0,
    "fx_fee_pct": 0
   }
- }
+ },
+ "stop_after_loss": true
 }
