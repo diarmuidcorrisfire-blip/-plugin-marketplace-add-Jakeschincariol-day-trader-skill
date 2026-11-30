@@ -2,6 +2,8 @@
  "date": "2026-11-30",
  "avoid": [
   "CRM",
+  "IREN",
+  "MCHP",
   "MRVL",
   "SBUX"
  ],
@@ -12,6 +14,28 @@
      "earnings"
     ],
     "title": "Jobs Report, Huang\u2019s Testimony, Salesforce Earnings, and More to Watch This Week"
+   }
+  ],
+  "IREN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "IREN Sinks 50% in a Month, Nebius Down 47%, as Capital Markets Turn \u201cMore Selective\u201d"
+   }
+  ],
+  "MCHP": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Microchip Technology Announces Data Centre Business Spin-Off and IPO Plans, Raises Quarterly Sales Guidance"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Microchip Announces Intention to Separate Its Data Center Solutions Business Unit (DCS) into a Standalone Business, and Raises Revenue Guida"
    }
   ],
   "SBUX": [

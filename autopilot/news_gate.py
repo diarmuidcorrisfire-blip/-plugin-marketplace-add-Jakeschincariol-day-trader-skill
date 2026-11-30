@@ -60,8 +60,9 @@ def main():
     today = dt.date.today().isoformat()
     manual = [m for m in old.get("manual", []) if m.get("until", today) >= today]
     syms = {}
-    for f in ("eu_universe.json", "us_universe.json"):
-        syms.update(json.load(open(os.path.join(ROOT, "autopilot", f))))
+    for f in ("eu_universe.json", "us_universe.json", "us_dip_universe.json"):
+        if os.path.exists(os.path.join(ROOT, "autopilot", f)):
+            syms.update(json.load(open(os.path.join(ROOT, "autopilot", f))))
     fetcher = N.Fetcher(pause=0.1)
     now = dt.datetime.now(dt.timezone.utc)
     flagged, errors = {}, []
