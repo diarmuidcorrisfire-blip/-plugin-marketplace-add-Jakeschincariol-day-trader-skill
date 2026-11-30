@@ -1,39 +1,45 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.090274691581726,
-  "ticker": "RWEd_EQ",
-  "yahoo": "RWE.DE",
-  "qty": 16.37,
-  "entry": 58.05986561,
-  "stop": 57.8,
-  "target": 58.24,
-  "date": "2026-11-30",
-  "opened_at": "2026-11-30T12:24:01+01:00",
-  "setup": {
+ "open": null,
+ "trades": [
+  {
    "market": "EU",
-   "yahoo": "RWE.DE",
+   "currency": "EUR",
+   "fx": 1.090274691581726,
    "ticker": "RWEd_EQ",
-   "signal_close": 58.02,
-   "or_high": 57.94,
-   "or_low": 57.68,
+   "yahoo": "RWE.DE",
+   "qty": 16.37,
+   "entry": 58.05986561,
    "stop": 57.8,
-   "bar": "12:07",
-   "chg_pct": 1.33,
-   "traded_value": 12165136.969417572
-  },
-  "replay": {
    "target": 58.24,
-   "p_target": 0.506,
-   "p_stop": 0.493,
-   "sessions": 59,
-   "avg_eur": 0.046
-  },
-  "buy_order_id": 61203085393,
-  "stop_id": 61203085422
- },
- "trades": [],
+   "date": "2026-11-30",
+   "opened_at": "2026-11-30T12:24:01+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "RWE.DE",
+    "ticker": "RWEd_EQ",
+    "signal_close": 58.02,
+    "or_high": 57.94,
+    "or_low": 57.68,
+    "stop": 57.8,
+    "bar": "12:07",
+    "chg_pct": 1.33,
+    "traded_value": 12165136.969417572
+   },
+   "replay": {
+    "target": 58.24,
+    "p_target": 0.506,
+    "p_stop": 0.493,
+    "sessions": 59,
+    "avg_eur": 0.046
+   },
+   "buy_order_id": 61203085393,
+   "stop_id": 61203085422,
+   "exit": 58.24,
+   "pnl_eur": 2.95,
+   "exit_reason": "target reached",
+   "closed_at": "2026-11-30T13:30:00+01:00"
+  }
+ ],
  "day_entries": {
   "2026-11-30": 1
  }
