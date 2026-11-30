@@ -987,10 +987,8 @@
    "closed": "2026-11-27 10:15",
    "pnl_eur": -1.494,
    "r": -1.71
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-11-30",
    "ticker": "EOANd_EQ",
@@ -1008,8 +1006,15 @@
     "sessions": 59,
     "avg_eur": 0.052
    },
-   "chg_pct": 0.87
+   "chg_pct": 0.87,
+   "source": "live",
+   "exit": 18.95,
+   "why": "close",
+   "closed": "2026-11-30 16:58",
+   "pnl_eur": -0.64,
+   "r": -0.91
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
