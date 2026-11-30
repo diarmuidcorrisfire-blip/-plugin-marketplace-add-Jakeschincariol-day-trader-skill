@@ -19,6 +19,15 @@
    "proceeds_eur": 4589.04,
    "profit_after_fees_eur": 6.22,
    "note": "sold by the +0.3% take-profit the user asked for (+0.47% when it fired); both 0.15% currency fees included"
+  },
+  {
+   "ticker": "ASMLa_EQ",
+   "name": "ASML",
+   "opened": "2026-11-30T16:56:30.435+02:00",
+   "closed": "2026-11-30T14:58:59.000Z",
+   "cost_eur": 5534.89,
+   "proceeds_eur": 5536.69,
+   "profit_after_fees_eur": 1.8
   }
  ]
 }
