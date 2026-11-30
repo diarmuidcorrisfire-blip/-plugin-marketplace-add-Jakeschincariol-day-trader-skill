@@ -28,6 +28,15 @@
    "cost_eur": 5534.89,
    "proceeds_eur": 5536.69,
    "profit_after_fees_eur": 1.8
+  },
+  {
+   "ticker": "DBKd_EQ",
+   "name": "Deutsche Bank",
+   "opened": "2026-11-30T17:27:58.071+02:00",
+   "closed": "2026-11-30T15:40:11.000Z",
+   "cost_eur": 5536.72,
+   "proceeds_eur": 5538.53,
+   "profit_after_fees_eur": 1.81
   }
  ]
 }

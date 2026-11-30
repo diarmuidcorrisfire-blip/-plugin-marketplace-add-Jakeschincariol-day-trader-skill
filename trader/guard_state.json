@@ -81,16 +81,6 @@
   "PEP_US_EQ": 0.08718051,
   "JNJ_US_EQ": 0.0197948
  },
- "watched": {
-  "DBKd_EQ": {
-   "name": "Deutsche Bank",
-   "since": "2026-11-30T17:27:58.071+02:00",
-   "qty": 181.41284403,
-   "avg": 30.52,
-   "cost_eur": 5536.72,
-   "profit_alert": false,
-   "loss_alert": false
-  }
- },
+ "watched": {},
  "created": "2026-11-27T16:38:53+01:00"
 }
