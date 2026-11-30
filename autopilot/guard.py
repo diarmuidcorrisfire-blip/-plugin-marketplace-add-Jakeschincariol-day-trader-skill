@@ -51,7 +51,14 @@ def closed_result(ticker, since_iso):
     out, paid = None, 0.0
     for it in d.get("items", []):
         o, f = it.get("order", {}), it.get("fill") or {}
-        if o.get("status") != "FILLED" or (f.get("filledAt") or "") < since_iso[:16]:
+        try:                                     # compare real instants: Trading 212 fills are in UTC, "since" may carry an offset
+            since_dt = dt.datetime.fromisoformat(since_iso.replace("Z", "+00:00"))
+            if since_dt.tzinfo is None:
+                since_dt = since_dt.replace(tzinfo=CET)
+            filled = dt.datetime.fromisoformat((f.get("filledAt") or "1970-01-01T00:00:00Z").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if o.get("status") != "FILLED" or filled < since_dt - dt.timedelta(minutes=1):
             continue
         w = f.get("walletImpact") or {}
         if o.get("side") == "SELL" and out is None:
@@ -87,7 +94,7 @@ def tick():
     for t, w in list(st["watched"].items()):
         p = pos.get(t)
         if not p or p["quantity"] <= st["baseline"].get(t, 0.0) * 1.001 + 1e-6:
-            res = closed_result(t, w["since"][:19]) or {}
+            res = closed_result(t, w["since"]) or {}
             paid = res.get("paid_eur") or w["cost_eur"]
             net = res["net_value_eur"] - paid if res.get("net_value_eur") else None
             entry = {"ticker": t, "name": w["name"], "opened": w["since"], "closed": res.get("sold_at") or now,

@@ -81,16 +81,6 @@
   "PEP_US_EQ": 0.08718051,
   "JNJ_US_EQ": 0.0197948
  },
- "watched": {
-  "AMD_US_EQ": {
-   "name": "Advanced Micro Devices",
-   "since": "2026-11-30T16:39:19.901+02:00",
-   "qty": 11.54212701,
-   "avg": 431.6301489,
-   "cost_eur": 4575.95,
-   "profit_alert": true,
-   "loss_alert": true
-  }
- },
+ "watched": {},
  "created": "2026-11-27T16:38:53+01:00"
 }
