@@ -304,7 +304,13 @@ def plan_trade(cfg, mk, now, setup, fx):
     fee = mk.get("fx_fee_pct", 0) / 100
     fxr = fx if mk["currency"] == "USD" else 1.0
     risk_ccy = cfg["risk_per_trade_eur"] * fxr
-    budget_ccy = cfg["budget_eur"] * fxr
+    budget_eur = cfg["budget_eur"]
+    st_, acc = t212("GET", "/account/summary")            # never order more than the cash that is actually free
+    if st_ == 200 and isinstance(acc, dict):
+        free = (acc.get("cash") or {}).get("availableToTrade")
+        if free is not None:
+            budget_eur = min(budget_eur, 0.97 * free)
+    budget_ccy = budget_eur * fxr
     tax = buy_tax(setup["ticker"])
     loss_ps = r + fee * (px + stop) + tax * px  # loss per share at the stop, fees and buy tax included
     qty = math.floor(min(0.75 * risk_ccy / loss_ps, 0.95 * budget_ccy / px) * 100) / 100
