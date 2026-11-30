@@ -1,3 +1,11 @@
 {
- "active": true
+ "active": false,
+ "result": {
+  "sold_qty": 11.54212701,
+  "trigger_pct": 0.47,
+  "price_seen": 433.7,
+  "fill_price": 433.57,
+  "pnl_before_sell_fee_eur": 21.31,
+  "order": 61210149746
+ }
 }
