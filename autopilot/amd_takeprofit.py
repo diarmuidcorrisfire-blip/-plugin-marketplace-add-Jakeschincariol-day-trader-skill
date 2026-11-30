@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """One-time take-profit on the user's own AMD position (asked by the user on Mon 30 Nov 2026:
-"when my amd order hits +1% I want you to cash it out").
+"when my amd order hits +1% I want you to cash it out"; lowered the same day: "if amd hits even 0.3% or 0.4% cash out").
 
 Sells the whole AMD_US_EQ position with a market order the first time Trading 212's own unrealised P&L
 reaches +1% of the position's cost (walletImpact, EUR, FX included) - the +1% the app shows. Only during
@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import autopilot as ap  # noqa: E402
 
-T, PCT = "AMD_US_EQ", 1.0
+T, PCT = "AMD_US_EQ", 0.3
 STATE = os.path.join(ap.ROOT, "trader", "amd_takeprofit.json")
 NY = ZoneInfo("America/New_York")
 
