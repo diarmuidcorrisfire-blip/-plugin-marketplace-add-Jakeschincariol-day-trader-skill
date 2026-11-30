@@ -304,6 +304,8 @@ def _enter_locked(state, cfg, mk, now, setup, fx, plan):
         log("DRY RUN: would buy", qty=qty, target=plan["target"], replay=plan["replay"], **setup)
         return True
     today = now.date().isoformat()
+    log("PICKED - buying now", ticker=setup["ticker"], qty=qty, price=setup["signal_close"], stop=stop,
+        target=plan["target"], value_eur=round(to_eur(qty * setup["signal_close"], mk, fx), 2), replay=plan["replay"])
     s, d = t212("POST", "/orders/market", {"ticker": setup["ticker"], "quantity": qty})
     state["day_entries"][today] = state["day_entries"].get(today, 0) + 1
     if s != 200:

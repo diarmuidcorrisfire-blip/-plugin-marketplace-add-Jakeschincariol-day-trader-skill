@@ -7,7 +7,7 @@ touch "$LOG"; [ -f "$OFF" ] || wc -c < "$LOG" > "$OFF"
 while true; do
   start=$(cat "$OFF"); size=$(wc -c < "$LOG")
   if [ "$size" -gt "$start" ]; then
-    hits=$(tail -c +"$((start + 1))" "$LOG" | grep -E '"msg": "(TRADE OPENED|TRADE CLOSED|LOSS CAP HIT|SWING BUY REJECTED|BUY REJECTED|STOP REJECTED|SWING STOP REJECTED|SELL FAILED)')
+    hits=$(tail -c +"$((start + 1))" "$LOG" | grep -E '"msg": "(PICKED - buying now|TRADE OPENED|TRADE CLOSED|LOSS CAP HIT|SWING BUY REJECTED|BUY REJECTED|STOP REJECTED|SWING STOP REJECTED|SELL FAILED)')
     echo "$size" > "$OFF"
     if [ -n "$hits" ]; then echo "$hits"; exit 0; fi
   fi
