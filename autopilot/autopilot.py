@@ -129,6 +129,16 @@ def hm(s):
     return dt.time.fromisoformat(s)
 
 
+# Stamp duty / financial transaction tax charged by Trading 212 on BUYS (by the exchange letter in the
+# ticker, e.g. SANp_EQ = Paris): France 0.4%, Spain 0.2%, Italy 0.1%, UK 0.5%; Germany/NL/US none.
+BUY_TAX = {"p": 0.004, "e": 0.002, "m": 0.001, "l": 0.005}
+
+
+def buy_tax(ticker):
+    code = ticker.split("_")[0]
+    return BUY_TAX.get(code[-1], 0.0) if code[-1].islower() else 0.0
+
+
 def to_eur(amount, mk, fx):
     return amount / fx if mk["currency"] == "USD" else amount
 
@@ -248,7 +258,8 @@ def plan_trade(cfg, mk, now, setup, fx):
     fxr = fx if mk["currency"] == "USD" else 1.0
     risk_ccy = cfg["risk_per_trade_eur"] * fxr
     budget_ccy = cfg["budget_eur"] * fxr
-    loss_ps = r + fee * (px + stop)             # loss per share at the stop, fees included
+    tax = buy_tax(setup["ticker"])
+    loss_ps = r + fee * (px + stop) + tax * px  # loss per share at the stop, fees and buy tax included
     qty = math.floor(min(0.75 * risk_ccy / loss_ps, 0.95 * budget_ccy / px) * 100) / 100
     if qty * px < 10 * fxr:
         log("setup too small to trade", **setup)
@@ -260,7 +271,7 @@ def plan_trade(cfg, mk, now, setup, fx):
         log("replay unavailable - skipping", **setup)
         return None
     best = max(rp["results"], key=lambda x: x["avg_per_share"])
-    avg_after_fees = (best["avg_per_share"] - fee * 2 * px) * qty
+    avg_after_fees = (best["avg_per_share"] - fee * 2 * px - tax * px) * qty
     verdict = {k: best[k] for k in ("target", "p_target", "p_stop")}
     if avg_after_fees <= 0:
         log("replay says no - skipping", avg_after_fees=round(to_eur(avg_after_fees, mk, fx), 3),
@@ -319,7 +330,7 @@ def _enter_locked(state, cfg, mk, now, setup, fx, plan):
           "replay": plan["replay"], "buy_order_id": order_id, "stop_id": None}
     state["open"] = op
     fee = mk.get("fx_fee_pct", 0) / 100
-    max_loss = to_eur((r + fee * (entry + stop)) * qty, mk, fx)
+    max_loss = to_eur((r + fee * (entry + stop) + buy_tax(setup["ticker"]) * entry) * qty, mk, fx)
     if r <= 0 or max_loss > cfg["risk_per_trade_eur"] * 1.25:
         log("fill too far from plan - selling straight away", entry=entry, stop=stop, qty=qty)
         sell_now(state, cfg, mk, "fill too far from plan", entry)
@@ -352,7 +363,8 @@ def last_sell_fill(ticker, since):
 def close_trade(state, mk, exit_price, reason):
     op = state["open"]
     fee = mk.get("fx_fee_pct", 0) / 100
-    pnl_ccy = (exit_price - op["entry"]) * op["qty"] - fee * (op["entry"] + exit_price) * op["qty"]
+    pnl_ccy = ((exit_price - op["entry"]) * op["qty"] - fee * (op["entry"] + exit_price) * op["qty"]
+               - buy_tax(op["ticker"]) * op["entry"] * op["qty"])
     pnl = to_eur(pnl_ccy, mk, op.get("fx") or 1.0)
     op.update({"exit": exit_price, "pnl_eur": round(pnl, 2), "exit_reason": reason,
                "closed_at": dt.datetime.now(CET).isoformat(timespec="seconds")})

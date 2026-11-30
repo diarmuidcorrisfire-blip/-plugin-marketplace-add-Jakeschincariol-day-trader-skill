@@ -89,7 +89,8 @@ def entry(state, cfg, now, pos):
         return "no swing signal"
     r, ysym, ticker, px = sigs[0]
     stop_pct = sw.get("stop_pct", 4.0) / 100
-    qty = math.floor(min(0.95 * cfg["budget_eur"] / px, 0.9 * cfg["risk_per_trade_eur"] / (px * stop_pct)) * 100) / 100
+    tax = ap.buy_tax(ticker)
+    qty = math.floor(min(0.95 * cfg["budget_eur"] / (px * (1 + tax)), 0.9 * cfg["risk_per_trade_eur"] / (px * (stop_pct + tax))) * 100) / 100
     if qty * px < 10:
         ap.log("swing too small", ticker=ticker, qty=qty)
         return "swing too small"
