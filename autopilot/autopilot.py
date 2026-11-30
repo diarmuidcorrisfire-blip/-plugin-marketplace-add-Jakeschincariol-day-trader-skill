@@ -243,7 +243,7 @@ def find_dips(cfg, mk, now, held):
         if not (close > before[2] and close < day_hi * 0.995 and last[3] <= low * 1.004):
             continue                                    # turning up now, from near the dip's low
         stop = math.floor(low * 0.999 * 100) / 100
-        if not (0.003 * close <= close - stop <= 0.025 * close):
+        if not (0.003 * close <= close - stop <= mk.get("max_stop_pct", 2.5) / 100 * close):
             continue
         picks.append({"market": mk["name"], "yahoo": ysym, "ticker": ticker, "signal_close": round(close, 4),
                       "or_high": round(day_hi, 4), "or_low": round(low, 4), "stop": stop, "setup": "dip",
@@ -318,6 +318,12 @@ def plan_trade(cfg, mk, now, setup, fx):
         log("replay unavailable - skipping", **setup)
         return None
     best = max(rp["results"], key=lambda x: x["avg_per_share"])
+    if mk.get("min_p_target") is not None:                # "safest option": only clear favourites
+        ok = [x for x in rp["results"] if x["p_target"] >= mk["min_p_target"] and x["p_target"] > x["p_stop"]]
+        if not ok:
+            log("replay odds too low - skipping", ticker=setup["ticker"], best_p_target=max(x["p_target"] for x in rp["results"]))
+            return None
+        best = max(ok, key=lambda x: x["avg_per_share"])
     avg_after_fees = (best["avg_per_share"] - fee * 2 * px - tax * px) * qty
     verdict = {k: best[k] for k in ("target", "p_target", "p_stop")}
     if avg_after_fees <= 0:
