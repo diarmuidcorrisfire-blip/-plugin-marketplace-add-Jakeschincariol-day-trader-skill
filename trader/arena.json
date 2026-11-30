@@ -1,0 +1,105 @@
+{
+ "started": "2026-11-30",
+ "momentum_base": 997.0,
+ "crypto_breakout_book": {
+  "capital": 72.0,
+  "cash": 72.0,
+  "open": null,
+  "closed": []
+ },
+ "crypto_steady_book": {
+  "capital": 72.0,
+  "cash": 0.0,
+  "open": {
+   "sym": "JST-USD",
+   "name": "JUST USD",
+   "t": 1796070808.445365,
+   "date": "2026-11-30",
+   "entry": 0.1678742617368698,
+   "stop": 0.15612306341528892,
+   "target": null,
+   "eur": 72.0,
+   "why_bought": "61% up a week later in markets like now"
+  },
+  "closed": []
+ },
+ "spy_base": 728.3200073242188,
+ "leaderboard": [
+  {
+   "bot": "real_72",
+   "label": "REAL \u20ac72 challenge",
+   "capital": 72.0,
+   "equity": 72.63,
+   "trades": 1,
+   "wins": 1,
+   "open": null,
+   "return_pct": 0.88,
+   "profit_eur": 0.63
+  },
+  {
+   "bot": "benchmark_spy",
+   "label": "Benchmark: hold S&P 500 (\u20ac1,000)",
+   "capital": 1000.0,
+   "equity": 1007.79,
+   "return_pct": 0.78,
+   "profit_eur": 7.79
+  },
+  {
+   "bot": "real_1000",
+   "label": "REAL \u20ac1,000 daily trade",
+   "capital": 1000.0,
+   "equity": 1003.86,
+   "trades": 2,
+   "wins": 1,
+   "open": null,
+   "return_pct": 0.39,
+   "profit_eur": 3.86
+  },
+  {
+   "bot": "paper_dipbuy",
+   "label": "Paper dip-buy swing bot (\u20ac130)",
+   "capital": 130.0,
+   "equity": 130,
+   "trades": 0,
+   "wins": 0,
+   "open": [],
+   "return_pct": 0.0,
+   "profit_eur": 0.0
+  },
+  {
+   "bot": "paper_momentum",
+   "label": "Paper momentum bot (\u20ac1,000)",
+   "capital": 1000.0,
+   "equity": 1000.0,
+   "return_pct": 0.0,
+   "profit_eur": 0.0
+  },
+  {
+   "bot": "crypto_breakout",
+   "label": "Paper crypto breakout bot (\u20ac72)",
+   "capital": 72.0,
+   "equity": 72.0,
+   "return_pct": 0.0,
+   "profit_eur": 0.0
+  },
+  {
+   "bot": "crypto_steady",
+   "label": "Paper crypto steady bot (\u20ac72)",
+   "capital": 72.0,
+   "equity": 72.0,
+   "return_pct": 0.0,
+   "profit_eur": 0.0
+  },
+  {
+   "bot": "paper_breakout",
+   "label": "Paper breakout bot (\u20ac130)",
+   "capital": 130.0,
+   "equity": 129.36,
+   "trades": 1,
+   "wins": 0,
+   "return_pct": -0.49,
+   "profit_eur": -0.64
+  }
+ ],
+ "updated": "2026-11-30T20:33"
+}

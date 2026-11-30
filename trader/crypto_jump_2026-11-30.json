@@ -1,0 +1,298 @@
+{
+ "generated_utc": "2026-11-30T20:33",
+ "listed_by_yahoo": 7974,
+ "liquid_researched": 691,
+ "signal_backtest_30d": {
+  "n": 7119,
+  "touched_plus20_pct": 8.1,
+  "touched_plus10_pct": 17.2,
+  "fell_10_first_pct": 15.4,
+  "avg_24h_result_pct": 31.65,
+  "median_24h_result_pct": -3.13,
+  "share_profitable_24h": 0.263
+ },
+ "any_hour_baseline_30d": {
+  "n": 80612,
+  "touched_plus20_pct": 3.3,
+  "touched_plus10_pct": 9.0,
+  "fell_10_first_pct": 8.7,
+  "avg_24h_result_pct": 2.13,
+  "median_24h_result_pct": -1.77,
+  "share_profitable_24h": 0.291
+ },
+ "live_breakouts_last_3h": [
+  {
+   "sym": "SXT-USD",
+   "name": "Space and Time USD",
+   "price_usd": 0.008741999976336956,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 6.8,
+   "vol_24h_usd": 81466288,
+   "mcap_usd": 18888476,
+   "vol_x_avg": 3.2,
+   "stop_usd": 0.008091,
+   "target_usd": 0.0104904,
+   "this_coin_past_signals": {
+    "n": 2,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 50.0,
+    "avg_24h_result_pct": -5.77,
+    "median_24h_result_pct": -5.77,
+    "share_profitable_24h": 0.5
+   }
+  },
+  {
+   "sym": "MET38353-USD",
+   "name": "Meteora USD",
+   "price_usd": 0.16410000622272491,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 4.8,
+   "vol_24h_usd": 19961796,
+   "mcap_usd": 92558728,
+   "vol_x_avg": 4.8,
+   "stop_usd": 0.1521,
+   "target_usd": 0.19692001,
+   "this_coin_past_signals": {
+    "n": 10,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 20.0,
+    "fell_10_first_pct": 30.0,
+    "avg_24h_result_pct": -6.57,
+    "median_24h_result_pct": -8.12,
+    "share_profitable_24h": 0.1
+   }
+  },
+  {
+   "sym": "REZ-USD",
+   "name": "Renzo USD",
+   "price_usd": 0.0026136001106351614,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 10.8,
+   "vol_24h_usd": 14747505,
+   "mcap_usd": 24275704,
+   "vol_x_avg": 60.8,
+   "stop_usd": 0.0023267,
+   "target_usd": 0.00313632,
+   "this_coin_past_signals": {
+    "n": 11,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 9.1,
+    "avg_24h_result_pct": -3.55,
+    "median_24h_result_pct": -3.65,
+    "share_profitable_24h": 0.182
+   }
+  },
+  {
+   "sym": "LIGHT38506-USD",
+   "name": "Bitlight USD",
+   "price_usd": 0.2729845345020294,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 29.7,
+   "vol_24h_usd": 7557659,
+   "mcap_usd": 11620748,
+   "vol_x_avg": 4.3,
+   "stop_usd": 0.23203685,
+   "target_usd": 0.32758144,
+   "this_coin_past_signals": {
+    "n": 15,
+    "touched_plus20_pct": 13.3,
+    "touched_plus10_pct": 46.7,
+    "fell_10_first_pct": 20.0,
+    "avg_24h_result_pct": 4.24,
+    "median_24h_result_pct": -0.26,
+    "share_profitable_24h": 0.467
+   }
+  },
+  {
+   "sym": "SOPH32087-USD",
+   "name": "Sophon USD",
+   "price_usd": 0.0009073873516172171,
+   "signal_hour_utc": "20:00",
+   "chg_24h_pct": 8.7,
+   "vol_24h_usd": 5967135,
+   "mcap_usd": 6103402,
+   "vol_x_avg": 52.4,
+   "stop_usd": 0.00079934,
+   "target_usd": 0.00108886,
+   "this_coin_past_signals": {
+    "n": 8,
+    "touched_plus20_pct": 50.0,
+    "touched_plus10_pct": 62.5,
+    "fell_10_first_pct": 37.5,
+    "avg_24h_result_pct": -7.23,
+    "median_24h_result_pct": -8.36,
+    "share_profitable_24h": 0.25
+   }
+  },
+  {
+   "sym": "NES-USD",
+   "name": "Nesa USD",
+   "price_usd": 0.3057018220424652,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 6.4,
+   "vol_24h_usd": 3987574,
+   "mcap_usd": 92199736,
+   "vol_x_avg": 12.1,
+   "stop_usd": 0.25984655,
+   "target_usd": 0.36684219,
+   "this_coin_past_signals": {
+    "n": 21,
+    "touched_plus20_pct": 33.3,
+    "touched_plus10_pct": 47.6,
+    "fell_10_first_pct": 14.3,
+    "avg_24h_result_pct": 8.24,
+    "median_24h_result_pct": 5.8,
+    "share_profitable_24h": 0.619
+   }
+  },
+  {
+   "sym": "CSPR-USD",
+   "name": "Casper USD",
+   "price_usd": 0.0017040108796209097,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": -2.1,
+   "vol_24h_usd": 2164075,
+   "mcap_usd": 29883078,
+   "vol_x_avg": 4.9,
+   "stop_usd": 0.001465,
+   "target_usd": 0.00204481,
+   "this_coin_past_signals": {
+    "n": 9,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 11.1,
+    "fell_10_first_pct": 33.3,
+    "avg_24h_result_pct": -7.8,
+    "median_24h_result_pct": -6.17,
+    "share_profitable_24h": 0.0
+   }
+  },
+  {
+   "sym": "ARROW-USD",
+   "name": "Arrow Finance USD",
+   "price_usd": 0.160549595952034,
+   "signal_hour_utc": "20:00",
+   "chg_24h_pct": 46.8,
+   "vol_24h_usd": 1572133,
+   "mcap_usd": 1446368,
+   "vol_x_avg": 36.7,
+   "stop_usd": 0.13646716,
+   "target_usd": 0.19265952,
+   "this_coin_past_signals": {
+    "n": 10,
+    "touched_plus20_pct": 10.0,
+    "touched_plus10_pct": 60.0,
+    "fell_10_first_pct": 40.0,
+    "avg_24h_result_pct": -12.87,
+    "median_24h_result_pct": -10.77,
+    "share_profitable_24h": 0.1
+   }
+  },
+  {
+   "sym": "PAID42366-USD",
+   "name": "Paid USD",
+   "price_usd": 0.0011402289383113384,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 8.5,
+   "vol_24h_usd": 1349776,
+   "mcap_usd": 1073270,
+   "vol_x_avg": 10.5,
+   "stop_usd": 0.00102725,
+   "target_usd": 0.00136827,
+   "this_coin_past_signals": {
+    "n": 9,
+    "touched_plus20_pct": 11.1,
+    "touched_plus10_pct": 11.1,
+    "fell_10_first_pct": 100.0,
+    "avg_24h_result_pct": -16.2,
+    "median_24h_result_pct": -16.11,
+    "share_profitable_24h": 0.0
+   }
+  },
+  {
+   "sym": "TRA-USD",
+   "name": "Trabzonspor Fan Token USD",
+   "price_usd": 0.2614586353302002,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": -0.3,
+   "vol_24h_usd": 1315963,
+   "mcap_usd": 2370237,
+   "vol_x_avg": 17.7,
+   "stop_usd": 0.24354622,
+   "target_usd": 0.31375036,
+   "this_coin_past_signals": {
+    "n": 20,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 10.0,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -0.04,
+    "median_24h_result_pct": 0.28,
+    "share_profitable_24h": 0.55
+   }
+  },
+  {
+   "sym": "GAL-USD",
+   "name": "Galatasaray Fan Token USD",
+   "price_usd": 0.8168321847915649,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 1.1,
+   "vol_24h_usd": 1149383,
+   "mcap_usd": 7454551,
+   "vol_x_avg": 8.9,
+   "stop_usd": 0.79027855,
+   "target_usd": 0.98019862,
+   "this_coin_past_signals": {
+    "n": 6,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -1.92,
+    "median_24h_result_pct": -1.75,
+    "share_profitable_24h": 0.0
+   }
+  },
+  {
+   "sym": "FRONG-USD",
+   "name": "frong USD",
+   "price_usd": 0.0020043058320879936,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 14.8,
+   "vol_24h_usd": 1090649,
+   "mcap_usd": 2002977,
+   "vol_x_avg": 8.4,
+   "stop_usd": 0.00170715,
+   "target_usd": 0.00240517,
+   "this_coin_past_signals": {
+    "n": 11,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 18.2,
+    "fell_10_first_pct": 81.8,
+    "avg_24h_result_pct": -12.99,
+    "median_24h_result_pct": -16.48,
+    "share_profitable_24h": 0.091
+   }
+  },
+  {
+   "sym": "APM42294-USD",
+   "name": "apM Fashion USD",
+   "price_usd": 0.0038191990461200476,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 1.8,
+   "vol_24h_usd": 1070876,
+   "mcap_usd": 3437293,
+   "vol_x_avg": 20.3,
+   "stop_usd": 0.00367001,
+   "target_usd": 0.00458304,
+   "this_coin_past_signals": {
+    "n": 6,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 16.7,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": 1.39,
+    "median_24h_result_pct": -0.4,
+    "share_profitable_24h": 0.5
+   }
+  }
+ ]
+}
