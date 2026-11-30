@@ -1,10 +1,15 @@
 {
  "ticker": "DBKd_EQ",
  "target_eur": 1.8,
- "active": true,
+ "active": false,
  "limit_id": 61211391127,
  "limit_price": 30.53,
  "qty": 181.41284403,
  "placed": "2026-11-30T16:29:54+01:00",
- "note": "user: 'lower the order to whatever it is now as long as it's positive' -> 30.53 (break-even 30.52)"
+ "note": "user: 'lower the order to whatever it is now as long as it's positive' -> 30.53 (break-even 30.52)",
+ "result": {
+  "sold_qty": 181.41284403,
+  "fill_price": 30.53,
+  "limit_price": 30.53
+ }
 }
