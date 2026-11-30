@@ -4,3 +4,4 @@ __pycache__/
 trader/.w72_log_offset
 trader/.week72.lock
 trader/.big1000.lock
+trader/.entry.lock

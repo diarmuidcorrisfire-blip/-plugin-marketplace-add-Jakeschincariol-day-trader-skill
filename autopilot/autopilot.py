@@ -185,8 +185,22 @@ def replay(mk, ysym, now_l, entry, stop, targets, n=4000):
 
 
 # ---------------------------------------------------------------- scanning and entry
+def other_bots_tickers():
+    """Tickers held by the other challenge bots, so two pots never pile into the same stock."""
+    out = set()
+    for f in ("week72_state.json", "big1000_state.json", "autopilot_state.json"):
+        p = os.path.join(ROOT, "trader", f)
+        if os.path.abspath(p) == os.path.abspath(STATE):
+            continue
+        op = load(p, {}).get("open")
+        if op:
+            out.add(op["ticker"])
+    return out
+
+
 def find_setups(cfg, mk, now, held):
     tz = ZoneInfo(mk["tz"])
+    held = set(held) | other_bots_tickers()
     now_l = now.astimezone(tz)
     universe = load(os.path.join(ROOT, mk["universe"]), {})
     never = set(cfg.get("never_trade", [])) | set(load(AVOID, {}).get("avoid", []))
@@ -260,6 +274,20 @@ def enter(state, cfg, mk, now, setup, fx):
     plan = plan_trade(cfg, mk, now, setup, fx)
     if not plan:
         return False
+    import fcntl                                     # one bot enters at a time; re-check the other bots under the lock
+    lock = open(os.path.join(ROOT, "trader", ".entry.lock"), "w")
+    fcntl.flock(lock, fcntl.LOCK_EX)
+    try:
+        if setup["ticker"] in other_bots_tickers():
+            log("skipped - another bot holds this stock", ticker=setup["ticker"])
+            return False
+        return _enter_locked(state, cfg, mk, now, setup, fx, plan)
+    finally:
+        fcntl.flock(lock, fcntl.LOCK_UN)
+        lock.close()
+
+
+def _enter_locked(state, cfg, mk, now, setup, fx, plan):
     qty, stop = plan["qty"], setup["stop"]
     if DRY:
         log("DRY RUN: would buy", qty=qty, target=plan["target"], replay=plan["replay"], **setup)
@@ -360,7 +388,7 @@ def sell_now(state, cfg, mk, reason, price):
 
 def manage_open(state, cfg, now, pos):
     op = state["open"]
-    mk = cfg["markets"][op.get("market", "EU")]
+    mk = {**cfg["markets"][op.get("market", "EU")], "name": op.get("market", "EU")}
     p = pos.get(op["ticker"])
     if not p or p["quantity"] < op["qty"] * 0.999:
         close_trade(state, mk, last_sell_fill(op["ticker"], op["date"]) or op["stop"], "stop-loss filled")
