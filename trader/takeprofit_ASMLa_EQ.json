@@ -1,5 +1,12 @@
 {
  "ticker": "ASMLa_EQ",
  "target_eur": 4.0,
- "active": true
+ "active": false,
+ "result": {
+  "sold_qty": 4.49844765,
+  "price_seen": 1231.6,
+  "fill_price": 1230.8,
+  "pnl_eur_at_trigger": 5.4,
+  "order": 61211362294
+ }
 }
