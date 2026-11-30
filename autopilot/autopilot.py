@@ -198,7 +198,7 @@ def replay(mk, ysym, now_l, entry, stop, targets, n=4000):
 def other_bots_tickers():
     """Tickers held by the other challenge bots, so two pots never pile into the same stock."""
     out = set()
-    for f in ("week72_state.json", "big1000_state.json", "de1000_state.json", "autopilot_state.json"):
+    for f in ("week72_state.json", "big1000_state.json", "de1000_state.json", "dip1000_state.json", "autopilot_state.json"):
         p = os.path.join(ROOT, "trader", f)
         if os.path.abspath(p) == os.path.abspath(STATE):
             continue
@@ -208,7 +208,54 @@ def other_bots_tickers():
     return out
 
 
+def find_dips(cfg, mk, now, held):
+    """'Dip that turns up' (asked by the user on Nov 30): a stock up on the day that has pulled back at least
+    dip_pct from today's high, and whose last completed 5-minute bar closes above the bar before's high.
+    Stop at the dip's low. The replay check (after fees) still decides."""
+    tz = ZoneInfo(mk["tz"])
+    now_l = now.astimezone(tz)
+    universe = load(os.path.join(ROOT, mk["universe"]), {})
+    never = set(cfg.get("never_trade", [])) | set(load(AVOID, {}).get("avoid", []))
+    picks = []
+    for ysym, ticker in universe.items():
+        if ticker in held or ticker in never or ysym in never:
+            continue
+        b = chart(ysym)
+        time.sleep(0.25)
+        if not b or not b["prev"]:
+            continue
+        rows = [(r[0].astimezone(tz),) + r[1:] for r in b["rows"]]
+        rows = [r for r in rows if r[0].date() == now_l.date() and r[0] + dt.timedelta(minutes=5) <= now_l - dt.timedelta(minutes=1)]
+        if len(rows) < 8:
+            continue
+        hi_i = max(range(len(rows) - 2), key=lambda i: rows[i][2])
+        day_hi = rows[hi_i][2]
+        after = rows[hi_i + 1:]
+        if len(after) < 2:
+            continue
+        low = min(r[3] for r in after)
+        last, before = rows[-1], rows[-2]
+        close = last[4]
+        if close < mk["min_price"] or close <= b["prev"]:
+            continue                                    # only dips in stocks that are up on the day
+        if (day_hi - low) / day_hi < mk.get("dip_pct", 1.0) / 100:
+            continue                                    # a real pullback from today's high
+        if not (close > before[2] and close < day_hi * 0.995 and last[3] <= low * 1.004):
+            continue                                    # turning up now, from near the dip's low
+        stop = math.floor(low * 0.999 * 100) / 100
+        if not (0.003 * close <= close - stop <= 0.025 * close):
+            continue
+        picks.append({"market": mk["name"], "yahoo": ysym, "ticker": ticker, "signal_close": round(close, 4),
+                      "or_high": round(day_hi, 4), "or_low": round(low, 4), "stop": stop, "setup": "dip",
+                      "bar": last[0].strftime("%H:%M"), "chg_pct": round(100 * (close / b["prev"] - 1), 2),
+                      "dip_pct": round(100 * (day_hi - low) / day_hi, 2), "traded_value": sum(r[4] * r[5] for r in rows)})
+    picks.sort(key=lambda p: (-p["chg_pct"], -p["traded_value"]))
+    return picks
+
+
 def find_setups(cfg, mk, now, held):
+    if mk.get("setup") == "dip":
+        return find_dips(cfg, mk, now, set(held) | other_bots_tickers())
     tz = ZoneInfo(mk["tz"])
     held = set(held) | other_bots_tickers()
     now_l = now.astimezone(tz)
