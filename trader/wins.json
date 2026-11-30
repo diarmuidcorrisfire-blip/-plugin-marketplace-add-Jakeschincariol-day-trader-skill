@@ -8,7 +8,25 @@
    "exit": 58.24,
    "pnl_eur": 2.95,
    "reason": "target reached"
+  },
+  {
+   "run": "big1000",
+   "ticker": "SANp_EQ",
+   "date": "2026-11-30",
+   "entry": 98.37076476,
+   "exit": 99.68,
+   "pnl_eur": 8.83,
+   "reason": "target reached"
+  },
+  {
+   "run": "week72",
+   "ticker": "SANp_EQ",
+   "date": "2026-11-30",
+   "entry": 98.37076476,
+   "exit": 99.68,
+   "pnl_eur": 0.63,
+   "reason": "target reached"
   }
  ],
- "total_won_eur": 2.95
+ "total_won_eur": 12.41
 }

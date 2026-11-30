@@ -373,12 +373,15 @@ def close_trade(state, mk, exit_price, reason):
     state["trades"].append(op)
     state["open"] = None
     if pnl > 0 and not DRY:                            # trophy cabinet: every winning trade, with the running tally
+        import fcntl
         wins_path = os.path.join(ROOT, "trader", "wins.json")
+        lk = open(wins_path + ".lock", "w"); fcntl.flock(lk, fcntl.LOCK_EX)   # two bots can win at the same moment
         w = load(wins_path, {"wins": []})
         w["wins"].append({"run": os.environ.get("AUTOPILOT_TAG", "autopilot"), "ticker": op["ticker"], "date": op["date"],
                           "entry": op["entry"], "exit": exit_price, "pnl_eur": round(pnl, 2), "reason": reason})
         w["total_won_eur"] = round(sum(x["pnl_eur"] for x in w["wins"]), 2)
         save(wins_path, w)
+        fcntl.flock(lk, fcntl.LOCK_UN); lk.close()
     log("TRADE CLOSED", ticker=op["ticker"], reason=reason, entry=op["entry"], exit=exit_price,
         qty=op["qty"], pnl_eur=round(pnl, 2))
 
