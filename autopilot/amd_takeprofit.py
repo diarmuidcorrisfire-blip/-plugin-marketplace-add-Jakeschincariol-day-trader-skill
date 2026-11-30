@@ -28,8 +28,7 @@ def main():
                 st.update(active=False, result="position gone (sold by the user?)"); ap.save(STATE, st)
                 print("AMD TAKE-PROFIT ENDED: no AMD position any more"); return
             w = p["walletImpact"]; pct = 100 * w["unrealizedProfitLoss"] / w["totalCost"]
-            st["last"] = {"t": now.isoformat(timespec="seconds"), "price": p["currentPrice"], "pnl_eur": w["unrealizedProfitLoss"], "pct": round(pct, 2)}
-            ap.save(STATE, st)
+            print(f"{now:%H:%M:%S} AMD ${p['currentPrice']} {pct:+.2f}% (EUR {w['unrealizedProfitLoss']:+.2f})", flush=True) if now.second < 20 else None
             open_hours = now.weekday() < 5 and dt.time(9, 31) <= now.time() <= dt.time(15, 58)
             if open_hours and pct >= PCT:
                 qty = p["quantityAvailableForTrading"]
