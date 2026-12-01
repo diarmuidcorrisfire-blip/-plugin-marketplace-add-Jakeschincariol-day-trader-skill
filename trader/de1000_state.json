@@ -1,38 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.0922993421554565,
-  "ticker": "SIEd_EQ",
-  "yahoo": "SIE.DE",
-  "qty": 3.06,
-  "entry": 257.75163399,
-  "stop": 255.9,
-  "target": 258.74,
-  "date": "2026-12-01",
-  "opened_at": "2026-12-01T12:57:22+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "SIE.DE",
-   "ticker": "SIEd_EQ",
-   "signal_close": 258.35,
-   "or_high": 256.45,
-   "or_low": 255.35,
-   "stop": 255.9,
-   "bar": "12:42",
-   "chg_pct": 2.16,
-   "traded_value": 31732114.13635254
-  },
-  "replay": {
-   "target": 259.34,
-   "p_target": 0.683,
-   "p_stop": 0.243,
-   "sessions": 59,
-   "avg_eur": 0.063
-  },
-  "buy_order_id": 61253248937,
-  "stop_id": 61253248945
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -262,6 +229,44 @@
    "pnl_eur": 4.75,
    "exit_reason": "target reached",
    "closed_at": "2026-12-01T11:31:54+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0922993421554565,
+   "ticker": "SIEd_EQ",
+   "yahoo": "SIE.DE",
+   "qty": 3.06,
+   "entry": 257.75163399,
+   "stop": 255.9,
+   "target": 258.74,
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01T12:57:22+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "SIE.DE",
+    "ticker": "SIEd_EQ",
+    "signal_close": 258.35,
+    "or_high": 256.45,
+    "or_low": 255.35,
+    "stop": 255.9,
+    "bar": "12:42",
+    "chg_pct": 2.16,
+    "traded_value": 31732114.13635254
+   },
+   "replay": {
+    "target": 259.34,
+    "p_target": 0.683,
+    "p_stop": 0.243,
+    "sessions": 59,
+    "avg_eur": 0.063
+   },
+   "buy_order_id": 61253248937,
+   "stop_id": 61253248945,
+   "exit": 255.9,
+   "pnl_eur": -5.67,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-01T14:21:40+01:00"
   }
  ],
  "day_entries": {
