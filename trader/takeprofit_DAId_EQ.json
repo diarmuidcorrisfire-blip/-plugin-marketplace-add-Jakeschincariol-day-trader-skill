@@ -1,0 +1,9 @@
+{
+ "ticker": "DAId_EQ",
+ "target_eur": 10.0,
+ "active": true,
+ "limit_id": 61255861561,
+ "limit_price": 38.75,
+ "qty": 142.22911817,
+ "placed": "2026-12-01T14:09:51+01:00"
+}
