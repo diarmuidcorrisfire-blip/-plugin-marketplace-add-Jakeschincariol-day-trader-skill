@@ -58,7 +58,7 @@
   "CVX_US_EQ": 0.02579495,
   "MRNA_US_EQ": 0.09467277,
   "IBM_US_EQ": 0.02287892,
-  "NESNs_EQ": 0.65407817,
+  "NESNs_EQ": 0.7098024,
   "BA_US_EQ": 0.18847931,
   "GD_US_EQ": 0.14862643,
   "BNS_US_EQ": 0.0524988,
@@ -81,16 +81,6 @@
   "PEP_US_EQ": 0.08718051,
   "JNJ_US_EQ": 0.0197948
  },
- "watched": {
-  "NESNs_EQ": {
-   "name": "Nestl\u00e9",
-   "since": "2026-09-01T10:00:50.000+03:00",
-   "qty": 0.7098024,
-   "avg": 78.02171421,
-   "cost_eur": 58.91,
-   "profit_alert": true,
-   "loss_alert": false
-  }
- },
+ "watched": {},
  "created": "2026-11-27T16:38:53+01:00"
 }
