@@ -2,37 +2,36 @@
  "open": {
   "market": "EU",
   "currency": "EUR",
-  "fx": 1.091941475868225,
-  "ticker": "ASRNLa_EQ",
-  "yahoo": "ASRNL.AS",
-  "qty": 10.13,
-  "entry": 82.63968411,
-  "stop": 81.66,
-  "target": 82.94,
+  "fx": 1.0918222665786743,
+  "ticker": "IFXd_EQ",
+  "yahoo": "IFX.DE",
+  "qty": 21.15,
+  "entry": 44.90496454,
+  "stop": 44.65,
+  "target": 45.12,
   "date": "2026-12-01",
-  "opened_at": "2026-12-01T09:36:40+01:00",
+  "opened_at": "2026-12-01T09:49:32+01:00",
   "setup": {
    "market": "EU",
-   "yahoo": "ASRNL.AS",
-   "ticker": "ASRNLa_EQ",
-   "signal_close": 82.18,
-   "or_high": 82.08,
-   "or_low": 80.8,
-   "stop": 81.44,
-   "bar": "09:21",
-   "chg_pct": 4.1,
-   "traded_value": 10185221.103279114
+   "yahoo": "IFX.DE",
+   "ticker": "IFXd_EQ",
+   "signal_close": 44.91,
+   "or_high": 44.805,
+   "or_low": 44.5,
+   "stop": 44.65,
+   "bar": "09:34",
+   "chg_pct": 1.1,
+   "traded_value": 8078767.394721985
   },
   "replay": {
-   "target": 82.48,
-   "p_target": 0.622,
-   "p_stop": 0.172,
+   "target": 45.13,
+   "p_target": 0.605,
+   "p_stop": 0.395,
    "sessions": 59,
-   "avg_eur": 0.1
+   "avg_eur": 0.645
   },
-  "buy_order_id": 61251398092,
-  "stop_id": 61251398338,
-  "note": "stop raised from 81.44 to 81.66 so the loss at the stop stays within the user's EUR 10 (the buy filled 0.56% above the signal price)"
+  "buy_order_id": 61253203656,
+  "stop_id": 61253203739
  },
  "trades": [
   {
@@ -110,10 +109,49 @@
    "pnl_eur": -7.48,
    "exit_reason": "stop-loss filled",
    "closed_at": "2026-11-30T16:59:56+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.091941475868225,
+   "ticker": "ASRNLa_EQ",
+   "yahoo": "ASRNL.AS",
+   "qty": 10.13,
+   "entry": 82.63968411,
+   "stop": 81.66,
+   "target": 82.94,
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01T09:36:40+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "ASRNL.AS",
+    "ticker": "ASRNLa_EQ",
+    "signal_close": 82.18,
+    "or_high": 82.08,
+    "or_low": 80.8,
+    "stop": 81.44,
+    "bar": "09:21",
+    "chg_pct": 4.1,
+    "traded_value": 10185221.103279114
+   },
+   "replay": {
+    "target": 82.48,
+    "p_target": 0.622,
+    "p_stop": 0.172,
+    "sessions": 59,
+    "avg_eur": 0.1
+   },
+   "buy_order_id": 61251398092,
+   "stop_id": 61251398338,
+   "note": "stop raised from 81.44 to 81.66 so the loss at the stop stays within the user's EUR 10 (the buy filled 0.56% above the signal price)",
+   "exit": 83.06,
+   "pnl_eur": 4.26,
+   "exit_reason": "target reached",
+   "closed_at": "2026-12-01T09:44:51+01:00"
   }
  ],
  "day_entries": {
   "2026-11-30": 2,
-  "2026-12-01": 1
+  "2026-12-01": 2
  }
 }
