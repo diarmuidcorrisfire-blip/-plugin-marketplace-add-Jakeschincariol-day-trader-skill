@@ -1,19 +1,43 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "avoid": [
+  "BE",
+  "COST",
   "CRM",
+  "F",
   "IREN",
   "MCHP",
   "MRVL",
-  "SBUX"
+  "MS",
+  "OKTA",
+  "ORCL",
+  "SBUX",
+  "T",
+  "VZ"
  ],
  "news": {
-  "CRM": [
+  "BE": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Jobs Report, Huang\u2019s Testimony, Salesforce Earnings, and More to Watch This Week"
+    "title": "Bloom Energy Stock Is on Sale After Its Plunge. Wall Street Is Ready to Pounce."
+   }
+  ],
+  "COST": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Costco (COST) Hit With $9 Million Lawsuit Over Return Policy Impact"
+   }
+  ],
+  "F": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "What Does Ford Motor (F) Recall Of 223,472 F 150 Trucks Mean?"
    }
   ],
   "IREN": [
@@ -36,6 +60,36 @@
      "earnings"
     ],
     "title": "Microchip Announces Intention to Separate Its Data Center Solutions Business Unit (DCS) into a Standalone Business, and Raises Revenue Guida"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is Microchip Technology (MCHP) Spinning Off DCS And Raising Guidance?"
+   }
+  ],
+  "MS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Did Earnings Report Focus Just Shift Morgan Stanley (MS) Investment Narrative?"
+   }
+  ],
+  "OKTA": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "OKTA Gears Up to Report Q3 Earnings: Should You Buy the Stock?"
+   }
+  ],
+  "ORCL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107"
    }
   ],
   "SBUX": [
@@ -44,6 +98,22 @@
      "earnings"
     ],
     "title": "Starbucks (SBUX) Reported Earnings on Oct. 29. Here's What a $10,000 Investment Could Be Worth by the End of 2027."
+   }
+  ],
+  "T": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat"
+   }
+  ],
+  "VZ": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat"
    }
   ]
  },
