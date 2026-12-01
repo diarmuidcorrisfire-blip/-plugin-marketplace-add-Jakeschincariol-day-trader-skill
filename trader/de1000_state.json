@@ -276,5 +276,10 @@
  "losses_allowed": {
   "2026-12-01": 2
  },
- "losses_allowed_note": "user, Dec 1 ~11:45 CET: 'if Siemens hits a stop loss you can continue trading with the 1000, try make back'"
+ "losses_allowed_note": "user, Dec 1 ~11:45 CET: 'if Siemens hits a stop loss you can continue trading with the 1000, try make back'",
+ "markets_today": {
+  "2026-12-02": [
+   "EU"
+  ]
+ }
 }
