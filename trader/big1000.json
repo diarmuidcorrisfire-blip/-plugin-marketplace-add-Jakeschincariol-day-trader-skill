@@ -1,5 +1,5 @@
 {
- "_about": "REAL EUR 1,000 day trades approved by the user, placed automatically: Nov 29 2026 for Mon 30 Nov, extended by the user the same night to every day Mon 30 Nov - Fri 4 Dec 2026 ('do the same thing every day this week'). At most EUR 1,000 in a trade, at most EUR 10 lost at the stop-loss per trade (fees included, the user's choice), one trade a day, sold the same day. Week loss cap EUR 50 (= EUR 10 a day x 5). Separate from the EUR 72 week challenge. Never NVDA, never the user's own holdings. Mon 30 Nov 14:10 CET, the user: 'for every time you win with a 1000 stock go back and keep doing a different stock until you lose' - after each win another trade in a different stock, stop for the day at the first loss (max 8 a day, one at a time, EUR 10 max loss each). Mon 30 Nov ~22:00 CET the user set Tue 1 Dec's plan: 'work to make short returns on 1000 euro buys, aim for 3-6 euro, for every win do it again, hoping to come out with 20 euro; use markets preferably with 0% tax (German/Dutch); if you see a guaranteed win in the US market go for it'; for US 'I'd need 12-13 euro return due to fees'. So: EU targets EUR 3 / 4.5 / 6 after fees in German+Dutch stocks (replay odds >= 60%); US only with replay odds >= 70% and EUR 12-13 after both currency fees. EUR 10 max loss at the stop and stop-for-the-day-at-first-loss kept.",
+ "_about": "REAL EUR 1,000 day trades approved by the user, placed automatically: Nov 29 2026 for Mon 30 Nov, extended by the user the same night to every day Mon 30 Nov - Fri 4 Dec 2026 ('do the same thing every day this week'). At most EUR 1,000 in a trade, at most EUR 10 lost at the stop-loss per trade (fees included, the user's choice), one trade a day, sold the same day. Week loss cap EUR 50 (= EUR 10 a day x 5). Separate from the EUR 72 week challenge. Never NVDA, never the user's own holdings. Mon 30 Nov 14:10 CET, the user: 'for every time you win with a 1000 stock go back and keep doing a different stock until you lose' - after each win another trade in a different stock, stop for the day at the first loss (max 8 a day, one at a time, EUR 10 max loss each). Mon 30 Nov ~22:00 CET the user set Tue 1 Dec's plan: 'work to make short returns on 1000 euro buys, aim for 3-6 euro, for every win do it again, hoping to come out with 20 euro; use markets preferably with 0% tax (German/Dutch); if you see a guaranteed win in the US market go for it'; for US 'I'd need 12-13 euro return due to fees'. So: EU targets EUR 3 / 4.5 / 6 after fees in German+Dutch stocks (replay odds >= 60%); US only with replay odds >= 70% and EUR 12-13 after both currency fees. EUR 10 max loss at the stop and stop-for-the-day-at-first-loss kept. ~01:00 CET Dec 1 the user: 'first trade starts when market opens' -> opening range 09:00-09:15, entries from 09:15 (first 15 minutes needed to read the range), last entry 16:45; 'keep going after 20'.",
  "enabled": true,
  "start_date": "2026-11-30",
  "end_date": "2026-12-04",
@@ -21,12 +21,12 @@
    "tz": "Europe/Berlin",
    "currency": "EUR",
    "or": [
-    "09:05",
-    "09:30"
+    "09:00",
+    "09:15"
    ],
    "entry": [
-    "09:45",
-    "15:30"
+    "09:15",
+    "16:45"
    ],
    "flat_by": "17:05",
    "min_price": 5,
