@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:47+01:00",
+ "generated": "2026-12-01T08:43+01:00",
  "for_day": "2026-12-01",
  "avoid_news": [
   "BE",
@@ -7,6 +7,7 @@
   "CRM",
   "F",
   "IREN",
+  "LITE",
   "MCHP",
   "MRVL",
   "MS",
@@ -817,6 +818,56 @@
     }
    ]
   },
+  "HEN3.DE": {
+   "market": "EU",
+   "trades": 15,
+   "win_rate": 0.467,
+   "total_eur": 12.4,
+   "avg_eur": 0.827,
+   "avg_r": 0.095,
+   "worst_drawdown_eur": -23.92,
+   "exits": {
+    "target": 6,
+    "stop": 8,
+    "close": 1
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-10",
+     "sym": "HEN3.DE",
+     "entry": 85.997,
+     "stop": 85.21,
+     "exit": 87.178,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 11.25,
+     "at": "11:35"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "HEN3.DE",
+     "entry": 85.957,
+     "stop": 85.62,
+     "exit": 85.62,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.727,
+     "at": "11:10"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "HEN3.DE",
+     "entry": 89.078,
+     "stop": 88.76,
+     "exit": 88.76,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.389,
+     "at": "13:40"
+    }
+   ]
+  },
   "NKE": {
    "market": "US",
    "trades": 3,
@@ -1114,56 +1165,6 @@
      "r": 0.33,
      "pnl_eur": 0.643,
      "at": "10:50"
-    }
-   ]
-  },
-  "HEN3.DE": {
-   "market": "EU",
-   "trades": 14,
-   "win_rate": 0.429,
-   "total_eur": 7.81,
-   "avg_eur": 0.558,
-   "avg_r": -0.005,
-   "worst_drawdown_eur": -23.92,
-   "exits": {
-    "target": 5,
-    "stop": 8,
-    "close": 1
-   },
-   "target_r": 1.5,
-   "last": [
-    {
-     "date": "2026-11-10",
-     "sym": "HEN3.DE",
-     "entry": 85.997,
-     "stop": 85.21,
-     "exit": 87.178,
-     "why": "target",
-     "r": 1.5,
-     "pnl_eur": 11.25,
-     "at": "11:35"
-    },
-    {
-     "date": "2026-11-23",
-     "sym": "HEN3.DE",
-     "entry": 85.957,
-     "stop": 85.62,
-     "exit": 85.62,
-     "why": "stop",
-     "r": -1.0,
-     "pnl_eur": -3.727,
-     "at": "11:10"
-    },
-    {
-     "date": "2026-11-30",
-     "sym": "HEN3.DE",
-     "entry": 89.078,
-     "stop": 88.76,
-     "exit": 88.76,
-     "why": "stop",
-     "r": -1.0,
-     "pnl_eur": -3.389,
-     "at": "13:40"
     }
    ]
   },
@@ -1801,6 +1802,45 @@
     }
    ]
   },
+  "KO": {
+   "market": "US",
+   "trades": 2,
+   "win_rate": 0.5,
+   "total_eur": -0.44,
+   "avg_eur": -0.219,
+   "avg_r": 0.29,
+   "worst_drawdown_eur": -2.3,
+   "exits": {
+    "target": 0,
+    "stop": 0,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-04",
+     "sym": "KO",
+     "entry": 96.364,
+     "stop": 95.42,
+     "exit": 96.275,
+     "why": "close",
+     "r": -0.09,
+     "pnl_eur": -2.303,
+     "at": "13:55"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "KO",
+     "entry": 97.129,
+     "stop": 96.26,
+     "exit": 97.71,
+     "why": "close",
+     "r": 0.67,
+     "pnl_eur": 1.865,
+     "at": "09:50"
+    }
+   ]
+  },
   "MSFT": {
    "market": "US",
    "trades": 1,
@@ -1826,56 +1866,6 @@
      "r": 0.05,
      "pnl_eur": -0.697,
      "at": "09:45"
-    }
-   ]
-  },
-  "MU": {
-   "market": "US",
-   "trades": 9,
-   "win_rate": 0.556,
-   "total_eur": -0.7,
-   "avg_eur": -0.078,
-   "avg_r": 0.163,
-   "worst_drawdown_eur": -15.56,
-   "exits": {
-    "target": 3,
-    "stop": 2,
-    "close": 4
-   },
-   "target_r": 1.0,
-   "last": [
-    {
-     "date": "2026-11-19",
-     "sym": "MU",
-     "entry": 756.751,
-     "stop": 742.37,
-     "exit": 742.37,
-     "why": "stop",
-     "r": -1.0,
-     "pnl_eur": -7.5,
-     "at": "10:00"
-    },
-    {
-     "date": "2026-11-23",
-     "sym": "MU",
-     "entry": 694.994,
-     "stop": 683.11,
-     "exit": 706.878,
-     "why": "target",
-     "r": 1.0,
-     "pnl_eur": 5.258,
-     "at": "09:55"
-    },
-    {
-     "date": "2026-11-30",
-     "sym": "MU",
-     "entry": 692.238,
-     "stop": 680.8,
-     "exit": 696.81,
-     "why": "close",
-     "r": 0.4,
-     "pnl_eur": 1.382,
-     "at": "11:10"
     }
    ]
   },
@@ -2014,6 +2004,56 @@
      "why": "stop",
      "r": -1.0,
      "pnl_eur": -7.5,
+     "at": "09:55"
+    }
+   ]
+  },
+  "MU": {
+   "market": "US",
+   "trades": 8,
+   "win_rate": 0.5,
+   "total_eur": -2.09,
+   "avg_eur": -0.261,
+   "avg_r": 0.134,
+   "worst_drawdown_eur": -15.56,
+   "exits": {
+    "target": 3,
+    "stop": 2,
+    "close": 3
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-06",
+     "sym": "MU",
+     "entry": 718.454,
+     "stop": 703.18,
+     "exit": 703.18,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-19",
+     "sym": "MU",
+     "entry": 756.751,
+     "stop": 742.37,
+     "exit": 742.37,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:00"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "MU",
+     "entry": 694.994,
+     "stop": 683.11,
+     "exit": 706.878,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.258,
      "at": "09:55"
     }
    ]
@@ -2635,56 +2675,6 @@
     }
    ]
   },
-  "KO": {
-   "market": "US",
-   "trades": 3,
-   "win_rate": 0.333,
-   "total_eur": -7.94,
-   "avg_eur": -2.646,
-   "avg_r": -0.14,
-   "worst_drawdown_eur": -9.8,
-   "exits": {
-    "target": 0,
-    "stop": 1,
-    "close": 2
-   },
-   "target_r": 2.0,
-   "last": [
-    {
-     "date": "2026-11-04",
-     "sym": "KO",
-     "entry": 96.364,
-     "stop": 95.42,
-     "exit": 96.275,
-     "why": "close",
-     "r": -0.09,
-     "pnl_eur": -2.303,
-     "at": "13:55"
-    },
-    {
-     "date": "2026-11-05",
-     "sym": "KO",
-     "entry": 97.21,
-     "stop": 96.29,
-     "exit": 96.29,
-     "why": "stop",
-     "r": -1.0,
-     "pnl_eur": -7.5,
-     "at": "10:05"
-    },
-    {
-     "date": "2026-11-24",
-     "sym": "KO",
-     "entry": 97.129,
-     "stop": 96.26,
-     "exit": 97.71,
-     "why": "close",
-     "r": 0.67,
-     "pnl_eur": 1.865,
-     "at": "09:50"
-    }
-   ]
-  },
   "RWE.DE": {
    "market": "EU",
    "trades": 26,
@@ -3024,6 +3014,56 @@
     }
    ]
   },
+  "AAPL": {
+   "market": "US",
+   "trades": 4,
+   "win_rate": 0.25,
+   "total_eur": -14.0,
+   "avg_eur": -3.499,
+   "avg_r": -0.342,
+   "worst_drawdown_eur": -14.0,
+   "exits": {
+    "target": 0,
+    "stop": 1,
+    "close": 3
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-09-11",
+     "sym": "AAPL",
+     "entry": 334.767,
+     "stop": 330.28,
+     "exit": 332.56,
+     "why": "close",
+     "r": -0.49,
+     "pnl_eur": -4.387,
+     "at": "10:40"
+    },
+    {
+     "date": "2026-11-04",
+     "sym": "AAPL",
+     "entry": 350.975,
+     "stop": 345.73,
+     "exit": 352.435,
+     "why": "close",
+     "r": 0.28,
+     "pnl_eur": 0.483,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "AAPL",
+     "entry": 353.021,
+     "stop": 349.19,
+     "exit": 352.39,
+     "why": "close",
+     "r": -0.16,
+     "pnl_eur": -2.593,
+     "at": "09:45"
+    }
+   ]
+  },
   "SAN.MC": {
    "market": "EU",
    "trades": 24,
@@ -3260,56 +3300,6 @@
      "r": 0.28,
      "pnl_eur": 0.537,
      "at": "12:30"
-    }
-   ]
-  },
-  "AAPL": {
-   "market": "US",
-   "trades": 5,
-   "win_rate": 0.2,
-   "total_eur": -15.38,
-   "avg_eur": -3.075,
-   "avg_r": -0.264,
-   "worst_drawdown_eur": -15.38,
-   "exits": {
-    "target": 0,
-    "stop": 1,
-    "close": 4
-   },
-   "target_r": 1.5,
-   "last": [
-    {
-     "date": "2026-11-04",
-     "sym": "AAPL",
-     "entry": 350.975,
-     "stop": 345.73,
-     "exit": 352.435,
-     "why": "close",
-     "r": 0.28,
-     "pnl_eur": 0.483,
-     "at": "09:50"
-    },
-    {
-     "date": "2026-11-24",
-     "sym": "AAPL",
-     "entry": 353.021,
-     "stop": 349.19,
-     "exit": 352.39,
-     "why": "close",
-     "r": -0.16,
-     "pnl_eur": -2.593,
-     "at": "09:45"
-    },
-    {
-     "date": "2026-11-25",
-     "sym": "AAPL",
-     "entry": 354.521,
-     "stop": 350.88,
-     "exit": 354.72,
-     "why": "close",
-     "r": 0.05,
-     "pnl_eur": -1.38,
-     "at": "13:15"
     }
    ]
   },
@@ -4507,11 +4497,11 @@
   "ENR.DE",
   "BAS.DE",
   "SIE.DE",
+  "HEN3.DE",
   "MRK",
   "BAYN.DE",
   "SAP.DE",
   "CAT",
-  "HEN3.DE",
   "NFLX",
   "PYPL",
   "ABNB",

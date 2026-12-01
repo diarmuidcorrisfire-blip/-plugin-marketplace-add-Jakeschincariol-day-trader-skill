@@ -6,6 +6,7 @@
   "CRM",
   "F",
   "IREN",
+  "LITE",
   "MCHP",
   "MRVL",
   "MS",
@@ -48,6 +49,14 @@
     "title": "IREN Sinks 50% in a Month, Nebius Down 47%, as Capital Markets Turn \u201cMore Selective\u201d"
    }
   ],
+  "LITE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus"
+   }
+  ],
   "MCHP": [
    {
     "why": [
@@ -66,6 +75,14 @@
      "earnings"
     ],
     "title": "Why Is Microchip Technology (MCHP) Spinning Off DCS And Raising Guidance?"
+   }
+  ],
+  "MRVL": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus"
    }
   ],
   "MS": [
