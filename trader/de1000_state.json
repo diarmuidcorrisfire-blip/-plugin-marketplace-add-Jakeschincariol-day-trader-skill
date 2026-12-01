@@ -1,5 +1,38 @@
 {
- "open": null,
+ "open": {
+  "market": "EU",
+  "currency": "EUR",
+  "fx": 1.0922993421554565,
+  "ticker": "SIEd_EQ",
+  "yahoo": "SIE.DE",
+  "qty": 3.06,
+  "entry": 257.75163399,
+  "stop": 255.9,
+  "target": 258.74,
+  "date": "2026-12-01",
+  "opened_at": "2026-12-01T12:57:22+01:00",
+  "setup": {
+   "market": "EU",
+   "yahoo": "SIE.DE",
+   "ticker": "SIEd_EQ",
+   "signal_close": 258.35,
+   "or_high": 256.45,
+   "or_low": 255.35,
+   "stop": 255.9,
+   "bar": "12:42",
+   "chg_pct": 2.16,
+   "traded_value": 31732114.13635254
+  },
+  "replay": {
+   "target": 259.34,
+   "p_target": 0.683,
+   "p_stop": 0.243,
+   "sessions": 59,
+   "avg_eur": 0.063
+  },
+  "buy_order_id": 61253248937,
+  "stop_id": 61253248945
+ },
  "trades": [
   {
    "market": "EU",
@@ -233,7 +266,7 @@
  ],
  "day_entries": {
   "2026-11-30": 2,
-  "2026-12-01": 4
+  "2026-12-01": 5
  },
  "losses_allowed": {
   "2026-12-01": 2
