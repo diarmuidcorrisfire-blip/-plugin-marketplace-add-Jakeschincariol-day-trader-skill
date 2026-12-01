@@ -139,6 +139,11 @@ def buy_tax(ticker):
     return BUY_TAX.get(code[-1], 0.0) if code[-1].islower() else 0.0
 
 
+def eur_target_price(eur, qty, px, fee, tax, fxr):
+    """Sell price that leaves `eur` profit after the buy tax and the currency fee both ways."""
+    return math.ceil((eur * fxr / qty + px * (1 + fee + tax)) / (1 - fee) * 100) / 100
+
+
 def to_eur(amount, mk, fx):
     return amount / fx if mk["currency"] == "USD" else amount
 
@@ -317,8 +322,11 @@ def plan_trade(cfg, mk, now, setup, fx):
     if qty * px < 10 * fxr:
         log("setup too small to trade", **setup)
         return None
-    targets = [px + k * r for k in (1.0, 1.5, 2.0)]
-    targets = [t for t in targets if 100 * (t / px - 1) >= mk.get("min_target_pct", 0)] or [px + 2 * r]
+    if mk.get("target_eur"):                               # fixed EUR profit targets after fees and tax (user, Dec 1)
+        targets = [eur_target_price(e, qty, px, fee, tax, fxr) for e in mk["target_eur"]]
+    else:
+        targets = [px + k * r for k in (1.0, 1.5, 2.0)]
+        targets = [t for t in targets if 100 * (t / px - 1) >= mk.get("min_target_pct", 0)] or [px + 2 * r]
     rp = replay(mk, setup["yahoo"], now.astimezone(ZoneInfo(mk["tz"])), px, stop, targets)
     if not rp:
         log("replay unavailable - skipping", **setup)
@@ -336,7 +344,10 @@ def plan_trade(cfg, mk, now, setup, fx):
         log("replay says no - skipping", avg_after_fees=round(to_eur(avg_after_fees, mk, fx), 3),
             sessions=rp["sessions"], **verdict, ticker=setup["ticker"])
         return None
-    return {"qty": qty, "target": best["target"], "replay": {**verdict, "sessions": rp["sessions"],
+    teur = None
+    if mk.get("target_eur"):
+        teur = min(mk["target_eur"], key=lambda e: abs(eur_target_price(e, qty, px, fee, tax, fxr) - best["target"]))
+    return {"qty": qty, "target": best["target"], "target_eur": teur, "replay": {**verdict, "sessions": rp["sessions"],
             "avg_eur": round(to_eur(avg_after_fees, mk, fx), 3)}}
 
 
@@ -384,7 +395,11 @@ def _enter_locked(state, cfg, mk, now, setup, fx, plan):
         return True
     entry = p["averagePricePaid"]
     r = entry - stop
-    target = max(plan["target"], round(entry + 0.5 * r, 2)) if r > 0 else plan["target"]
+    if plan.get("target_eur"):                             # keep the EUR profit after fees from the real fill price
+        target = eur_target_price(plan["target_eur"], qty, entry, mk.get("fx_fee_pct", 0) / 100,
+                                  buy_tax(setup["ticker"]), fx if mk["currency"] == "USD" else 1.0)
+    else:
+        target = max(plan["target"], round(entry + 0.5 * r, 2)) if r > 0 else plan["target"]
     op = {"market": mk["name"], "currency": mk["currency"], "fx": fx, "ticker": setup["ticker"],
           "yahoo": setup["yahoo"], "qty": qty, "entry": entry, "stop": stop, "target": target,
           "date": today, "opened_at": now.isoformat(timespec="seconds"), "setup": setup,
