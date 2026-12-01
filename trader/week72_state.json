@@ -1,38 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.091941475868225,
-  "ticker": "DPWd_EQ",
-  "yahoo": "DHL.DE",
-  "qty": 1.14,
-  "entry": 59.48245614,
-  "stop": 59.3,
-  "target": 59.96,
-  "date": "2026-12-01",
-  "opened_at": "2026-12-01T09:59:50+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "DHL.DE",
-   "ticker": "DPWd_EQ",
-   "signal_close": 59.52,
-   "or_high": 59.48,
-   "or_low": 59.14,
-   "stop": 59.3,
-   "bar": "09:44",
-   "chg_pct": 2.09,
-   "traded_value": 4153685.863296509
-  },
-  "replay": {
-   "target": 59.96,
-   "p_target": 0.369,
-   "p_stop": 0.59,
-   "sessions": 59,
-   "avg_eur": 0.041
-  },
-  "buy_order_id": 61253208635,
-  "stop_id": 61253209248
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -71,6 +38,44 @@
    "pnl_eur": 0.63,
    "exit_reason": "target reached",
    "closed_at": "2026-11-30T14:35:38+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.091941475868225,
+   "ticker": "DPWd_EQ",
+   "yahoo": "DHL.DE",
+   "qty": 1.14,
+   "entry": 59.48245614,
+   "stop": 59.3,
+   "target": 59.96,
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01T09:59:50+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "DHL.DE",
+    "ticker": "DPWd_EQ",
+    "signal_close": 59.52,
+    "or_high": 59.48,
+    "or_low": 59.14,
+    "stop": 59.3,
+    "bar": "09:44",
+    "chg_pct": 2.09,
+    "traded_value": 4153685.863296509
+   },
+   "replay": {
+    "target": 59.96,
+    "p_target": 0.369,
+    "p_stop": 0.59,
+    "sessions": 59,
+    "avg_eur": 0.041
+   },
+   "buy_order_id": 61253208635,
+   "stop_id": 61253209248,
+   "exit": 59.3,
+   "pnl_eur": -0.21,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-01T10:19:11+01:00"
   }
  ],
  "day_entries": {
