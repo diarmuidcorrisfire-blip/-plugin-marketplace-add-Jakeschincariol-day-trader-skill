@@ -2,36 +2,36 @@
  "open": {
   "market": "EU",
   "currency": "EUR",
-  "fx": 1.0920606851577759,
-  "ticker": "ENRd_EQ",
-  "yahoo": "ENR.DE",
-  "qty": 7.61,
-  "entry": 125.26018397,
-  "stop": 123.96,
-  "target": 126.05,
+  "fx": 1.091941475868225,
+  "ticker": "BAYNd_EQ",
+  "yahoo": "BAYN.DE",
+  "qty": 15.3,
+  "entry": 53.93986928,
+  "stop": 53.47,
+  "target": 54.24,
   "date": "2026-12-01",
-  "opened_at": "2026-12-01T10:20:04+01:00",
+  "opened_at": "2026-12-01T10:55:48+01:00",
   "setup": {
    "market": "EU",
-   "yahoo": "ENR.DE",
-   "ticker": "ENRd_EQ",
-   "signal_close": 124.74,
-   "or_high": 124.6,
-   "or_low": 123.18,
-   "stop": 123.88,
-   "bar": "10:05",
-   "chg_pct": 2.77,
-   "traded_value": 25169645.9666214
+   "yahoo": "BAYN.DE",
+   "ticker": "BAYNd_EQ",
+   "signal_close": 53.96,
+   "or_high": 53.8,
+   "or_low": 53.16,
+   "stop": 53.47,
+   "bar": "10:40",
+   "chg_pct": 2.62,
+   "traded_value": 18474470.746089935
   },
   "replay": {
-   "target": 125.53,
-   "p_target": 0.603,
-   "p_stop": 0.397,
+   "target": 54.26,
+   "p_target": 0.621,
+   "p_stop": 0.358,
    "sessions": 59,
-   "avg_eur": 1.03
+   "avg_eur": 0.117
   },
-  "buy_order_id": 61253216286,
-  "stop_id": 61253216417
+  "buy_order_id": 61253223710,
+  "stop_id": 61253223727
  },
  "trades": [
   {
@@ -186,10 +186,52 @@
    "pnl_eur": 5.92,
    "exit_reason": "target reached",
    "closed_at": "2026-12-01T10:05:54+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0920606851577759,
+   "ticker": "ENRd_EQ",
+   "yahoo": "ENR.DE",
+   "qty": 7.61,
+   "entry": 125.26018397,
+   "stop": 123.96,
+   "target": 126.05,
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01T10:20:04+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "ENR.DE",
+    "ticker": "ENRd_EQ",
+    "signal_close": 124.74,
+    "or_high": 124.6,
+    "or_low": 123.18,
+    "stop": 123.88,
+    "bar": "10:05",
+    "chg_pct": 2.77,
+    "traded_value": 25169645.9666214
+   },
+   "replay": {
+    "target": 125.53,
+    "p_target": 0.603,
+    "p_stop": 0.397,
+    "sessions": 59,
+    "avg_eur": 1.03
+   },
+   "buy_order_id": 61253216286,
+   "stop_id": 61253216417,
+   "exit": 123.96,
+   "pnl_eur": -9.89,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-01T10:55:48+01:00"
   }
  ],
  "day_entries": {
   "2026-11-30": 2,
-  "2026-12-01": 3
- }
+  "2026-12-01": 4
+ },
+ "losses_allowed": {
+  "2026-12-01": 2
+ },
+ "losses_allowed_note": "user, Dec 1 ~11:45 CET: 'if Siemens hits a stop loss you can continue trading with the 1000, try make back'"
 }

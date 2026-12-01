@@ -566,8 +566,12 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
     day_pnl = sum(t.get("pnl_eur", 0) for t in state["trades"] if t["date"] == today)
     if day_cap is not None and day_pnl <= -day_cap:
         return "day loss cap reached"
-    if cfg.get("stop_after_loss") and any(t["date"] == today and t.get("pnl_eur", 0) <= 0 and not t.get("not_counted_as_loss") for t in state["trades"]):
+    losses = sum(1 for t in state["trades"] if t["date"] == today and t.get("pnl_eur", 0) <= 0 and not t.get("not_counted_as_loss"))
+    if cfg.get("stop_after_loss") and losses >= state.get("losses_allowed", {}).get(today, 1):
         return "done for today"                       # winning streak rule: keep trading after wins, stop at the first loss
+    wait = state.get("wait_until_sold")                    # user: resume only once their own position has sold (frees the cash)
+    if wait and not state["open"] and wait in pos:
+        return f"waiting for the user's {wait} to sell"
     if state["day_entries"].get(today, 0) >= max_trades:
         return "done for today"
     traded_today = {t["ticker"] for t in state["trades"] if t["date"] == today}
