@@ -35,7 +35,16 @@
    "exit": 83.06,
    "pnl_eur": 4.26,
    "reason": "target reached"
+  },
+  {
+   "run": "big1000",
+   "ticker": "NNa_EQ",
+   "date": "2026-12-01",
+   "entry": 81.11976048,
+   "exit": 81.42,
+   "pnl_eur": 3.51,
+   "reason": "target reached"
   }
  ],
- "total_won_eur": 16.67
+ "total_won_eur": 20.18
 }
