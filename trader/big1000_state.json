@@ -1,5 +1,38 @@
 {
- "open": null,
+ "open": {
+  "market": "EU",
+  "currency": "EUR",
+  "fx": 1.0921800136566162,
+  "ticker": "DB1d_EQ",
+  "yahoo": "DB1.DE",
+  "qty": 2.95,
+  "entry": 321.30169492,
+  "stop": 319.3,
+  "target": 322.83,
+  "date": "2026-12-01",
+  "opened_at": "2026-12-01T11:12:49+01:00",
+  "setup": {
+   "market": "EU",
+   "yahoo": "DB1.DE",
+   "ticker": "DB1d_EQ",
+   "signal_close": 321.6,
+   "or_high": 320.2,
+   "or_low": 318.4,
+   "stop": 319.3,
+   "bar": "10:57",
+   "chg_pct": 0.85,
+   "traded_value": 4892459.421295166
+  },
+  "replay": {
+   "target": 323.13,
+   "p_target": 0.626,
+   "p_stop": 0.295,
+   "sessions": 59,
+   "avg_eur": 0.714
+  },
+  "buy_order_id": 61253227474,
+  "stop_id": 61253227557
+ },
  "trades": [
   {
    "market": "EU",
@@ -195,7 +228,7 @@
  ],
  "day_entries": {
   "2026-11-30": 2,
-  "2026-12-01": 3
+  "2026-12-01": 4
  },
  "wait_until_sold": "ASMLa_EQ",
  "wait_note": "user, Dec 1: 'when that [ASML] sells you can go back to doing your 1000 stock with the bots'"
