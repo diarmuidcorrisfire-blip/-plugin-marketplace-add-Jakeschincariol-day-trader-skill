@@ -8,3 +8,4 @@ trader/.entry.lock
 trader/.de1000.lock
 trader/wins.json.lock
 trader/.dip1000.lock
+trader/state/ptr-pdfs/
