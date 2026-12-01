@@ -1015,6 +1015,27 @@
    "r": -0.91
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-01",
+   "ticker": "IFXd_EQ",
+   "yahoo": "IFX.DE",
+   "opened": "2026-12-01 10:13",
+   "entry": 44.998998,
+   "stop": 44.76,
+   "target": 45.34,
+   "qty": 2.74,
+   "fx": 1.0917030572891235,
+   "replay": {
+    "target": 45.34,
+    "p_target": 0.481,
+    "p_stop": 0.519,
+    "sessions": 59,
+    "avg_eur": 0.127
+   },
+   "chg_pct": 1.28
+  }
+ },
  "backfilled_through": "2026-11-26"
 }
