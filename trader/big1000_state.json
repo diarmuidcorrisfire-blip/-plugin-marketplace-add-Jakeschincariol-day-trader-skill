@@ -1,5 +1,38 @@
 {
- "open": null,
+ "open": {
+  "market": "EU",
+  "currency": "EUR",
+  "fx": 1.091941475868225,
+  "ticker": "NNa_EQ",
+  "yahoo": "NN.AS",
+  "qty": 11.69,
+  "entry": 81.11976048,
+  "stop": 80.75,
+  "target": 81.38,
+  "date": "2026-12-01",
+  "opened_at": "2026-12-01T09:36:40+01:00",
+  "setup": {
+   "market": "EU",
+   "yahoo": "NN.AS",
+   "ticker": "NNa_EQ",
+   "signal_close": 81.24,
+   "or_high": 81.08,
+   "or_low": 80.42,
+   "stop": 80.75,
+   "bar": "09:22",
+   "chg_pct": 1.73,
+   "traded_value": 2601159.2762298584
+  },
+  "replay": {
+   "target": 81.5,
+   "p_target": 0.657,
+   "p_stop": 0.302,
+   "sessions": 59,
+   "avg_eur": 0.2
+  },
+  "buy_order_id": 61251398170,
+  "stop_id": 61251398235
+ },
  "trades": [
   {
    "market": "EU",
@@ -79,6 +112,7 @@
   }
  ],
  "day_entries": {
-  "2026-11-30": 2
+  "2026-11-30": 2,
+  "2026-12-01": 1
  }
 }

@@ -411,6 +411,19 @@ def _enter_locked(state, cfg, mk, now, setup, fx, plan):
         log("fill too far from plan - selling straight away", entry=entry, stop=stop, qty=qty)
         sell_now(state, cfg, mk, "fill too far from plan", entry)
         return True
+    if max_loss > cfg["risk_per_trade_eur"]:               # fill slipped: raise the stop so the user's max loss holds
+        fxr = fx if mk["currency"] == "USD" else 1.0
+        tax = buy_tax(setup["ticker"])
+        r2 = (0.99 * cfg["risk_per_trade_eur"] * fxr / qty - 2 * fee * entry - tax * entry) / (1 - fee)
+        if r2 <= 0.001 * entry:
+            log("fill too far from plan - selling straight away", entry=entry, stop=stop, qty=qty)
+            sell_now(state, cfg, mk, "fill too far from plan", entry)
+            return True
+        stop = math.ceil((entry - r2) * 100) / 100
+        r = entry - stop
+        op["stop"] = stop
+        max_loss = to_eur((r + fee * (entry + stop) + tax * entry) * qty, mk, fx)
+        log("stop raised after a slipped fill", stop=stop, max_loss_eur=round(max_loss, 2))
     s, d = t212("POST", "/orders/stop", {"ticker": op["ticker"], "quantity": -qty,
                                           "stopPrice": stop, "timeValidity": "DAY"})
     if s != 200:
