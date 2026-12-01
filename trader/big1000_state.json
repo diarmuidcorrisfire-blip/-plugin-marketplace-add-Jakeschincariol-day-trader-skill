@@ -241,8 +241,10 @@
  },
  "markets_today": {
   "2026-12-01": [
+   "EU",
    "US"
   ]
  },
- "us_note": "user, Dec 1 ~14:15 CET: 'when American stocks open maybe go for a 1000 euro stock, use your 11 skills to research' -> main bot reopened for one more chance today, US only (replay odds >= 70%, EUR 12-13 target after both FX fees, EUR 10 max loss), using only free cash"
+ "us_note": "user, Dec 1 ~14:15 CET: 'when American stocks open maybe go for a 1000 euro stock, use your 11 skills to research' -> main bot reopened for one more chance today, US only (replay odds >= 70%, EUR 12-13 target after both FX fees, EUR 10 max loss), using only free cash",
+ "cash_note": "user, Dec 1 ~15:55 CET: 'I have only 800 cash today so you can do smaller trades with that' -> main bot back on EU (until 16:45) and US, sized to the ~EUR 800 free cash"
 }
