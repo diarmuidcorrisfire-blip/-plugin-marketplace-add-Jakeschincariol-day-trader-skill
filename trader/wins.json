@@ -44,7 +44,16 @@
    "exit": 81.42,
    "pnl_eur": 3.51,
    "reason": "target reached"
+  },
+  {
+   "run": "de1000",
+   "ticker": "IFXd_EQ",
+   "date": "2026-12-01",
+   "entry": 44.90496454,
+   "exit": 45.185,
+   "pnl_eur": 5.92,
+   "reason": "target reached"
   }
  ],
- "total_won_eur": 20.18
+ "total_won_eur": 26.1
 }
