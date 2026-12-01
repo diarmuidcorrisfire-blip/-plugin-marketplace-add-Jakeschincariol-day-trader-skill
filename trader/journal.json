@@ -56,6 +56,15 @@
    "proceeds_eur": 5010.71,
    "profit_after_fees_eur": 10.71,
    "note": "user's second ASML buy; sold by the +EUR 10 limit the user asked for (filled 1216.00)"
+  },
+  {
+   "ticker": "ENRd_EQ",
+   "name": "Siemens Energy",
+   "opened": "2026-12-01T11:20:37.061+02:00",
+   "closed": "2026-12-01T09:55:45.000Z",
+   "cost_eur": 953.23,
+   "proceeds_eur": 943.34,
+   "profit_after_fees_eur": -9.89
   }
  ]
 }

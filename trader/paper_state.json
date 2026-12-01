@@ -1013,10 +1013,8 @@
    "closed": "2026-11-30 16:58",
    "pnl_eur": -0.64,
    "r": -0.91
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-01",
    "ticker": "IFXd_EQ",
@@ -1034,8 +1032,15 @@
     "sessions": 59,
     "avg_eur": 0.127
    },
-   "chg_pct": 1.28
+   "chg_pct": 1.28,
+   "source": "live",
+   "exit": 45.34,
+   "why": "target",
+   "closed": "2026-12-01 10:15",
+   "pnl_eur": 0.934,
+   "r": 1.43
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
