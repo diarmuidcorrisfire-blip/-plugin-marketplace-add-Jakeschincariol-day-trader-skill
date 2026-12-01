@@ -576,7 +576,10 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
         return "done for today"
     traded_today = {t["ticker"] for t in state["trades"] if t["date"] == today}
     fx = None
+    only = state.get("markets_today", {}).get(today)          # user can limit a day to some markets (e.g. US only)
     for name, mk in cfg["markets"].items():
+        if only and name not in only:
+            continue
         mk = {**mk, "name": name}
         if not mk.get("enabled", True) or now.date() < dt.date.fromisoformat(mk.get("start_date", "2000-01-01")):
             continue

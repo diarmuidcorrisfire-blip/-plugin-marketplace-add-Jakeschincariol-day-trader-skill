@@ -235,6 +235,14 @@
   "2026-11-30": 2,
   "2026-12-01": 4
  },
- "wait_until_sold": "ASMLa_EQ",
- "wait_note": "user, Dec 1: 'when that [ASML] sells you can go back to doing your 1000 stock with the bots'"
+ "wait_note": "user, Dec 1: 'when that [ASML] sells you can go back to doing your 1000 stock with the bots'",
+ "losses_allowed": {
+  "2026-12-01": 2
+ },
+ "markets_today": {
+  "2026-12-01": [
+   "US"
+  ]
+ },
+ "us_note": "user, Dec 1 ~14:15 CET: 'when American stocks open maybe go for a 1000 euro stock, use your 11 skills to research' -> main bot reopened for one more chance today, US only (replay odds >= 70%, EUR 12-13 target after both FX fees, EUR 10 max loss), using only free cash"
 }

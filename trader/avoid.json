@@ -1,7 +1,8 @@
 {
  "date": "2026-12-01",
  "avoid": [
-  "BE",
+  "AMD",
+  "AVGO",
   "COST",
   "CRM",
   "F",
@@ -10,19 +11,33 @@
   "MCHP",
   "MRVL",
   "MS",
+  "MU",
   "OKTA",
   "ORCL",
-  "SBUX",
   "T",
   "VZ"
  ],
  "news": {
-  "BE": [
+  "AMD": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Bloom Energy Stock Is on Sale After Its Plunge. Wall Street Is Ready to Pounce."
+    "title": "Premarket movers: Nvidia, AMD, Broadcom rise; Rubrik plunges 20%"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Nvidia Has Its Worst Month Since 2022. AMD and Micron Stocks Tumble in November"
+   }
+  ],
+  "AVGO": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Premarket movers: Nvidia, AMD, Broadcom rise; Rubrik plunges 20%"
    }
   ],
   "COST": [
@@ -68,12 +83,6 @@
     "why": [
      "earnings"
     ],
-    "title": "Microchip Announces Intention to Separate Its Data Center Solutions Business Unit (DCS) into a Standalone Business, and Raises Revenue Guida"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
     "title": "Why Is Microchip Technology (MCHP) Spinning Off DCS And Raising Guidance?"
    }
   ],
@@ -93,6 +102,14 @@
     "title": "Did Earnings Report Focus Just Shift Morgan Stanley (MS) Investment Narrative?"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Nvidia Has Its Worst Month Since 2022. AMD and Micron Stocks Tumble in November"
+   }
+  ],
   "OKTA": [
    {
     "why": [
@@ -107,14 +124,6 @@
      "plunge"
     ],
     "title": "Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107"
-   }
-  ],
-  "SBUX": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Starbucks (SBUX) Reported Earnings on Oct. 29. Here's What a $10,000 Investment Could Be Worth by the End of 2027."
    }
   ],
   "T": [
