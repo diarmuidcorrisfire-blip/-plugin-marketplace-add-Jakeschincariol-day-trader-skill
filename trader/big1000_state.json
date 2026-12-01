@@ -189,7 +189,8 @@
    "exit": 45.325,
    "pnl_eur": -0.11,
    "exit_reason": "fill too far from plan",
-   "closed_at": "2026-12-01T10:16:45+01:00"
+   "closed_at": "2026-12-01T10:16:45+01:00",
+   "not_counted_as_loss": "user, Dec 1 ~11:00 CET: after their ASML sells, go back to the EUR 1,000 bot trades (the -0.11 slipped-fill unwind does not stop the day)"
   }
  ],
  "day_entries": {
