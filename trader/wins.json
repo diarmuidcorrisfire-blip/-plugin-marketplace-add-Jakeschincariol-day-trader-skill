@@ -62,7 +62,16 @@
    "exit": 125.4,
    "pnl_eur": 5.34,
    "reason": "target reached"
+  },
+  {
+   "run": "de1000",
+   "ticker": "BAYNd_EQ",
+   "date": "2026-12-01",
+   "entry": 53.93986928,
+   "exit": 54.25,
+   "pnl_eur": 4.75,
+   "reason": "target reached"
   }
  ],
- "total_won_eur": 31.44
+ "total_won_eur": 36.19
 }
