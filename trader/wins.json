@@ -26,7 +26,16 @@
    "exit": 99.68,
    "pnl_eur": 0.63,
    "reason": "target reached"
+  },
+  {
+   "run": "de1000",
+   "ticker": "ASRNLa_EQ",
+   "date": "2026-12-01",
+   "entry": 82.63968411,
+   "exit": 83.06,
+   "pnl_eur": 4.26,
+   "reason": "target reached"
   }
  ],
- "total_won_eur": 12.41
+ "total_won_eur": 16.67
 }
