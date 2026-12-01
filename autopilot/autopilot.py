@@ -576,6 +576,7 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
         return "done for today"
     traded_today = {t["ticker"] for t in state["trades"] if t["date"] == today}
     fx = None
+    checked = False
     only = state.get("markets_today", {}).get(today)          # user can limit a day to some markets (e.g. US only)
     for name, mk in cfg["markets"].items():
         if only and name not in only:
@@ -604,8 +605,8 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
         for setup in picks[:3]:                       # replay-check the best three, take the first that passes
             if enter(state, cfg, mk, now, setup, fx):
                 return "opened" if state["open"] else "entry attempted"
-        return "no setup passed the replay check"
-    return "no market in its entry window"
+        checked = True                                # none passed here: still look at the next market (e.g. US)
+    return "no setup passed the replay check" if checked else "no market in its entry window"
 
 
 def main():
