@@ -1,38 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.0921800136566162,
-  "ticker": "DB1d_EQ",
-  "yahoo": "DB1.DE",
-  "qty": 2.95,
-  "entry": 321.30169492,
-  "stop": 319.3,
-  "target": 322.83,
-  "date": "2026-12-01",
-  "opened_at": "2026-12-01T11:12:49+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "DB1.DE",
-   "ticker": "DB1d_EQ",
-   "signal_close": 321.6,
-   "or_high": 320.2,
-   "or_low": 318.4,
-   "stop": 319.3,
-   "bar": "10:57",
-   "chg_pct": 0.85,
-   "traded_value": 4892459.421295166
-  },
-  "replay": {
-   "target": 323.13,
-   "p_target": 0.626,
-   "p_stop": 0.295,
-   "sessions": 59,
-   "avg_eur": 0.714
-  },
-  "buy_order_id": 61253227474,
-  "stop_id": 61253227557
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -224,6 +191,44 @@
    "exit_reason": "fill too far from plan",
    "closed_at": "2026-12-01T10:16:45+01:00",
    "not_counted_as_loss": "user, Dec 1 ~11:00 CET: after their ASML sells, go back to the EUR 1,000 bot trades (the -0.11 slipped-fill unwind does not stop the day)"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0921800136566162,
+   "ticker": "DB1d_EQ",
+   "yahoo": "DB1.DE",
+   "qty": 2.95,
+   "entry": 321.30169492,
+   "stop": 319.3,
+   "target": 322.83,
+   "date": "2026-12-01",
+   "opened_at": "2026-12-01T11:12:49+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "DB1.DE",
+    "ticker": "DB1d_EQ",
+    "signal_close": 321.6,
+    "or_high": 320.2,
+    "or_low": 318.4,
+    "stop": 319.3,
+    "bar": "10:57",
+    "chg_pct": 0.85,
+    "traded_value": 4892459.421295166
+   },
+   "replay": {
+    "target": 323.13,
+    "p_target": 0.626,
+    "p_stop": 0.295,
+    "sessions": 59,
+    "avg_eur": 0.714
+   },
+   "buy_order_id": 61253227474,
+   "stop_id": 61253227557,
+   "exit": 319.3,
+   "pnl_eur": -5.91,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-01T12:42:57+01:00"
   }
  ],
  "day_entries": {
