@@ -1,0 +1,340 @@
+{
+ "generated_utc": "2026-12-01T20:33",
+ "listed_by_yahoo": 7937,
+ "liquid_researched": 687,
+ "signal_backtest_30d": {
+  "n": 6867,
+  "touched_plus20_pct": 8.2,
+  "touched_plus10_pct": 17.3,
+  "fell_10_first_pct": 15.3,
+  "avg_24h_result_pct": -1.74,
+  "median_24h_result_pct": -2.95,
+  "share_profitable_24h": 0.274
+ },
+ "any_hour_baseline_30d": {
+  "n": 77378,
+  "touched_plus20_pct": 3.5,
+  "touched_plus10_pct": 9.4,
+  "fell_10_first_pct": 8.8,
+  "avg_24h_result_pct": -0.13,
+  "median_24h_result_pct": -1.57,
+  "share_profitable_24h": 0.314
+ },
+ "live_breakouts_last_3h": [
+  {
+   "sym": "FIGHT38963-USD",
+   "name": "FIGHT USD",
+   "price_usd": 0.023520000278949738,
+   "signal_hour_utc": "20:00",
+   "chg_24h_pct": 6.3,
+   "vol_24h_usd": 118989688,
+   "mcap_usd": 70205192,
+   "vol_x_avg": 22.8,
+   "stop_usd": 0.019992,
+   "target_usd": 0.028224,
+   "this_coin_past_signals": {
+    "n": 20,
+    "touched_plus20_pct": 50.0,
+    "touched_plus10_pct": 60.0,
+    "fell_10_first_pct": 10.0,
+    "avg_24h_result_pct": 150.58,
+    "median_24h_result_pct": 32.63,
+    "share_profitable_24h": 0.75
+   }
+  },
+  {
+   "sym": "ARB11841-USD",
+   "name": "Arbitrum USD",
+   "price_usd": 0.11860000342130661,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 7.3,
+   "vol_24h_usd": 97187680,
+   "mcap_usd": 831949568,
+   "vol_x_avg": 3.0,
+   "stop_usd": 0.1107,
+   "target_usd": 0.14232,
+   "this_coin_past_signals": {
+    "n": 10,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 20.0,
+    "avg_24h_result_pct": -5.84,
+    "median_24h_result_pct": -5.79,
+    "share_profitable_24h": 0.1
+   }
+  },
+  {
+   "sym": "CHIP39870-USD",
+   "name": "USD.AI USD",
+   "price_usd": 0.03184431046247482,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 13.6,
+   "vol_24h_usd": 18335482,
+   "mcap_usd": 63646716,
+   "vol_x_avg": 7.2,
+   "stop_usd": 0.02804634,
+   "target_usd": 0.03821317,
+   "this_coin_past_signals": {
+    "n": 18,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 16.7,
+    "fell_10_first_pct": 16.7,
+    "avg_24h_result_pct": -3.22,
+    "median_24h_result_pct": -1.79,
+    "share_profitable_24h": 0.278
+   }
+  },
+  {
+   "sym": "AT38757-USD",
+   "name": "APRO USD",
+   "price_usd": 0.05398876965045929,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 7.8,
+   "vol_24h_usd": 16365439,
+   "mcap_usd": 17117076,
+   "vol_x_avg": 23.2,
+   "stop_usd": 0.04723907,
+   "target_usd": 0.06478652,
+   "this_coin_past_signals": {
+    "n": 10,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 40.0,
+    "avg_24h_result_pct": -8.31,
+    "median_24h_result_pct": -6.45,
+    "share_profitable_24h": 0.0
+   }
+  },
+  {
+   "sym": "PYTH-USD",
+   "name": "Pyth Network USD",
+   "price_usd": 0.049959998577833176,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 10.6,
+   "vol_24h_usd": 16282425,
+   "mcap_usd": 392039616,
+   "vol_x_avg": 8.3,
+   "stop_usd": 0.04519,
+   "target_usd": 0.059952,
+   "this_coin_past_signals": {
+    "n": 13,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 23.1,
+    "avg_24h_result_pct": -6.18,
+    "median_24h_result_pct": -6.55,
+    "share_profitable_24h": 0.154
+   }
+  },
+  {
+   "sym": "ELIZAOS-USD",
+   "name": "elizaOS USD",
+   "price_usd": 0.00042562131420709193,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 168.3,
+   "vol_24h_usd": 13787117,
+   "mcap_usd": 4660626,
+   "vol_x_avg": 15.0,
+   "stop_usd": 0.00036178,
+   "target_usd": 0.00051075,
+   "this_coin_past_signals": {
+    "n": 10,
+    "touched_plus20_pct": 30.0,
+    "touched_plus10_pct": 30.0,
+    "fell_10_first_pct": 70.0,
+    "avg_24h_result_pct": -4.76,
+    "median_24h_result_pct": -9.19,
+    "share_profitable_24h": 0.3
+   }
+  },
+  {
+   "sym": "BULLA36769-USD",
+   "name": "Bulla USD",
+   "price_usd": 0.05474578216671944,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 15.9,
+   "vol_24h_usd": 13390997,
+   "mcap_usd": 54546068,
+   "vol_x_avg": 9.3,
+   "stop_usd": 0.04653391,
+   "target_usd": 0.06569494,
+   "this_coin_past_signals": {
+    "n": 16,
+    "touched_plus20_pct": 75.0,
+    "touched_plus10_pct": 75.0,
+    "fell_10_first_pct": 31.2,
+    "avg_24h_result_pct": 20.37,
+    "median_24h_result_pct": 12.52,
+    "share_profitable_24h": 0.688
+   }
+  },
+  {
+   "sym": "ZEUS30391-USD",
+   "name": "Zeus Network USD",
+   "price_usd": 0.007202404085546732,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 90.1,
+   "vol_24h_usd": 13041970,
+   "mcap_usd": 6603505,
+   "vol_x_avg": 9.2,
+   "stop_usd": 0.00612204,
+   "target_usd": 0.00864288,
+   "this_coin_past_signals": {
+    "n": 6,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 16.7,
+    "fell_10_first_pct": 50.0,
+    "avg_24h_result_pct": -9.21,
+    "median_24h_result_pct": -9.93,
+    "share_profitable_24h": 0.167
+   }
+  },
+  {
+   "sym": "BLUAI-USD",
+   "name": "Bluwhale USD",
+   "price_usd": 0.007094801869243383,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 19.6,
+   "vol_24h_usd": 6596720,
+   "mcap_usd": 8716454,
+   "vol_x_avg": 4.9,
+   "stop_usd": 0.00603058,
+   "target_usd": 0.00851376,
+   "this_coin_past_signals": {
+    "n": 15,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 6.7,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -1.89,
+    "median_24h_result_pct": -2.43,
+    "share_profitable_24h": 0.4
+   }
+  },
+  {
+   "sym": "VSN37322-USD",
+   "name": "Vision USD",
+   "price_usd": 0.036240946501493454,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 4.1,
+   "vol_24h_usd": 5749396,
+   "mcap_usd": 135516064,
+   "vol_x_avg": 7.9,
+   "stop_usd": 0.03466405,
+   "target_usd": 0.04348914,
+   "this_coin_past_signals": {
+    "n": 5,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -0.71,
+    "median_24h_result_pct": -1.35,
+    "share_profitable_24h": 0.4
+   }
+  },
+  {
+   "sym": "BILL39545-USD",
+   "name": "Billions Network USD",
+   "price_usd": 0.004678861703723669,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 15.8,
+   "vol_24h_usd": 5479636,
+   "mcap_usd": 11349407,
+   "vol_x_avg": 6.1,
+   "stop_usd": 0.0040438,
+   "target_usd": 0.00561463,
+   "this_coin_past_signals": {
+    "n": 20,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 15.0,
+    "fell_10_first_pct": 15.0,
+    "avg_24h_result_pct": -5.13,
+    "median_24h_result_pct": -3.48,
+    "share_profitable_24h": 0.2
+   }
+  },
+  {
+   "sym": "WCT33152-USD",
+   "name": "WalletConnect Token USD",
+   "price_usd": 0.02850000001490116,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 3.6,
+   "vol_24h_usd": 5427323,
+   "mcap_usd": 14466536,
+   "vol_x_avg": 64.9,
+   "stop_usd": 0.0275,
+   "target_usd": 0.0342,
+   "this_coin_past_signals": {
+    "n": 10,
+    "touched_plus20_pct": 10.0,
+    "touched_plus10_pct": 10.0,
+    "fell_10_first_pct": 10.0,
+    "avg_24h_result_pct": -4.71,
+    "median_24h_result_pct": -4.48,
+    "share_profitable_24h": 0.1
+   }
+  },
+  {
+   "sym": "SIGN35600-USD",
+   "name": "Sign USD",
+   "price_usd": 0.008835315704345703,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 2.9,
+   "vol_24h_usd": 3943263,
+   "mcap_usd": 25127598,
+   "vol_x_avg": 5.1,
+   "stop_usd": 0.00858397,
+   "target_usd": 0.01060238,
+   "this_coin_past_signals": {
+    "n": 15,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 6.7,
+    "fell_10_first_pct": 6.7,
+    "avg_24h_result_pct": -4.58,
+    "median_24h_result_pct": -3.41,
+    "share_profitable_24h": 0.133
+   }
+  },
+  {
+   "sym": "SAGA30372-USD",
+   "name": "Saga USD",
+   "price_usd": 0.014046795666217804,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 3.7,
+   "vol_24h_usd": 3747047,
+   "mcap_usd": 6533843,
+   "vol_x_avg": 4.4,
+   "stop_usd": 0.01355376,
+   "target_usd": 0.01685615,
+   "this_coin_past_signals": {
+    "n": 14,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -0.81,
+    "median_24h_result_pct": -2.58,
+    "share_profitable_24h": 0.357
+   }
+  },
+  {
+   "sym": "ELON-USD",
+   "name": "Dogelon Mars USD",
+   "price_usd": 1.5620150506379105e-08,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 9.6,
+   "vol_24h_usd": 2672906,
+   "mcap_usd": 15597953,
+   "vol_x_avg": 56.4,
+   "stop_usd": 1e-08,
+   "target_usd": 2e-08,
+   "this_coin_past_signals": {
+    "n": 5,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -4.6,
+    "median_24h_result_pct": -4.64,
+    "share_profitable_24h": 0.2
+   }
+  }
+ ]
+}
