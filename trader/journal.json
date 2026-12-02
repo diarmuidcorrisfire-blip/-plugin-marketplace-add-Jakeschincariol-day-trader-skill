@@ -84,6 +84,15 @@
    "cost_eur": 5994.54,
    "proceeds_eur": 6015.34,
    "profit_after_fees_eur": 20.8
+  },
+  {
+   "ticker": "PHIAa_EQ",
+   "name": "Philips",
+   "opened": "2026-12-02T15:35:36.134+02:00",
+   "closed": "2026-12-02T15:32:26+01:00",
+   "cost_eur": 4753.04,
+   "proceeds_eur": null,
+   "profit_after_fees_eur": null
   }
  ]
 }
