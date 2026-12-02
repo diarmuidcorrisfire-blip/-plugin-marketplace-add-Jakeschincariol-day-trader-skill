@@ -312,7 +312,7 @@
   "2026-12-01": 4,
   "2026-12-02": 2
  },
- "wait_note": "user, Dec 1: 'when that [ASML] sells you can go back to doing your 1000 stock with the bots'",
+ "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
   "2026-12-01": 2
  },
@@ -333,5 +333,21 @@
  },
  "us_note": "user, Dec 1 ~14:15 CET: 'when American stocks open maybe go for a 1000 euro stock, use your 11 skills to research' -> main bot reopened for one more chance today, US only (replay odds >= 70%, EUR 12-13 target after both FX fees, EUR 10 max loss), using only free cash",
  "cash_note": "user, Dec 1 ~15:55 CET: 'I have only 800 cash today so you can do smaller trades with that' -> main bot back on EU (until 16:45) and US, sized to the ~EUR 800 free cash",
- "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'"
+ "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'",
+ "wait_until_sold": "DAId_EQ",
+ "after_sold": {
+  "budget_eur": 2500,
+  "risk_per_trade_eur": 25,
+  "markets": [
+   "EU"
+  ],
+  "market_overrides": {
+   "target_eur": [
+    8,
+    10,
+    12
+   ]
+  },
+  "note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading' -> EUR 2,500 per trade, EUR 8/10/12 targets after fees, tax-free German/Dutch stocks, max EUR 25 lost at the stop (same 1% as before), stop at the first loss"
+ }
 }

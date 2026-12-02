@@ -573,6 +573,11 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
     wait = state.get("wait_until_sold")                    # user: resume only once their own position has sold (frees the cash)
     if wait and not state["open"] and wait in pos:
         return f"waiting for the user's {wait} to sell"
+    up = state.get("after_sold")                           # sizes the user set for once that position has sold
+    if wait and up and wait not in pos:
+        cfg = {**cfg, "budget_eur": up["budget_eur"], "risk_per_trade_eur": up["risk_per_trade_eur"],
+               "markets": {k: {**v, **up.get("market_overrides", {})} for k, v in cfg["markets"].items()
+                           if k in up.get("markets", cfg["markets"])}}
     if state["day_entries"].get(today, 0) >= max_trades:
         return "done for today"
     traded_today = {t["ticker"] for t in state["trades"] if t["date"] == today}

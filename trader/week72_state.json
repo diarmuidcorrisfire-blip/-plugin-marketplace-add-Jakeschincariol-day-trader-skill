@@ -87,5 +87,7 @@
    "STOPPED_BY_USER"
   ]
  },
- "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'"
+ "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'",
+ "wait_until_sold": "DAId_EQ",
+ "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'"
 }
