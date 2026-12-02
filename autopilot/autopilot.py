@@ -364,7 +364,8 @@ def enter(state, cfg, mk, now, setup, fx):
             return False
         return _enter_locked(state, cfg, mk, now, setup, fx, plan)
     finally:
-        fcntl.flock(lock, fcntl.LOCK_UN)
+        save(STATE, state)                           # write the new position BEFORE releasing the lock, so the
+        fcntl.flock(lock, fcntl.LOCK_UN)             # other bot sees it (Dec 2: both bots bought Philips at once)
         lock.close()
 
 
