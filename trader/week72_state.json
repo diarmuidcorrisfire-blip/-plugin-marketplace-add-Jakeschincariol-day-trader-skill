@@ -81,5 +81,11 @@
  "day_entries": {
   "2026-11-30": 1,
   "2026-12-01": 1
- }
+ },
+ "markets_today": {
+  "2026-12-02": [
+   "STOPPED_BY_USER"
+  ]
+ },
+ "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'"
 }

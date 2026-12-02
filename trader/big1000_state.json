@@ -322,7 +322,7 @@
    "US"
   ],
   "2026-12-02": [
-   "EU"
+   "STOPPED_BY_USER"
   ],
   "2026-12-03": [
    "EU"
@@ -332,5 +332,6 @@
   ]
  },
  "us_note": "user, Dec 1 ~14:15 CET: 'when American stocks open maybe go for a 1000 euro stock, use your 11 skills to research' -> main bot reopened for one more chance today, US only (replay odds >= 70%, EUR 12-13 target after both FX fees, EUR 10 max loss), using only free cash",
- "cash_note": "user, Dec 1 ~15:55 CET: 'I have only 800 cash today so you can do smaller trades with that' -> main bot back on EU (until 16:45) and US, sized to the ~EUR 800 free cash"
+ "cash_note": "user, Dec 1 ~15:55 CET: 'I have only 800 cash today so you can do smaller trades with that' -> main bot back on EU (until 16:45) and US, sized to the ~EUR 800 free cash",
+ "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'"
 }
