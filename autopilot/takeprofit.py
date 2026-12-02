@@ -18,7 +18,8 @@ FEE = 0.0015 if T.endswith("_US_EQ") else 0.0
 
 
 def target_price(p):
-    qty, cost = p["quantity"], p["walletImpact"]["totalCost"]        # cost in EUR, buy fees included
+    qty, cost = p["quantity"], p["walletImpact"]["totalCost"]        # cost in EUR, WITHOUT the buy currency fee
+    cost *= 1 + FEE                                                    # add the buy fee (Dec 2: AMD +12 target only kept +5.42)
     value_eur = (cost + EUR) / (1 - FEE)                               # what the shares must be worth to keep +EUR
     if FEE:
         fx = ap.eurusd() or 1.10
