@@ -65,6 +65,16 @@
    "cost_eur": 953.23,
    "proceeds_eur": 943.34,
    "profit_after_fees_eur": -9.89
+  },
+  {
+   "ticker": "DAId_EQ",
+   "name": "Mercedes-Benz",
+   "opened": "2026-12-01T15:00:48.766+02:00",
+   "closed": "2026-12-02",
+   "cost_eur": 5500.0,
+   "proceeds_eur": 5511.38,
+   "profit_after_fees_eur": 11.38,
+   "note": "user's own buy; sold by the +EUR 10 limit (38.75) the user asked for, no stop-loss by their choice"
   }
  ]
 }
