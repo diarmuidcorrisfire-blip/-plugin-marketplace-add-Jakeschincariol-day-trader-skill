@@ -123,6 +123,16 @@
    "proceeds_eur": 6030.44,
    "profit_after_fees_eur": 1.99,
    "note": "user's third ASML buy; sold by the 'sell now if it's up' limit 1213.21 (filled 1213.40)"
+  },
+  {
+   "ticker": "DAId_EQ",
+   "name": "Mercedes-Benz",
+   "opened": "2026-12-02",
+   "closed": "2026-12-02",
+   "cost_eur": 6030.44,
+   "proceeds_eur": 6036.7,
+   "profit_after_fees_eur": 6.26,
+   "note": "user's second Mercedes trade of the day, sold by the user (cash 6030.44 -> 6036.70)"
   }
  ]
 }
