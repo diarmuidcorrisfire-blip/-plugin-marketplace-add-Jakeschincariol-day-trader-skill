@@ -1,9 +1,14 @@
 {
  "ticker": "ASMLa_EQ",
  "target_eur": 1.0,
- "active": true,
+ "active": false,
  "limit_id": 61305439728,
  "limit_price": 1213.21,
  "qty": 4.96986809,
- "placed": "2026-12-02T15:55:56+01:00"
+ "placed": "2026-12-02T15:55:56+01:00",
+ "result": {
+  "sold_qty": 4.96986809,
+  "fill_price": 1213.4,
+  "limit_price": 1213.21
+ }
 }

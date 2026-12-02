@@ -113,6 +113,16 @@
    "cost_eur": 6022.49,
    "proceeds_eur": 6028.45,
    "profit_after_fees_eur": 5.96
+  },
+  {
+   "ticker": "ASMLa_EQ",
+   "name": "ASML",
+   "opened": "2026-12-02",
+   "closed": "2026-12-02",
+   "cost_eur": 6028.45,
+   "proceeds_eur": 6030.44,
+   "profit_after_fees_eur": 1.99,
+   "note": "user's third ASML buy; sold by the 'sell now if it's up' limit 1213.21 (filled 1213.40)"
   }
  ]
 }
