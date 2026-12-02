@@ -100,10 +100,10 @@
    "name": "Advanced Micro Devices",
    "opened": "2026-12-02",
    "closed": "2026-12-02",
-   "cost_eur": 6008.04,
+   "cost_eur": 6017.07,
    "proceeds_eur": 6022.49,
-   "profit_after_fees_eur": 14.45,
-   "note": "user's own buy; sold by the +EUR 12 limit they asked for (filled 457.60); both 0.15% FX fees included"
+   "profit_after_fees_eur": 5.42,
+   "note": "user's own buy; sold by the +EUR 12 limit (filled 457.60). Real result from cash 6017.07 -> 6022.49 = +5.42: both 0.15% FX fees (~EUR 9 each) included"
   }
  ]
 }
