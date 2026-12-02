@@ -89,7 +89,7 @@
    "avg": 1210.60000145,
    "cost_eur": 5994.54,
    "profit_alert": true,
-   "loss_alert": false
+   "loss_alert": true
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
