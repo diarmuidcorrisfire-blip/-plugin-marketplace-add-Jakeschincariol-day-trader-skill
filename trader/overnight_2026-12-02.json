@@ -1,0 +1,4587 @@
+{
+ "generated": "2026-12-02T08:43+01:00",
+ "for_day": "2026-12-02",
+ "avoid_news": [
+  "ABNB",
+  "ACN",
+  "AVGO",
+  "COST",
+  "CRDO",
+  "CRM",
+  "INTU",
+  "IREN",
+  "KLAC",
+  "LITE",
+  "MCHP",
+  "MDB",
+  "MRVL",
+  "OKTA",
+  "ORCL",
+  "PFE",
+  "SMCI",
+  "SNOW",
+  "SPGI",
+  "XOM"
+ ],
+ "breakout_60d_by_stock": {
+  "VOW3.DE": {
+   "market": "EU",
+   "trades": 18,
+   "win_rate": 0.722,
+   "total_eur": 117.66,
+   "avg_eur": 6.537,
+   "avg_r": 1.012,
+   "worst_drawdown_eur": -11.09,
+   "exits": {
+    "target": 11,
+    "stop": 5,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-25",
+     "sym": "VOW3.DE",
+     "entry": 64.953,
+     "stop": 64.26,
+     "exit": 66.339,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 15.0,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "VOW3.DE",
+     "entry": 67.033,
+     "stop": 66.61,
+     "exit": 67.88,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 12.001,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "VOW3.DE",
+     "entry": 68.894,
+     "stop": 68.54,
+     "exit": 68.96,
+     "why": "close",
+     "r": 0.19,
+     "pnl_eur": 0.913,
+     "at": "13:30"
+    }
+   ]
+  },
+  "BMW.DE": {
+   "market": "EU",
+   "trades": 22,
+   "win_rate": 0.5,
+   "total_eur": 46.46,
+   "avg_eur": 2.112,
+   "avg_r": 0.376,
+   "worst_drawdown_eur": -18.11,
+   "exits": {
+    "target": 10,
+    "stop": 10,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-25",
+     "sym": "BMW.DE",
+     "entry": 54.991,
+     "stop": 54.59,
+     "exit": 55.793,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 13.855,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "BMW.DE",
+     "entry": 56.231,
+     "stop": 55.89,
+     "exit": 56.914,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 11.53,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "BMW.DE",
+     "entry": 58.472,
+     "stop": 58.21,
+     "exit": 58.21,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.252,
+     "at": "09:30"
+    }
+   ]
+  },
+  "PHIA.AS": {
+   "market": "EU",
+   "trades": 26,
+   "win_rate": 0.577,
+   "total_eur": 42.84,
+   "avg_eur": 1.648,
+   "avg_r": 0.387,
+   "worst_drawdown_eur": -16.91,
+   "exits": {
+    "target": 7,
+    "stop": 11,
+    "close": 8
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-25",
+     "sym": "PHIA.AS",
+     "entry": 27.025,
+     "stop": 26.93,
+     "exit": 26.93,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.354,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "PHIA.AS",
+     "entry": 27.035,
+     "stop": 26.94,
+     "exit": 27.2,
+     "why": "close",
+     "r": 1.73,
+     "pnl_eur": 5.784,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "PHIA.AS",
+     "entry": 27.205,
+     "stop": 27.11,
+     "exit": 27.11,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.333,
+     "at": "14:45"
+    }
+   ]
+  },
+  "IFX.DE": {
+   "market": "EU",
+   "trades": 29,
+   "win_rate": 0.414,
+   "total_eur": 41.48,
+   "avg_eur": 1.43,
+   "avg_r": 0.224,
+   "worst_drawdown_eur": -65.33,
+   "exits": {
+    "target": 11,
+    "stop": 16,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-26",
+     "sym": "IFX.DE",
+     "entry": 43.014,
+     "stop": 42.63,
+     "exit": 42.63,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "IFX.DE",
+     "entry": 44.359,
+     "stop": 44.0,
+     "exit": 44.0,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "IFX.DE",
+     "entry": 45.149,
+     "stop": 44.76,
+     "exit": 44.76,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:40"
+    }
+   ]
+  },
+  "SAN.PA": {
+   "market": "EU",
+   "trades": 22,
+   "win_rate": 0.545,
+   "total_eur": 39.24,
+   "avg_eur": 1.784,
+   "avg_r": 0.29,
+   "worst_drawdown_eur": -23.12,
+   "exits": {
+    "target": 6,
+    "stop": 10,
+    "close": 6
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-26",
+     "sym": "SAN.PA",
+     "entry": 99.34,
+     "stop": 98.81,
+     "exit": 98.81,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.067,
+     "at": "09:55"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "SAN.PA",
+     "entry": 98.54,
+     "stop": 97.95,
+     "exit": 99.719,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 11.37,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "SAN.PA",
+     "entry": 99.49,
+     "stop": 98.96,
+     "exit": 100.16,
+     "why": "close",
+     "r": 1.26,
+     "pnl_eur": 6.399,
+     "at": "14:25"
+    }
+   ]
+  },
+  "ASML.AS": {
+   "market": "EU",
+   "trades": 20,
+   "win_rate": 0.45,
+   "total_eur": 32.93,
+   "avg_eur": 1.647,
+   "avg_r": 0.35,
+   "worst_drawdown_eur": -35.49,
+   "exits": {
+    "target": 9,
+    "stop": 11,
+    "close": 0
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-19",
+     "sym": "ASML.AS",
+     "entry": 1305.661,
+     "stop": 1298.29,
+     "exit": 1320.403,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 10.726,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "ASML.AS",
+     "entry": 1223.445,
+     "stop": 1214.0,
+     "exit": 1242.334,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 14.667,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "ASML.AS",
+     "entry": 1231.846,
+     "stop": 1221.19,
+     "exit": 1221.19,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    }
+   ]
+  },
+  "RHM.DE": {
+   "market": "EU",
+   "trades": 27,
+   "win_rate": 0.593,
+   "total_eur": 32.92,
+   "avg_eur": 1.219,
+   "avg_r": 0.143,
+   "worst_drawdown_eur": -19.79,
+   "exits": {
+    "target": 14,
+    "stop": 11,
+    "close": 2
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-24",
+     "sym": "RHM.DE",
+     "entry": 741.648,
+     "stop": 736.35,
+     "exit": 736.35,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -6.787,
+     "at": "09:55"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "RHM.DE",
+     "entry": 773.355,
+     "stop": 768.52,
+     "exit": 768.52,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.939,
+     "at": "11:15"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "RHM.DE",
+     "entry": 807.962,
+     "stop": 801.95,
+     "exit": 801.95,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.068,
+     "at": "09:35"
+    }
+   ]
+  },
+  "EOAN.DE": {
+   "market": "EU",
+   "trades": 19,
+   "win_rate": 0.737,
+   "total_eur": 30.95,
+   "avg_eur": 1.629,
+   "avg_r": 0.443,
+   "worst_drawdown_eur": -11.64,
+   "exits": {
+    "target": 12,
+    "stop": 4,
+    "close": 3
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "EOAN.DE",
+     "entry": 18.629,
+     "stop": 18.56,
+     "exit": 18.697,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 3.505,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "EOAN.DE",
+     "entry": 18.754,
+     "stop": 18.66,
+     "exit": 18.735,
+     "why": "close",
+     "r": -0.2,
+     "pnl_eur": -0.95,
+     "at": "13:55"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "EOAN.DE",
+     "entry": 19.004,
+     "stop": 18.94,
+     "exit": 19.068,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 3.189,
+     "at": "12:25"
+    }
+   ]
+  },
+  "MBG.DE": {
+   "market": "EU",
+   "trades": 22,
+   "win_rate": 0.409,
+   "total_eur": 28.65,
+   "avg_eur": 1.302,
+   "avg_r": 0.209,
+   "worst_drawdown_eur": -23.51,
+   "exits": {
+    "target": 8,
+    "stop": 12,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-09",
+     "sym": "MBG.DE",
+     "entry": 41.568,
+     "stop": 41.28,
+     "exit": 42.145,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 13.178,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "MBG.DE",
+     "entry": 38.453,
+     "stop": 38.11,
+     "exit": 38.11,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "MBG.DE",
+     "entry": 38.063,
+     "stop": 37.88,
+     "exit": 38.428,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 9.116,
+     "at": "09:35"
+    }
+   ]
+  },
+  "ITX.MC": {
+   "market": "EU",
+   "trades": 24,
+   "win_rate": 0.708,
+   "total_eur": 27.83,
+   "avg_eur": 1.16,
+   "avg_r": 0.307,
+   "worst_drawdown_eur": -6.48,
+   "exits": {
+    "target": 14,
+    "stop": 7,
+    "close": 3
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "ITX.MC",
+     "entry": 58.492,
+     "stop": 58.22,
+     "exit": 58.22,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.413,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "ITX.MC",
+     "entry": 58.412,
+     "stop": 58.2,
+     "exit": 58.623,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 3.443,
+     "at": "10:55"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "ITX.MC",
+     "entry": 58.612,
+     "stop": 58.4,
+     "exit": 58.823,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 3.432,
+     "at": "10:25"
+    }
+   ]
+  },
+  "ZAL.DE": {
+   "market": "EU",
+   "trades": 31,
+   "win_rate": 0.387,
+   "total_eur": 23.66,
+   "avg_eur": 0.763,
+   "avg_r": 0.097,
+   "worst_drawdown_eur": -15.79,
+   "exits": {
+    "target": 8,
+    "stop": 14,
+    "close": 9
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "ZAL.DE",
+     "entry": 28.616,
+     "stop": 28.46,
+     "exit": 28.46,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.17,
+     "at": "10:10"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "ZAL.DE",
+     "entry": 29.286,
+     "stop": 29.0,
+     "exit": 29.0,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "11:30"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "ZAL.DE",
+     "entry": 28.786,
+     "stop": 28.55,
+     "exit": 29.257,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 15.0,
+     "at": "10:45"
+    }
+   ]
+  },
+  "DBK.DE": {
+   "market": "EU",
+   "trades": 23,
+   "win_rate": 0.435,
+   "total_eur": 19.77,
+   "avg_eur": 0.86,
+   "avg_r": 0.087,
+   "worst_drawdown_eur": -22.16,
+   "exits": {
+    "target": 10,
+    "stop": 13,
+    "close": 0
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-25",
+     "sym": "DBK.DE",
+     "entry": 30.086,
+     "stop": 29.83,
+     "exit": 29.83,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "DBK.DE",
+     "entry": 30.321,
+     "stop": 30.2,
+     "exit": 30.503,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 5.69,
+     "at": "09:40"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "DBK.DE",
+     "entry": 30.961,
+     "stop": 30.8,
+     "exit": 30.8,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.946,
+     "at": "12:25"
+    }
+   ]
+  },
+  "GM": {
+   "market": "US",
+   "trades": 16,
+   "win_rate": 0.688,
+   "total_eur": 19.68,
+   "avg_eur": 1.23,
+   "avg_r": 0.519,
+   "worst_drawdown_eur": -10.78,
+   "exits": {
+    "target": 3,
+    "stop": 4,
+    "close": 9
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-17",
+     "sym": "GM",
+     "entry": 84.757,
+     "stop": 84.04,
+     "exit": 84.04,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "GM",
+     "entry": 81.774,
+     "stop": 81.08,
+     "exit": 82.08,
+     "why": "close",
+     "r": 0.44,
+     "pnl_eur": 0.478,
+     "at": "12:30"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "GM",
+     "entry": 82.547,
+     "stop": 81.9,
+     "exit": 83.84,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 8.762,
+     "at": "11:45"
+    }
+   ]
+  },
+  "SIE.DE": {
+   "market": "EU",
+   "trades": 27,
+   "win_rate": 0.444,
+   "total_eur": 17.49,
+   "avg_eur": 0.648,
+   "avg_r": 0.103,
+   "worst_drawdown_eur": -38.29,
+   "exits": {
+    "target": 7,
+    "stop": 15,
+    "close": 5
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-19",
+     "sym": "SIE.DE",
+     "entry": 271.904,
+     "stop": 270.27,
+     "exit": 270.27,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.71,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "SIE.DE",
+     "entry": 258.702,
+     "stop": 257.44,
+     "exit": 257.44,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.633,
+     "at": "09:40"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "SIE.DE",
+     "entry": 256.001,
+     "stop": 254.22,
+     "exit": 254.22,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -6.61,
+     "at": "09:30"
+    }
+   ]
+  },
+  "BAYN.DE": {
+   "market": "EU",
+   "trades": 30,
+   "win_rate": 0.467,
+   "total_eur": 14.28,
+   "avg_eur": 0.476,
+   "avg_r": -0.011,
+   "worst_drawdown_eur": -24.38,
+   "exits": {
+    "target": 14,
+    "stop": 13,
+    "close": 3
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-26",
+     "sym": "BAYN.DE",
+     "entry": 51.93,
+     "stop": 51.71,
+     "exit": 52.151,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 4.032,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "BAYN.DE",
+     "entry": 53.551,
+     "stop": 53.23,
+     "exit": 53.23,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.689,
+     "at": "13:25"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "BAYN.DE",
+     "entry": 53.971,
+     "stop": 53.67,
+     "exit": 54.272,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.295,
+     "at": "10:35"
+    }
+   ]
+  },
+  "SAP.DE": {
+   "market": "EU",
+   "trades": 25,
+   "win_rate": 0.48,
+   "total_eur": 14.2,
+   "avg_eur": 0.568,
+   "avg_r": 0.151,
+   "worst_drawdown_eur": -19.86,
+   "exits": {
+    "target": 10,
+    "stop": 12,
+    "close": 3
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-25",
+     "sym": "SAP.DE",
+     "entry": 189.498,
+     "stop": 188.81,
+     "exit": 190.53,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 5.173,
+     "at": "11:30"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "SAP.DE",
+     "entry": 192.518,
+     "stop": 191.68,
+     "exit": 193.776,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 6.206,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "SAP.DE",
+     "entry": 194.239,
+     "stop": 193.56,
+     "exit": 193.56,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.32,
+     "at": "11:35"
+    }
+   ]
+  },
+  "BAS.DE": {
+   "market": "EU",
+   "trades": 24,
+   "win_rate": 0.583,
+   "total_eur": 12.43,
+   "avg_eur": 0.518,
+   "avg_r": 0.125,
+   "worst_drawdown_eur": -20.07,
+   "exits": {
+    "target": 14,
+    "stop": 10,
+    "close": 0
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-25",
+     "sym": "BAS.DE",
+     "entry": 49.64,
+     "stop": 49.38,
+     "exit": 49.38,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.974,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "BAS.DE",
+     "entry": 49.97,
+     "stop": 49.72,
+     "exit": 50.22,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 4.753,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "BAS.DE",
+     "entry": 50.87,
+     "stop": 50.56,
+     "exit": 50.56,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.792,
+     "at": "14:30"
+    }
+   ]
+  },
+  "ENR.DE": {
+   "market": "EU",
+   "trades": 30,
+   "win_rate": 0.4,
+   "total_eur": 11.56,
+   "avg_eur": 0.385,
+   "avg_r": 0.097,
+   "worst_drawdown_eur": -28.81,
+   "exits": {
+    "target": 8,
+    "stop": 18,
+    "close": 4
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-26",
+     "sym": "ENR.DE",
+     "entry": 118.504,
+     "stop": 117.62,
+     "exit": 117.62,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.084,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "ENR.DE",
+     "entry": 122.064,
+     "stop": 121.2,
+     "exit": 121.2,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -6.728,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "ENR.DE",
+     "entry": 125.265,
+     "stop": 124.09,
+     "exit": 124.09,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:10"
+    }
+   ]
+  },
+  "NKE": {
+   "market": "US",
+   "trades": 3,
+   "win_rate": 0.667,
+   "total_eur": 10.22,
+   "avg_eur": 3.405,
+   "avg_r": 0.693,
+   "worst_drawdown_eur": -0.44,
+   "exits": {
+    "target": 2,
+    "stop": 0,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-10-15",
+     "sym": "NKE",
+     "entry": 37.029,
+     "stop": 36.47,
+     "exit": 37.589,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.012,
+     "at": "10:10"
+    },
+    {
+     "date": "2026-11-18",
+     "sym": "NKE",
+     "entry": 36.357,
+     "stop": 35.59,
+     "exit": 36.415,
+     "why": "close",
+     "r": 0.08,
+     "pnl_eur": -0.441,
+     "at": "10:15"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "NKE",
+     "entry": 35.332,
+     "stop": 34.58,
+     "exit": 36.084,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.645,
+     "at": "10:10"
+    }
+   ]
+  },
+  "MRK": {
+   "market": "US",
+   "trades": 5,
+   "win_rate": 0.6,
+   "total_eur": 9.85,
+   "avg_eur": 1.971,
+   "avg_r": 0.546,
+   "worst_drawdown_eur": -7.5,
+   "exits": {
+    "target": 2,
+    "stop": 1,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-20",
+     "sym": "MRK",
+     "entry": 136.182,
+     "stop": 134.66,
+     "exit": 134.66,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "MRK",
+     "entry": 138.058,
+     "stop": 135.74,
+     "exit": 141.534,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 8.404,
+     "at": "10:00"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "MRK",
+     "entry": 142.118,
+     "stop": 140.56,
+     "exit": 142.49,
+     "why": "close",
+     "r": 0.24,
+     "pnl_eur": -0.209,
+     "at": "10:05"
+    }
+   ]
+  },
+  "AVGO": {
+   "market": "US",
+   "trades": 11,
+   "win_rate": 0.636,
+   "total_eur": 9.51,
+   "avg_eur": 0.864,
+   "avg_r": 0.371,
+   "worst_drawdown_eur": -17.03,
+   "exits": {
+    "target": 4,
+    "stop": 2,
+    "close": 5
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-18",
+     "sym": "AVGO",
+     "entry": 352.791,
+     "stop": 346.96,
+     "exit": 346.96,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:15"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "AVGO",
+     "entry": 328.207,
+     "stop": 323.41,
+     "exit": 325.9,
+     "why": "close",
+     "r": -0.48,
+     "pnl_eur": -4.271,
+     "at": "12:10"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "AVGO",
+     "entry": 336.777,
+     "stop": 332.48,
+     "exit": 343.223,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 7.677,
+     "at": "09:45"
+    }
+   ]
+  },
+  "CBK.DE": {
+   "market": "EU",
+   "trades": 19,
+   "win_rate": 0.421,
+   "total_eur": 8.92,
+   "avg_eur": 0.469,
+   "avg_r": 0.061,
+   "worst_drawdown_eur": -18.48,
+   "exits": {
+    "target": 5,
+    "stop": 10,
+    "close": 4
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-19",
+     "sym": "CBK.DE",
+     "entry": 38.378,
+     "stop": 38.23,
+     "exit": 38.23,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.655,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "CBK.DE",
+     "entry": 36.677,
+     "stop": 36.5,
+     "exit": 36.5,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.593,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "CBK.DE",
+     "entry": 32.937,
+     "stop": 32.5,
+     "exit": 33.2,
+     "why": "close",
+     "r": 0.6,
+     "pnl_eur": 4.525,
+     "at": "09:35"
+    }
+   ]
+  },
+  "DIS": {
+   "market": "US",
+   "trades": 3,
+   "win_rate": 0.667,
+   "total_eur": 8.16,
+   "avg_eur": 2.721,
+   "avg_r": 0.74,
+   "worst_drawdown_eur": -1.23,
+   "exits": {
+    "target": 1,
+    "stop": 0,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-04",
+     "sym": "DIS",
+     "entry": 118.934,
+     "stop": 117.51,
+     "exit": 119.0,
+     "why": "close",
+     "r": 0.05,
+     "pnl_eur": -1.226,
+     "at": "10:00"
+    },
+    {
+     "date": "2026-11-18",
+     "sym": "DIS",
+     "entry": 119.094,
+     "stop": 117.81,
+     "exit": 121.02,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 7.163,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "DIS",
+     "entry": 121.274,
+     "stop": 120.0,
+     "exit": 122.125,
+     "why": "close",
+     "r": 0.67,
+     "pnl_eur": 2.226,
+     "at": "09:45"
+    }
+   ]
+  },
+  "CAT": {
+   "market": "US",
+   "trades": 4,
+   "win_rate": 0.75,
+   "total_eur": 7.82,
+   "avg_eur": 1.955,
+   "avg_r": 0.555,
+   "worst_drawdown_eur": -4.13,
+   "exits": {
+    "target": 1,
+    "stop": 0,
+    "close": 3
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-10-06",
+     "sym": "CAT",
+     "entry": 872.925,
+     "stop": 859.13,
+     "exit": 866.505,
+     "why": "close",
+     "r": -0.47,
+     "pnl_eur": -4.131,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-09",
+     "sym": "CAT",
+     "entry": 585.277,
+     "stop": 577.93,
+     "exit": 596.298,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 7.629,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-12",
+     "sym": "CAT",
+     "entry": 603.801,
+     "stop": 595.64,
+     "exit": 606.47,
+     "why": "close",
+     "r": 0.33,
+     "pnl_eur": 0.643,
+     "at": "10:50"
+    }
+   ]
+  },
+  "HEN3.DE": {
+   "market": "EU",
+   "trades": 14,
+   "win_rate": 0.429,
+   "total_eur": 7.81,
+   "avg_eur": 0.558,
+   "avg_r": -0.005,
+   "worst_drawdown_eur": -23.92,
+   "exits": {
+    "target": 5,
+    "stop": 8,
+    "close": 1
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-10",
+     "sym": "HEN3.DE",
+     "entry": 85.997,
+     "stop": 85.21,
+     "exit": 87.178,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 11.25,
+     "at": "11:35"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "HEN3.DE",
+     "entry": 85.957,
+     "stop": 85.62,
+     "exit": 85.62,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.727,
+     "at": "11:10"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "HEN3.DE",
+     "entry": 89.078,
+     "stop": 88.76,
+     "exit": 88.76,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.389,
+     "at": "13:40"
+    }
+   ]
+  },
+  "NFLX": {
+   "market": "US",
+   "trades": 7,
+   "win_rate": 0.571,
+   "total_eur": 7.09,
+   "avg_eur": 1.013,
+   "avg_r": 0.436,
+   "worst_drawdown_eur": -7.41,
+   "exits": {
+    "target": 2,
+    "stop": 0,
+    "close": 5
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-10-22",
+     "sym": "NFLX",
+     "entry": 67.463,
+     "stop": 66.12,
+     "exit": 67.03,
+     "why": "close",
+     "r": -0.32,
+     "pnl_eur": -3.086,
+     "at": "12:00"
+    },
+    {
+     "date": "2026-11-04",
+     "sym": "NFLX",
+     "entry": 65.315,
+     "stop": 64.62,
+     "exit": 66.357,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 7.121,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "NFLX",
+     "entry": 58.587,
+     "stop": 57.91,
+     "exit": 59.602,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 7.38,
+     "at": "09:45"
+    }
+   ]
+  },
+  "PYPL": {
+   "market": "US",
+   "trades": 11,
+   "win_rate": 0.455,
+   "total_eur": 6.29,
+   "avg_eur": 0.572,
+   "avg_r": 0.375,
+   "worst_drawdown_eur": -14.02,
+   "exits": {
+    "target": 1,
+    "stop": 1,
+    "close": 9
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-18",
+     "sym": "PYPL",
+     "entry": 58.402,
+     "stop": 57.8,
+     "exit": 58.03,
+     "why": "close",
+     "r": -0.62,
+     "pnl_eur": -5.28,
+     "at": "12:00"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "PYPL",
+     "entry": 54.551,
+     "stop": 54.07,
+     "exit": 55.11,
+     "why": "close",
+     "r": 1.16,
+     "pnl_eur": 4.597,
+     "at": "10:50"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "PYPL",
+     "entry": 56.491,
+     "stop": 55.53,
+     "exit": 56.09,
+     "why": "close",
+     "r": -0.42,
+     "pnl_eur": -3.787,
+     "at": "09:45"
+    }
+   ]
+  },
+  "ABNB": {
+   "market": "US",
+   "trades": 9,
+   "win_rate": 0.444,
+   "total_eur": 5.72,
+   "avg_eur": 0.636,
+   "avg_r": 0.352,
+   "worst_drawdown_eur": -11.58,
+   "exits": {
+    "target": 2,
+    "stop": 1,
+    "close": 6
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-12",
+     "sym": "ABNB",
+     "entry": 182.531,
+     "stop": 180.64,
+     "exit": 180.64,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-13",
+     "sym": "ABNB",
+     "entry": 186.155,
+     "stop": 183.9,
+     "exit": 186.54,
+     "why": "close",
+     "r": 0.17,
+     "pnl_eur": -0.464,
+     "at": "12:00"
+    },
+    {
+     "date": "2026-11-18",
+     "sym": "ABNB",
+     "entry": 182.667,
+     "stop": 180.83,
+     "exit": 182.065,
+     "why": "close",
+     "r": -0.33,
+     "pnl_eur": -3.617,
+     "at": "12:15"
+    }
+   ]
+  },
+  "TSLA": {
+   "market": "US",
+   "trades": 7,
+   "win_rate": 0.571,
+   "total_eur": 5.11,
+   "avg_eur": 0.729,
+   "avg_r": 0.289,
+   "worst_drawdown_eur": -7.77,
+   "exits": {
+    "target": 2,
+    "stop": 1,
+    "close": 4
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-06",
+     "sym": "TSLA",
+     "entry": 356.566,
+     "stop": 351.19,
+     "exit": 361.943,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.008,
+     "at": "09:55"
+    },
+    {
+     "date": "2026-11-09",
+     "sym": "TSLA",
+     "entry": 377.215,
+     "stop": 368.15,
+     "exit": 380.938,
+     "why": "close",
+     "r": 0.41,
+     "pnl_eur": 1.904,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "TSLA",
+     "entry": 390.193,
+     "stop": 380.94,
+     "exit": 387.34,
+     "why": "close",
+     "r": -0.31,
+     "pnl_eur": -2.896,
+     "at": "10:10"
+    }
+   ]
+  },
+  "ORCL": {
+   "market": "US",
+   "trades": 5,
+   "win_rate": 0.8,
+   "total_eur": 4.46,
+   "avg_eur": 0.891,
+   "avg_r": 0.316,
+   "worst_drawdown_eur": -7.5,
+   "exits": {
+    "target": 2,
+    "stop": 1,
+    "close": 2
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-10-27",
+     "sym": "ORCL",
+     "entry": 131.126,
+     "stop": 128.88,
+     "exit": 131.8,
+     "why": "close",
+     "r": 0.3,
+     "pnl_eur": 0.795,
+     "at": "12:00"
+    },
+    {
+     "date": "2026-11-10",
+     "sym": "ORCL",
+     "entry": 120.144,
+     "stop": 118.03,
+     "exit": 118.03,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:10"
+    },
+    {
+     "date": "2026-11-11",
+     "sym": "ORCL",
+     "entry": 127.505,
+     "stop": 125.51,
+     "exit": 129.501,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.084,
+     "at": "10:50"
+    }
+   ]
+  },
+  "PFE": {
+   "market": "US",
+   "trades": 2,
+   "win_rate": 0.5,
+   "total_eur": 3.7,
+   "avg_eur": 1.852,
+   "avg_r": 0.54,
+   "worst_drawdown_eur": -2.9,
+   "exits": {
+    "target": 0,
+    "stop": 0,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-10-20",
+     "sym": "PFE",
+     "entry": 30.241,
+     "stop": 29.9,
+     "exit": 30.165,
+     "why": "close",
+     "r": -0.22,
+     "pnl_eur": -2.898,
+     "at": "13:50"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "PFE",
+     "entry": 28.071,
+     "stop": 27.69,
+     "exit": 28.564,
+     "why": "close",
+     "r": 1.3,
+     "pnl_eur": 6.603,
+     "at": "09:45"
+    }
+   ]
+  },
+  "GS": {
+   "market": "US",
+   "trades": 5,
+   "win_rate": 0.6,
+   "total_eur": 3.47,
+   "avg_eur": 0.693,
+   "avg_r": 0.386,
+   "worst_drawdown_eur": -13.26,
+   "exits": {
+    "target": 2,
+    "stop": 1,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-10-21",
+     "sym": "GS",
+     "entry": 905.531,
+     "stop": 896.28,
+     "exit": 899.06,
+     "why": "close",
+     "r": -0.7,
+     "pnl_eur": -5.758,
+     "at": "12:35"
+    },
+    {
+     "date": "2026-11-06",
+     "sym": "GS",
+     "entry": 884.807,
+     "stop": 874.64,
+     "exit": 874.64,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-09",
+     "sym": "GS",
+     "entry": 896.594,
+     "stop": 886.15,
+     "exit": 912.261,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 7.406,
+     "at": "09:45"
+    }
+   ]
+  },
+  "F": {
+   "market": "US",
+   "trades": 4,
+   "win_rate": 0.75,
+   "total_eur": 3.4,
+   "avg_eur": 0.85,
+   "avg_r": 0.29,
+   "worst_drawdown_eur": -7.5,
+   "exits": {
+    "target": 1,
+    "stop": 1,
+    "close": 2
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-10-29",
+     "sym": "F",
+     "entry": 12.186,
+     "stop": 11.92,
+     "exit": 12.285,
+     "why": "close",
+     "r": 0.37,
+     "pnl_eur": 1.536,
+     "at": "10:15"
+    },
+    {
+     "date": "2026-11-20",
+     "sym": "F",
+     "entry": 11.582,
+     "stop": 11.38,
+     "exit": 11.38,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "F",
+     "entry": 11.792,
+     "stop": 11.6,
+     "exit": 11.985,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.167,
+     "at": "09:50"
+    }
+   ]
+  },
+  "PEP": {
+   "market": "US",
+   "trades": 2,
+   "win_rate": 1.0,
+   "total_eur": 2.67,
+   "avg_eur": 1.335,
+   "avg_r": 0.485,
+   "worst_drawdown_eur": 0.0,
+   "exits": {
+    "target": 0,
+    "stop": 0,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-10-08",
+     "sym": "PEP",
+     "entry": 126.82,
+     "stop": 125.39,
+     "exit": 127.38,
+     "why": "close",
+     "r": 0.39,
+     "pnl_eur": 0.74,
+     "at": "14:00"
+    },
+    {
+     "date": "2026-11-04",
+     "sym": "PEP",
+     "entry": 141.648,
+     "stop": 139.99,
+     "exit": 142.61,
+     "why": "close",
+     "r": 0.58,
+     "pnl_eur": 1.929,
+     "at": "09:55"
+    }
+   ]
+  },
+  "IBE.MC": {
+   "market": "EU",
+   "trades": 31,
+   "win_rate": 0.516,
+   "total_eur": 0.46,
+   "avg_eur": 0.015,
+   "avg_r": 0.003,
+   "worst_drawdown_eur": -29.34,
+   "exits": {
+    "target": 13,
+    "stop": 13,
+    "close": 5
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-26",
+     "sym": "IBE.MC",
+     "entry": 22.915,
+     "stop": 22.84,
+     "exit": 22.989,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 3.092,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "IBE.MC",
+     "entry": 23.035,
+     "stop": 22.96,
+     "exit": 23.109,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 3.077,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "IBE.MC",
+     "entry": 23.355,
+     "stop": 23.26,
+     "exit": 23.449,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 3.851,
+     "at": "11:10"
+    }
+   ]
+  },
+  "C": {
+   "market": "US",
+   "trades": 1,
+   "win_rate": 1.0,
+   "total_eur": 0.08,
+   "avg_eur": 0.079,
+   "avg_r": 0.2,
+   "worst_drawdown_eur": 0.0,
+   "exits": {
+    "target": 0,
+    "stop": 0,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-09",
+     "sym": "C",
+     "entry": 121.984,
+     "stop": 120.07,
+     "exit": 122.375,
+     "why": "close",
+     "r": 0.2,
+     "pnl_eur": 0.079,
+     "at": "12:25"
+    }
+   ]
+  },
+  "SMCI": {
+   "market": "US",
+   "trades": 17,
+   "win_rate": 0.471,
+   "total_eur": -0.31,
+   "avg_eur": -0.018,
+   "avg_r": 0.196,
+   "worst_drawdown_eur": -19.15,
+   "exits": {
+    "target": 4,
+    "stop": 8,
+    "close": 5
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-18",
+     "sym": "SMCI",
+     "entry": 24.725,
+     "stop": 24.2,
+     "exit": 24.2,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:55"
+    },
+    {
+     "date": "2026-11-19",
+     "sym": "SMCI",
+     "entry": 25.8,
+     "stop": 25.34,
+     "exit": 25.34,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "SMCI",
+     "entry": 25.2,
+     "stop": 24.63,
+     "exit": 25.511,
+     "why": "close",
+     "r": 0.55,
+     "pnl_eur": 2.732,
+     "at": "09:45"
+    }
+   ]
+  },
+  "COST": {
+   "market": "US",
+   "trades": 1,
+   "win_rate": 0.0,
+   "total_eur": -0.32,
+   "avg_eur": -0.319,
+   "avg_r": 0.09,
+   "worst_drawdown_eur": -0.32,
+   "exits": {
+    "target": 0,
+    "stop": 0,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-09-25",
+     "sym": "COST",
+     "entry": 918.949,
+     "stop": 899.6,
+     "exit": 920.77,
+     "why": "close",
+     "r": 0.09,
+     "pnl_eur": -0.319,
+     "at": "09:45"
+    }
+   ]
+  },
+  "MSFT": {
+   "market": "US",
+   "trades": 1,
+   "win_rate": 0.0,
+   "total_eur": -0.7,
+   "avg_eur": -0.697,
+   "avg_r": 0.05,
+   "worst_drawdown_eur": -0.7,
+   "exits": {
+    "target": 0,
+    "stop": 0,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-09-25",
+     "sym": "MSFT",
+     "entry": 515.608,
+     "stop": 505.56,
+     "exit": 516.08,
+     "why": "close",
+     "r": 0.05,
+     "pnl_eur": -0.697,
+     "at": "09:45"
+    }
+   ]
+  },
+  "VZ": {
+   "market": "US",
+   "trades": 3,
+   "win_rate": 0.667,
+   "total_eur": -0.71,
+   "avg_eur": -0.236,
+   "avg_r": 0.24,
+   "worst_drawdown_eur": -7.5,
+   "exits": {
+    "target": 0,
+    "stop": 1,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-10-12",
+     "sym": "VZ",
+     "entry": 42.724,
+     "stop": 42.21,
+     "exit": 42.21,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:00"
+    },
+    {
+     "date": "2026-10-22",
+     "sym": "VZ",
+     "entry": 44.569,
+     "stop": 44.1,
+     "exit": 45.18,
+     "why": "close",
+     "r": 1.3,
+     "pnl_eur": 5.937,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-02",
+     "sym": "VZ",
+     "entry": 44.879,
+     "stop": 44.39,
+     "exit": 45.085,
+     "why": "close",
+     "r": 0.42,
+     "pnl_eur": 0.856,
+     "at": "10:00"
+    }
+   ]
+  },
+  "RWE.DE": {
+   "market": "EU",
+   "trades": 26,
+   "win_rate": 0.462,
+   "total_eur": -1.47,
+   "avg_eur": -0.056,
+   "avg_r": -0.053,
+   "worst_drawdown_eur": -37.23,
+   "exits": {
+    "target": 10,
+    "stop": 11,
+    "close": 5
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "RWE.DE",
+     "entry": 56.071,
+     "stop": 55.61,
+     "exit": 56.532,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 7.5,
+     "at": "11:15"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "RWE.DE",
+     "entry": 57.632,
+     "stop": 57.31,
+     "exit": 57.31,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.3,
+     "at": "10:30"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "RWE.DE",
+     "entry": 59.212,
+     "stop": 58.86,
+     "exit": 59.18,
+     "why": "close",
+     "r": -0.09,
+     "pnl_eur": -0.511,
+     "at": "10:10"
+    }
+   ]
+  },
+  "UBER": {
+   "market": "US",
+   "trades": 2,
+   "win_rate": 0.5,
+   "total_eur": -2.06,
+   "avg_eur": -1.032,
+   "avg_r": 0.0,
+   "worst_drawdown_eur": -7.5,
+   "exits": {
+    "target": 1,
+    "stop": 1,
+    "close": 0
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-04",
+     "sym": "UBER",
+     "entry": 69.499,
+     "stop": 68.19,
+     "exit": 70.808,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.436,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-18",
+     "sym": "UBER",
+     "entry": 69.939,
+     "stop": 68.88,
+     "exit": 68.88,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:55"
+    }
+   ]
+  },
+  "MS": {
+   "market": "US",
+   "trades": 6,
+   "win_rate": 0.5,
+   "total_eur": -2.16,
+   "avg_eur": -0.36,
+   "avg_r": 0.27,
+   "worst_drawdown_eur": -8.81,
+   "exits": {
+    "target": 1,
+    "stop": 1,
+    "close": 4
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-04",
+     "sym": "MS",
+     "entry": 192.759,
+     "stop": 191.18,
+     "exit": 192.96,
+     "why": "close",
+     "r": 0.13,
+     "pnl_eur": -1.313,
+     "at": "12:30"
+    },
+    {
+     "date": "2026-11-06",
+     "sym": "MS",
+     "entry": 184.937,
+     "stop": 183.14,
+     "exit": 183.14,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-09",
+     "sym": "MS",
+     "entry": 187.543,
+     "stop": 185.81,
+     "exit": 188.18,
+     "why": "close",
+     "r": 0.37,
+     "pnl_eur": 0.242,
+     "at": "09:45"
+    }
+   ]
+  },
+  "DB1.DE": {
+   "market": "EU",
+   "trades": 26,
+   "win_rate": 0.346,
+   "total_eur": -2.37,
+   "avg_eur": -0.091,
+   "avg_r": 0.063,
+   "worst_drawdown_eur": -29.86,
+   "exits": {
+    "target": 8,
+    "stop": 13,
+    "close": 5
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-26",
+     "sym": "DB1.DE",
+     "entry": 317.063,
+     "stop": 315.89,
+     "exit": 315.89,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.516,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "DB1.DE",
+     "entry": 318.464,
+     "stop": 317.14,
+     "exit": 317.0,
+     "why": "stop",
+     "r": -1.11,
+     "pnl_eur": -4.366,
+     "at": "10:15"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "DB1.DE",
+     "entry": 320.764,
+     "stop": 319.09,
+     "exit": 320.1,
+     "why": "close",
+     "r": -0.4,
+     "pnl_eur": -1.967,
+     "at": "10:10"
+    }
+   ]
+  },
+  "TTE.PA": {
+   "market": "EU",
+   "trades": 15,
+   "win_rate": 0.467,
+   "total_eur": -2.67,
+   "avg_eur": -0.178,
+   "avg_r": -0.067,
+   "worst_drawdown_eur": -10.72,
+   "exits": {
+    "target": 7,
+    "stop": 8,
+    "close": 0
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-10-30",
+     "sym": "TTE.PA",
+     "entry": 85.767,
+     "stop": 85.47,
+     "exit": 85.47,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.291,
+     "at": "09:40"
+    },
+    {
+     "date": "2026-11-03",
+     "sym": "TTE.PA",
+     "entry": 83.887,
+     "stop": 83.56,
+     "exit": 83.56,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.701,
+     "at": "11:20"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "TTE.PA",
+     "entry": 77.896,
+     "stop": 77.59,
+     "exit": 77.59,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.727,
+     "at": "09:35"
+    }
+   ]
+  },
+  "COIN": {
+   "market": "US",
+   "trades": 10,
+   "win_rate": 0.5,
+   "total_eur": -2.74,
+   "avg_eur": -0.274,
+   "avg_r": 0.118,
+   "worst_drawdown_eur": -18.83,
+   "exits": {
+    "target": 5,
+    "stop": 4,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-09",
+     "sym": "COIN",
+     "entry": 136.037,
+     "stop": 133.1,
+     "exit": 138.974,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.668,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-11",
+     "sym": "COIN",
+     "entry": 136.76,
+     "stop": 134.58,
+     "exit": 137.15,
+     "why": "close",
+     "r": 0.18,
+     "pnl_eur": -0.059,
+     "at": "10:35"
+    },
+    {
+     "date": "2026-11-20",
+     "sym": "COIN",
+     "entry": 110.662,
+     "stop": 108.66,
+     "exit": 108.66,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:55"
+    }
+   ]
+  },
+  "PLTR": {
+   "market": "US",
+   "trades": 8,
+   "win_rate": 0.625,
+   "total_eur": -3.46,
+   "avg_eur": -0.432,
+   "avg_r": 0.101,
+   "worst_drawdown_eur": -12.67,
+   "exits": {
+    "target": 2,
+    "stop": 2,
+    "close": 4
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-09",
+     "sym": "PLTR",
+     "entry": 167.804,
+     "stop": 163.7,
+     "exit": 170.04,
+     "why": "close",
+     "r": 0.54,
+     "pnl_eur": 2.82,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "PLTR",
+     "entry": 160.562,
+     "stop": 157.96,
+     "exit": 157.96,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:20"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "PLTR",
+     "entry": 176.205,
+     "stop": 173.45,
+     "exit": 178.96,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.082,
+     "at": "09:45"
+    }
+   ]
+  },
+  "AMD": {
+   "market": "US",
+   "trades": 7,
+   "win_rate": 0.571,
+   "total_eur": -4.61,
+   "avg_eur": -0.659,
+   "avg_r": 0.059,
+   "worst_drawdown_eur": -7.5,
+   "exits": {
+    "target": 1,
+    "stop": 2,
+    "close": 4
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-10-27",
+     "sym": "AMD",
+     "entry": 555.471,
+     "stop": 546.75,
+     "exit": 558.9,
+     "why": "close",
+     "r": 0.39,
+     "pnl_eur": 1.27,
+     "at": "11:10"
+    },
+    {
+     "date": "2026-11-11",
+     "sym": "AMD",
+     "entry": 543.829,
+     "stop": 533.12,
+     "exit": 554.537,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.514,
+     "at": "10:25"
+    },
+    {
+     "date": "2026-11-19",
+     "sym": "AMD",
+     "entry": 554.586,
+     "stop": 544.54,
+     "exit": 544.54,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    }
+   ]
+  },
+  "WFC": {
+   "market": "US",
+   "trades": 7,
+   "win_rate": 0.429,
+   "total_eur": -4.82,
+   "avg_eur": -0.689,
+   "avg_r": 0.224,
+   "worst_drawdown_eur": -15.06,
+   "exits": {
+    "target": 2,
+    "stop": 3,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-10-22",
+     "sym": "WFC",
+     "entry": 82.777,
+     "stop": 81.81,
+     "exit": 83.015,
+     "why": "close",
+     "r": 0.25,
+     "pnl_eur": -0.063,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-10-26",
+     "sym": "WFC",
+     "entry": 83.967,
+     "stop": 83.01,
+     "exit": 83.01,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "WFC",
+     "entry": 80.626,
+     "stop": 79.72,
+     "exit": 80.92,
+     "why": "close",
+     "r": 0.32,
+     "pnl_eur": 0.337,
+     "at": "09:50"
+    }
+   ]
+  },
+  "ARM": {
+   "market": "US",
+   "trades": 5,
+   "win_rate": 0.4,
+   "total_eur": -5.09,
+   "avg_eur": -1.019,
+   "avg_r": -0.002,
+   "worst_drawdown_eur": -10.26,
+   "exits": {
+    "target": 2,
+    "stop": 2,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-09-25",
+     "sym": "ARM",
+     "entry": 324.51,
+     "stop": 319.55,
+     "exit": 319.55,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-09-29",
+     "sym": "ARM",
+     "entry": 295.959,
+     "stop": 290.24,
+     "exit": 295.925,
+     "why": "close",
+     "r": -0.01,
+     "pnl_eur": -1.048,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "ARM",
+     "entry": 178.106,
+     "stop": 175.2,
+     "exit": 181.011,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.167,
+     "at": "11:45"
+    }
+   ]
+  },
+  "DELL": {
+   "market": "US",
+   "trades": 15,
+   "win_rate": 0.4,
+   "total_eur": -5.35,
+   "avg_eur": -0.357,
+   "avg_r": 0.155,
+   "worst_drawdown_eur": -23.05,
+   "exits": {
+    "target": 3,
+    "stop": 4,
+    "close": 8
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-19",
+     "sym": "DELL",
+     "entry": 335.392,
+     "stop": 329.98,
+     "exit": 329.98,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:00"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "DELL",
+     "entry": 336.517,
+     "stop": 330.05,
+     "exit": 330.05,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "DELL",
+     "entry": 341.803,
+     "stop": 337.38,
+     "exit": 350.65,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 10.761,
+     "at": "10:15"
+    }
+   ]
+  },
+  "SHL.DE": {
+   "market": "EU",
+   "trades": 15,
+   "win_rate": 0.467,
+   "total_eur": -5.72,
+   "avg_eur": -0.381,
+   "avg_r": -0.133,
+   "worst_drawdown_eur": -18.19,
+   "exits": {
+    "target": 6,
+    "stop": 8,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "SHL.DE",
+     "entry": 43.179,
+     "stop": 43.04,
+     "exit": 43.04,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.05,
+     "at": "09:55"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "SHL.DE",
+     "entry": 43.419,
+     "stop": 43.19,
+     "exit": 43.19,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.004,
+     "at": "10:30"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "SHL.DE",
+     "entry": 43.269,
+     "stop": 43.08,
+     "exit": 43.08,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.142,
+     "at": "15:25"
+    }
+   ]
+  },
+  "JPM": {
+   "market": "US",
+   "trades": 2,
+   "win_rate": 0.0,
+   "total_eur": -6.55,
+   "avg_eur": -3.274,
+   "avg_r": -0.295,
+   "worst_drawdown_eur": -6.55,
+   "exits": {
+    "target": 0,
+    "stop": 0,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-10-14",
+     "sym": "JPM",
+     "entry": 333.872,
+     "stop": 329.71,
+     "exit": 334.56,
+     "why": "close",
+     "r": 0.17,
+     "pnl_eur": -0.457,
+     "at": "10:15"
+    },
+    {
+     "date": "2026-11-06",
+     "sym": "JPM",
+     "entry": 338.943,
+     "stop": 335.41,
+     "exit": 336.265,
+     "why": "close",
+     "r": -0.76,
+     "pnl_eur": -6.091,
+     "at": "09:45"
+    }
+   ]
+  },
+  "HD": {
+   "market": "US",
+   "trades": 4,
+   "win_rate": 0.5,
+   "total_eur": -6.84,
+   "avg_eur": -1.71,
+   "avg_r": -0.042,
+   "worst_drawdown_eur": -7.5,
+   "exits": {
+    "target": 1,
+    "stop": 2,
+    "close": 1
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-10-22",
+     "sym": "HD",
+     "entry": 319.374,
+     "stop": 315.29,
+     "exit": 325.5,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 7.683,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-04",
+     "sym": "HD",
+     "entry": 352.595,
+     "stop": 348.4,
+     "exit": 353.99,
+     "why": "close",
+     "r": 0.33,
+     "pnl_eur": 0.478,
+     "at": "11:35"
+    },
+    {
+     "date": "2026-11-20",
+     "sym": "HD",
+     "entry": 347.089,
+     "stop": 343.07,
+     "exit": 343.07,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:10"
+    }
+   ]
+  },
+  "BA": {
+   "market": "US",
+   "trades": 1,
+   "win_rate": 0.0,
+   "total_eur": -7.5,
+   "avg_eur": -7.5,
+   "avg_r": -1.0,
+   "worst_drawdown_eur": -7.5,
+   "exits": {
+    "target": 0,
+    "stop": 1,
+    "close": 0
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-09-29",
+     "sym": "BA",
+     "entry": 190.569,
+     "stop": 187.4,
+     "exit": 187.4,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    }
+   ]
+  },
+  "GE": {
+   "market": "US",
+   "trades": 1,
+   "win_rate": 0.0,
+   "total_eur": -7.5,
+   "avg_eur": -7.5,
+   "avg_r": -1.0,
+   "worst_drawdown_eur": -7.5,
+   "exits": {
+    "target": 0,
+    "stop": 1,
+    "close": 0
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-09-23",
+     "sym": "GE",
+     "entry": 325.265,
+     "stop": 320.23,
+     "exit": 320.23,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:50"
+    }
+   ]
+  },
+  "WMT": {
+   "market": "US",
+   "trades": 3,
+   "win_rate": 0.333,
+   "total_eur": -7.54,
+   "avg_eur": -2.512,
+   "avg_r": -0.157,
+   "worst_drawdown_eur": -10.58,
+   "exits": {
+    "target": 0,
+    "stop": 1,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-09-28",
+     "sym": "WMT",
+     "entry": 109.162,
+     "stop": 107.93,
+     "exit": 108.85,
+     "why": "close",
+     "r": -0.25,
+     "pnl_eur": -3.076,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-20",
+     "sym": "WMT",
+     "entry": 129.966,
+     "stop": 128.51,
+     "exit": 128.51,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:10"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "WMT",
+     "entry": 128.241,
+     "stop": 126.79,
+     "exit": 129.37,
+     "why": "close",
+     "r": 0.78,
+     "pnl_eur": 3.04,
+     "at": "10:30"
+    }
+   ]
+  },
+  "KO": {
+   "market": "US",
+   "trades": 3,
+   "win_rate": 0.333,
+   "total_eur": -7.94,
+   "avg_eur": -2.646,
+   "avg_r": -0.14,
+   "worst_drawdown_eur": -9.8,
+   "exits": {
+    "target": 0,
+    "stop": 1,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-04",
+     "sym": "KO",
+     "entry": 96.364,
+     "stop": 95.42,
+     "exit": 96.275,
+     "why": "close",
+     "r": -0.09,
+     "pnl_eur": -2.303,
+     "at": "13:55"
+    },
+    {
+     "date": "2026-11-05",
+     "sym": "KO",
+     "entry": 97.21,
+     "stop": 96.29,
+     "exit": 96.29,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:05"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "KO",
+     "entry": 97.129,
+     "stop": 96.26,
+     "exit": 97.71,
+     "why": "close",
+     "r": 0.67,
+     "pnl_eur": 1.865,
+     "at": "09:50"
+    }
+   ]
+  },
+  "MU": {
+   "market": "US",
+   "trades": 10,
+   "win_rate": 0.5,
+   "total_eur": -8.2,
+   "avg_eur": -0.82,
+   "avg_r": 0.047,
+   "worst_drawdown_eur": -16.42,
+   "exits": {
+    "target": 3,
+    "stop": 3,
+    "close": 4
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "MU",
+     "entry": 694.994,
+     "stop": 683.11,
+     "exit": 706.878,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.258,
+     "at": "09:55"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "MU",
+     "entry": 692.238,
+     "stop": 680.8,
+     "exit": 696.81,
+     "why": "close",
+     "r": 0.4,
+     "pnl_eur": 1.382,
+     "at": "11:10"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "MU",
+     "entry": 711.442,
+     "stop": 699.55,
+     "exit": 699.55,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:55"
+    }
+   ]
+  },
+  "SU.PA": {
+   "market": "EU",
+   "trades": 32,
+   "win_rate": 0.312,
+   "total_eur": -9.09,
+   "avg_eur": -0.284,
+   "avg_r": -0.118,
+   "worst_drawdown_eur": -38.13,
+   "exits": {
+    "target": 7,
+    "stop": 21,
+    "close": 4
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-25",
+     "sym": "SU.PA",
+     "entry": 228.046,
+     "stop": 226.12,
+     "exit": 226.12,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "SU.PA",
+     "entry": 225.695,
+     "stop": 224.67,
+     "exit": 224.67,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.315,
+     "at": "13:30"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "SU.PA",
+     "entry": 228.396,
+     "stop": 227.37,
+     "exit": 227.37,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.266,
+     "at": "10:10"
+    }
+   ]
+  },
+  "HOOD": {
+   "market": "US",
+   "trades": 7,
+   "win_rate": 0.429,
+   "total_eur": -9.1,
+   "avg_eur": -1.3,
+   "avg_r": -0.036,
+   "worst_drawdown_eur": -19.74,
+   "exits": {
+    "target": 3,
+    "stop": 3,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-10-21",
+     "sym": "HOOD",
+     "entry": 101.85,
+     "stop": 100.29,
+     "exit": 101.46,
+     "why": "close",
+     "r": -0.25,
+     "pnl_eur": -2.798,
+     "at": "11:10"
+    },
+    {
+     "date": "2026-11-04",
+     "sym": "HOOD",
+     "entry": 86.367,
+     "stop": 84.8,
+     "exit": 87.935,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.369,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "HOOD",
+     "entry": 74.39,
+     "stop": 73.11,
+     "exit": 75.67,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.27,
+     "at": "09:45"
+    }
+   ]
+  },
+  "DHL.DE": {
+   "market": "EU",
+   "trades": 26,
+   "win_rate": 0.5,
+   "total_eur": -10.15,
+   "avg_eur": -0.39,
+   "avg_r": -0.073,
+   "worst_drawdown_eur": -29.93,
+   "exits": {
+    "target": 10,
+    "stop": 12,
+    "close": 4
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-25",
+     "sym": "DHL.DE",
+     "entry": 56.831,
+     "stop": 56.62,
+     "exit": 56.62,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.533,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "DHL.DE",
+     "entry": 58.112,
+     "stop": 57.89,
+     "exit": 58.14,
+     "why": "close",
+     "r": 0.13,
+     "pnl_eur": 0.464,
+     "at": "12:40"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "DHL.DE",
+     "entry": 59.532,
+     "stop": 59.3,
+     "exit": 59.3,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.701,
+     "at": "09:40"
+    }
+   ]
+  },
+  "GOOGL": {
+   "market": "US",
+   "trades": 2,
+   "win_rate": 0.0,
+   "total_eur": -10.79,
+   "avg_eur": -5.394,
+   "avg_r": -0.67,
+   "worst_drawdown_eur": -10.79,
+   "exits": {
+    "target": 0,
+    "stop": 1,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-20",
+     "sym": "GOOGL",
+     "entry": 280.416,
+     "stop": 276.17,
+     "exit": 276.17,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "GOOGL",
+     "entry": 284.83,
+     "stop": 279.97,
+     "exit": 283.18,
+     "why": "close",
+     "r": -0.34,
+     "pnl_eur": -3.288,
+     "at": "13:15"
+    }
+   ]
+  },
+  "AMZN": {
+   "market": "US",
+   "trades": 2,
+   "win_rate": 0.0,
+   "total_eur": -12.78,
+   "avg_eur": -6.388,
+   "avg_r": -0.825,
+   "worst_drawdown_eur": -12.78,
+   "exits": {
+    "target": 0,
+    "stop": 1,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-02",
+     "sym": "AMZN",
+     "entry": 250.565,
+     "stop": 246.33,
+     "exit": 247.81,
+     "why": "close",
+     "r": -0.65,
+     "pnl_eur": -5.275,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-20",
+     "sym": "AMZN",
+     "entry": 257.742,
+     "stop": 253.81,
+     "exit": 253.81,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:50"
+    }
+   ]
+  },
+  "CVX": {
+   "market": "US",
+   "trades": 7,
+   "win_rate": 0.429,
+   "total_eur": -13.61,
+   "avg_eur": -1.945,
+   "avg_r": 0.001,
+   "worst_drawdown_eur": -17.64,
+   "exits": {
+    "target": 0,
+    "stop": 2,
+    "close": 5
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "CVX",
+     "entry": 208.522,
+     "stop": 206.72,
+     "exit": 206.72,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "CVX",
+     "entry": 209.322,
+     "stop": 207.47,
+     "exit": 209.59,
+     "why": "close",
+     "r": 0.14,
+     "pnl_eur": -1.091,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "CVX",
+     "entry": 210.542,
+     "stop": 208.75,
+     "exit": 211.39,
+     "why": "close",
+     "r": 0.47,
+     "pnl_eur": 0.666,
+     "at": "09:45"
+    }
+   ]
+  },
+  "AIR.PA": {
+   "market": "EU",
+   "trades": 25,
+   "win_rate": 0.32,
+   "total_eur": -14.67,
+   "avg_eur": -0.587,
+   "avg_r": -0.227,
+   "worst_drawdown_eur": -18.06,
+   "exits": {
+    "target": 7,
+    "stop": 17,
+    "close": 1
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-19",
+     "sym": "AIR.PA",
+     "entry": 201.69,
+     "stop": 200.8,
+     "exit": 203.026,
+     "why": "target",
+     "r": 1.5,
+     "pnl_eur": 6.29,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "AIR.PA",
+     "entry": 196.319,
+     "stop": 195.08,
+     "exit": 195.06,
+     "why": "stop",
+     "r": -1.02,
+     "pnl_eur": -6.094,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "AIR.PA",
+     "entry": 196.339,
+     "stop": 195.54,
+     "exit": 195.54,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.867,
+     "at": "09:45"
+    }
+   ]
+  },
+  "QCOM": {
+   "market": "US",
+   "trades": 7,
+   "win_rate": 0.429,
+   "total_eur": -15.04,
+   "avg_eur": -2.149,
+   "avg_r": -0.173,
+   "worst_drawdown_eur": -15.58,
+   "exits": {
+    "target": 1,
+    "stop": 2,
+    "close": 4
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-04",
+     "sym": "QCOM",
+     "entry": 171.545,
+     "stop": 168.1,
+     "exit": 168.1,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:05"
+    },
+    {
+     "date": "2026-11-06",
+     "sym": "QCOM",
+     "entry": 164.953,
+     "stop": 161.85,
+     "exit": 161.85,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:20"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "QCOM",
+     "entry": 165.413,
+     "stop": 162.91,
+     "exit": 166.125,
+     "why": "close",
+     "r": 0.28,
+     "pnl_eur": 0.537,
+     "at": "12:30"
+    }
+   ]
+  },
+  "AAPL": {
+   "market": "US",
+   "trades": 5,
+   "win_rate": 0.2,
+   "total_eur": -15.38,
+   "avg_eur": -3.075,
+   "avg_r": -0.264,
+   "worst_drawdown_eur": -15.38,
+   "exits": {
+    "target": 0,
+    "stop": 1,
+    "close": 4
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-04",
+     "sym": "AAPL",
+     "entry": 350.975,
+     "stop": 345.73,
+     "exit": 352.435,
+     "why": "close",
+     "r": 0.28,
+     "pnl_eur": 0.483,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "AAPL",
+     "entry": 353.021,
+     "stop": 349.19,
+     "exit": 352.39,
+     "why": "close",
+     "r": -0.16,
+     "pnl_eur": -2.593,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "AAPL",
+     "entry": 354.521,
+     "stop": 350.88,
+     "exit": 354.72,
+     "why": "close",
+     "r": 0.05,
+     "pnl_eur": -1.38,
+     "at": "13:15"
+    }
+   ]
+  },
+  "MUV2.DE": {
+   "market": "EU",
+   "trades": 23,
+   "win_rate": 0.435,
+   "total_eur": -15.45,
+   "avg_eur": -0.672,
+   "avg_r": -0.164,
+   "worst_drawdown_eur": -33.32,
+   "exits": {
+    "target": 9,
+    "stop": 13,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "MUV2.DE",
+     "entry": 582.517,
+     "stop": 580.39,
+     "exit": 580.39,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.468,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "MUV2.DE",
+     "entry": 583.917,
+     "stop": 582.0,
+     "exit": 585.833,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 3.118,
+     "at": "10:10"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "MUV2.DE",
+     "entry": 590.318,
+     "stop": 588.1,
+     "exit": 588.0,
+     "why": "stop",
+     "r": -1.05,
+     "pnl_eur": -3.73,
+     "at": "10:00"
+    }
+   ]
+  },
+  "XOM": {
+   "market": "US",
+   "trades": 6,
+   "win_rate": 0.167,
+   "total_eur": -15.62,
+   "avg_eur": -2.604,
+   "avg_r": -0.123,
+   "worst_drawdown_eur": -17.14,
+   "exits": {
+    "target": 0,
+    "stop": 2,
+    "close": 4
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-10-02",
+     "sym": "XOM",
+     "entry": 164.173,
+     "stop": 162.84,
+     "exit": 164.53,
+     "why": "close",
+     "r": 0.27,
+     "pnl_eur": -0.559,
+     "at": "11:45"
+    },
+    {
+     "date": "2026-11-06",
+     "sym": "XOM",
+     "entry": 166.243,
+     "stop": 164.61,
+     "exit": 166.345,
+     "why": "close",
+     "r": 0.06,
+     "pnl_eur": -1.399,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "XOM",
+     "entry": 159.232,
+     "stop": 157.67,
+     "exit": 157.67,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    }
+   ]
+  },
+  "SHOP": {
+   "market": "US",
+   "trades": 7,
+   "win_rate": 0.429,
+   "total_eur": -15.62,
+   "avg_eur": -2.232,
+   "avg_r": -0.181,
+   "worst_drawdown_eur": -15.62,
+   "exits": {
+    "target": 2,
+    "stop": 2,
+    "close": 3
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-06",
+     "sym": "SHOP",
+     "entry": 147.55,
+     "stop": 145.04,
+     "exit": 150.059,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.248,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "SHOP",
+     "entry": 135.937,
+     "stop": 133.37,
+     "exit": 134.59,
+     "why": "close",
+     "r": -0.52,
+     "pnl_eur": -4.425,
+     "at": "10:15"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "SHOP",
+     "entry": 136.795,
+     "stop": 134.4,
+     "exit": 134.4,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    }
+   ]
+  },
+  "ALV.DE": {
+   "market": "EU",
+   "trades": 13,
+   "win_rate": 0.231,
+   "total_eur": -16.44,
+   "avg_eur": -1.265,
+   "avg_r": -0.366,
+   "worst_drawdown_eur": -30.42,
+   "exits": {
+    "target": 2,
+    "stop": 9,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-24",
+     "sym": "ALV.DE",
+     "entry": 458.092,
+     "stop": 456.0,
+     "exit": 456.0,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.338,
+     "at": "10:25"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "ALV.DE",
+     "entry": 459.692,
+     "stop": 458.0,
+     "exit": 458.0,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.497,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "ALV.DE",
+     "entry": 466.093,
+     "stop": 464.09,
+     "exit": 465.3,
+     "why": "close",
+     "r": -0.4,
+     "pnl_eur": -1.617,
+     "at": "13:20"
+    }
+   ]
+  },
+  "MC.PA": {
+   "market": "EU",
+   "trades": 18,
+   "win_rate": 0.333,
+   "total_eur": -16.54,
+   "avg_eur": -0.919,
+   "avg_r": -0.161,
+   "worst_drawdown_eur": -38.91,
+   "exits": {
+    "target": 4,
+    "stop": 12,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-19",
+     "sym": "MC.PA",
+     "entry": 392.779,
+     "stop": 391.37,
+     "exit": 391.37,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.407,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "MC.PA",
+     "entry": 407.732,
+     "stop": 404.97,
+     "exit": 404.97,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -6.434,
+     "at": "10:15"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "MC.PA",
+     "entry": 400.63,
+     "stop": 399.3,
+     "exit": 403.29,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 6.308,
+     "at": "09:50"
+    }
+   ]
+  },
+  "MRVL": {
+   "market": "US",
+   "trades": 8,
+   "win_rate": 0.25,
+   "total_eur": -17.93,
+   "avg_eur": -2.241,
+   "avg_r": -0.193,
+   "worst_drawdown_eur": -17.93,
+   "exits": {
+    "target": 2,
+    "stop": 3,
+    "close": 3
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-10-19",
+     "sym": "MRVL",
+     "entry": 243.649,
+     "stop": 239.77,
+     "exit": 239.77,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "11:15"
+    },
+    {
+     "date": "2026-11-11",
+     "sym": "MRVL",
+     "entry": 168.854,
+     "stop": 165.91,
+     "exit": 171.798,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.295,
+     "at": "10:25"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "MRVL",
+     "entry": 151.02,
+     "stop": 148.61,
+     "exit": 148.61,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    }
+   ]
+  },
+  "SAN.MC": {
+   "market": "EU",
+   "trades": 25,
+   "win_rate": 0.24,
+   "total_eur": -21.02,
+   "avg_eur": -0.841,
+   "avg_r": -0.28,
+   "worst_drawdown_eur": -38.35,
+   "exits": {
+    "target": 5,
+    "stop": 18,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-26",
+     "sym": "SAN.MC",
+     "entry": 10.36,
+     "stop": 10.32,
+     "exit": 10.32,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.674,
+     "at": "09:40"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "SAN.MC",
+     "entry": 10.808,
+     "stop": 10.75,
+     "exit": 10.924,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 10.224,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "SAN.MC",
+     "entry": 11.008,
+     "stop": 10.93,
+     "exit": 10.93,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -6.749,
+     "at": "13:10"
+    }
+   ]
+  },
+  "CRM": {
+   "market": "US",
+   "trades": 5,
+   "win_rate": 0.2,
+   "total_eur": -22.19,
+   "avg_eur": -4.438,
+   "avg_r": -0.522,
+   "worst_drawdown_eur": -27.54,
+   "exits": {
+    "target": 1,
+    "stop": 3,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-10-20",
+     "sym": "CRM",
+     "entry": 243.689,
+     "stop": 238.95,
+     "exit": 238.95,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-10-28",
+     "sym": "CRM",
+     "entry": 244.159,
+     "stop": 240.21,
+     "exit": 240.21,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "CRM",
+     "entry": 193.419,
+     "stop": 189.94,
+     "exit": 196.897,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.353,
+     "at": "09:55"
+    }
+   ]
+  },
+  "SBUX": {
+   "market": "US",
+   "trades": 6,
+   "win_rate": 0.167,
+   "total_eur": -23.63,
+   "avg_eur": -3.939,
+   "avg_r": -0.39,
+   "worst_drawdown_eur": -25.69,
+   "exits": {
+    "target": 0,
+    "stop": 3,
+    "close": 3
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-16",
+     "sym": "SBUX",
+     "entry": 109.707,
+     "stop": 108.57,
+     "exit": 108.57,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:10"
+    },
+    {
+     "date": "2026-11-18",
+     "sym": "SBUX",
+     "entry": 109.182,
+     "stop": 108.01,
+     "exit": 109.12,
+     "why": "close",
+     "r": -0.05,
+     "pnl_eur": -1.95,
+     "at": "12:00"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "SBUX",
+     "entry": 107.401,
+     "stop": 106.3,
+     "exit": 108.115,
+     "why": "close",
+     "r": 0.65,
+     "pnl_eur": 2.058,
+     "at": "12:05"
+    }
+   ]
+  },
+  "BNP.PA": {
+   "market": "EU",
+   "trades": 22,
+   "win_rate": 0.227,
+   "total_eur": -23.77,
+   "avg_eur": -1.081,
+   "avg_r": -0.318,
+   "worst_drawdown_eur": -40.46,
+   "exits": {
+    "target": 5,
+    "stop": 17,
+    "close": 0
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "BNP.PA",
+     "entry": 90.938,
+     "stop": 90.43,
+     "exit": 90.43,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.309,
+     "at": "10:00"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "BNP.PA",
+     "entry": 90.778,
+     "stop": 90.36,
+     "exit": 90.36,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.376,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "BNP.PA",
+     "entry": 91.008,
+     "stop": 90.54,
+     "exit": 90.54,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.887,
+     "at": "09:45"
+    }
+   ]
+  },
+  "INTC": {
+   "market": "US",
+   "trades": 6,
+   "win_rate": 0.333,
+   "total_eur": -24.31,
+   "avg_eur": -4.052,
+   "avg_r": -0.46,
+   "worst_drawdown_eur": -24.31,
+   "exits": {
+    "target": 1,
+    "stop": 4,
+    "close": 1
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-09",
+     "sym": "INTC",
+     "entry": 57.602,
+     "stop": 56.68,
+     "exit": 58.523,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 5.128,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-19",
+     "sym": "INTC",
+     "entry": 59.157,
+     "stop": 58.13,
+     "exit": 58.13,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "INTC",
+     "entry": 59.202,
+     "stop": 58.27,
+     "exit": 58.27,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:20"
+    }
+   ]
+  },
+  "DTE.DE": {
+   "market": "EU",
+   "trades": 27,
+   "win_rate": 0.407,
+   "total_eur": -26.36,
+   "avg_eur": -0.976,
+   "avg_r": -0.185,
+   "worst_drawdown_eur": -51.09,
+   "exits": {
+    "target": 11,
+    "stop": 16,
+    "close": 0
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-25",
+     "sym": "DTE.DE",
+     "entry": 26.965,
+     "stop": 26.86,
+     "exit": 26.86,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.713,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "DTE.DE",
+     "entry": 27.115,
+     "stop": 27.02,
+     "exit": 27.211,
+     "why": "target",
+     "r": 1.0,
+     "pnl_eur": 3.343,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "DTE.DE",
+     "entry": 27.485,
+     "stop": 27.37,
+     "exit": 27.37,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.992,
+     "at": "15:15"
+    }
+   ]
+  },
+  "HNR1.DE": {
+   "market": "EU",
+   "trades": 20,
+   "win_rate": 0.3,
+   "total_eur": -28.73,
+   "avg_eur": -1.436,
+   "avg_r": -0.216,
+   "worst_drawdown_eur": -36.14,
+   "exits": {
+    "target": 6,
+    "stop": 12,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-20",
+     "sym": "HNR1.DE",
+     "entry": 293.459,
+     "stop": 292.3,
+     "exit": 292.3,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.751,
+     "at": "11:45"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "HNR1.DE",
+     "entry": 295.059,
+     "stop": 293.59,
+     "exit": 293.59,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.73,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "HNR1.DE",
+     "entry": 297.66,
+     "stop": 296.5,
+     "exit": 296.5,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.701,
+     "at": "10:25"
+    }
+   ]
+  },
+  "T": {
+   "market": "US",
+   "trades": 8,
+   "win_rate": 0.25,
+   "total_eur": -29.01,
+   "avg_eur": -3.627,
+   "avg_r": -0.349,
+   "worst_drawdown_eur": -29.44,
+   "exits": {
+    "target": 0,
+    "stop": 3,
+    "close": 5
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-10-29",
+     "sym": "T",
+     "entry": 21.359,
+     "stop": 21.13,
+     "exit": 21.13,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "10:05"
+    },
+    {
+     "date": "2026-11-02",
+     "sym": "T",
+     "entry": 21.509,
+     "stop": 21.27,
+     "exit": 21.475,
+     "why": "close",
+     "r": -0.14,
+     "pnl_eur": -2.441,
+     "at": "10:00"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "T",
+     "entry": 22.74,
+     "stop": 22.51,
+     "exit": 22.825,
+     "why": "close",
+     "r": 0.37,
+     "pnl_eur": 0.431,
+     "at": "09:55"
+    }
+   ]
+  },
+  "ADS.DE": {
+   "market": "EU",
+   "trades": 26,
+   "win_rate": 0.346,
+   "total_eur": -30.65,
+   "avg_eur": -1.179,
+   "avg_r": -0.212,
+   "worst_drawdown_eur": -63.15,
+   "exits": {
+    "target": 5,
+    "stop": 17,
+    "close": 4
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "ADS.DE",
+     "entry": 166.733,
+     "stop": 165.94,
+     "exit": 165.94,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.52,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "ADS.DE",
+     "entry": 170.484,
+     "stop": 169.5,
+     "exit": 169.5,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.484,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "ADS.DE",
+     "entry": 171.284,
+     "stop": 170.5,
+     "exit": 170.5,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.35,
+     "at": "09:45"
+    }
+   ]
+  },
+  "INGA.AS": {
+   "market": "EU",
+   "trades": 19,
+   "win_rate": 0.211,
+   "total_eur": -31.01,
+   "avg_eur": -1.632,
+   "avg_r": -0.491,
+   "worst_drawdown_eur": -31.01,
+   "exits": {
+    "target": 3,
+    "stop": 14,
+    "close": 2
+   },
+   "target_r": 1.5,
+   "last": [
+    {
+     "date": "2026-11-19",
+     "sym": "INGA.AS",
+     "entry": 28.751,
+     "stop": 28.6,
+     "exit": 28.6,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.981,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "INGA.AS",
+     "entry": 27.521,
+     "stop": 27.36,
+     "exit": 27.36,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.54,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "INGA.AS",
+     "entry": 27.856,
+     "stop": 27.71,
+     "exit": 27.71,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.965,
+     "at": "10:10"
+    }
+   ]
+  },
+  "OR.PA": {
+   "market": "EU",
+   "trades": 21,
+   "win_rate": 0.333,
+   "total_eur": -32.35,
+   "avg_eur": -1.541,
+   "avg_r": -0.334,
+   "worst_drawdown_eur": -43.45,
+   "exits": {
+    "target": 7,
+    "stop": 14,
+    "close": 0
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "OR.PA",
+     "entry": 436.737,
+     "stop": 435.05,
+     "exit": 435.05,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.67,
+     "at": "09:35"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "OR.PA",
+     "entry": 446.789,
+     "stop": 444.97,
+     "exit": 444.97,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -3.868,
+     "at": "10:00"
+    },
+    {
+     "date": "2026-11-30",
+     "sym": "OR.PA",
+     "entry": 448.09,
+     "stop": 446.19,
+     "exit": 446.19,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.027,
+     "at": "15:15"
+    }
+   ]
+  },
+  "BBVA.MC": {
+   "market": "EU",
+   "trades": 25,
+   "win_rate": 0.28,
+   "total_eur": -35.64,
+   "avg_eur": -1.426,
+   "avg_r": -0.277,
+   "worst_drawdown_eur": -35.65,
+   "exits": {
+    "target": 4,
+    "stop": 17,
+    "close": 4
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-23",
+     "sym": "BBVA.MC",
+     "entry": 22.064,
+     "stop": 21.96,
+     "exit": 22.273,
+     "why": "target",
+     "r": 2.0,
+     "pnl_eur": 8.991,
+     "at": "09:40"
+    },
+    {
+     "date": "2026-11-26",
+     "sym": "BBVA.MC",
+     "entry": 21.954,
+     "stop": 21.85,
+     "exit": 21.85,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.517,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-27",
+     "sym": "BBVA.MC",
+     "entry": 22.204,
+     "stop": 22.11,
+     "exit": 22.1,
+     "why": "stop",
+     "r": -1.11,
+     "pnl_eur": -4.468,
+     "at": "10:25"
+    }
+   ]
+  },
+  "ADBE": {
+   "market": "US",
+   "trades": 8,
+   "win_rate": 0.25,
+   "total_eur": -35.9,
+   "avg_eur": -4.487,
+   "avg_r": -0.536,
+   "worst_drawdown_eur": -37.11,
+   "exits": {
+    "target": 0,
+    "stop": 3,
+    "close": 5
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-16",
+     "sym": "ADBE",
+     "entry": 250.17,
+     "stop": 246.17,
+     "exit": 246.76,
+     "why": "close",
+     "r": -0.85,
+     "pnl_eur": -6.569,
+     "at": "10:55"
+    },
+    {
+     "date": "2026-11-20",
+     "sym": "ADBE",
+     "entry": 228.346,
+     "stop": 224.63,
+     "exit": 224.63,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:55"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "ADBE",
+     "entry": 231.839,
+     "stop": 226.69,
+     "exit": 232.56,
+     "why": "close",
+     "r": 0.14,
+     "pnl_eur": 0.032,
+     "at": "09:45"
+    }
+   ]
+  },
+  "RIVN": {
+   "market": "US",
+   "trades": 5,
+   "win_rate": 0.0,
+   "total_eur": -37.5,
+   "avg_eur": -7.5,
+   "avg_r": -1.0,
+   "worst_drawdown_eur": -37.5,
+   "exits": {
+    "target": 0,
+    "stop": 5,
+    "close": 0
+   },
+   "target_r": 1.0,
+   "last": [
+    {
+     "date": "2026-11-03",
+     "sym": "RIVN",
+     "entry": 13.523,
+     "stop": 13.23,
+     "exit": 13.23,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:55"
+    },
+    {
+     "date": "2026-11-18",
+     "sym": "RIVN",
+     "entry": 12.037,
+     "stop": 11.77,
+     "exit": 11.77,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:50"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "RIVN",
+     "entry": 11.433,
+     "stop": 11.2,
+     "exit": 11.2,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    }
+   ]
+  },
+  "BAC": {
+   "market": "US",
+   "trades": 8,
+   "win_rate": 0.0,
+   "total_eur": -48.39,
+   "avg_eur": -6.049,
+   "avg_r": -0.739,
+   "worst_drawdown_eur": -48.39,
+   "exits": {
+    "target": 0,
+    "stop": 4,
+    "close": 4
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-06",
+     "sym": "BAC",
+     "entry": 50.07,
+     "stop": 49.65,
+     "exit": 49.8,
+     "why": "close",
+     "r": -0.64,
+     "pnl_eur": -5.528,
+     "at": "09:45"
+    },
+    {
+     "date": "2026-11-23",
+     "sym": "BAC",
+     "entry": 48.515,
+     "stop": 48.08,
+     "exit": 48.37,
+     "why": "close",
+     "r": -0.33,
+     "pnl_eur": -3.753,
+     "at": "11:10"
+    },
+    {
+     "date": "2026-11-24",
+     "sym": "BAC",
+     "entry": 48.53,
+     "stop": 48.15,
+     "exit": 48.15,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -7.5,
+     "at": "09:45"
+    }
+   ]
+  },
+  "MTX.DE": {
+   "market": "EU",
+   "trades": 28,
+   "win_rate": 0.214,
+   "total_eur": -50.24,
+   "avg_eur": -1.794,
+   "avg_r": -0.383,
+   "worst_drawdown_eur": -62.71,
+   "exits": {
+    "target": 5,
+    "stop": 21,
+    "close": 2
+   },
+   "target_r": 2.0,
+   "last": [
+    {
+     "date": "2026-11-24",
+     "sym": "MTX.DE",
+     "entry": 349.17,
+     "stop": 347.34,
+     "exit": 347.34,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -4.978,
+     "at": "09:40"
+    },
+    {
+     "date": "2026-11-25",
+     "sym": "MTX.DE",
+     "entry": 342.869,
+     "stop": 341.0,
+     "exit": 341.0,
+     "why": "stop",
+     "r": -1.0,
+     "pnl_eur": -5.177,
+     "at": "09:30"
+    },
+    {
+     "date": "2026-12-01",
+     "sym": "MTX.DE",
+     "entry": 343.569,
+     "stop": 341.7,
+     "exit": 341.6,
+     "why": "stop",
+     "r": -1.05,
+     "pnl_eur": -5.444,
+     "at": "10:00"
+    }
+   ]
+  }
+ },
+ "summary_breakout": {
+  "EU": {
+   "stocks": 39,
+   "profitable": 20
+  },
+  "US": {
+   "stocks": 51,
+   "profitable": 16
+  }
+ },
+ "scanner": {
+  "hits": [
+   {
+    "symbol": "MU",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "price": 731.58,
+    "close_date": "2026-12-01",
+    "rsi": 48.1,
+    "volume": 36746068
+   },
+   {
+    "symbol": "TSLA",
+    "setups": [
+     "breakout_20d"
+    ],
+    "price": 424.46,
+    "close_date": "2026-12-01",
+    "rsi": 62.6,
+    "volume": 34990000
+   },
+   {
+    "symbol": "GOOGL",
+    "setups": [
+     "breakout_20d"
+    ],
+    "price": 299.98,
+    "close_date": "2026-12-01",
+    "rsi": 53.7,
+    "volume": 41793715
+   },
+   {
+    "symbol": "AVGO",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "price": 341.86,
+    "close_date": "2026-12-01",
+    "rsi": 53.7,
+    "volume": 26353693
+   },
+   {
+    "symbol": "MRVL",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "price": 153.67,
+    "close_date": "2026-12-01",
+    "rsi": 45.4,
+    "volume": 52959497
+   },
+   {
+    "symbol": "INTC",
+    "setups": [
+     "breakout_20d"
+    ],
+    "price": 62.54,
+    "close_date": "2026-12-01",
+    "rsi": 46.7,
+    "volume": 102920274
+   },
+   {
+    "symbol": "PLTR",
+    "setups": [
+     "breakout_20d"
+    ],
+    "price": 180.55,
+    "close_date": "2026-12-01",
+    "rsi": 56.8,
+    "volume": 27153659
+   },
+   {
+    "symbol": "DELL",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "price": 353.01,
+    "close_date": "2026-12-01",
+    "rsi": 48.0,
+    "volume": 9879371
+   },
+   {
+    "symbol": "DIS",
+    "setups": [
+     "breakout_20d"
+    ],
+    "price": 130.98,
+    "close_date": "2026-12-01",
+    "rsi": 75.0,
+    "volume": 15946540
+   },
+   {
+    "symbol": "CVX",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "price": 213.61,
+    "close_date": "2026-12-01",
+    "rsi": 48.9,
+    "volume": 8841048
+   },
+   {
+    "symbol": "C",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "price": 119.09,
+    "close_date": "2026-12-01",
+    "rsi": 48.8,
+    "volume": 12075663
+   },
+   {
+    "symbol": "ABNB",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "price": 184.54,
+    "close_date": "2026-12-01",
+    "rsi": 58.1,
+    "volume": 5397621
+   },
+   {
+    "symbol": "GM",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "price": 85.62,
+    "close_date": "2026-12-01",
+    "rsi": 53.5,
+    "volume": 8042550
+   },
+   {
+    "symbol": "RIVN",
+    "setups": [
+     "reclaim_ma20"
+    ],
+    "price": 12.46,
+    "close_date": "2026-12-01",
+    "rsi": 50.7,
+    "volume": 25253905
+   }
+  ]
+ },
+ "pelosi": {
+  "hits_in_our_stocks": [
+   "GS",
+   "HD"
+  ],
+  "ok": true,
+  "note": ""
+ },
+ "swing_near_signal_rsi3": [
+  [
+   31.6,
+   "SHL.DE"
+  ],
+  [
+   34.4,
+   "ITX.MC"
+  ],
+  [
+   38.3,
+   "ADS.DE"
+  ],
+  [
+   39.2,
+   "MUV2.DE"
+  ],
+  [
+   44.7,
+   "AIR.PA"
+  ],
+  [
+   46.4,
+   "SAP.DE"
+  ],
+  [
+   46.5,
+   "BAYN.DE"
+  ],
+  [
+   50.7,
+   "PHIA.AS"
+  ]
+ ],
+ "focus": [
+  "VOW3.DE",
+  "BMW.DE",
+  "PHIA.AS",
+  "IFX.DE",
+  "SAN.PA",
+  "ASML.AS",
+  "RHM.DE",
+  "EOAN.DE",
+  "MBG.DE",
+  "ITX.MC",
+  "ZAL.DE",
+  "DBK.DE",
+  "GM",
+  "SIE.DE",
+  "BAYN.DE",
+  "SAP.DE",
+  "BAS.DE",
+  "ENR.DE",
+  "MRK",
+  "CBK.DE",
+  "CAT",
+  "HEN3.DE",
+  "NFLX",
+  "PYPL",
+  "TSLA",
+  "GS",
+  "F",
+  "IBE.MC",
+  "C",
+  "CVX",
+  "DELL",
+  "DIS",
+  "GOOGL",
+  "INTC",
+  "MU",
+  "PLTR",
+  "RIVN"
+ ]
+}

@@ -1,59 +1,106 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "avoid": [
-  "AMD",
+  "ABNB",
+  "ACN",
   "AVGO",
   "COST",
+  "CRDO",
   "CRM",
-  "F",
+  "INTU",
   "IREN",
+  "KLAC",
   "LITE",
   "MCHP",
+  "MDB",
   "MRVL",
-  "MS",
-  "MU",
   "OKTA",
   "ORCL",
-  "T",
-  "VZ"
+  "PFE",
+  "SMCI",
+  "SNOW",
+  "SPGI",
+  "XOM"
  ],
  "news": {
-  "AMD": [
+  "ABNB": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Premarket movers: Nvidia, AMD, Broadcom rise; Rubrik plunges 20%"
-   },
+    "title": "Airbnb (ABNB) Rose Following Strong Q2 Results and 20%+ Cash Flow Growth"
+   }
+  ],
+  "ACN": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Nvidia Has Its Worst Month Since 2022. AMD and Micron Stocks Tumble in November"
+    "title": "Why Accenture (ACN) is Poised to Beat Earnings Estimates Again"
    }
   ],
   "AVGO": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Premarket movers: Nvidia, AMD, Broadcom rise; Rubrik plunges 20%"
+    "title": "Broadcom Stock (AVGO) Rises as Top Analysts Say Buy Ahead of Q4 Earnings \u2013 Here\u2019s Why"
    }
   ],
   "COST": [
    {
     "why": [
-     "legal"
+     "earnings"
     ],
-    "title": "Costco (COST) Hit With $9 Million Lawsuit Over Return Policy Impact"
+    "title": "Why Costco (COST) is Poised to Beat Earnings Estimates Again"
    }
   ],
-  "F": [
+  "CRDO": [
    {
     "why": [
-     "risk"
+     "earnings"
     ],
-    "title": "What Does Ford Motor (F) Recall Of 223,472 F 150 Trucks Mean?"
+    "title": "Credo Technology Group Q2 Earnings Call Highlights"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Credo Technology Group Holding Ltd (CRDO) (Q2 2027) Earnings Call Highlights: Record $540 ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Credo Technology Group Holding Ltd. (CRDO) Tops Q2 Earnings and Revenue Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "How Earnings Guidance At Credo Technology Group Holding Stock Has Changed Its Investment Story"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Credo Technology Group Holding Ltd Reports Second Quarter of Fiscal Year 2027 Financial Results"
+   }
+  ],
+  "CRM": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Time to Buy Salesforce or Snowflake Stock Ahead of Q3 Earnings?"
+   }
+  ],
+  "INTU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Is Intuit (INTU) A Bargain Following FY2027 Guidance And Its Dividend Raise?"
    }
   ],
   "IREN": [
@@ -61,10 +108,30 @@
     "why": [
      "plunge"
     ],
-    "title": "IREN Sinks 50% in a Month, Nebius Down 47%, as Capital Markets Turn \u201cMore Selective\u201d"
+    "title": "IREN Stock Plunges 38% as $6 Billion Funding Gap Raises AI Growth Fears"
+   }
+  ],
+  "KLAC": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Are Wall Street Analysts Predicting KLA Stock Will Climb or Sink?"
    }
   ],
   "LITE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell Stocks Jump 5.26% Hours Before Q3 Results and Lumentum Update"
+   },
    {
     "why": [
      "earnings"
@@ -77,37 +144,96 @@
     "why": [
      "earnings"
     ],
-    "title": "Microchip Technology Announces Data Centre Business Spin-Off and IPO Plans, Raises Quarterly Sales Guidance"
+    "title": "Why Is Microchip Technology (MCHP) Spinning Off DCS And Raising Guidance?"
+   }
+  ],
+  "MDB": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "What MongoDB (MDB) Said on Its Q3 Earnings Call"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Why Is Microchip Technology (MCHP) Spinning Off DCS And Raising Guidance?"
+    "title": "MongoDB Inc (MDB) (Q3 2027) Earnings Call Highlights: Revenue Growth Accelerates to 24% as ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "MongoDB Earnings Beat Estimates But Stock Slides Late"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Compared to Estimates, MongoDB (MDB) Q3 Earnings: A Look at Key Metrics"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "MongoDB (MDB) Q3 Earnings and Revenues Surpass Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "MongoDB: Fiscal Q3 Earnings Snapshot"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "MongoDB Stocks Gain 2.08% Ahead of Q3 Earnings Tonight"
    }
   ],
   "MRVL": [
    {
     "why": [
-     "earnings"
-    ],
-    "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus"
-   }
-  ],
-  "MS": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Did Earnings Report Focus Just Shift Morgan Stanley (MS) Investment Narrative?"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
+     "earnings",
      "plunge"
     ],
-    "title": "Nvidia Has Its Worst Month Since 2022. AMD and Micron Stocks Tumble in November"
+    "title": "Marvell stock tumbles as Q3 results narrowly top estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "What Marvell Technology (MRVL) Said on Its Q3 Earnings Call"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell Technology Q3 2027 Earnings: Recap of $MRVL Earnings Call, Stock Forecast"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell beats Q3 estimates, Q4 revenue outlook tops consensus"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell Technology (MRVL) Q3 Earnings Beat Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell: Fiscal Q3 Earnings Snapshot"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell Technology Inc (MRVL) (Q3 2027) Earnings Call Highlights: Record $3. ..."
    }
   ],
   "OKTA": [
@@ -115,31 +241,103 @@
     "why": [
      "earnings"
     ],
-    "title": "OKTA Gears Up to Report Q3 Earnings: Should You Buy the Stock?"
+    "title": "What Okta (OKTA) Said on Its Q3 Earnings Call"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Compared to Estimates, Okta (OKTA) Q3 Earnings: A Look at Key Metrics"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Okta Earnings Top Views. Guidance Slightly Above Views. Shares Fall."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Okta (OKTA) Q3 Earnings and Revenues Top Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Okta: Fiscal Q3 Earnings Snapshot"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Okta Inc (OKTA) (Q3 2027) Earnings Call Highlights: Record Bookings, AI Identity Momentum, and ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Okta Stocks Move Lower Hours Before Q3 Results"
    }
   ],
   "ORCL": [
    {
     "why": [
+     "earnings"
+    ],
+    "title": "Will Oracle (ORCL) Beat Estimates Again in Its Next Earnings Report?"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Is Oracle Stock a Buy Before Its December Earnings Report?"
+   }
+  ],
+  "PFE": [
+   {
+    "why": [
      "plunge"
     ],
-    "title": "Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107"
+    "title": "Vaxcyte Crashes On Comparison To Pfizer. Why It Might Be A Rash Move."
    }
   ],
-  "T": [
+  "SMCI": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Nvidia\u2019s Next Risk Is a \u201cSecond Shock,\u201d Not the SEC Probe. Super Micro Shows Why"
+   }
+  ],
+  "SNOW": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Time to Buy Salesforce or Snowflake Stock Ahead of Q3 Earnings?"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "What to Watch When Snowflake Reports Earnings on December 2"
+   }
+  ],
+  "SPGI": [
    {
     "why": [
      "downgrade"
     ],
-    "title": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat"
+    "title": "S&P downgrades Weibo to \u2019BBB-\u2019 on user engagement and ad revenue headwinds"
    }
   ],
-  "VZ": [
+  "XOM": [
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat"
+    "title": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans"
    }
   ]
  },
