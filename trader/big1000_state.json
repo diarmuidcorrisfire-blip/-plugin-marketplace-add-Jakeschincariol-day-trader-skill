@@ -332,7 +332,7 @@
    "EU"
   ]
  },
- "us_note": "user, Dec 1 ~14:15 CET: 'when American stocks open maybe go for a 1000 euro stock, use your 11 skills to research' -> main bot reopened for one more chance today, US only (replay odds >= 70%, EUR 12-13 target after both FX fees, EUR 10 max loss), using only free cash",
+ "us_note": "user ~15:40 CET Dec 2: 'ok go for one guaranteed 2500 trade' -> US replay odds >= 70% (nothing is guaranteed), one trade",
  "cash_note": "user, Dec 1 ~15:55 CET: 'I have only 800 cash today so you can do smaller trades with that' -> main bot back on EU (until 16:45) and US, sized to the ~EUR 800 free cash",
  "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'",
  "wait_until_sold": "DAId_EQ",
@@ -356,7 +356,7 @@
      12,
      13
     ],
-    "min_p_target": 0.6
+    "min_p_target": 0.7
    }
   },
   "note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades' -> EUR 2,500 per trade, EUR 8/10/12 targets after fees, tax-free German/Dutch, max EUR 25 lost at the stop, stop at the first loss"
