@@ -337,11 +337,20 @@
    "EU"
   ],
   "market_overrides": {
-   "target_eur": [
-    8,
-    10,
-    12
-   ]
+   "EU": {
+    "target_eur": [
+     8,
+     10,
+     12
+    ]
+   },
+   "US": {
+    "target_eur": [
+     12,
+     13
+    ],
+    "min_p_target": 0.6
+   }
   },
   "note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades' -> EUR 2,500 per trade, EUR 8/10/12 targets after fees, tax-free German/Dutch, max EUR 25 lost at the stop, stop at the first loss"
  },

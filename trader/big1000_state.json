@@ -323,7 +323,7 @@
    "US"
   ],
   "2026-12-02": [
-   "STOPPED_BY_USER"
+   "US"
   ],
   "2026-12-03": [
    "EU"
@@ -340,14 +340,24 @@
   "budget_eur": 2500,
   "risk_per_trade_eur": 25,
   "markets": [
-   "EU"
+   "EU",
+   "US"
   ],
   "market_overrides": {
-   "target_eur": [
-    8,
-    10,
-    12
-   ]
+   "EU": {
+    "target_eur": [
+     8,
+     10,
+     12
+    ]
+   },
+   "US": {
+    "target_eur": [
+     12,
+     13
+    ],
+    "min_p_target": 0.6
+   }
   },
   "note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades' -> EUR 2,500 per trade, EUR 8/10/12 targets after fees, tax-free German/Dutch, max EUR 25 lost at the stop, stop at the first loss"
  },
@@ -389,5 +399,9 @@
    "no_stop": "user ~14:45 CET Dec 2: 'don't hit a stop loss on Philips, just let it sell high'",
    "handed_note": "user ~15:20 CET Dec 2: 'turn off the sell price, I'll sell it myself for maybe a 5er extra' -> Philips handed to the user; the bot no longer sells it"
   }
- ]
+ ],
+ "max_entries": {
+  "2026-12-02": 4
+ },
+ "after_sold_us_today": "user ~15:25 CET Dec 2: 'I want money for US markets, we'll do one US trade today'"
 }

@@ -579,9 +579,13 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
     up = state.get("after_sold")                           # sizes the user set for once that position has sold
     if wait and up and wait not in pos:
         cfg = {**cfg, "budget_eur": up["budget_eur"], "risk_per_trade_eur": up["risk_per_trade_eur"],
-               "markets": {k: {**v, **up.get("market_overrides", {})} for k, v in cfg["markets"].items()
+               "markets": {k: {**v, **(up.get("market_overrides", {}).get(k, {}) if any(m in up.get("market_overrides", {}) for m in cfg["markets"])
+                                         else up.get("market_overrides", {}))} for k, v in cfg["markets"].items()
                            if k in up.get("markets", cfg["markets"])}}
     if state["day_entries"].get(today, 0) >= max_trades:
+        return "done for today"
+    cap = state.get("max_entries", {}).get(today)         # the user can cap today's entries (e.g. "one US trade today")
+    if cap is not None and state["day_entries"].get(today, 0) >= cap:
         return "done for today"
     traded_today = {t["ticker"] for t in state["trades"] if t["date"] == today}
     fx = None
