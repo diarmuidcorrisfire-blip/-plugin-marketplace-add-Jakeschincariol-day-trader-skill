@@ -483,6 +483,8 @@ def sell_now(state, cfg, mk, reason, price):
     s, d = t212("POST", "/orders/market", {"ticker": op["ticker"], "quantity": -op["qty"]})
     if s != 200:
         log("SELL FAILED - restoring stop", status=s, resp=d)
+        if op.get("no_stop"):                          # the user asked for no stop-loss on this one
+            return
         s2, d2 = t212("POST", "/orders/stop", {"ticker": op["ticker"], "quantity": -op["qty"],
                                                 "stopPrice": op["stop"], "timeValidity": "DAY"})
         op["stop_id"] = d2["id"] if s2 == 200 else None

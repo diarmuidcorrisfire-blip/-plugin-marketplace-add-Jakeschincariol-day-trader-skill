@@ -31,7 +31,8 @@
    "avg_eur": 1.057
   },
   "buy_order_id": 61303419230,
-  "stop_id": 61303419276
+  "stop_id": null,
+  "no_stop": "user ~14:45 CET Dec 2: 'don't hit a stop loss on Philips, just let it sell high'"
  },
  "trades": [
   {
