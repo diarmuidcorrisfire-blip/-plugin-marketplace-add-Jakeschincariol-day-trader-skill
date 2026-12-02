@@ -318,16 +318,32 @@
  "losses_allowed_note": "user, Dec 1 ~11:45 CET: 'if Siemens hits a stop loss you can continue trading with the 1000, try make back'",
  "markets_today": {
   "2026-12-02": [
-   "STOPPED_BY_USER"
+   "EU"
   ],
   "2026-12-03": [
-   "STOPPED_BY_USER"
+   "EU"
   ],
   "2026-12-04": [
-   "STOPPED_BY_USER"
+   "EU"
   ]
  },
  "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'",
  "wait_until_sold": "DAId_EQ",
- "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'"
+ "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
+ "after_sold": {
+  "budget_eur": 2500,
+  "risk_per_trade_eur": 25,
+  "markets": [
+   "EU"
+  ],
+  "market_overrides": {
+   "target_eur": [
+    8,
+    10,
+    12
+   ]
+  },
+  "note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades' -> EUR 2,500 per trade, EUR 8/10/12 targets after fees, tax-free German/Dutch, max EUR 25 lost at the stop, stop at the first loss"
+ },
+ "restart_note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades'"
 }
