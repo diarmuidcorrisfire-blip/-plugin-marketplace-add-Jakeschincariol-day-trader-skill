@@ -94,6 +94,16 @@
    "proceeds_eur": 4754.77,
    "profit_after_fees_eur": 1.73,
    "note": "bought by the two bots, handed to the user (no stop, user sold it themselves); proceeds from the cash change 1262.30 -> 6017.07"
+  },
+  {
+   "ticker": "AMD_US_EQ",
+   "name": "Advanced Micro Devices",
+   "opened": "2026-12-02",
+   "closed": "2026-12-02",
+   "cost_eur": 6008.04,
+   "proceeds_eur": 6022.49,
+   "profit_after_fees_eur": 14.45,
+   "note": "user's own buy; sold by the +EUR 12 limit they asked for (filled 457.60); both 0.15% FX fees included"
   }
  ]
 }

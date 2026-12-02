@@ -1,9 +1,14 @@
 {
  "ticker": "AMD_US_EQ",
  "target_eur": 12.0,
- "active": true,
+ "active": false,
  "limit_id": 61305432397,
  "limit_price": 457.58,
  "qty": 14.31094284,
- "placed": "2026-12-02T15:43:56+01:00"
+ "placed": "2026-12-02T15:43:56+01:00",
+ "result": {
+  "sold_qty": 14.31094284,
+  "fill_price": 457.6,
+  "limit_price": 457.58
+ }
 }
