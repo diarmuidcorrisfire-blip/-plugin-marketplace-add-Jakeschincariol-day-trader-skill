@@ -91,8 +91,9 @@
    "opened": "2026-12-02T15:35:36.134+02:00",
    "closed": "2026-12-02T15:32:26+01:00",
    "cost_eur": 4753.04,
-   "proceeds_eur": null,
-   "profit_after_fees_eur": null
+   "proceeds_eur": 4754.77,
+   "profit_after_fees_eur": 1.73,
+   "note": "bought by the two bots, handed to the user (no stop, user sold it themselves); proceeds from the cash change 1262.30 -> 6017.07"
   }
  ]
 }
