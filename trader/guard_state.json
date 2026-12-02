@@ -88,7 +88,7 @@
    "qty": 4.95170989,
    "avg": 1210.60000145,
    "cost_eur": 5994.54,
-   "profit_alert": false,
+   "profit_alert": true,
    "loss_alert": false
   }
  },
