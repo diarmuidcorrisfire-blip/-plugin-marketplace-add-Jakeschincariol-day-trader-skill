@@ -1,0 +1,340 @@
+{
+ "generated_utc": "2026-12-02T20:34",
+ "listed_by_yahoo": 7918,
+ "liquid_researched": 680,
+ "signal_backtest_30d": {
+  "n": 7270,
+  "touched_plus20_pct": 8.7,
+  "touched_plus10_pct": 17.8,
+  "fell_10_first_pct": 15.1,
+  "avg_24h_result_pct": 31.14,
+  "median_24h_result_pct": -2.97,
+  "share_profitable_24h": 0.268
+ },
+ "any_hour_baseline_30d": {
+  "n": 76591,
+  "touched_plus20_pct": 3.6,
+  "touched_plus10_pct": 9.4,
+  "fell_10_first_pct": 8.8,
+  "avg_24h_result_pct": 3.49,
+  "median_24h_result_pct": -1.65,
+  "share_profitable_24h": 0.305
+ },
+ "live_breakouts_last_3h": [
+  {
+   "sym": "APEPE27048-USD",
+   "name": "Ape and Pepe USD",
+   "price_usd": 1.5626043250449584e-06,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 3.7,
+   "vol_24h_usd": 15354765,
+   "mcap_usd": 328146912,
+   "vol_x_avg": 8.4,
+   "stop_usd": 1.49e-06,
+   "target_usd": 1.88e-06,
+   "this_coin_past_signals": {
+    "n": 19,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 5.3,
+    "avg_24h_result_pct": -2.08,
+    "median_24h_result_pct": -0.33,
+    "share_profitable_24h": 0.316
+   }
+  },
+  {
+   "sym": "BILL39545-USD",
+   "name": "Billions Network USD",
+   "price_usd": 0.005212660413235426,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 12.7,
+   "vol_24h_usd": 11751419,
+   "mcap_usd": 12657353,
+   "vol_x_avg": 5.2,
+   "stop_usd": 0.00443076,
+   "target_usd": 0.00625519,
+   "this_coin_past_signals": {
+    "n": 24,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 20.8,
+    "fell_10_first_pct": 12.5,
+    "avg_24h_result_pct": -2.82,
+    "median_24h_result_pct": -1.15,
+    "share_profitable_24h": 0.333
+   }
+  },
+  {
+   "sym": "ORCA-USD",
+   "name": "Orca USD",
+   "price_usd": 1.279099941253662,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 3.2,
+   "vol_24h_usd": 9319516,
+   "mcap_usd": 77985592,
+   "vol_x_avg": 10.4,
+   "stop_usd": 1.21220005,
+   "target_usd": 1.53491993,
+   "this_coin_past_signals": {
+    "n": 14,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 7.1,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -3.08,
+    "median_24h_result_pct": -3.94,
+    "share_profitable_24h": 0.143
+   }
+  },
+  {
+   "sym": "41861-USD",
+   "name": "\u725b\u6765 (Niu Lai) USD",
+   "price_usd": 0.04921284317970276,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 3.3,
+   "vol_24h_usd": 8720878,
+   "mcap_usd": 49212840,
+   "vol_x_avg": 14.0,
+   "stop_usd": 0.04444468,
+   "target_usd": 0.05905541,
+   "this_coin_past_signals": {
+    "n": 21,
+    "touched_plus20_pct": 14.3,
+    "touched_plus10_pct": 28.6,
+    "fell_10_first_pct": 9.5,
+    "avg_24h_result_pct": -0.91,
+    "median_24h_result_pct": -1.27,
+    "share_profitable_24h": 0.381
+   }
+  },
+  {
+   "sym": "ALLO-USD",
+   "name": "Allora USD",
+   "price_usd": 0.11810000240802765,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 1.7,
+   "vol_24h_usd": 5745430,
+   "mcap_usd": 23705126,
+   "vol_x_avg": 9.4,
+   "stop_usd": 0.1126,
+   "target_usd": 0.14172,
+   "this_coin_past_signals": {
+    "n": 13,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 7.7,
+    "fell_10_first_pct": 23.1,
+    "avg_24h_result_pct": -5.04,
+    "median_24h_result_pct": -3.92,
+    "share_profitable_24h": 0.0
+   }
+  },
+  {
+   "sym": "COLLECT39170-USD",
+   "name": "Collect on Fanable USD",
+   "price_usd": 0.02783636562526226,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 4.9,
+   "vol_24h_usd": 5382296,
+   "mcap_usd": 31548344,
+   "vol_x_avg": 6.9,
+   "stop_usd": 0.02632062,
+   "target_usd": 0.03340364,
+   "this_coin_past_signals": {
+    "n": 11,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 9.1,
+    "fell_10_first_pct": 36.4,
+    "avg_24h_result_pct": -6.57,
+    "median_24h_result_pct": -4.46,
+    "share_profitable_24h": 0.091
+   }
+  },
+  {
+   "sym": "FOGO-USD",
+   "name": "Fogo USD",
+   "price_usd": 0.001540288096293807,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 5.1,
+   "vol_24h_usd": 5376585,
+   "mcap_usd": 8494796,
+   "vol_x_avg": 28.7,
+   "stop_usd": 0.00141339,
+   "target_usd": 0.00184835,
+   "this_coin_past_signals": {
+    "n": 11,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 18.2,
+    "fell_10_first_pct": 45.5,
+    "avg_24h_result_pct": -6.74,
+    "median_24h_result_pct": -6.24,
+    "share_profitable_24h": 0.0
+   }
+  },
+  {
+   "sym": "ESP39548-USD",
+   "name": "Espresso USD",
+   "price_usd": 0.08584000170230865,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 8.4,
+   "vol_24h_usd": 4911062,
+   "mcap_usd": 44563476,
+   "vol_x_avg": 10.8,
+   "stop_usd": 0.07876,
+   "target_usd": 0.103008,
+   "this_coin_past_signals": {
+    "n": 14,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -2.18,
+    "median_24h_result_pct": -1.39,
+    "share_profitable_24h": 0.357
+   }
+  },
+  {
+   "sym": "UP39665-USD",
+   "name": "Unitas USD",
+   "price_usd": 0.26509127020835876,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 10.6,
+   "vol_24h_usd": 4757996,
+   "mcap_usd": 38703324,
+   "vol_x_avg": 6.1,
+   "stop_usd": 0.23081352,
+   "target_usd": 0.31810952,
+   "this_coin_past_signals": {
+    "n": 9,
+    "touched_plus20_pct": 22.2,
+    "touched_plus10_pct": 55.6,
+    "fell_10_first_pct": 33.3,
+    "avg_24h_result_pct": -10.04,
+    "median_24h_result_pct": -11.66,
+    "share_profitable_24h": 0.111
+   }
+  },
+  {
+   "sym": "VSN37322-USD",
+   "name": "Vision USD",
+   "price_usd": 0.038039445877075195,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 4.5,
+   "vol_24h_usd": 3130166,
+   "mcap_usd": 141988656,
+   "vol_x_avg": 4.6,
+   "stop_usd": 0.03635784,
+   "target_usd": 0.04564734,
+   "this_coin_past_signals": {
+    "n": 7,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": 0.69,
+    "median_24h_result_pct": 0.81,
+    "share_profitable_24h": 0.571
+   }
+  },
+  {
+   "sym": "QANX-USD",
+   "name": "QANplatform USD",
+   "price_usd": 0.019055327400565147,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 100.7,
+   "vol_24h_usd": 2211999,
+   "mcap_usd": 34980256,
+   "vol_x_avg": 91.2,
+   "stop_usd": 0.01619703,
+   "target_usd": 0.02286639,
+   "this_coin_past_signals": {
+    "n": 6,
+    "touched_plus20_pct": 16.7,
+    "touched_plus10_pct": 33.3,
+    "fell_10_first_pct": 33.3,
+    "avg_24h_result_pct": -1.34,
+    "median_24h_result_pct": -3.49,
+    "share_profitable_24h": 0.167
+   }
+  },
+  {
+   "sym": "39671-USD",
+   "name": "\u9f99\u867e (Lobster) USD",
+   "price_usd": 0.015157433226704597,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 5.2,
+   "vol_24h_usd": 2167230,
+   "mcap_usd": 15157433,
+   "vol_x_avg": 20.6,
+   "stop_usd": 0.01415491,
+   "target_usd": 0.01818892,
+   "this_coin_past_signals": {
+    "n": 11,
+    "touched_plus20_pct": 9.1,
+    "touched_plus10_pct": 18.2,
+    "fell_10_first_pct": 27.3,
+    "avg_24h_result_pct": -9.82,
+    "median_24h_result_pct": -6.2,
+    "share_profitable_24h": 0.0
+   }
+  },
+  {
+   "sym": "38679-USD",
+   "name": "\u54c8\u57fa\u7c73 USD",
+   "price_usd": 0.014258828945457935,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 10.8,
+   "vol_24h_usd": 2014750,
+   "mcap_usd": 14258829,
+   "vol_x_avg": 10.3,
+   "stop_usd": 0.01212,
+   "target_usd": 0.01711059,
+   "this_coin_past_signals": {
+    "n": 15,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 6.7,
+    "fell_10_first_pct": 13.3,
+    "avg_24h_result_pct": -2.14,
+    "median_24h_result_pct": -0.13,
+    "share_profitable_24h": 0.467
+   }
+  },
+  {
+   "sym": "CHEEMS33280-USD",
+   "name": "Cheems (cheems.pet) USD",
+   "price_usd": 3.1114177545532584e-07,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 6.9,
+   "vol_24h_usd": 1919090,
+   "mcap_usd": 58337536,
+   "vol_x_avg": 5.0,
+   "stop_usd": 2.9e-07,
+   "target_usd": 3.7e-07,
+   "this_coin_past_signals": {
+    "n": 7,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -3.14,
+    "median_24h_result_pct": -2.73,
+    "share_profitable_24h": 0.143
+   }
+  },
+  {
+   "sym": "MUSEBOOK-USD",
+   "name": "Musebook USD",
+   "price_usd": 7.727356205577962e-06,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 16.7,
+   "vol_24h_usd": 1481576,
+   "mcap_usd": 772735,
+   "vol_x_avg": 5.6,
+   "stop_usd": 6.57e-06,
+   "target_usd": 9.27e-06,
+   "this_coin_past_signals": {
+    "n": 19,
+    "touched_plus20_pct": 26.3,
+    "touched_plus10_pct": 42.1,
+    "fell_10_first_pct": 31.6,
+    "avg_24h_result_pct": 6.3,
+    "median_24h_result_pct": -2.82,
+    "share_profitable_24h": 0.421
+   }
+  }
+ ]
+}

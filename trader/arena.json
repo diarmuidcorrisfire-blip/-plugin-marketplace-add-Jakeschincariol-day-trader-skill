@@ -3,24 +3,39 @@
  "momentum_base": 997.0,
  "crypto_breakout_book": {
   "capital": 72.0,
-  "cash": 0.0,
-  "open": {
-   "sym": "FIGHT38963-USD",
-   "name": "FIGHT USD",
-   "t": 1796157180.7315745,
-   "date": "2026-12-01",
-   "entry": 0.023520000278949738,
-   "stop": 0.019992,
-   "target": 0.028224000334739683,
-   "eur": 72.0,
-   "why_bought": "live breakout, own past signals positive"
-  },
-  "closed": []
+  "cash": 85.68,
+  "open": null,
+  "closed": [
+   {
+    "sym": "FIGHT38963-USD",
+    "name": "FIGHT USD",
+    "t": 1796157180.7315745,
+    "date": "2026-12-01",
+    "entry": 0.023520000278949738,
+    "stop": 0.019992,
+    "target": 0.028224000334739683,
+    "eur": 72.0,
+    "why_bought": "live breakout, own past signals positive",
+    "exit": 0.028224000334739683,
+    "why": "target",
+    "pnl_eur": 13.68
+   }
+  ]
  },
  "crypto_steady_book": {
   "capital": 72.0,
-  "cash": 66.24,
-  "open": null,
+  "cash": 0.0,
+  "open": {
+   "sym": "JST-USD",
+   "name": "JUST USD",
+   "t": 1796243642.928677,
+   "date": "2026-12-02",
+   "entry": 0.15793734788894653,
+   "stop": 0.1468817335367203,
+   "target": null,
+   "eur": 66.24,
+   "why_bought": "62% up a week later in markets like now"
+  },
   "closed": [
    {
     "sym": "JST-USD",
@@ -41,31 +56,39 @@
  "spy_base": 728.3200073242188,
  "leaderboard": [
   {
+   "bot": "crypto_breakout",
+   "label": "Paper crypto breakout bot (\u20ac72)",
+   "capital": 72.0,
+   "equity": 85.68,
+   "return_pct": 19.0,
+   "profit_eur": 13.68
+  },
+  {
    "bot": "paper_momentum",
    "label": "Paper momentum bot (\u20ac1,000)",
    "capital": 1000.0,
-   "equity": 1044.62,
-   "return_pct": 4.46,
-   "profit_eur": 44.62
+   "equity": 1085.11,
+   "return_pct": 8.51,
+   "profit_eur": 85.11
   },
   {
    "bot": "benchmark_spy",
    "label": "Benchmark: hold S&P 500 (\u20ac1,000)",
    "capital": 1000.0,
-   "equity": 1015.19,
-   "return_pct": 1.52,
-   "profit_eur": 15.19
+   "equity": 1016.26,
+   "return_pct": 1.63,
+   "profit_eur": 16.26
   },
   {
    "bot": "real_1000",
    "label": "REAL \u20ac1,000 daily trade",
    "capital": 1000.0,
-   "equity": 1006.69,
-   "trades": 6,
+   "equity": 1005.9,
+   "trades": 8,
    "wins": 3,
    "open": null,
-   "return_pct": 0.67,
-   "profit_eur": 6.69
+   "return_pct": 0.59,
+   "profit_eur": 5.9
   },
   {
    "bot": "real_72",
@@ -100,14 +123,6 @@
    "profit_eur": 0.0
   },
   {
-   "bot": "crypto_breakout",
-   "label": "Paper crypto breakout bot (\u20ac72)",
-   "capital": 72.0,
-   "equity": 72.0,
-   "return_pct": 0.0,
-   "profit_eur": 0.0
-  },
-  {
    "bot": "crypto_steady",
    "label": "Paper crypto steady bot (\u20ac72)",
    "capital": 72.0,
@@ -116,5 +131,5 @@
    "profit_eur": -5.76
   }
  ],
- "updated": "2026-12-01T20:33"
+ "updated": "2026-12-02T20:34"
 }
