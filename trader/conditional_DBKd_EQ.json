@@ -1,0 +1,1 @@
+{"ticker":"DBKd_EQ","trigger_eur":0,"then":"if upward trend (last ~30 min rising), cancel the +EUR 10 sell (31.70) and place a +EUR 4 sell (or +3 if close is fading)","note":"user Dec 2 evening: when DB hits break even notify me, and if it is an upward trend set a sell at 3 or 4 euro","triggered":false}
