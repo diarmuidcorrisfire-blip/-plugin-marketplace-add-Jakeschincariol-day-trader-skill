@@ -81,16 +81,6 @@
   "PEP_US_EQ": 0.08718051,
   "JNJ_US_EQ": 0.0197948
  },
- "watched": {
-  "DAId_EQ": {
-   "name": "Mercedes-Benz",
-   "since": "2026-12-02T16:58:00.658+02:00",
-   "qty": 156.41136039,
-   "avg": 38.555,
-   "cost_eur": 6030.44,
-   "profit_alert": true,
-   "loss_alert": false
-  }
- },
+ "watched": {},
  "created": "2026-11-27T16:38:53+01:00"
 }
