@@ -81,16 +81,6 @@
   "PEP_US_EQ": 0.08718051,
   "JNJ_US_EQ": 0.0197948
  },
- "watched": {
-  "ASMLa_EQ": {
-   "name": "ASML",
-   "since": "2026-12-02T16:50:43.743+02:00",
-   "qty": 4.96659244,
-   "avg": 1212.60000146,
-   "cost_eur": 6022.49,
-   "profit_alert": false,
-   "loss_alert": false
-  }
- },
+ "watched": {},
  "created": "2026-11-27T16:38:53+01:00"
 }
