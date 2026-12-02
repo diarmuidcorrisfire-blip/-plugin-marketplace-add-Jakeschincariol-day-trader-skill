@@ -323,7 +323,7 @@
    "US"
   ],
   "2026-12-02": [
-   "US"
+   "EU"
   ],
   "2026-12-03": [
    "EU"
@@ -400,8 +400,7 @@
    "handed_note": "user ~15:20 CET Dec 2: 'turn off the sell price, I'll sell it myself for maybe a 5er extra' -> Philips handed to the user; the bot no longer sells it"
   }
  ],
- "max_entries": {
-  "2026-12-02": 4
- },
- "after_sold_us_today": "user ~15:25 CET Dec 2: 'I want money for US markets, we'll do one US trade today'"
+ "max_entries": {},
+ "after_sold_us_today": "user ~15:25 CET Dec 2: 'I want money for US markets, we'll do one US trade today'",
+ "zero_fee_note": "user ~15:50 CET Dec 2: 'try the 0 fee commissions orders' -> both EUR 2,500 bots on tax-free German/Dutch stocks for the rest of today (instead of the US trade)"
 }

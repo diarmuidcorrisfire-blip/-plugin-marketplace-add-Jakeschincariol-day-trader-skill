@@ -318,7 +318,7 @@
  "losses_allowed_note": "user, Dec 1 ~11:45 CET: 'if Siemens hits a stop loss you can continue trading with the 1000, try make back'",
  "markets_today": {
   "2026-12-02": [
-   "STOPPED_BY_USER"
+   "EU"
   ],
   "2026-12-03": [
    "EU"
@@ -392,5 +392,6 @@
    "no_stop": "user ~14:45 CET Dec 2: 'don't hit a stop loss on Philips, just let it sell high'",
    "handed_note": "user ~15:20 CET Dec 2: 'turn off the sell price, I'll sell it myself for maybe a 5er extra' -> Philips handed to the user; the bot no longer sells it"
   }
- ]
+ ],
+ "zero_fee_note": "user ~15:50 CET Dec 2: 'try the 0 fee commissions orders' -> both EUR 2,500 bots on tax-free German/Dutch stocks for the rest of today (instead of the US trade)"
 }
