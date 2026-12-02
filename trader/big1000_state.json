@@ -1,39 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.085894227027893,
-  "ticker": "PHIAa_EQ",
-  "yahoo": "PHIA.AS",
-  "qty": 87.02,
-  "entry": 27.31004367,
-  "stop": 27.14,
-  "target": 27.41,
-  "date": "2026-12-02",
-  "opened_at": "2026-12-02T14:35:00+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "PHIA.AS",
-   "ticker": "PHIAa_EQ",
-   "signal_close": 27.29,
-   "or_high": 27.18,
-   "or_low": 27.11,
-   "stop": 27.14,
-   "bar": "14:19",
-   "chg_pct": 0.4,
-   "traded_value": 5021104.258144379
-  },
-  "replay": {
-   "target": 27.39,
-   "p_target": 0.63,
-   "p_stop": 0.33,
-   "sessions": 59,
-   "avg_eur": 1.057
-  },
-  "buy_order_id": 61303419230,
-  "stop_id": null,
-  "no_stop": "user ~14:45 CET Dec 2: 'don't hit a stop loss on Philips, just let it sell high'"
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -357,7 +323,7 @@
    "US"
   ],
   "2026-12-02": [
-   "EU"
+   "STOPPED_BY_USER"
   ],
   "2026-12-03": [
    "EU"
@@ -385,5 +351,43 @@
   },
   "note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades' -> EUR 2,500 per trade, EUR 8/10/12 targets after fees, tax-free German/Dutch, max EUR 25 lost at the stop, stop at the first loss"
  },
- "restart_note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades'"
+ "restart_note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades'",
+ "handed_to_user": [
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.085894227027893,
+   "ticker": "PHIAa_EQ",
+   "yahoo": "PHIA.AS",
+   "qty": 87.02,
+   "entry": 27.31004367,
+   "stop": 27.14,
+   "target": 27.41,
+   "date": "2026-12-02",
+   "opened_at": "2026-12-02T14:35:00+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "PHIA.AS",
+    "ticker": "PHIAa_EQ",
+    "signal_close": 27.29,
+    "or_high": 27.18,
+    "or_low": 27.11,
+    "stop": 27.14,
+    "bar": "14:19",
+    "chg_pct": 0.4,
+    "traded_value": 5021104.258144379
+   },
+   "replay": {
+    "target": 27.39,
+    "p_target": 0.63,
+    "p_stop": 0.33,
+    "sessions": 59,
+    "avg_eur": 1.057
+   },
+   "buy_order_id": 61303419230,
+   "stop_id": null,
+   "no_stop": "user ~14:45 CET Dec 2: 'don't hit a stop loss on Philips, just let it sell high'",
+   "handed_note": "user ~15:20 CET Dec 2: 'turn off the sell price, I'll sell it myself for maybe a 5er extra' -> Philips handed to the user; the bot no longer sells it"
+  }
+ ]
 }
