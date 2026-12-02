@@ -1,5 +1,38 @@
 {
- "open": null,
+ "open": {
+  "market": "EU",
+  "currency": "EUR",
+  "fx": 1.085894227027893,
+  "ticker": "PHIAa_EQ",
+  "yahoo": "PHIA.AS",
+  "qty": 87.02,
+  "entry": 27.31004367,
+  "stop": 27.14,
+  "target": 27.41,
+  "date": "2026-12-02",
+  "opened_at": "2026-12-02T14:35:00+01:00",
+  "setup": {
+   "market": "EU",
+   "yahoo": "PHIA.AS",
+   "ticker": "PHIAa_EQ",
+   "signal_close": 27.29,
+   "or_high": 27.18,
+   "or_low": 27.11,
+   "stop": 27.14,
+   "bar": "14:19",
+   "chg_pct": 0.4,
+   "traded_value": 5021104.258144379
+  },
+  "replay": {
+   "target": 27.39,
+   "p_target": 0.63,
+   "p_stop": 0.33,
+   "sessions": 59,
+   "avg_eur": 1.057
+  },
+  "buy_order_id": 61303419278,
+  "stop_id": null
+ },
  "trades": [
   {
    "market": "EU",
@@ -310,7 +343,7 @@
  "day_entries": {
   "2026-11-30": 2,
   "2026-12-01": 5,
-  "2026-12-02": 1
+  "2026-12-02": 2
  },
  "losses_allowed": {
   "2026-12-01": 2
