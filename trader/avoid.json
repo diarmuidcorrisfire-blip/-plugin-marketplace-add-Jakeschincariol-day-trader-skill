@@ -1,17 +1,20 @@
 {
  "date": "2026-12-03",
  "avoid": [
+  "ADBE",
   "ALAB",
+  "AMD",
   "AMGN",
+  "ANET",
   "AVGO",
   "COIN",
   "COST",
   "CRCL",
   "CRDO",
   "CRM",
-  "CRWD",
   "CRWV",
   "DELL",
+  "ETN",
   "F",
   "FCX",
   "GEV",
@@ -19,30 +22,65 @@
   "LITE",
   "MDB",
   "MELI",
-  "MRVL",
+  "MPC",
+  "MRNA",
   "MSTR",
   "MU",
+  "NOW",
   "OKTA",
   "ON",
+  "PFE",
   "PLTR",
+  "SHOP",
+  "SMCI",
   "SNOW",
   "SNPS"
  ],
  "news": {
+  "ADBE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Adobe Q4 Results Seen Matching Consensus as Investors Focus on 2027 Outlook, RBC Says"
+   }
+  ],
   "ALAB": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Astera Labs Stock Sinks After Marvell\u2019s CEO Says There\u2019s \u201cNo Longer a Market\u201d for UALink Switches"
+    "title": "Why Is Astera Labs, Inc. (ALAB) Down 7.1% Since Last Earnings Report?"
+   }
+  ],
+  "AMD": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Advanced Micro (AMD) Down 6.4% Since Last Earnings Report: Can It Rebound?"
    }
   ],
   "AMGN": [
    {
     "why": [
+     "earnings"
+    ],
+    "title": "Amgen (AMGN) Up 0.8% Since Last Earnings Report: Can It Continue?"
+   },
+   {
+    "why": [
      "downgrade"
     ],
     "title": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+   }
+  ],
+  "ANET": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is Arista Networks (ANET) Up 11.4% Since Last Earnings Report?"
    }
   ],
   "AVGO": [
@@ -58,19 +96,25 @@
     "why": [
      "plunge"
     ],
+    "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Strategy, Coinbase Shares Plunge Amid Quantum Security Fears, Gold Surges"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Coinbase CEO Drops Crucial Update as Bitcoin Tumbles"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Strategy Tumbles 15% to 52-Week Low as Quantum Encryption Scare Hits Bitcoin; MARA and Coinbase Drop 9%"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Trump Media Sinks 7% as Bitcoin Slides Days After Its $450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11%"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides"
    }
   ],
   "COST": [
@@ -86,10 +130,22 @@
     "why": [
      "plunge"
     ],
+    "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides"
    }
   ],
   "CRDO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Credo Reports Strong Q2 Earnings: Buy, Sell or Hold the Stock?"
+   },
    {
     "why": [
      "earnings"
@@ -107,18 +163,6 @@
      "earnings"
     ],
     "title": "Why Credo\u2019s Post-Earnings Drop to $103 Sets Up a 150%+ Rebound in 2027"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Credo Sinks 7% Despite Doubled Revenue: CFO Warns Optics Will \u201cWeigh on Gross Margin\u201d"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Credo Q2 Earnings Call Points to Faster Growth as Optics Ramp"
    }
   ],
   "CRM": [
@@ -127,27 +171,37 @@
      "earnings",
      "plunge"
     ],
-    "title": "Salesforce Sinks 10% on Soft Fourth-Quarter Guidance: Analyst Calls It \u201cA Good House in a Bad Neighborhood\u201d"
+    "title": "While Salesforce plummets, Snowflake is 'clearly benefiting' from AI: Q3 earnings"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Sam Altman Showed Up on Salesforce\u2019s Earnings Call. CRM Stock Still Sank 10%"
+    "title": "Salesforce shares fall 6% as weaker guidance overshadows AI momentum"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Salesforce Guidance Revives Debate Over Organic Growth Amid Acquisitions"
-   }
-  ],
-  "CRWD": [
+    "title": "Salesforce Q3 Earnings Beat on Strong Sales & Investment Gains"
+   },
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "CrowdStrike Stocks Slip 1.98% as Mizuho Cuts Target to $200"
+    "title": "Salesforce (CRM) Q3 2027 Earnings Call Transcript"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Salesforce Q3 Earnings Call Highlights AI Monetization & Growth"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "ServiceNow Sinks 5% as Salesforce\u2019s Weak Forecast Hits Software: Baird Says It \u201cWill Reignite Growth Fears\u201d"
    }
   ],
   "CRWV": [
@@ -164,6 +218,14 @@
      "earnings"
     ],
     "title": "Dell Technologies (DELL) Lifted Guidance, Is The Stock Still Cheap?"
+   }
+  ],
+  "ETN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Eaton (ETN) Down 0.3% Since Last Earnings Report: Can It Rebound?"
    }
   ],
   "F": [
@@ -237,24 +299,6 @@
      "plunge"
     ],
     "title": "MongoDB Stocks Plunge 14.48% as Growth Slows to 24% Despite Raised Guidance"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "MDB Q3 Earnings Call Highlights Raised Outlook and Firebolt Integration"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "MDB Q3 Earnings Beat Estimates on Atlas & EA Strength, Outlook Raised"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "MongoDB's Fiscal Q3 Results Show Stable Growth After Leadership Changes, Morgan Stanley Says"
    }
   ],
   "MELI": [
@@ -265,18 +309,26 @@
     "title": "Coupang (CPNG) vs. AMZN and MELI: Is the Market Undervaluing a Scaled E-Commerce Platform After Its Data Breach?"
    }
   ],
-  "MRVL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Lumentum Sinks 14% in a Month. Its CEO Said Marvell\u2019s Numbers Would \u201cReally, Really Surprise.\u201d Did They?"
-   },
+  "MPC": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Marvell Technology (MRVL) Q3 Results Strengthen Its AI Growth Case"
+    "title": "Marathon Petroleum (MPC) Down 3.6% Since Last Earnings Report: Can It Rebound?"
+   }
+  ],
+  "MRNA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No \u201cRealistic Scenario\u201d for Upside"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "MRNA Stock In Spotlight: Deutsche Bank Downgrades Moderna To Sell, Sees Limited Upside At Current Valuation"
    }
   ],
   "MSTR": [
@@ -284,19 +336,25 @@
     "why": [
      "plunge"
     ],
+    "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Strategy, Coinbase Shares Plunge Amid Quantum Security Fears, Gold Surges"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Strategy Sinks 14% as Bitcoin Plunges on Quantum Encryption Warning: Cloudflare CEO Says \u201cNo Longer a Drill\u201d"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Strategy Tumbles 15% to 52-Week Low as Quantum Encryption Scare Hits Bitcoin; MARA and Coinbase Drop 9%"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Trump Media Sinks 7% as Bitcoin Slides Days After Its $450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11%"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides"
    }
   ],
   "MU": [
@@ -305,6 +363,14 @@
      "downgrade"
     ],
     "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls"
+   }
+  ],
+  "NOW": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "ServiceNow Sinks 5% as Salesforce\u2019s Weak Forecast Hits Software: Baird Says It \u201cWill Reignite Growth Fears\u201d"
    }
   ],
   "OKTA": [
@@ -329,6 +395,14 @@
     "title": "Why Is ON Semiconductor Corp. (ON) Down 0.3% Since Last Earnings Report?"
    }
   ],
+  "PFE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is Pfizer (PFE) Down 7.1% Since Last Earnings Report?"
+   }
+  ],
   "PLTR": [
    {
     "why": [
@@ -337,18 +411,47 @@
     "title": "Why Is Palantir Technologies (PLTR) Up 2.9% Since Last Earnings Report?"
    }
   ],
-  "SNOW": [
+  "SHOP": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Snowflake Q3 Earnings Call Details Higher Outlook and AI Costs"
+    "title": "Why Is Shopify (SHOP) Down 6.8% Since Last Earnings Report?"
+   }
+  ],
+  "SMCI": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Super Micro (SMCI) Down 13.6% Since Last Earnings Report: Can It Rebound?"
+   }
+  ],
+  "SNOW": [
+   {
+    "why": [
+     "earnings",
+     "plunge"
+    ],
+    "title": "While Salesforce plummets, Snowflake is 'clearly benefiting' from AI: Q3 earnings"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Snowflake shares rise as revenue beat and AI demand offset earnings miss"
+    "title": "SNOW Q3 Earnings Miss Estimates, Robust AI Demand Drives Revenues"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Snowflake (SNOW) Q3 2027 Earnings Call Transcript"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Snowflake Shares Rise 7% as Product Revenue Growth Accelerates and Full-Year Guidance Increases"
    }
   ],
   "SNPS": [
