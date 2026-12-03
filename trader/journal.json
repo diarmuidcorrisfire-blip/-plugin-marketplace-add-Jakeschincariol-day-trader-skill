@@ -133,6 +133,15 @@
    "proceeds_eur": 6036.7,
    "profit_after_fees_eur": 6.26,
    "note": "user's second Mercedes trade of the day, sold by the user (cash 6030.44 -> 6036.70)"
+  },
+  {
+   "ticker": "ASMLa_EQ",
+   "name": "ASML",
+   "opened": "2026-12-03T12:29:26.051+02:00",
+   "closed": "2026-12-03T10:30:43.000Z",
+   "cost_eur": 100.0,
+   "proceeds_eur": 100.03,
+   "profit_after_fees_eur": 0.03
   }
  ]
 }
