@@ -142,6 +142,25 @@
    "cost_eur": 100.0,
    "proceeds_eur": 100.03,
    "profit_after_fees_eur": 0.03
+  },
+  {
+   "ticker": "ASMLa_EQ",
+   "name": "ASML",
+   "opened": "2026-12-03T12:56:00.517+02:00",
+   "closed": "2026-12-03T13:45:10.000Z",
+   "cost_eur": 100.0,
+   "proceeds_eur": 100.07,
+   "profit_after_fees_eur": 0.07
+  },
+  {
+   "ticker": "DBKd_EQ",
+   "name": "Deutsche Bank (partial: 33 of 190.8 shares)",
+   "opened": "2026-12-02",
+   "closed": "2026-12-03T13:30:40Z",
+   "cost_eur": 1044.29,
+   "proceeds_eur": 1000.89,
+   "profit_after_fees_eur": -43.4,
+   "note": "user asked to sell enough to free EUR 1,000; 157.8 shares still held"
   }
  ]
 }
