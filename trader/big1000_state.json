@@ -335,31 +335,23 @@
  "us_note": "user ~15:40 CET Dec 2: 'ok go for one guaranteed 2500 trade' -> US replay odds >= 70% (nothing is guaranteed), one trade",
  "cash_note": "user, Dec 1 ~15:55 CET: 'I have only 800 cash today so you can do smaller trades with that' -> main bot back on EU (until 16:45) and US, sized to the ~EUR 800 free cash",
  "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'",
- "wait_until_sold": "DAId_EQ",
+ "wait_until_sold": "DBKd_EQ",
  "after_sold": {
-  "budget_eur": 2500,
-  "risk_per_trade_eur": 25,
+  "budget_eur": 1000,
+  "risk_per_trade_eur": 10,
   "markets": [
-   "EU",
-   "US"
+   "EU"
   ],
   "market_overrides": {
    "EU": {
     "target_eur": [
-     8,
-     10,
-     12
+     3,
+     4.5,
+     6
     ]
-   },
-   "US": {
-    "target_eur": [
-     12,
-     13
-    ],
-    "min_p_target": 0.7
    }
   },
-  "note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades' -> EUR 2,500 per trade, EUR 8/10/12 targets after fees, tax-free German/Dutch, max EUR 25 lost at the stop, stop at the first loss"
+  "note": "user Dec 2 ~22:50 CET: 'just set a sell at around 5 euro profit; when it sells get the bots doing the 1000 euro stocks; get researching constantly' -> EUR 1,000 per trade, EUR 3-6 targets after fees, tax-free German/Dutch, max EUR 10 lost at the stop, stop at first loss"
  },
  "restart_note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades'",
  "handed_to_user": [

@@ -328,31 +328,24 @@
   ]
  },
  "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'",
- "wait_until_sold": "DAId_EQ",
+ "wait_until_sold": "DBKd_EQ",
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "after_sold": {
-  "budget_eur": 2500,
-  "risk_per_trade_eur": 25,
+  "budget_eur": 1000,
+  "risk_per_trade_eur": 10,
   "markets": [
    "EU"
   ],
   "market_overrides": {
    "EU": {
     "target_eur": [
-     8,
-     10,
-     12
+     3,
+     4.5,
+     6
     ]
-   },
-   "US": {
-    "target_eur": [
-     12,
-     13
-    ],
-    "min_p_target": 0.6
    }
   },
-  "note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades' -> EUR 2,500 per trade, EUR 8/10/12 targets after fees, tax-free German/Dutch, max EUR 25 lost at the stop, stop at the first loss"
+  "note": "user Dec 2 ~22:50 CET: 'just set a sell at around 5 euro profit; when it sells get the bots doing the 1000 euro stocks; get researching constantly' -> EUR 1,000 per trade, EUR 3-6 targets after fees, tax-free German/Dutch, max EUR 10 lost at the stop, stop at first loss"
  },
  "restart_note": "user, Wed 2 Dec ~14:45 CET: 'today go for 2500 and get me some good trades, 2 bots got at 2500 trades'",
  "handed_to_user": [
