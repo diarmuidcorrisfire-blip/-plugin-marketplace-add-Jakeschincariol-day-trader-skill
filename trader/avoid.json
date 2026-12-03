@@ -1,8 +1,6 @@
 {
  "date": "2026-12-03",
  "avoid": [
-  "ABNB",
-  "ACN",
   "ALAB",
   "AMGN",
   "COST",
@@ -12,10 +10,7 @@
   "DELL",
   "F",
   "GEV",
-  "INTC",
-  "INTU",
   "IREN",
-  "KLAC",
   "LITE",
   "MDB",
   "MELI",
@@ -26,26 +21,9 @@
   "PLTR",
   "SMCI",
   "SNOW",
-  "SPGI",
   "XOM"
  ],
  "news": {
-  "ABNB": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Airbnb (ABNB) Rose Following Strong Q2 Results and 20%+ Cash Flow Growth"
-   }
-  ],
-  "ACN": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Accenture (ACN) is Poised to Beat Earnings Estimates Again"
-   }
-  ],
   "ALAB": [
    {
     "why": [
@@ -106,12 +84,6 @@
      "earnings"
     ],
     "title": "CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says \u2018Execution Is Now Clearly In Question\u2019: Jefferies Says SpaceX Demand Didn't Show U"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Credo stock setup analysis after shares fall despite Q2 earnings beat"
    }
   ],
   "CRM": [
@@ -126,7 +98,19 @@
     "why": [
      "earnings"
     ],
-    "title": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates"
+    "title": "Salesforce Beat Earnings. Wall Street Still Isn't Buying It."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "What Salesforce (CRM) Said on Its Q3 Earnings Call"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Salesforce Inc (CRM) (Q3 2027) Earnings Call Highlights: Record $11. ..."
    },
    {
     "why": [
@@ -151,24 +135,6 @@
      "earnings"
     ],
     "title": "Salesforce shares drop as Q4 outlook misses estimates, Q3 beats"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce: Fiscal Q3 Earnings Snapshot"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce (CRM) Beats Q3 Earnings and Revenue Estimates"
    }
   ],
   "CRWD": [
@@ -210,43 +176,12 @@
     "title": "GE Vernova (GEV) Lifted Guidance Following Permitting Progress, Is It Fully Valued?"
    }
   ],
-  "INTC": [
-   {
-    "why": [
-     "legal",
-     "plunge"
-    ],
-    "title": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia\u2019s China Probe Headlines"
-   }
-  ],
-  "INTU": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Is Intuit (INTU) A Bargain Following FY2027 Guidance And Its Dividend Raise?"
-   }
-  ],
   "IREN": [
    {
     "why": [
      "downgrade"
     ],
     "title": "IREN Stock Falls in Pre-Market as Top Analyst Cuts Price Target by 22% \u2014 Here\u2019s Why"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "IREN Stock Plunges 38% as $6 Billion Funding Gap Raises AI Growth Fears"
-   }
-  ],
-  "KLAC": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Are Wall Street Analysts Predicting KLA Stock Will Climb or Sink?"
    }
   ],
   "LITE": [
@@ -255,12 +190,6 @@
      "earnings"
     ],
     "title": "Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound?"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Marvell Falls 6% Despite Raised Outlook as Jefferies Cuts Price Target to $250 From $450; Lumentum Drops 6%, NVIDIA Dips"
    }
   ],
   "MDB": [
@@ -360,12 +289,6 @@
      "earnings"
     ],
     "title": "OKTA Q3 Earnings Beat Estimates, Strong Enterprise Demand Lifts Sales"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Okta Shares Sink After Earnings Beat Fails to Impress Wall Street"
    }
   ],
   "ON": [
@@ -405,6 +328,12 @@
     "why": [
      "earnings"
     ],
+    "title": "What Snowflake (SNOW) Said on Its Q3 Earnings Call"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Compared to Estimates, Snowflake (SNOW) Q3 Earnings: A Look at Key Metrics"
    },
    {
@@ -429,15 +358,13 @@
     "why": [
      "earnings"
     ],
-    "title": "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027"
-   }
-  ],
-  "SPGI": [
+    "title": "Snowflake Inc (SNOW) (Q3 2027) Earnings Call Highlights: Product Revenue Surges 45% as AI ..."
+   },
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "S&P downgrades Weibo to \u2019BBB-\u2019 on user engagement and ad revenue headwinds"
+    "title": "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027"
    }
   ],
   "XOM": [
