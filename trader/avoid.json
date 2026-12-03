@@ -17,7 +17,6 @@
   "MRVL",
   "OKTA",
   "ON",
-  "PFE",
   "PLTR",
   "SNOW",
   "XOM"
@@ -97,6 +96,12 @@
     "why": [
      "earnings"
     ],
+    "title": "Update: Salesforce Shares Drop Pre-Bell After Fiscal Q4 Outlook Misses Forecasts; Q3 Adjusted Earnings, Revenue Rise"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Salesforce Beat Earnings. Wall Street Still Isn't Buying It."
    },
    {
@@ -122,18 +127,6 @@
      "earnings"
     ],
     "title": "Compared to Estimates, Salesforce (CRM) Q3 Earnings: A Look at Key Metrics"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce Earnings Beat. Guidance Light Amid Worries Over Organic Growth."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce shares drop as Q4 outlook misses estimates, Q3 beats"
    }
   ],
   "CRWD": [
@@ -296,14 +289,6 @@
      "earnings"
     ],
     "title": "Why Is ON Semiconductor Corp. (ON) Down 0.3% Since Last Earnings Report?"
-   }
-  ],
-  "PFE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Vaxcyte Crashes On Comparison To Pfizer. Why It Might Be A Rash Move."
    }
   ],
   "PLTR": [
