@@ -7,6 +7,7 @@
   "CRDO",
   "CRM",
   "CRWD",
+  "CRWV",
   "DELL",
   "F",
   "GEV",
@@ -81,15 +82,21 @@
      "earnings"
     ],
     "title": "CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says \u2018Execution Is Now Clearly In Question\u2019: Jefferies Says SpaceX Demand Didn't Show U"
+   }
+  ],
+  "CRM": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Sam Altman Showed Up on Salesforce\u2019s Earnings Call. CRM Stock Still Sank 10%"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Credo Technology Group Holding Ltd Q2 2027 Earnings Call Summary"
-   }
-  ],
-  "CRM": [
+    "title": "Salesforce Guidance Revives Debate Over Organic Growth Amid Acquisitions"
+   },
    {
     "why": [
      "plunge"
@@ -101,12 +108,6 @@
      "earnings"
     ],
     "title": "Update: Salesforce Shares Drop Pre-Bell After Fiscal Q4 Outlook Misses Forecasts; Q3 Adjusted Earnings, Revenue Rise"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce Beat Earnings. Wall Street Still Isn't Buying It."
    }
   ],
   "CRWD": [
@@ -115,12 +116,14 @@
      "downgrade"
     ],
     "title": "CrowdStrike Stocks Slip 1.98% as Mizuho Cuts Target to $200"
-   },
+   }
+  ],
+  "CRWV": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal"
+    "title": "CRWV Stock Crashes 42% in 3 Months: Should You Bet, Hold or Fold?"
    }
   ],
   "DELL": [
@@ -234,12 +237,6 @@
     "why": [
      "earnings"
     ],
-    "title": "Marvell's Stock Price Staggered on Earnings Report, but Its Competitive Edge May Be Growing"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
     "title": "Marvell Technology (MRVL) Q3 Results Strengthen Its AI Growth Case"
    }
   ],
@@ -255,18 +252,6 @@
      "earnings"
     ],
     "title": "Okta (OKTA) Q3 2027 Earnings Call Transcript"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Okta Stock Slumps After \u2018Solid\u2019 Q3 Results: Stifel Says Wall Street\u2019s Bar Was Too High, While Citi Watches For \u2018More Visible And Durable Top"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "OKTA Q3 Earnings Beat Estimates, Strong Enterprise Demand Lifts Sales"
    }
   ],
   "ON": [
@@ -315,12 +300,6 @@
      "earnings"
     ],
     "title": "Snowflake Inc. (SNOW) Q3 Earnings Miss Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus"
    },
    {
     "why": [
