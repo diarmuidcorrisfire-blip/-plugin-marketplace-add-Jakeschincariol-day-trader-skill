@@ -3,6 +3,7 @@
  "avoid": [
   "ALAB",
   "AMGN",
+  "AVGO",
   "COST",
   "CRDO",
   "CRM",
@@ -36,6 +37,14 @@
      "downgrade"
     ],
     "title": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+   }
+  ],
+  "AVGO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report?"
    }
   ],
   "COST": [
@@ -102,12 +111,6 @@
      "plunge"
     ],
     "title": "Salesforce Stock Tumbles After Weak Q4 Forecast Overshadows Earnings Beat"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Update: Salesforce Shares Drop Pre-Bell After Fiscal Q4 Outlook Misses Forecasts; Q3 Adjusted Earnings, Revenue Rise"
    }
   ],
   "CRWD": [
@@ -137,16 +140,16 @@
   "F": [
    {
     "why": [
+     "risk"
+    ],
+    "title": "Ford's Recall Woes Deepen: Should Investors Be Concerned?"
+   },
+   {
+    "why": [
      "plunge",
      "risk"
     ],
     "title": "Ford Sinks 5% on Deadly Carbon Monoxide Recall of 704,000 SUVs, Weaker November Sales"
-   },
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Ford Stock Drops 6% on Deadly Recall\u2014and Another Problem With Sales"
    }
   ],
   "GEV": [
@@ -168,12 +171,30 @@
   "LITE": [
    {
     "why": [
+     "plunge"
+    ],
+    "title": "Lumentum Sinks 14% in a Month. Its CEO Said Marvell\u2019s Numbers Would \u201cReally, Really Surprise.\u201d Did They?"
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound?"
    }
   ],
   "MDB": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "MongoDB Crashes Again, Down 35% in 6 Months: This Sell Side Firm Says 70% Gains Lie Ahead After Latest Revisions"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Should You Invest in MongoDB Stock After Its Q3 Earnings Beat?"
+   },
    {
     "why": [
      "earnings",
@@ -210,18 +231,6 @@
      "plunge"
     ],
     "title": "MongoDB shares tumble 17% as customer additions slow despite earnings beat"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "MongoDB Sinks 15% on Slowing Customer Adds Despite Beat-and-Raise: Citi Flags \u201cUnexpected Softness\u201d"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "MongoDB, Inc. Q3 2027 Earnings Call Summary"
    }
   ],
   "MELI": [
@@ -233,6 +242,12 @@
    }
   ],
   "MRVL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Lumentum Sinks 14% in a Month. Its CEO Said Marvell\u2019s Numbers Would \u201cReally, Really Surprise.\u201d Did They?"
+   },
    {
     "why": [
      "earnings"
@@ -275,37 +290,13 @@
     "why": [
      "earnings"
     ],
+    "title": "Snowflake shares rise as revenue beat and AI demand offset earnings miss"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "What Snowflake (SNOW) Said on Its Q3 Earnings Call"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Compared to Estimates, Snowflake (SNOW) Q3 Earnings: A Look at Key Metrics"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Snowflake Posts Earnings Miss While Guidance Tops Views"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Snowflake surges 7% on strong revenue beat, raised guidance"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Snowflake Inc. (SNOW) Q3 Earnings Miss Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Snowflake Inc (SNOW) (Q3 2027) Earnings Call Highlights: Product Revenue Surges 45% as AI ..."
    }
   ]
  },
