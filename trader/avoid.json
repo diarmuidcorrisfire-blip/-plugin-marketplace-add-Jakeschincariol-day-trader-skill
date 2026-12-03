@@ -1,22 +1,29 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "avoid": [
   "ABNB",
   "ACN",
-  "AVGO",
+  "ALAB",
+  "AMGN",
   "COST",
   "CRDO",
   "CRM",
+  "CRWD",
+  "DELL",
+  "F",
+  "GEV",
+  "INTC",
   "INTU",
   "IREN",
   "KLAC",
   "LITE",
-  "MCHP",
   "MDB",
+  "MELI",
   "MRVL",
   "OKTA",
-  "ORCL",
+  "ON",
   "PFE",
+  "PLTR",
   "SMCI",
   "SNOW",
   "SPGI",
@@ -39,12 +46,20 @@
     "title": "Why Accenture (ACN) is Poised to Beat Earnings Estimates Again"
    }
   ],
-  "AVGO": [
+  "ALAB": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Broadcom Stock (AVGO) Rises as Top Analysts Say Buy Ahead of Q4 Earnings \u2013 Here\u2019s Why"
+    "title": "Astera Labs Stock Sinks After Marvell\u2019s CEO Says There\u2019s \u201cNo Longer a Market\u201d for UALink Switches"
+   }
+  ],
+  "AMGN": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
    }
   ],
   "COST": [
@@ -52,7 +67,7 @@
     "why": [
      "earnings"
     ],
-    "title": "Why Costco (COST) is Poised to Beat Earnings Estimates Again"
+    "title": "Costco Wholesale Corporation Reports November Sales Results"
    }
   ],
   "CRDO": [
@@ -60,39 +75,148 @@
     "why": [
      "earnings"
     ],
-    "title": "Credo Technology Group Q2 Earnings Call Highlights"
+    "title": "Credo Technology (CRDO) Stock Slips After Q2 Results Highlight Customer Risk"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Credo Stock Sinks After Earnings: The Margin Guide That Spoiled a Blowout Quarter"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Credo Technology Group Holding Ltd (CRDO) (Q2 2027) Earnings Call Highlights: Record $540 ..."
+    "title": "Why Credo\u2019s Post-Earnings Drop to $103 Sets Up a 150%+ Rebound in 2027"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Credo Sinks 7% Despite Doubled Revenue: CFO Warns Optics Will \u201cWeigh on Gross Margin\u201d"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Credo Technology Group Holding Ltd. (CRDO) Tops Q2 Earnings and Revenue Estimates"
+    "title": "Credo Q2 Earnings Call Points to Faster Growth as Optics Ramp"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "How Earnings Guidance At Credo Technology Group Holding Stock Has Changed Its Investment Story"
+    "title": "CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says \u2018Execution Is Now Clearly In Question\u2019: Jefferies Says SpaceX Demand Didn't Show U"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Credo Technology Group Holding Ltd Reports Second Quarter of Fiscal Year 2027 Financial Results"
+    "title": "Credo stock setup analysis after shares fall despite Q2 earnings beat"
    }
   ],
   "CRM": [
    {
     "why": [
+     "earnings",
+     "plunge"
+    ],
+    "title": "Salesforce announces OpenAI partnership, stock sinks on guidance"
+   },
+   {
+    "why": [
      "earnings"
     ],
-    "title": "Time to Buy Salesforce or Snowflake Stock Ahead of Q3 Earnings?"
+    "title": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "CRM Stock Drops After-Hours On Soft Q4 Guidance; Analyst Says It \u2018Absolutely Won\u2019t Fly\u2019"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Compared to Estimates, Salesforce (CRM) Q3 Earnings: A Look at Key Metrics"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Salesforce Earnings Beat. Guidance Light Amid Worries Over Organic Growth."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Salesforce shares drop as Q4 outlook misses estimates, Q3 beats"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Salesforce: Fiscal Q3 Earnings Snapshot"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Salesforce (CRM) Beats Q3 Earnings and Revenue Estimates"
+   }
+  ],
+  "CRWD": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal"
+   }
+  ],
+  "DELL": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Dell Technologies (DELL) Lifted Guidance, Is The Stock Still Cheap?"
+   }
+  ],
+  "F": [
+   {
+    "why": [
+     "plunge",
+     "risk"
+    ],
+    "title": "Ford Sinks 5% on Deadly Carbon Monoxide Recall of 704,000 SUVs, Weaker November Sales"
+   },
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Ford Stock Drops 6% on Deadly Recall\u2014and Another Problem With Sales"
+   }
+  ],
+  "GEV": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "GE Vernova (GEV) Lifted Guidance Following Permitting Progress, Is It Fully Valued?"
+   }
+  ],
+  "INTC": [
+   {
+    "why": [
+     "legal",
+     "plunge"
+    ],
+    "title": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia\u2019s China Probe Headlines"
    }
   ],
   "INTU": [
@@ -104,6 +228,12 @@
    }
   ],
   "IREN": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "IREN Stock Falls in Pre-Market as Top Analyst Cuts Price Target by 22% \u2014 Here\u2019s Why"
+   },
    {
     "why": [
      "plunge"
@@ -124,116 +254,92 @@
     "why": [
      "earnings"
     ],
-    "title": "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction"
+    "title": "Lumentum (LITE) Down 14.7% Since Last Earnings Report: Can It Rebound?"
    },
    {
     "why": [
-     "earnings"
+     "downgrade"
     ],
-    "title": "Marvell Stocks Jump 5.26% Hours Before Q3 Results and Lumentum Update"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus"
-   }
-  ],
-  "MCHP": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Is Microchip Technology (MCHP) Spinning Off DCS And Raising Guidance?"
+    "title": "Marvell Falls 6% Despite Raised Outlook as Jefferies Cuts Price Target to $250 From $450; Lumentum Drops 6%, NVIDIA Dips"
    }
   ],
   "MDB": [
    {
     "why": [
-     "earnings"
+     "earnings",
+     "plunge"
     ],
-    "title": "What MongoDB (MDB) Said on Its Q3 Earnings Call"
+    "title": "MongoDB Stocks Plunge 14.48% as Growth Slows to 24% Despite Raised Guidance"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "MongoDB Inc (MDB) (Q3 2027) Earnings Call Highlights: Revenue Growth Accelerates to 24% as ..."
+    "title": "MDB Q3 Earnings Call Highlights Raised Outlook and Firebolt Integration"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "MongoDB Earnings Beat Estimates But Stock Slides Late"
+    "title": "MDB Q3 Earnings Beat Estimates on Atlas & EA Strength, Outlook Raised"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Compared to Estimates, MongoDB (MDB) Q3 Earnings: A Look at Key Metrics"
+    "title": "MongoDB's Fiscal Q3 Results Show Stable Growth After Leadership Changes, Morgan Stanley Says"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "MongoDB (MDB) Q3 Earnings and Revenues Surpass Estimates"
+    "title": "MongoDB (MDB) Q3 2027 Earnings Call Transcript"
    },
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "MongoDB: Fiscal Q3 Earnings Snapshot"
+    "title": "MongoDB shares tumble 17% as customer additions slow despite earnings beat"
    },
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "MongoDB Stocks Gain 2.08% Ahead of Q3 Earnings Tonight"
+    "title": "MongoDB Sinks 15% on Slowing Customer Adds Despite Beat-and-Raise: Citi Flags \u201cUnexpected Softness\u201d"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Premarket movers: Nvidia slides, GitLab jumps, MongoDB sinks"
+   }
+  ],
+  "MELI": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Coupang (CPNG) vs. AMZN and MELI: Is the Market Undervaluing a Scaled E-Commerce Platform After Its Data Breach?"
    }
   ],
   "MRVL": [
    {
     "why": [
-     "earnings",
-     "plunge"
+     "earnings"
     ],
-    "title": "Marvell stock tumbles as Q3 results narrowly top estimates"
+    "title": "Marvell's Stock Price Staggered on Earnings Report, but Its Competitive Edge May Be Growing"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "What Marvell Technology (MRVL) Said on Its Q3 Earnings Call"
+    "title": "Marvell (MRVL) Q3 2027 Earnings Call Transcript"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Marvell Technology Q3 2027 Earnings: Recap of $MRVL Earnings Call, Stock Forecast"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Marvell beats Q3 estimates, Q4 revenue outlook tops consensus"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Marvell Technology (MRVL) Q3 Earnings Beat Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Marvell: Fiscal Q3 Earnings Snapshot"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Marvell Technology Inc (MRVL) (Q3 2027) Earnings Call Highlights: Record $3. ..."
+    "title": "Marvell Technology (MRVL) Q3 Results Strengthen Its AI Growth Case"
    }
   ],
   "OKTA": [
@@ -241,57 +347,33 @@
     "why": [
      "earnings"
     ],
-    "title": "What Okta (OKTA) Said on Its Q3 Earnings Call"
+    "title": "Okta (OKTA) Q3 2027 Earnings Call Transcript"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Compared to Estimates, Okta (OKTA) Q3 Earnings: A Look at Key Metrics"
+    "title": "Okta Stock Slumps After \u2018Solid\u2019 Q3 Results: Stifel Says Wall Street\u2019s Bar Was Too High, While Citi Watches For \u2018More Visible And Durable Top"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Okta Earnings Top Views. Guidance Slightly Above Views. Shares Fall."
+    "title": "OKTA Q3 Earnings Beat Estimates, Strong Enterprise Demand Lifts Sales"
    },
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Okta (OKTA) Q3 Earnings and Revenues Top Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Okta: Fiscal Q3 Earnings Snapshot"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Okta Inc (OKTA) (Q3 2027) Earnings Call Highlights: Record Bookings, AI Identity Momentum, and ..."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Okta Stocks Move Lower Hours Before Q3 Results"
+    "title": "Okta Shares Sink After Earnings Beat Fails to Impress Wall Street"
    }
   ],
-  "ORCL": [
+  "ON": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Will Oracle (ORCL) Beat Estimates Again in Its Next Earnings Report?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Is Oracle Stock a Buy Before Its December Earnings Report?"
+    "title": "Why Is ON Semiconductor Corp. (ON) Down 0.3% Since Last Earnings Report?"
    }
   ],
   "PFE": [
@@ -300,6 +382,14 @@
      "plunge"
     ],
     "title": "Vaxcyte Crashes On Comparison To Pfizer. Why It Might Be A Rash Move."
+   }
+  ],
+  "PLTR": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is Palantir Technologies (PLTR) Up 2.9% Since Last Earnings Report?"
    }
   ],
   "SMCI": [
@@ -315,13 +405,31 @@
     "why": [
      "earnings"
     ],
-    "title": "Time to Buy Salesforce or Snowflake Stock Ahead of Q3 Earnings?"
+    "title": "Compared to Estimates, Snowflake (SNOW) Q3 Earnings: A Look at Key Metrics"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "What to Watch When Snowflake Reports Earnings on December 2"
+    "title": "Snowflake Posts Earnings Miss While Guidance Tops Views"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Snowflake Inc. (SNOW) Q3 Earnings Miss Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Salesforce and Snowflake earnings: AI metrics and guidance in focus"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027"
    }
   ],
   "SPGI": [
@@ -342,11 +450,6 @@
   ]
  },
  "manual": [
-  {
-   "sym": "MRVL",
-   "why": "earnings Tuesday Dec 1 (Yahoo headline 'Marvell heads into Tuesday's earnings')",
-   "until": "2026-12-02"
-  },
   {
    "sym": "CRM",
    "why": "earnings this week (Yahoo 'What to expect this week: MRVL, OKTA, MDB, CRM')",
