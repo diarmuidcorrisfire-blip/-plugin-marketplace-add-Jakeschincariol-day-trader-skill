@@ -574,6 +574,11 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
     if cfg.get("stop_after_loss") and losses >= state.get("losses_allowed", {}).get(today, 1):
         return "done for today"                       # winning streak rule: keep trading after wins, stop at the first loss
     wait = state.get("wait_until_sold")                    # user: resume only once their own position has sold (frees the cash)
+    ov = state.get("today_override") or {}
+    if ov.get("date") == today:                            # user gave a small amount to trade today while their position is held
+        cfg = {**cfg, "budget_eur": ov["budget_eur"], "risk_per_trade_eur": ov["risk_per_trade_eur"],
+               "markets": {k: {**v, "target_eur": ov["target_eur"]} for k, v in cfg["markets"].items() if k == "EU"}}
+        wait = None
     if wait and not state["open"] and wait in pos:
         return f"waiting for the user's {wait} to sell"
     up = state.get("after_sold")                           # sizes the user set for once that position has sold
