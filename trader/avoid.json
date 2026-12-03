@@ -4,23 +4,29 @@
   "ALAB",
   "AMGN",
   "AVGO",
+  "COIN",
   "COST",
+  "CRCL",
   "CRDO",
   "CRM",
   "CRWD",
   "CRWV",
   "DELL",
   "F",
+  "FCX",
   "GEV",
   "IREN",
   "LITE",
   "MDB",
   "MELI",
   "MRVL",
+  "MSTR",
+  "MU",
   "OKTA",
   "ON",
   "PLTR",
-  "SNOW"
+  "SNOW",
+  "SNPS"
  ],
  "news": {
   "ALAB": [
@@ -47,12 +53,40 @@
     "title": "Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report?"
    }
   ],
+  "COIN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Strategy Tumbles 15% to 52-Week Low as Quantum Encryption Scare Hits Bitcoin; MARA and Coinbase Drop 9%"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Trump Media Sinks 7% as Bitcoin Slides Days After Its $450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11%"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides"
+   }
+  ],
   "COST": [
    {
     "why": [
      "earnings"
     ],
     "title": "Costco Wholesale Corporation Reports November Sales Results"
+   }
+  ],
+  "CRCL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides"
    }
   ],
   "CRDO": [
@@ -85,15 +119,16 @@
      "earnings"
     ],
     "title": "Credo Q2 Earnings Call Points to Faster Growth as Optics Ramp"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says \u2018Execution Is Now Clearly In Question\u2019: Jefferies Says SpaceX Demand Didn't Show U"
    }
   ],
   "CRM": [
+   {
+    "why": [
+     "earnings",
+     "plunge"
+    ],
+    "title": "Salesforce Sinks 10% on Soft Fourth-Quarter Guidance: Analyst Calls It \u201cA Good House in a Bad Neighborhood\u201d"
+   },
    {
     "why": [
      "earnings"
@@ -105,12 +140,6 @@
      "earnings"
     ],
     "title": "Salesforce Guidance Revives Debate Over Organic Growth Amid Acquisitions"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Salesforce Stock Tumbles After Weak Q4 Forecast Overshadows Earnings Beat"
    }
   ],
   "CRWD": [
@@ -143,13 +172,14 @@
      "risk"
     ],
     "title": "Ford's Recall Woes Deepen: Should Investors Be Concerned?"
-   },
+   }
+  ],
+  "FCX": [
    {
     "why": [
-     "plunge",
-     "risk"
+     "plunge"
     ],
-    "title": "Ford Sinks 5% on Deadly Carbon Monoxide Recall of 704,000 SUVs, Weaker November Sales"
+    "title": "FCX's Shares Tumble 27% in 3 Months: Buy, Sell or Hold the Stock?"
    }
   ],
   "GEV": [
@@ -183,6 +213,12 @@
    }
   ],
   "MDB": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Should MongoDB's Post-Earnings Drop Worry You?"
+   },
    {
     "why": [
      "plunge"
@@ -219,18 +255,6 @@
      "earnings"
     ],
     "title": "MongoDB's Fiscal Q3 Results Show Stable Growth After Leadership Changes, Morgan Stanley Says"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "MongoDB (MDB) Q3 2027 Earnings Call Transcript"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "MongoDB shares tumble 17% as customer additions slow despite earnings beat"
    }
   ],
   "MELI": [
@@ -253,6 +277,34 @@
      "earnings"
     ],
     "title": "Marvell Technology (MRVL) Q3 Results Strengthen Its AI Growth Case"
+   }
+  ],
+  "MSTR": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Strategy Tumbles 15% to 52-Week Low as Quantum Encryption Scare Hits Bitcoin; MARA and Coinbase Drop 9%"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Trump Media Sinks 7% as Bitcoin Slides Days After Its $450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11%"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides"
+   }
+  ],
+  "MU": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls"
    }
   ],
   "OKTA": [
@@ -290,13 +342,21 @@
     "why": [
      "earnings"
     ],
-    "title": "Snowflake shares rise as revenue beat and AI demand offset earnings miss"
+    "title": "Snowflake Q3 Earnings Call Details Higher Outlook and AI Costs"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "What Snowflake (SNOW) Said on Its Q3 Earnings Call"
+    "title": "Snowflake shares rise as revenue beat and AI demand offset earnings miss"
+   }
+  ],
+  "SNPS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Synopsys (SNPS) Q4 Earnings Preview: What You Should Know Beyond the Headline Estimates"
    }
   ]
  },
