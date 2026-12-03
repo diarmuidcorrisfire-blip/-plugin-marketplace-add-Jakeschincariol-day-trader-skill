@@ -1,0 +1,6 @@
+{
+ "ticker": "DBKd_EQ",
+ "notify_at_eur": 5,
+ "active": true,
+ "note": "user Dec 3 ~00:30 CET: 'don't set a sell at 5, just notify me when it's up 5 euro'"
+}

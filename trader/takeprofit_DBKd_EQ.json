@@ -1,9 +1,10 @@
 {
  "ticker": "DBKd_EQ",
  "target_eur": 5.0,
- "active": true,
+ "active": false,
  "limit_id": 61312503639,
  "limit_price": 31.68,
  "qty": 190.76315373,
- "placed": "2026-12-03T01:23:32+01:00"
+ "placed": "2026-12-03T01:23:32+01:00",
+ "result": "cancelled by the user: notify at +EUR 5 instead"
 }
