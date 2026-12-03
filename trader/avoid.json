@@ -81,9 +81,21 @@
      "earnings"
     ],
     "title": "CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says \u2018Execution Is Now Clearly In Question\u2019: Jefferies Says SpaceX Demand Didn't Show U"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Credo Technology Group Holding Ltd Q2 2027 Earnings Call Summary"
    }
   ],
   "CRM": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Salesforce Stock Tumbles After Weak Q4 Forecast Overshadows Earnings Beat"
+   },
    {
     "why": [
      "earnings"
@@ -95,27 +107,15 @@
      "earnings"
     ],
     "title": "Salesforce Beat Earnings. Wall Street Still Isn't Buying It."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "What Salesforce (CRM) Said on Its Q3 Earnings Call"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce Inc (CRM) (Q3 2027) Earnings Call Highlights: Record $11. ..."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "CRM Stock Drops After-Hours On Soft Q4 Guidance; Analyst Says It \u2018Absolutely Won\u2019t Fly\u2019"
    }
   ],
   "CRWD": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "CrowdStrike Stocks Slip 1.98% as Mizuho Cuts Target to $200"
+   },
    {
     "why": [
      "earnings"
@@ -216,9 +216,9 @@
    },
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Premarket movers: Nvidia slides, GitLab jumps, MongoDB sinks"
+    "title": "MongoDB, Inc. Q3 2027 Earnings Call Summary"
    }
   ],
   "MELI": [
@@ -235,12 +235,6 @@
      "earnings"
     ],
     "title": "Marvell's Stock Price Staggered on Earnings Report, but Its Competitive Edge May Be Growing"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Marvell (MRVL) Q3 2027 Earnings Call Transcript"
    },
    {
     "why": [
@@ -333,12 +327,6 @@
      "earnings"
     ],
     "title": "Snowflake Inc (SNOW) (Q3 2027) Earnings Call Highlights: Product Revenue Surges 45% as AI ..."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027"
    }
   ]
  },
