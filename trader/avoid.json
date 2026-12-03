@@ -18,8 +18,7 @@
   "OKTA",
   "ON",
   "PLTR",
-  "SNOW",
-  "XOM"
+  "SNOW"
  ],
  "news": {
   "ALAB": [
@@ -87,13 +86,6 @@
   "CRM": [
    {
     "why": [
-     "earnings",
-     "plunge"
-    ],
-    "title": "Salesforce announces OpenAI partnership, stock sinks on guidance"
-   },
-   {
-    "why": [
      "earnings"
     ],
     "title": "Update: Salesforce Shares Drop Pre-Bell After Fiscal Q4 Outlook Misses Forecasts; Q3 Adjusted Earnings, Revenue Rise"
@@ -121,12 +113,6 @@
      "earnings"
     ],
     "title": "CRM Stock Drops After-Hours On Soft Q4 Guidance; Analyst Says It \u2018Absolutely Won\u2019t Fly\u2019"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Compared to Estimates, Salesforce (CRM) Q3 Earnings: A Look at Key Metrics"
    }
   ],
   "CRWD": [
@@ -268,6 +254,12 @@
     "why": [
      "earnings"
     ],
+    "title": "Okta (OKTA) Following Q3 Results And New Guidance Looks Fully Valued"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Okta (OKTA) Q3 2027 Earnings Call Transcript"
    },
    {
@@ -322,6 +314,12 @@
     "why": [
      "earnings"
     ],
+    "title": "Snowflake surges 7% on strong revenue beat, raised guidance"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Snowflake Inc. (SNOW) Q3 Earnings Miss Estimates"
    },
    {
@@ -341,14 +339,6 @@
      "earnings"
     ],
     "title": "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027"
-   }
-  ],
-  "XOM": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans"
    }
   ]
  },
