@@ -1,0 +1,46 @@
+{
+ "generated_utc": "2026-12-03T20:33",
+ "listed_by_yahoo": 7880,
+ "liquid_researched": 747,
+ "signal_backtest_30d": {
+  "n": 7256,
+  "touched_plus20_pct": 8.2,
+  "touched_plus10_pct": 17.3,
+  "fell_10_first_pct": 15.3,
+  "avg_24h_result_pct": -1.76,
+  "median_24h_result_pct": -2.97,
+  "share_profitable_24h": 0.262
+ },
+ "any_hour_baseline_30d": {
+  "n": 83927,
+  "touched_plus20_pct": 3.4,
+  "touched_plus10_pct": 8.9,
+  "fell_10_first_pct": 9.4,
+  "avg_24h_result_pct": -1.15,
+  "median_24h_result_pct": -1.79,
+  "share_profitable_24h": 0.287
+ },
+ "live_breakouts_last_3h": [
+  {
+   "sym": "BDX-USD",
+   "name": "Beldex USD",
+   "price_usd": 0.07205748558044434,
+   "signal_hour_utc": "20:00",
+   "chg_24h_pct": 15.4,
+   "vol_24h_usd": 10654787,
+   "mcap_usd": 567254080,
+   "vol_x_avg": 3.7,
+   "stop_usd": 0.06228942,
+   "target_usd": 0.08646898,
+   "this_coin_past_signals": {
+    "n": 3,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 66.7,
+    "avg_24h_result_pct": -5.2,
+    "median_24h_result_pct": -4.43,
+    "share_profitable_24h": 0.0
+   }
+  }
+ ]
+}

@@ -28,12 +28,12 @@
   "open": {
    "sym": "JST-USD",
    "name": "JUST USD",
-   "t": 1796243642.928677,
-   "date": "2026-12-02",
-   "entry": 0.15793734788894653,
-   "stop": 0.1468817335367203,
+   "t": 1796330024.9554365,
+   "date": "2026-12-03",
+   "entry": 0.1499078869819641,
+   "stop": 0.13941433489322663,
    "target": null,
-   "eur": 66.24,
+   "eur": 60.94,
    "why_bought": "62% up a week later in markets like now"
   },
   "closed": [
@@ -50,6 +50,20 @@
     "exit": 0.15612306341528892,
     "why": "stop",
     "pnl_eur": -5.76
+   },
+   {
+    "sym": "JST-USD",
+    "name": "JUST USD",
+    "t": 1796243642.928677,
+    "date": "2026-12-02",
+    "entry": 0.15793734788894653,
+    "stop": 0.1468817335367203,
+    "target": null,
+    "eur": 66.24,
+    "why_bought": "62% up a week later in markets like now",
+    "exit": 0.1468817335367203,
+    "why": "stop",
+    "pnl_eur": -5.3
    }
   ]
  },
@@ -67,28 +81,17 @@
    "bot": "paper_momentum",
    "label": "Paper momentum bot (\u20ac1,000)",
    "capital": 1000.0,
-   "equity": 1085.11,
-   "return_pct": 8.51,
-   "profit_eur": 85.11
+   "equity": 1083.53,
+   "return_pct": 8.35,
+   "profit_eur": 83.53
   },
   {
    "bot": "benchmark_spy",
    "label": "Benchmark: hold S&P 500 (\u20ac1,000)",
    "capital": 1000.0,
-   "equity": 1016.26,
-   "return_pct": 1.63,
-   "profit_eur": 16.26
-  },
-  {
-   "bot": "real_1000",
-   "label": "REAL \u20ac1,000 daily trade",
-   "capital": 1000.0,
-   "equity": 1005.9,
-   "trades": 8,
-   "wins": 3,
-   "open": null,
-   "return_pct": 0.59,
-   "profit_eur": 5.9
+   "equity": 1014.26,
+   "return_pct": 1.43,
+   "profit_eur": 14.26
   },
   {
    "bot": "real_72",
@@ -100,6 +103,17 @@
    "open": null,
    "return_pct": 0.58,
    "profit_eur": 0.42
+  },
+  {
+   "bot": "real_1000",
+   "label": "REAL \u20ac1,000 daily trade",
+   "capital": 1000.0,
+   "equity": 1002.88,
+   "trades": 9,
+   "wins": 3,
+   "open": null,
+   "return_pct": 0.29,
+   "profit_eur": 2.88
   },
   {
    "bot": "paper_breakout",
@@ -126,10 +140,10 @@
    "bot": "crypto_steady",
    "label": "Paper crypto steady bot (\u20ac72)",
    "capital": 72.0,
-   "equity": 66.24,
-   "return_pct": -8.0,
-   "profit_eur": -5.76
+   "equity": 60.94,
+   "return_pct": -15.36,
+   "profit_eur": -11.06
   }
  ],
- "updated": "2026-12-02T20:34"
+ "updated": "2026-12-03T20:33"
 }
