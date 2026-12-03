@@ -397,13 +397,13 @@
  "zero_fee_note": "user ~15:50 CET Dec 2: 'try the 0 fee commissions orders' -> both EUR 2,500 bots on tax-free German/Dutch stocks for the rest of today (instead of the US trade)",
  "today_override": {
   "date": "2026-12-03",
-  "budget_eur": 100,
-  "risk_per_trade_eur": 1.0,
+  "budget_eur": 1000,
+  "risk_per_trade_eur": 10,
   "target_eur": [
-   0.5,
-   0.75,
-   1.0
+   3,
+   4.5,
+   6
   ],
-  "note": "user ~11:30 CET Dec 3: 'there's 100 euro you can use, it's in my account now, go flip me money' -> while Deutsche Bank is held, the main bot trades the free EUR 100 (EUR 0.50-1 targets, EUR 1 max loss, tax-free German/Dutch)"
+  "note": "user ~14:20 CET Dec 3: 'sell enough deutsche bank to free 1000' -> 33 DB shares sold (~EUR 1,001 freed, about -43 realised); main bot trades EUR 1,000 today (EUR 3-6 targets, EUR 10 max loss) while the rest of DB is held"
  }
 }
