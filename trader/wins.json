@@ -80,7 +80,16 @@
    "exit": 46.2,
    "pnl_eur": 3.71,
    "reason": "target reached"
+  },
+  {
+   "run": "big1000",
+   "ticker": "EOANd_EQ",
+   "date": "2026-12-04",
+   "entry": 19.25507305,
+   "exit": 19.325,
+   "pnl_eur": 3.45,
+   "reason": "target reached"
   }
  ],
- "total_won_eur": 39.9
+ "total_won_eur": 43.35
 }
