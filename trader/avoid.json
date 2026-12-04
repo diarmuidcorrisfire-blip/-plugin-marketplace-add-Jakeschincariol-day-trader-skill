@@ -14,8 +14,8 @@
   "DASH",
   "DDOG",
   "ETN",
-  "F",
   "FCX",
+  "INTC",
   "LITE",
   "MDB",
   "MPC",
@@ -25,13 +25,13 @@
   "MU",
   "NOW",
   "OKTA",
-  "ORCL",
   "PFE",
   "SHOP",
   "SMCI",
   "SNOW",
   "SNPS",
-  "STX"
+  "STX",
+  "TSLA"
  ],
  "news": {
   "ADBE": [
@@ -177,20 +177,20 @@
     "title": "Eaton (ETN) Down 0.3% Since Last Earnings Report: Can It Rebound?"
    }
   ],
-  "F": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Ford's Recall Woes Deepen: Should Investors Be Concerned?"
-   }
-  ],
   "FCX": [
    {
     "why": [
      "plunge"
     ],
     "title": "FCX's Shares Tumble 27% in 3 Months: Buy, Sell or Hold the Stock?"
+   }
+  ],
+  "INTC": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks"
    }
   ],
   "LITE": [
@@ -263,12 +263,6 @@
      "plunge"
     ],
     "title": "Strategy Stocks Plunge 14.92% as Bitcoin Sinks to a Two-Year Low on Encryption Fears"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge"
    }
   ],
   "MU": [
@@ -293,14 +287,6 @@
      "earnings"
     ],
     "title": "Okta (OKTA) Following Q3 Results And New Guidance Looks Fully Valued"
-   }
-  ],
-  "ORCL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target"
    }
   ],
   "PFE": [
@@ -354,6 +340,12 @@
      "earnings"
     ],
     "title": "Synopsys (SNPS) Q4 Earnings Preview: What You Should Know Beyond the Headline Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "SNPS to Report Q4 Earnings: Should You Buy, Sell or Hold the Stock?"
    }
   ],
   "STX": [
@@ -362,6 +354,14 @@
      "downgrade"
     ],
     "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It\u2019s Not About Demand"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks"
    }
   ]
  },
