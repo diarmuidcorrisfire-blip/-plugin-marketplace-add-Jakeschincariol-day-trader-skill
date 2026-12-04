@@ -3,6 +3,7 @@
  "avoid": [
   "ADBE",
   "ALAB",
+  "AMAT",
   "AMD",
   "AMGN",
   "ANET",
@@ -21,22 +22,26 @@
   "IREN",
   "KO",
   "LITE",
+  "LRCX",
   "MDB",
   "MPC",
   "MRNA",
+  "MRVL",
   "MSTR",
   "MU",
   "NOW",
   "OKTA",
   "ORCL",
   "PFE",
+  "QCOM",
   "RIVN",
   "SHOP",
   "SMCI",
   "SNOW",
   "SNPS",
   "STX",
-  "TSLA"
+  "TSLA",
+  "TWLO"
  ],
  "news": {
   "ADBE": [
@@ -61,12 +66,20 @@
     "title": "Why Is Astera Labs, Inc. (ALAB) Down 7.1% Since Last Earnings Report?"
    }
   ],
+  "AMAT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks"
+   }
+  ],
   "AMD": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street"
+    "title": "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears"
    }
   ],
   "AMGN": [
@@ -90,13 +103,7 @@
     "why": [
      "plunge"
     ],
-    "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus"
+    "title": "Broadcom Sinks 9% as Report Says OpenAI\u2019s Revenue Stalled at $50 Billion"
    }
   ],
   "COIN": [
@@ -122,6 +129,12 @@
    }
   ],
   "CRDO": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Credo Sinks 10% as Report of OpenAI Revenue Shortfall Hits AI Connectivity Stocks"
+   },
    {
     "why": [
      "earnings"
@@ -256,6 +269,14 @@
     "title": "Lumentum Sinks 14% in a Month. Its CEO Said Marvell\u2019s Numbers Would \u201cReally, Really Surprise.\u201d Did They?"
    }
   ],
+  "LRCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks"
+   }
+  ],
   "MDB": [
    {
     "why": [
@@ -304,6 +325,14 @@
     "title": "MRNA Stock In Spotlight: Deutsche Bank Downgrades Moderna To Sell, Sees Limited Upside At Current Valuation"
    }
   ],
+  "MRVL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Marvell Sinks 7% as OpenAI Revenue Shortfall Report Hits AI Chip Stocks"
+   }
+  ],
   "MSTR": [
    {
     "why": [
@@ -315,15 +344,15 @@
   "MU": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Should You Buy Micron Stock Before It Reports Earnings on Dec. 17?"
+    "title": "Micron Sinks 6% as Report of OpenAI Sales Shortfall Revives AI Spending Fears"
    },
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street"
+    "title": "Should You Buy Micron Stock Before It Reports Earnings on Dec. 17?"
    }
   ],
   "NOW": [
@@ -358,6 +387,14 @@
     "title": "Why Is Pfizer (PFE) Down 7.1% Since Last Earnings Report?"
    }
   ],
+  "QCOM": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?"
+   }
+  ],
   "RIVN": [
    {
     "why": [
@@ -387,6 +424,12 @@
     "why": [
      "earnings"
     ],
+    "title": "Snowflake Dropped More Than 7% Over 3 Months: This Wall Street Pro Says 60% Returns In Order After Post-Earnings Reconciliation"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Snowflake Stocks Fall 4.6% Despite Raised Guidance and Bigger Microsoft Deal"
    },
    {
@@ -395,12 +438,6 @@
      "plunge"
     ],
     "title": "Snowflake (SNOW) Stock Price Sinks As Q3 Results Expose AI Margin Strain"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "SNOW Q3 Earnings Miss Estimates, Robust AI Demand Drives Revenues"
    }
   ],
   "SNPS": [
@@ -431,6 +468,14 @@
      "plunge"
     ],
     "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks"
+   }
+  ],
+  "TWLO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Beat-and-Raise Q2 Financial Results Drive Twilio\u2019s (TWLO) Outperformance"
    }
   ]
  },
