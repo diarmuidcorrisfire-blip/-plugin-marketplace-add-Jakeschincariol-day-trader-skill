@@ -1,17 +1,19 @@
 {
  "ticker": "DBKd_EQ",
  "notify_at_eur": [
+  -15,
   0,
   5
  ],
  "active": true,
  "note": "user Dec 3 ~00:30 CET: 'don't set a sell at 5, just notify me when it's up 5 euro' + 'also notify me the second it goes positive'",
  "sell_order": {
-  "id": 61409626376,
-  "limit": 31.65,
+  "id": 61409633133,
+  "limit": 31.92,
   "qty": 157.76315373,
   "type": "GTC limit",
   "set": "2026-12-04",
-  "note": "user Dec 4 ~18:00 CET: 'Set the deutsche bank sell at 31.65' (break-even)"
- }
+  "note": "user Dec 4 ~18:30 CET: 'move to 31.92' (wins back the earlier -43.40 too); replaced the 31.65 order 61409626376"
+ },
+ "near_break_even_note": "user Dec 4 ~18:30 CET: 'notify me when it hits slightly below break even' -> alert once at -EUR 15 (about EUR 31.55)"
 }

@@ -527,7 +527,6 @@
  "us_note": "user ~15:40 CET Dec 2: 'ok go for one guaranteed 2500 trade' -> US replay odds >= 70% (nothing is guaranteed), one trade",
  "cash_note": "user, Dec 1 ~15:55 CET: 'I have only 800 cash today so you can do smaller trades with that' -> main bot back on EU (until 16:45) and US, sized to the ~EUR 800 free cash",
  "stop_note_2026-12-02": "user ~10:05 CET: 'ok stop for today that's two loses in a row'",
- "wait_until_sold": "DBKd_EQ",
  "after_sold": {
   "budget_eur": 1000,
   "risk_per_trade_eur": 10,
@@ -597,5 +596,6 @@
    2
   ],
   "note": "Fri 4 Dec 2026 ~15:50 CET the user: '4 bots all at 250 ... that buy 4 stocks, do it today, see if it works' -> four REAL bots (big1000, de1000, bot3, bot4), EUR 250 per trade each, EUR 1 / 1.5 / 2 targets after fees in tax-free German/Dutch stocks, max EUR 2.50 lost at the stop, stop at first loss, never the same stock as another bot, sold the same day. Today only (test)."
- }
+ },
+ "main_bot_note": "user Dec 4 ~18:30 CET: Bot A is the main bot at EUR 1,000 until Christmas; Deutsche Bank is held long-term so no waiting"
 }
