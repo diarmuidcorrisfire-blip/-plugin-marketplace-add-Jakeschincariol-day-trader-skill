@@ -7,23 +7,30 @@
   "AMD",
   "AMGN",
   "ANET",
+  "APP",
   "AVGO",
   "COIN",
   "CRCL",
   "CRDO",
   "CRM",
+  "CRWV",
+  "CVS",
   "DASH",
   "DDOG",
+  "DELL",
   "ETN",
   "F",
   "FCX",
+  "GLW",
   "HOOD",
   "INTC",
   "IREN",
   "KO",
   "LITE",
   "LRCX",
+  "MCD",
   "MDB",
+  "MELI",
   "MPC",
   "MRNA",
   "MRVL",
@@ -40,8 +47,8 @@
   "SNOW",
   "SNPS",
   "STX",
-  "TSLA",
-  "TWLO"
+  "TWLO",
+  "UBER"
  ],
  "news": {
   "ADBE": [
@@ -59,6 +66,12 @@
    }
   ],
   "ALAB": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Coherent Sinks 7%, Astera Labs Down 7% as OpenAI Revenue Shortfall Report Hits AI Optics"
+   },
    {
     "why": [
      "earnings"
@@ -98,6 +111,14 @@
     "title": "Why Is Arista Networks (ANET) Up 11.4% Since Last Earnings Report?"
    }
   ],
+  "APP": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "AppLovin (APP) Up 12.6% Since Last Earnings Report: Can It Continue?"
+   }
+  ],
   "AVGO": [
    {
     "why": [
@@ -117,15 +138,15 @@
   "CRCL": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
+    "title": "Why Is Circle Internet Group, Inc. (CRCL) Down 34.4% Since Last Earnings Report?"
    },
    {
     "why": [
      "plunge"
     ],
-    "title": "Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides"
+    "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
    }
   ],
   "CRDO": [
@@ -143,6 +164,12 @@
    }
   ],
   "CRM": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Salesforce Beat Earnings but Is Down 10% and Nearly 28% This Year. Where Does the Stock Go From Here?"
+   },
    {
     "why": [
      "earnings",
@@ -170,6 +197,22 @@
     "title": "Should Salesforce Stock Be in Your Portfolio Post Solid Q3 Earnings?"
    }
   ],
+  "CRWV": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "CoreWeave Sinks 11% as OpenAI Trails Internal Revenue Target"
+   }
+  ],
+  "CVS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is CVS Health (CVS) Up 4.9% Since Last Earnings Report?"
+   }
+  ],
   "DASH": [
    {
     "why": [
@@ -190,7 +233,21 @@
     "why": [
      "earnings"
     ],
+    "title": "Datadog (DDOG) Up 9.1% Since Last Earnings Report: Can It Continue?"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Datadog (DDOG) Cuts Guidance, Is The Stock Still A Bargain?"
+   }
+  ],
+  "DELL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Super Micro Sinks 6%, Dell Down 4% as Reported OpenAI Revenue Shortfall Hits AI Server Makers"
    }
   ],
   "ETN": [
@@ -215,6 +272,14 @@
      "plunge"
     ],
     "title": "FCX's Shares Tumble 27% in 3 Months: Buy, Sell or Hold the Stock?"
+   }
+  ],
+  "GLW": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Owens Corning (OC) Down 1.7% Since Last Earnings Report: Can It Rebound?"
    }
   ],
   "HOOD": [
@@ -277,6 +342,14 @@
     "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks"
    }
   ],
+  "MCD": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is McDonald's (MCD) Up 1.1% Since Last Earnings Report?"
+   }
+  ],
   "MDB": [
    {
     "why": [
@@ -301,6 +374,14 @@
      "earnings"
     ],
     "title": "Should You Invest in MongoDB Stock After Its Q3 Earnings Beat?"
+   }
+  ],
+  "MELI": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is MercadoLibre (MELI) Down 2.2% Since Last Earnings Report?"
    }
   ],
   "MPC": [
@@ -390,6 +471,12 @@
   "QCOM": [
    {
     "why": [
+     "earnings"
+    ],
+    "title": "Why Is Qualcomm (QCOM) Up 7.8% Since Last Earnings Report?"
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?"
@@ -412,6 +499,12 @@
    }
   ],
   "SMCI": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Super Micro Sinks 6%, Dell Down 4% as Reported OpenAI Revenue Shortfall Hits AI Server Makers"
+   },
    {
     "why": [
      "earnings"
@@ -462,20 +555,20 @@
     "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It\u2019s Not About Demand"
    }
   ],
-  "TSLA": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks"
-   }
-  ],
   "TWLO": [
    {
     "why": [
      "earnings"
     ],
     "title": "Beat-and-Raise Q2 Financial Results Drive Twilio\u2019s (TWLO) Outperformance"
+   }
+  ],
+  "UBER": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Uber (UBER) Down 5% Since Last Earnings Report: Can It Rebound?"
    }
   ]
  },
