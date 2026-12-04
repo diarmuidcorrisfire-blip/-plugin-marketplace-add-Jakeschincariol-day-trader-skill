@@ -37,9 +37,31 @@ def limit_price(entry, qty):
     return math.ceil((entry * qty + TARGET) / qty * 100) / 100
 
 
+FALLBACK = 0.50          # user, Fri 4 Dec ~16:05 CET: "if a stock looks to not hit the 3+ target aim for 50 cent"
+STALE_MIN = 15           # after this many minutes without the +3 fill (or from 17:10 CET), drop the limit to +0.50
+
+
+def lower_target(op):
+    lim = math.ceil((op["entry"] * op["qty"] + FALLBACK) / op["qty"] * 100) / 100
+    if op.get("limit_id"):
+        ap.t212("DELETE", f"/orders/{op['limit_id']}")
+        time.sleep(3)
+    code, o = ap.t212("POST", "/orders/limit", {"ticker": op["ticker"], "quantity": -round(op["qty"], 8),
+                                                 "limitPrice": lim, "timeValidity": "GOOD_TILL_CANCEL"})
+    if code == 200:
+        op.update(limit=lim, limit_id=o.get("id"), lowered=True)
+        ap.log("TARGET LOWERED to +EUR 0.50", ticker=op["ticker"], limit=lim, entry=op["entry"])
+    else:
+        ap.log("LIMIT SELL REJECTED - holding, no stop", status=code, resp=o, ticker=op["ticker"])
+
+
 def watch_until_sold(st):
     op = st["open"]
     while True:
+        age = (now() - dt.datetime.fromisoformat(op["opened_at"])).total_seconds() / 60
+        if not op.get("lowered") and (age >= STALE_MIN or now().time() >= dt.time(17, 10)) and op["ticker"] in ap.positions():
+            lower_target(op)
+            ap.save(STATE, st)
         pos = ap.positions()
         if op["ticker"] not in pos:
             px = ap.last_sell_fill(op["ticker"], op["opened_at"]) or op["limit"]
