@@ -90,6 +90,15 @@
    "cost_eur": 6036.7,
    "profit_alert": false,
    "loss_alert": true
+  },
+  "ASMLa_EQ": {
+   "name": "ASML",
+   "since": "2026-12-04T15:54:44.360+02:00",
+   "qty": 0.1591343,
+   "avg": 1256.8000739,
+   "cost_eur": 200.0,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
