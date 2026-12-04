@@ -5,5 +5,13 @@
   5
  ],
  "active": true,
- "note": "user Dec 3 ~00:30 CET: 'don't set a sell at 5, just notify me when it's up 5 euro' + 'also notify me the second it goes positive'"
+ "note": "user Dec 3 ~00:30 CET: 'don't set a sell at 5, just notify me when it's up 5 euro' + 'also notify me the second it goes positive'",
+ "sell_order": {
+  "id": 61409626376,
+  "limit": 31.65,
+  "qty": 157.76315373,
+  "type": "GTC limit",
+  "set": "2026-12-04",
+  "note": "user Dec 4 ~18:00 CET: 'Set the deutsche bank sell at 31.65' (break-even)"
+ }
 }
