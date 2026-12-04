@@ -215,6 +215,15 @@
    "cost_eur": 1000.0,
    "proceeds_eur": 1002.92,
    "profit_after_fees_eur": 2.92
+  },
+  {
+   "ticker": "DAId_EQ",
+   "name": "Mercedes-Benz",
+   "opened": "2026-12-04T16:52:36.362+02:00",
+   "closed": "2026-12-04T14:54:21.000Z",
+   "cost_eur": 1000.0,
+   "proceeds_eur": 1000.27,
+   "profit_after_fees_eur": 0.27
   }
  ]
 }
