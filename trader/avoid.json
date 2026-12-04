@@ -8,7 +8,9 @@
   "AMGN",
   "ANET",
   "APP",
+  "ARM",
   "AVGO",
+  "BAC",
   "COIN",
   "CRCL",
   "CRDO",
@@ -36,9 +38,9 @@
   "MRVL",
   "MSTR",
   "MU",
+  "NET",
   "NOW",
   "OKTA",
-  "ORCL",
   "PFE",
   "QCOM",
   "RIVN",
@@ -92,6 +94,12 @@
     "why": [
      "plunge"
     ],
+    "title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears"
    }
   ],
@@ -119,12 +127,28 @@
     "title": "AppLovin (APP) Up 12.6% Since Last Earnings Report: Can It Continue?"
    }
   ],
+  "ARM": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Arm Sinks 9% as OpenAI\u2019s Revenue Stalls Near $50 Billion, Nearly 20% Below Target"
+   }
+  ],
   "AVGO": [
    {
     "why": [
      "plunge"
     ],
     "title": "Broadcom Sinks 9% as Report Says OpenAI\u2019s Revenue Stalled at $50 Billion"
+   }
+  ],
+  "BAC": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade"
    }
   ],
   "COIN": [
@@ -176,19 +200,6 @@
      "plunge"
     ],
     "title": "Salesforce Stocks Plunge 10.38% as Fourth-Quarter Guidance Falls Short"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip?"
-   },
-   {
-    "why": [
-     "earnings",
-     "plunge"
-    ],
-    "title": "Salesforce (CRM) Stock Price Sinks As Q3 Results Flag Slower Growth"
    },
    {
     "why": [
@@ -259,6 +270,12 @@
    }
   ],
   "F": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "KBRA Releases Research \u2013 Ford Recall: Looking Under the Hood of Auto ABS"
+   },
    {
     "why": [
      "downgrade"
@@ -428,12 +445,14 @@
      "plunge"
     ],
     "title": "Micron Sinks 6% as Report of OpenAI Sales Shortfall Revives AI Spending Fears"
-   },
+   }
+  ],
+  "NET": [
    {
     "why": [
-     "earnings"
+     "legal"
     ],
-    "title": "Should You Buy Micron Stock Before It Reports Earnings on Dec. 17?"
+    "title": "Billionaire who sued Zuckerberg considers Amazon over Cloudflare"
    }
   ],
   "NOW": [
@@ -450,14 +469,6 @@
      "earnings"
     ],
     "title": "Okta (OKTA) Following Q3 Results And New Guidance Looks Fully Valued"
-   }
-  ],
-  "ORCL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Oracle Sinks 7% as OpenAI\u2019s Revenue Stalls at $50 Billion, Nearly 20% Below Target"
    }
   ],
   "PFE": [
