@@ -1,5 +1,38 @@
 {
- "open": null,
+ "open": {
+  "market": "EU",
+  "currency": "EUR",
+  "fx": 1.0835410356521606,
+  "ticker": "PHIAa_EQ",
+  "yahoo": "PHIA.AS",
+  "qty": 34.34,
+  "entry": 27.70005824,
+  "stop": 27.52,
+  "target": 27.79,
+  "date": "2026-12-04",
+  "opened_at": "2026-12-04T15:10:25+01:00",
+  "setup": {
+   "market": "EU",
+   "yahoo": "PHIA.AS",
+   "ticker": "PHIAa_EQ",
+   "signal_close": 27.66,
+   "or_high": 27.61,
+   "or_low": 27.44,
+   "stop": 27.52,
+   "bar": "14:53",
+   "chg_pct": 1.36,
+   "traded_value": 4177512.573310852
+  },
+  "replay": {
+   "target": 27.75,
+   "p_target": 0.6,
+   "p_stop": 0.356,
+   "sessions": 59,
+   "avg_eur": 0.102
+  },
+  "buy_order_id": 61402537595,
+  "stop_id": 61402537611
+ },
  "trades": [
   {
    "market": "EU",
@@ -464,7 +497,7 @@
   "2026-12-01": 4,
   "2026-12-02": 3,
   "2026-12-03": 1,
-  "2026-12-04": 3
+  "2026-12-04": 4
  },
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
