@@ -1041,6 +1041,27 @@
    "r": 1.43
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-04",
+   "ticker": "RHMd_EQ",
+   "yahoo": "RHM.DE",
+   "opened": "2026-12-04 10:14",
+   "entry": 799.1598,
+   "stop": 789.79,
+   "target": 808.21,
+   "qty": 0.09,
+   "fx": 1.08119797706604,
+   "replay": {
+    "target": 808.21,
+    "p_target": 0.479,
+    "p_stop": 0.461,
+    "sessions": 59,
+    "avg_eur": 0.015
+   },
+   "chg_pct": 4.39
+  }
+ },
  "backfilled_through": "2026-11-26"
 }
