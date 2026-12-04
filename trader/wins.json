@@ -116,7 +116,16 @@
    "exit": 57.57,
    "pnl_eur": 0.51,
    "reason": "profit limit filled"
+  },
+  {
+   "run": "nostop",
+   "ticker": "RHMd_EQ",
+   "date": "2026-12-04",
+   "entry": 800.50413223,
+   "exit": 800.92,
+   "pnl_eur": 0.5,
+   "reason": "profit limit filled"
   }
  ],
- "total_won_eur": 46.61
+ "total_won_eur": 47.11
 }

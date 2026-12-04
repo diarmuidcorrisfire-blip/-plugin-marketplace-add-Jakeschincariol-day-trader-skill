@@ -1,13 +1,5 @@
 {
- "open": {
-  "ticker": "RHMd_EQ",
-  "qty": 1.21,
-  "entry": 800.50413223,
-  "limit": 802.99,
-  "date": "2026-12-04",
-  "opened_at": "2026-12-04T16:19:20+01:00",
-  "limit_id": 61407472209
- },
+ "open": null,
  "trades": [
   {
    "ticker": "BMWd_EQ",
@@ -21,6 +13,19 @@
    "exit": 57.57,
    "pnl_eur": 0.51,
    "closed_at": "2026-12-04T16:18:42+01:00"
+  },
+  {
+   "ticker": "RHMd_EQ",
+   "qty": 1.21,
+   "entry": 800.50413223,
+   "limit": 800.92,
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04T16:19:20+01:00",
+   "limit_id": 61407479755,
+   "lowered": true,
+   "exit": 800.92,
+   "pnl_eur": 0.5,
+   "closed_at": "2026-12-04T16:54:11+01:00"
   }
  ]
 }
