@@ -17,4 +17,4 @@ while True:
         if pnl > MIN:
             print(f"POSITIVE {p['instrument']['name']} at {p['currentPrice']}: +EUR {pnl:.2f}")
             break
-    time.sleep(10)
+    time.sleep(30)

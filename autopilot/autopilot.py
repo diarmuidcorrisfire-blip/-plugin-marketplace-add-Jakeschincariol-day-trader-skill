@@ -90,11 +90,11 @@ def http(method, url, body=None, headers=None, timeout=20):
 def t212(method, path, body=None):
     # Placeholder credentials: the session proxy overwrites the Authorization header.
     s, d = 0, None
-    for _ in range(3):
+    for i in range(7):                                   # many watchers share one API key: back off on 429 instead of crashing
         s, d = http(method, T212 + path, body, {"Authorization": "Basic cHJveHk6aW5qZWN0ZWQ="})
         if s != 429:
             return s, d
-        time.sleep(6)
+        time.sleep(5 * (i + 1))
     return s, d
 
 
