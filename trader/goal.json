@@ -1,0 +1,9 @@
+{
+ "set": "2026-12-04",
+ "target_eur": 18500,
+ "by": "2026-12-24",
+ "start_value_eur": 16362.42,
+ "deposit_planned_eur": 500,
+ "path": {"deutsche_bank_break_even_eur": 31.65, "bots_per_day_eur": 10, "nvda_needed_usd": 163},
+ "note": "user Dec 4: aim for 18,500 by Christmas; adds max EUR 500 of own money"
+}
