@@ -3,10 +3,11 @@
   "ticker": "DAId_EQ",
   "qty": 25.76,
   "entry": 37.67003106,
-  "limit": 37.79,
+  "limit": 37.69,
   "date": "2026-12-04",
   "opened_at": "2026-12-04T16:54:51+01:00",
-  "limit_id": 61407490504
+  "limit_id": 61409602251,
+  "lowered": true
  },
  "trades": [
   {
