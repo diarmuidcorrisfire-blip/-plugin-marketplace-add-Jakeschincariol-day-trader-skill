@@ -98,7 +98,16 @@
    "exit": 51.59,
    "pnl_eur": 0.35,
    "reason": "stop-loss filled"
+  },
+  {
+   "run": "big1000",
+   "ticker": "PHIAa_EQ",
+   "date": "2026-12-04",
+   "entry": 27.70005824,
+   "exit": 27.77,
+   "pnl_eur": 2.4,
+   "reason": "target reached"
   }
  ],
- "total_won_eur": 43.7
+ "total_won_eur": 46.1
 }
