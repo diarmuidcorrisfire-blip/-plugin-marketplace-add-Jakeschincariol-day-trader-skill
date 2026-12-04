@@ -7,25 +7,30 @@
   "AMGN",
   "ANET",
   "AVGO",
+  "COIN",
   "CRCL",
   "CRDO",
   "CRM",
-  "CRWV",
   "DASH",
   "DDOG",
   "ETN",
+  "F",
   "FCX",
+  "HOOD",
   "INTC",
+  "IREN",
+  "KO",
   "LITE",
   "MDB",
   "MPC",
   "MRNA",
-  "MSFT",
   "MSTR",
   "MU",
   "NOW",
   "OKTA",
+  "ORCL",
   "PFE",
+  "RIVN",
   "SHOP",
   "SMCI",
   "SNOW",
@@ -35,6 +40,12 @@
  ],
  "news": {
   "ADBE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Gear Up for Adobe (ADBE) Q4 Earnings: Wall Street Estimates for Key Metrics"
+   },
    {
     "why": [
      "earnings"
@@ -56,12 +67,6 @@
      "plunge"
     ],
     "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target"
    }
   ],
   "AMGN": [
@@ -92,6 +97,14 @@
      "earnings"
     ],
     "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus"
+   }
+  ],
+  "COIN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Robinhood Falls 3%, Coinbase Sinks 10% as Bitcoin\u2019s Slide Hits Crypto Trading"
    }
   ],
   "CRCL": [
@@ -136,14 +149,12 @@
      "plunge"
     ],
     "title": "Salesforce (CRM) Stock Price Sinks As Q3 Results Flag Slower Growth"
-   }
-  ],
-  "CRWV": [
+   },
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target"
+    "title": "Should Salesforce Stock Be in Your Portfolio Post Solid Q3 Earnings?"
    }
   ],
   "DASH": [
@@ -177,6 +188,14 @@
     "title": "Eaton (ETN) Down 0.3% Since Last Earnings Report: Can It Rebound?"
    }
   ],
+  "F": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
+   }
+  ],
   "FCX": [
    {
     "why": [
@@ -185,7 +204,21 @@
     "title": "FCX's Shares Tumble 27% in 3 Months: Buy, Sell or Hold the Stock?"
    }
   ],
+  "HOOD": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Robinhood Falls 3%, Coinbase Sinks 10% as Bitcoin\u2019s Slide Hits Crypto Trading"
+   }
+  ],
   "INTC": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Intel Sinks 6% as Report That OpenAI Missed Its Revenue Target Hits AI Chip Stocks"
+   },
    {
     "why": [
      "plunge"
@@ -193,7 +226,29 @@
     "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks"
    }
   ],
+  "IREN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "IREN Sinks 9% as OpenAI Falls Behind Its Revenue Targets"
+   }
+  ],
+  "KO": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
+   }
+  ],
   "LITE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Lumentum Sinks 7% as OpenAI\u2019s Reported Revenue Shortfall Hits AI Stocks"
+   },
    {
     "why": [
      "plunge"
@@ -249,14 +304,6 @@
     "title": "MRNA Stock In Spotlight: Deutsche Bank Downgrades Moderna To Sell, Sees Limited Upside At Current Valuation"
    }
   ],
-  "MSFT": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Snowflake Stocks Fall 4.6% Despite Raised Guidance and Bigger Microsoft Deal"
-   }
-  ],
   "MSTR": [
    {
     "why": [
@@ -266,6 +313,12 @@
    }
   ],
   "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Should You Buy Micron Stock Before It Reports Earnings on Dec. 17?"
+   },
    {
     "why": [
      "plunge"
@@ -289,12 +342,28 @@
     "title": "Okta (OKTA) Following Q3 Results And New Guidance Looks Fully Valued"
    }
   ],
+  "ORCL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Oracle Sinks 7% as OpenAI\u2019s Revenue Stalls at $50 Billion, Nearly 20% Below Target"
+   }
+  ],
   "PFE": [
    {
     "why": [
      "earnings"
     ],
     "title": "Why Is Pfizer (PFE) Down 7.1% Since Last Earnings Report?"
+   }
+  ],
+  "RIVN": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
    }
   ],
   "SHOP": [

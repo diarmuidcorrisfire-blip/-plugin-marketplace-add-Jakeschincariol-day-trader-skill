@@ -3,10 +3,11 @@
   "ticker": "BMWd_EQ",
   "qty": 16.84,
   "entry": 57.53978622,
-  "limit": 57.72,
+  "limit": 57.57,
   "date": "2026-12-04",
   "opened_at": "2026-12-04T15:59:21+01:00",
-  "limit_id": 61407459656
+  "limit_id": 61407468895,
+  "lowered": true
  },
  "trades": []
 }
