@@ -389,13 +389,13 @@
  "zero_fee_note": "user ~15:50 CET Dec 2: 'try the 0 fee commissions orders' -> both EUR 2,500 bots on tax-free German/Dutch stocks for the rest of today (instead of the US trade)",
  "today_override": {
   "date": "2026-12-04",
-  "budget_eur": 1000,
-  "risk_per_trade_eur": 10,
+  "budget_eur": 250,
+  "risk_per_trade_eur": 2.5,
   "target_eur": [
-   3,
-   4.5,
-   6
+   1,
+   1.5,
+   2
   ],
-  "note": "user Fri Dec 4 morning: 'Let the bots trade 1000 today anyway' (Deutsche Bank still held; EU tax-free only, EUR 3-6 targets, EUR 10 max loss, capped by free cash)"
+  "note": "Fri 4 Dec 2026 ~15:50 CET the user: '4 bots all at 250 ... that buy 4 stocks, do it today, see if it works' -> four REAL bots (big1000, de1000, bot3, bot4), EUR 250 per trade each, EUR 1 / 1.5 / 2 targets after fees in tax-free German/Dutch stocks, max EUR 2.50 lost at the stop, stop at first loss, never the same stock as another bot, sold the same day. Today only (test)."
  }
 }

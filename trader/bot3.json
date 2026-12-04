@@ -1,0 +1,44 @@
+{
+ "_about": "Fri 4 Dec 2026 ~15:50 CET the user: '4 bots all at 250 ... that buy 4 stocks, do it today, see if it works' -> four REAL bots (big1000, de1000, bot3, bot4), EUR 250 per trade each, EUR 1 / 1.5 / 2 targets after fees in tax-free German/Dutch stocks, max EUR 2.50 lost at the stop, stop at first loss, never the same stock as another bot, sold the same day. Today only (test).",
+ "enabled": true,
+ "start_date": "2026-12-04",
+ "end_date": "2026-12-04",
+ "budget_eur": 250,
+ "risk_per_trade_eur": 2.5,
+ "min_risk_eur": 0.2,
+ "max_trades_per_day": 8,
+ "loss_cap_eur": 30,
+ "loss_cap_window_days": 31,
+ "never_trade": [
+  "NVDA_US_EQ",
+  "NVDd_EQ",
+  "NVDA",
+  "NVD.DE"
+ ],
+ "markets": {
+  "EU": {
+   "universe": "autopilot/zerotax_universe.json",
+   "tz": "Europe/Berlin",
+   "currency": "EUR",
+   "or": [
+    "09:00",
+    "09:15"
+   ],
+   "entry": [
+    "09:15",
+    "16:45"
+   ],
+   "flat_by": "17:05",
+   "min_price": 5,
+   "min_target_pct": 0,
+   "fx_fee_pct": 0,
+   "target_eur": [
+    1,
+    1.5,
+    2
+   ],
+   "min_p_target": 0.6
+  }
+ },
+ "stop_after_loss": true
+}
