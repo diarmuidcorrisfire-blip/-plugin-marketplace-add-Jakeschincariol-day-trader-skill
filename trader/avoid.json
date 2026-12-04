@@ -7,7 +7,6 @@
   "AMGN",
   "ANET",
   "AVGO",
-  "COST",
   "CRCL",
   "CRDO",
   "CRM",
@@ -16,7 +15,6 @@
   "ETN",
   "F",
   "FCX",
-  "IREN",
   "LITE",
   "MDB",
   "MPC",
@@ -94,14 +92,6 @@
     "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus"
    }
   ],
-  "COST": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco Wholesale Corporation Reports November Sales Results"
-   }
-  ],
   "CRCL": [
    {
     "why": [
@@ -149,12 +139,6 @@
      "plunge"
     ],
     "title": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce shares fall 6% as weaker guidance overshadows AI momentum"
    }
   ],
   "CRWV": [
@@ -166,6 +150,13 @@
    }
   ],
   "DASH": [
+   {
+    "why": [
+     "legal",
+     "risk"
+    ],
+    "title": "DoorDash Says AI Was Used in November Data Breach; Launches Probe"
+   },
    {
     "why": [
      "legal"
@@ -195,14 +186,6 @@
      "plunge"
     ],
     "title": "FCX's Shares Tumble 27% in 3 Months: Buy, Sell or Hold the Stock?"
-   }
-  ],
-  "IREN": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "IREN Stock Falls in Pre-Market as Top Analyst Cuts Price Target by 22% \u2014 Here\u2019s Why"
    }
   ],
   "LITE": [
