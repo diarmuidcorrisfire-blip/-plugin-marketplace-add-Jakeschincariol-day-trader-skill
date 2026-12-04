@@ -71,7 +71,16 @@
    "exit": 54.25,
    "pnl_eur": 4.75,
    "reason": "target reached"
+  },
+  {
+   "run": "big1000",
+   "ticker": "DTGd_EQ",
+   "date": "2026-12-04",
+   "entry": 46.01991258,
+   "exit": 46.2,
+   "pnl_eur": 3.71,
+   "reason": "target reached"
   }
  ],
- "total_won_eur": 36.19
+ "total_won_eur": 39.9
 }
