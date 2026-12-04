@@ -1,13 +1,18 @@
 {
- "open": {
-  "ticker": "BMWd_EQ",
-  "qty": 16.84,
-  "entry": 57.53978622,
-  "limit": 57.57,
-  "date": "2026-12-04",
-  "opened_at": "2026-12-04T15:59:21+01:00",
-  "limit_id": 61407468895,
-  "lowered": true
- },
- "trades": []
+ "open": null,
+ "trades": [
+  {
+   "ticker": "BMWd_EQ",
+   "qty": 16.84,
+   "entry": 57.53978622,
+   "limit": 57.57,
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04T15:59:21+01:00",
+   "limit_id": 61407468895,
+   "lowered": true,
+   "exit": 57.57,
+   "pnl_eur": 0.51,
+   "closed_at": "2026-12-04T16:18:42+01:00"
+  }
+ ]
 }

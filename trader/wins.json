@@ -107,7 +107,16 @@
    "exit": 27.77,
    "pnl_eur": 2.4,
    "reason": "target reached"
+  },
+  {
+   "run": "nostop",
+   "ticker": "BMWd_EQ",
+   "date": "2026-12-04",
+   "entry": 57.53978622,
+   "exit": 57.57,
+   "pnl_eur": 0.51,
+   "reason": "profit limit filled"
   }
  ],
- "total_won_eur": 46.1
+ "total_won_eur": 46.61
 }
