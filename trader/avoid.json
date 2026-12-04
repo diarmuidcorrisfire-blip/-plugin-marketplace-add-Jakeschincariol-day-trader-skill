@@ -19,7 +19,6 @@
   "MDB",
   "MPC",
   "MRNA",
-  "MSFT",
   "MSTR",
   "NOW",
   "OKTA",
@@ -29,7 +28,8 @@
   "SHOP",
   "SMCI",
   "SNOW",
-  "SNPS"
+  "SNPS",
+  "STX"
  ],
  "news": {
   "ADBE": [
@@ -54,12 +54,6 @@
      "plunge"
     ],
     "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Advanced Micro (AMD) Down 6.4% Since Last Earnings Report: Can It Rebound?"
    }
   ],
   "AMGN": [
@@ -244,14 +238,6 @@
     "title": "MRNA Stock In Spotlight: Deutsche Bank Downgrades Moderna To Sell, Sees Limited Upside At Current Valuation"
    }
   ],
-  "MSFT": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know"
-   }
-  ],
   "MSTR": [
    {
     "why": [
@@ -349,6 +335,14 @@
      "earnings"
     ],
     "title": "Synopsys (SNPS) Q4 Earnings Preview: What You Should Know Beyond the Headline Estimates"
+   }
+  ],
+  "STX": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It\u2019s Not About Demand"
    }
   ]
  },

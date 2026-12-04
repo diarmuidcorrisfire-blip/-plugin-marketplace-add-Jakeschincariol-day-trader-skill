@@ -1039,10 +1039,8 @@
    "closed": "2026-12-01 10:15",
    "pnl_eur": 0.934,
    "r": 1.43
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-04",
    "ticker": "RHMd_EQ",
@@ -1060,8 +1058,15 @@
     "sessions": 59,
     "avg_eur": 0.015
    },
-   "chg_pct": 4.39
+   "chg_pct": 4.39,
+   "source": "live",
+   "exit": 789.79,
+   "why": "stop",
+   "closed": "2026-12-04 11:00",
+   "pnl_eur": -0.843,
+   "r": -1.0
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
