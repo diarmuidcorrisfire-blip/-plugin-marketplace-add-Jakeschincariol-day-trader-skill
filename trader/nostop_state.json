@@ -1,5 +1,13 @@
 {
- "open": null,
+ "open": {
+  "ticker": "RHMd_EQ",
+  "qty": 1.21,
+  "entry": 800.50413223,
+  "limit": 802.99,
+  "date": "2026-12-04",
+  "opened_at": "2026-12-04T16:19:20+01:00",
+  "limit_id": 61407472209
+ },
  "trades": [
   {
    "ticker": "BMWd_EQ",
