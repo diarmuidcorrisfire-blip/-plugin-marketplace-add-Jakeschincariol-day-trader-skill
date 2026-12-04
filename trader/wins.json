@@ -89,7 +89,16 @@
    "exit": 19.325,
    "pnl_eur": 3.45,
    "reason": "target reached"
+  },
+  {
+   "run": "big1000",
+   "ticker": "BASd_EQ",
+   "date": "2026-12-04",
+   "entry": 51.56995413,
+   "exit": 51.59,
+   "pnl_eur": 0.35,
+   "reason": "stop-loss filled"
   }
  ],
- "total_won_eur": 43.35
+ "total_won_eur": 43.7
 }
