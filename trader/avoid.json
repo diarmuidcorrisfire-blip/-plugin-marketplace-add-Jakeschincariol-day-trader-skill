@@ -20,6 +20,7 @@
   "MDB",
   "MPC",
   "MRNA",
+  "MSFT",
   "MSTR",
   "MU",
   "NOW",
@@ -118,6 +119,13 @@
   "CRM": [
    {
     "why": [
+     "earnings",
+     "plunge"
+    ],
+    "title": "Salesforce Stocks Plunge 10.38% as Fourth-Quarter Guidance Falls Short"
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "Salesforce (CRM) Stock Slides After Q3 Earnings: Buy the Dip?"
@@ -128,12 +136,6 @@
      "plunge"
     ],
     "title": "Salesforce (CRM) Stock Price Sinks As Q3 Results Flag Slower Growth"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today"
    }
   ],
   "CRWV": [
@@ -247,18 +249,26 @@
     "title": "MRNA Stock In Spotlight: Deutsche Bank Downgrades Moderna To Sell, Sees Limited Upside At Current Valuation"
    }
   ],
+  "MSFT": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Snowflake Stocks Fall 4.6% Despite Raised Guidance and Bigger Microsoft Deal"
+   }
+  ],
   "MSTR": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge"
+    "title": "Strategy Stocks Plunge 14.92% as Bitcoin Sinks to a Two-Year Low on Encryption Fears"
    },
    {
     "why": [
      "plunge"
     ],
-    "title": "Elon Musk Calls the Encryption Push \u2018Very Important\u2019 as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+    "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge"
    }
   ],
   "MU": [
@@ -318,6 +328,12 @@
    }
   ],
   "SNOW": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Snowflake Stocks Fall 4.6% Despite Raised Guidance and Bigger Microsoft Deal"
+   },
    {
     "why": [
      "earnings",
