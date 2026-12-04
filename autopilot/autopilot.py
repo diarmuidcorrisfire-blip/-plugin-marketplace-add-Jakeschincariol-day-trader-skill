@@ -498,7 +498,10 @@ def manage_open(state, cfg, now, pos):
     mk = {**cfg["markets"][op.get("market", "EU")], "name": op.get("market", "EU")}
     p = pos.get(op["ticker"])
     if not p or p["quantity"] < op["qty"] * 0.999:
-        close_trade(state, mk, last_sell_fill(op["ticker"], op["date"]) or op["stop"], "stop-loss filled")
+        if op.get("be_done"):
+            op["not_counted_as_loss"] = True          # a break-even exit is a scratch, not a losing trade
+        close_trade(state, mk, last_sell_fill(op["ticker"], op["date"]) or op["stop"],
+                    "break-even stop" if op.get("be_done") else "stop-loss filled")
         return
     price = p["currentPrice"]
     now_l = now.astimezone(ZoneInfo(mk["tz"]))
@@ -510,6 +513,29 @@ def manage_open(state, cfg, now, pos):
         reason = "target reached"
     elif now_l.time() >= flat or now_l.date().isoformat() != op["date"]:
         reason = "flat by close"
+    be = cfg.get("breakeven_at_r")                    # pro rule (user, Dec 4): once +be R up, move the stop to break-even
+    if not reason and be and not op.get("be_done") and not op.get("no_stop") and not DRY:
+        risk0 = op.get("stop0", op["stop"])
+        op.setdefault("stop0", risk0)
+        if op["entry"] > risk0 and price >= op["entry"] + be * (op["entry"] - risk0):
+            fee = mk.get("fx_fee_pct", 0) / 100
+            be_px = math.ceil(op["entry"] * (1 + fee) / (1 - fee) * 100) / 100 + 0.01   # covers both currency fees
+            if be_px < price:
+                if op.get("stop_id"):
+                    t212("DELETE", f"/orders/{op['stop_id']}")
+                    time.sleep(2)
+                s, d = t212("POST", "/orders/stop", {"ticker": op["ticker"], "quantity": -op["qty"],
+                                                      "stopPrice": be_px, "timeValidity": "DAY"})
+                if s == 200:
+                    op.update(stop=be_px, stop_id=d["id"], be_done=True)
+                    log("STOP MOVED TO BREAK-EVEN", ticker=op["ticker"], stop=be_px, price=price, entry=op["entry"])
+                else:
+                    s2, d2 = t212("POST", "/orders/stop", {"ticker": op["ticker"], "quantity": -op["qty"],
+                                                            "stopPrice": op["stop"], "timeValidity": "DAY"})
+                    op["stop_id"] = d2["id"] if s2 == 200 else None
+                    op["be_done"] = True
+                    log("break-even stop rejected - original stop kept", status=s, resp=d, restored=s2)
+                return
     if not reason:
         log("holding", quiet=True, ticker=op["ticker"], price=price, entry=op["entry"], stop=op["stop"],
             target=op["target"], open_pnl=round((price - op["entry"]) * op["qty"], 2))

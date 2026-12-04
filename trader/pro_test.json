@@ -1,0 +1,966 @@
+{
+ "symbols": 63,
+ "dax_days": 60,
+ "variants": [
+  {
+   "filters": "be",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.712,
+   "total_eur": 134.96,
+   "avg_eur": 2.287,
+   "avg_r": 0.304,
+   "worst_drawdown_eur": -19.81,
+   "exits": {
+    "target": 22,
+    "stop": 17,
+    "close": 2
+   }
+  },
+  {
+   "filters": "vwap+be",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.712,
+   "total_eur": 134.96,
+   "avg_eur": 2.287,
+   "avg_r": 0.304,
+   "worst_drawdown_eur": -19.81,
+   "exits": {
+    "target": 22,
+    "stop": 17,
+    "close": 2
+   }
+  },
+  {
+   "filters": "midday+be",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.712,
+   "total_eur": 134.96,
+   "avg_eur": 2.287,
+   "avg_r": 0.304,
+   "worst_drawdown_eur": -19.81,
+   "exits": {
+    "target": 22,
+    "stop": 17,
+    "close": 2
+   }
+  },
+  {
+   "filters": "vwap+midday+be",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.712,
+   "total_eur": 134.96,
+   "avg_eur": 2.287,
+   "avg_r": 0.304,
+   "worst_drawdown_eur": -19.81,
+   "exits": {
+    "target": 22,
+    "stop": 17,
+    "close": 2
+   }
+  },
+  {
+   "filters": "be",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.712,
+   "total_eur": 119.59,
+   "avg_eur": 2.027,
+   "avg_r": 0.253,
+   "worst_drawdown_eur": -12.52,
+   "exits": {
+    "target": 32,
+    "stop": 17,
+    "close": 0
+   }
+  },
+  {
+   "filters": "vwap+be",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.712,
+   "total_eur": 119.59,
+   "avg_eur": 2.027,
+   "avg_r": 0.253,
+   "worst_drawdown_eur": -12.52,
+   "exits": {
+    "target": 32,
+    "stop": 17,
+    "close": 0
+   }
+  },
+  {
+   "filters": "midday+be",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.712,
+   "total_eur": 119.59,
+   "avg_eur": 2.027,
+   "avg_r": 0.253,
+   "worst_drawdown_eur": -12.52,
+   "exits": {
+    "target": 32,
+    "stop": 17,
+    "close": 0
+   }
+  },
+  {
+   "filters": "vwap+midday+be",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.712,
+   "total_eur": 119.59,
+   "avg_eur": 2.027,
+   "avg_r": 0.253,
+   "worst_drawdown_eur": -12.52,
+   "exits": {
+    "target": 32,
+    "stop": 17,
+    "close": 0
+   }
+  },
+  {
+   "filters": "current rules",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.627,
+   "total_eur": 113.53,
+   "avg_eur": 1.924,
+   "avg_r": 0.241,
+   "worst_drawdown_eur": -21.82,
+   "exits": {
+    "target": 36,
+    "stop": 21,
+    "close": 2
+   }
+  },
+  {
+   "filters": "vwap",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.627,
+   "total_eur": 113.53,
+   "avg_eur": 1.924,
+   "avg_r": 0.241,
+   "worst_drawdown_eur": -21.82,
+   "exits": {
+    "target": 36,
+    "stop": 21,
+    "close": 2
+   }
+  },
+  {
+   "filters": "midday",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.627,
+   "total_eur": 113.53,
+   "avg_eur": 1.924,
+   "avg_r": 0.241,
+   "worst_drawdown_eur": -21.82,
+   "exits": {
+    "target": 36,
+    "stop": 21,
+    "close": 2
+   }
+  },
+  {
+   "filters": "vwap+midday",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.627,
+   "total_eur": 113.53,
+   "avg_eur": 1.924,
+   "avg_r": 0.241,
+   "worst_drawdown_eur": -21.82,
+   "exits": {
+    "target": 36,
+    "stop": 21,
+    "close": 2
+   }
+  },
+  {
+   "filters": "current rules",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.525,
+   "total_eur": 106.31,
+   "avg_eur": 1.802,
+   "avg_r": 0.245,
+   "worst_drawdown_eur": -22.34,
+   "exits": {
+    "target": 24,
+    "stop": 24,
+    "close": 11
+   }
+  },
+  {
+   "filters": "vwap",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.525,
+   "total_eur": 106.31,
+   "avg_eur": 1.802,
+   "avg_r": 0.245,
+   "worst_drawdown_eur": -22.34,
+   "exits": {
+    "target": 24,
+    "stop": 24,
+    "close": 11
+   }
+  },
+  {
+   "filters": "midday",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.525,
+   "total_eur": 106.31,
+   "avg_eur": 1.802,
+   "avg_r": 0.245,
+   "worst_drawdown_eur": -22.34,
+   "exits": {
+    "target": 24,
+    "stop": 24,
+    "close": 11
+   }
+  },
+  {
+   "filters": "vwap+midday",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.525,
+   "total_eur": 106.31,
+   "avg_eur": 1.802,
+   "avg_r": 0.245,
+   "worst_drawdown_eur": -22.34,
+   "exits": {
+    "target": 24,
+    "stop": 24,
+    "close": 11
+   }
+  },
+  {
+   "filters": "rv+midday+be",
+   "target_r": 1.5,
+   "trades": 50,
+   "win_rate": 0.68,
+   "total_eur": 58.46,
+   "avg_eur": 1.169,
+   "avg_r": 0.145,
+   "worst_drawdown_eur": -25.43,
+   "exits": {
+    "target": 13,
+    "stop": 13,
+    "close": 3
+   }
+  },
+  {
+   "filters": "vwap+rv+midday+be",
+   "target_r": 1.5,
+   "trades": 50,
+   "win_rate": 0.68,
+   "total_eur": 58.46,
+   "avg_eur": 1.169,
+   "avg_r": 0.145,
+   "worst_drawdown_eur": -25.43,
+   "exits": {
+    "target": 13,
+    "stop": 13,
+    "close": 3
+   }
+  },
+  {
+   "filters": "rv+midday+be",
+   "target_r": 1.0,
+   "trades": 50,
+   "win_rate": 0.68,
+   "total_eur": 56.59,
+   "avg_eur": 1.132,
+   "avg_r": 0.134,
+   "worst_drawdown_eur": -27.54,
+   "exits": {
+    "target": 20,
+    "stop": 13,
+    "close": 2
+   }
+  },
+  {
+   "filters": "vwap+rv+midday+be",
+   "target_r": 1.0,
+   "trades": 50,
+   "win_rate": 0.68,
+   "total_eur": 56.59,
+   "avg_eur": 1.132,
+   "avg_r": 0.134,
+   "worst_drawdown_eur": -27.54,
+   "exits": {
+    "target": 20,
+    "stop": 13,
+    "close": 2
+   }
+  },
+  {
+   "filters": "mkt+midday+be",
+   "target_r": 1.5,
+   "trades": 52,
+   "win_rate": 0.654,
+   "total_eur": 50.06,
+   "avg_eur": 0.963,
+   "avg_r": 0.116,
+   "worst_drawdown_eur": -29.05,
+   "exits": {
+    "target": 13,
+    "stop": 16,
+    "close": 5
+   }
+  },
+  {
+   "filters": "vwap+mkt+midday+be",
+   "target_r": 1.5,
+   "trades": 52,
+   "win_rate": 0.654,
+   "total_eur": 50.06,
+   "avg_eur": 0.963,
+   "avg_r": 0.116,
+   "worst_drawdown_eur": -29.05,
+   "exits": {
+    "target": 13,
+    "stop": 16,
+    "close": 5
+   }
+  },
+  {
+   "filters": "mkt+be",
+   "target_r": 1.5,
+   "trades": 53,
+   "win_rate": 0.642,
+   "total_eur": 44.02,
+   "avg_eur": 0.831,
+   "avg_r": 0.094,
+   "worst_drawdown_eur": -29.05,
+   "exits": {
+    "target": 13,
+    "stop": 17,
+    "close": 5
+   }
+  },
+  {
+   "filters": "vwap+mkt+be",
+   "target_r": 1.5,
+   "trades": 53,
+   "win_rate": 0.642,
+   "total_eur": 44.02,
+   "avg_eur": 0.831,
+   "avg_r": 0.094,
+   "worst_drawdown_eur": -29.05,
+   "exits": {
+    "target": 13,
+    "stop": 17,
+    "close": 5
+   }
+  },
+  {
+   "filters": "mkt+midday",
+   "target_r": 1.0,
+   "trades": 52,
+   "win_rate": 0.538,
+   "total_eur": 43.45,
+   "avg_eur": 0.836,
+   "avg_r": 0.102,
+   "worst_drawdown_eur": -38.48,
+   "exits": {
+    "target": 27,
+    "stop": 21,
+    "close": 4
+   }
+  },
+  {
+   "filters": "vwap+mkt+midday",
+   "target_r": 1.0,
+   "trades": 52,
+   "win_rate": 0.538,
+   "total_eur": 43.45,
+   "avg_eur": 0.836,
+   "avg_r": 0.102,
+   "worst_drawdown_eur": -38.48,
+   "exits": {
+    "target": 27,
+    "stop": 21,
+    "close": 4
+   }
+  },
+  {
+   "filters": "mkt+midday+be",
+   "target_r": 1.0,
+   "trades": 52,
+   "win_rate": 0.654,
+   "total_eur": 43.44,
+   "avg_eur": 0.835,
+   "avg_r": 0.106,
+   "worst_drawdown_eur": -32.95,
+   "exits": {
+    "target": 21,
+    "stop": 16,
+    "close": 3
+   }
+  },
+  {
+   "filters": "vwap+mkt+midday+be",
+   "target_r": 1.0,
+   "trades": 52,
+   "win_rate": 0.654,
+   "total_eur": 43.44,
+   "avg_eur": 0.835,
+   "avg_r": 0.106,
+   "worst_drawdown_eur": -32.95,
+   "exits": {
+    "target": 21,
+    "stop": 16,
+    "close": 3
+   }
+  },
+  {
+   "filters": "rv+be",
+   "target_r": 1.5,
+   "trades": 50,
+   "win_rate": 0.66,
+   "total_eur": 42.73,
+   "avg_eur": 0.855,
+   "avg_r": 0.081,
+   "worst_drawdown_eur": -25.43,
+   "exits": {
+    "target": 12,
+    "stop": 15,
+    "close": 2
+   }
+  },
+  {
+   "filters": "vwap+rv+be",
+   "target_r": 1.5,
+   "trades": 50,
+   "win_rate": 0.66,
+   "total_eur": 42.73,
+   "avg_eur": 0.855,
+   "avg_r": 0.081,
+   "worst_drawdown_eur": -25.43,
+   "exits": {
+    "target": 12,
+    "stop": 15,
+    "close": 2
+   }
+  },
+  {
+   "filters": "rv+be",
+   "target_r": 1.0,
+   "trades": 50,
+   "win_rate": 0.66,
+   "total_eur": 42.51,
+   "avg_eur": 0.85,
+   "avg_r": 0.08,
+   "worst_drawdown_eur": -27.54,
+   "exits": {
+    "target": 19,
+    "stop": 15,
+    "close": 1
+   }
+  },
+  {
+   "filters": "vwap+rv+be",
+   "target_r": 1.0,
+   "trades": 50,
+   "win_rate": 0.66,
+   "total_eur": 42.51,
+   "avg_eur": 0.85,
+   "avg_r": 0.08,
+   "worst_drawdown_eur": -27.54,
+   "exits": {
+    "target": 19,
+    "stop": 15,
+    "close": 1
+   }
+  },
+  {
+   "filters": "mkt",
+   "target_r": 1.0,
+   "trades": 53,
+   "win_rate": 0.528,
+   "total_eur": 39.72,
+   "avg_eur": 0.75,
+   "avg_r": 0.08,
+   "worst_drawdown_eur": -38.48,
+   "exits": {
+    "target": 27,
+    "stop": 22,
+    "close": 4
+   }
+  },
+  {
+   "filters": "vwap+mkt",
+   "target_r": 1.0,
+   "trades": 53,
+   "win_rate": 0.528,
+   "total_eur": 39.72,
+   "avg_eur": 0.75,
+   "avg_r": 0.08,
+   "worst_drawdown_eur": -38.48,
+   "exits": {
+    "target": 27,
+    "stop": 22,
+    "close": 4
+   }
+  },
+  {
+   "filters": "mkt+be",
+   "target_r": 1.0,
+   "trades": 53,
+   "win_rate": 0.642,
+   "total_eur": 39.71,
+   "avg_eur": 0.749,
+   "avg_r": 0.084,
+   "worst_drawdown_eur": -32.95,
+   "exits": {
+    "target": 21,
+    "stop": 17,
+    "close": 3
+   }
+  },
+  {
+   "filters": "vwap+mkt+be",
+   "target_r": 1.0,
+   "trades": 53,
+   "win_rate": 0.642,
+   "total_eur": 39.71,
+   "avg_eur": 0.749,
+   "avg_r": 0.084,
+   "worst_drawdown_eur": -32.95,
+   "exits": {
+    "target": 21,
+    "stop": 17,
+    "close": 3
+   }
+  },
+  {
+   "filters": "mkt+midday",
+   "target_r": 1.5,
+   "trades": 52,
+   "win_rate": 0.442,
+   "total_eur": 35.69,
+   "avg_eur": 0.686,
+   "avg_r": 0.079,
+   "worst_drawdown_eur": -38.57,
+   "exits": {
+    "target": 18,
+    "stop": 25,
+    "close": 9
+   }
+  },
+  {
+   "filters": "vwap+mkt+midday",
+   "target_r": 1.5,
+   "trades": 52,
+   "win_rate": 0.442,
+   "total_eur": 35.69,
+   "avg_eur": 0.686,
+   "avg_r": 0.079,
+   "worst_drawdown_eur": -38.57,
+   "exits": {
+    "target": 18,
+    "stop": 25,
+    "close": 9
+   }
+  },
+  {
+   "filters": "mkt",
+   "target_r": 1.5,
+   "trades": 53,
+   "win_rate": 0.434,
+   "total_eur": 27.43,
+   "avg_eur": 0.518,
+   "avg_r": 0.058,
+   "worst_drawdown_eur": -38.57,
+   "exits": {
+    "target": 18,
+    "stop": 26,
+    "close": 9
+   }
+  },
+  {
+   "filters": "vwap+mkt",
+   "target_r": 1.5,
+   "trades": 53,
+   "win_rate": 0.434,
+   "total_eur": 27.43,
+   "avg_eur": 0.518,
+   "avg_r": 0.058,
+   "worst_drawdown_eur": -38.57,
+   "exits": {
+    "target": 18,
+    "stop": 26,
+    "close": 9
+   }
+  },
+  {
+   "filters": "rv+midday",
+   "target_r": 1.5,
+   "trades": 50,
+   "win_rate": 0.4,
+   "total_eur": 14.18,
+   "avg_eur": 0.284,
+   "avg_r": 0.045,
+   "worst_drawdown_eur": -43.48,
+   "exits": {
+    "target": 17,
+    "stop": 23,
+    "close": 10
+   }
+  },
+  {
+   "filters": "vwap+rv+midday",
+   "target_r": 1.5,
+   "trades": 50,
+   "win_rate": 0.4,
+   "total_eur": 14.18,
+   "avg_eur": 0.284,
+   "avg_r": 0.045,
+   "worst_drawdown_eur": -43.48,
+   "exits": {
+    "target": 17,
+    "stop": 23,
+    "close": 10
+   }
+  },
+  {
+   "filters": "rv+midday",
+   "target_r": 1.0,
+   "trades": 50,
+   "win_rate": 0.48,
+   "total_eur": 8.03,
+   "avg_eur": 0.161,
+   "avg_r": 0.005,
+   "worst_drawdown_eur": -31.9,
+   "exits": {
+    "target": 23,
+    "stop": 21,
+    "close": 6
+   }
+  },
+  {
+   "filters": "vwap+rv+midday",
+   "target_r": 1.0,
+   "trades": 50,
+   "win_rate": 0.48,
+   "total_eur": 8.03,
+   "avg_eur": 0.161,
+   "avg_r": 0.005,
+   "worst_drawdown_eur": -31.9,
+   "exits": {
+    "target": 23,
+    "stop": 21,
+    "close": 6
+   }
+  },
+  {
+   "filters": "rv",
+   "target_r": 1.5,
+   "trades": 50,
+   "win_rate": 0.38,
+   "total_eur": -1.55,
+   "avg_eur": -0.031,
+   "avg_r": -0.019,
+   "worst_drawdown_eur": -48.72,
+   "exits": {
+    "target": 16,
+    "stop": 25,
+    "close": 9
+   }
+  },
+  {
+   "filters": "vwap+rv",
+   "target_r": 1.5,
+   "trades": 50,
+   "win_rate": 0.38,
+   "total_eur": -1.55,
+   "avg_eur": -0.031,
+   "avg_r": -0.019,
+   "worst_drawdown_eur": -48.72,
+   "exits": {
+    "target": 16,
+    "stop": 25,
+    "close": 9
+   }
+  },
+  {
+   "filters": "rv",
+   "target_r": 1.0,
+   "trades": 50,
+   "win_rate": 0.46,
+   "total_eur": -6.05,
+   "avg_eur": -0.121,
+   "avg_r": -0.049,
+   "worst_drawdown_eur": -35.53,
+   "exits": {
+    "target": 22,
+    "stop": 23,
+    "close": 5
+   }
+  },
+  {
+   "filters": "vwap+rv",
+   "target_r": 1.0,
+   "trades": 50,
+   "win_rate": 0.46,
+   "total_eur": -6.05,
+   "avg_eur": -0.121,
+   "avg_r": -0.049,
+   "worst_drawdown_eur": -35.53,
+   "exits": {
+    "target": 22,
+    "stop": 23,
+    "close": 5
+   }
+  },
+  {
+   "filters": "mkt+rv+midday+be",
+   "target_r": 1.0,
+   "trades": 42,
+   "win_rate": 0.476,
+   "total_eur": -50.81,
+   "avg_eur": -1.21,
+   "avg_r": -0.203,
+   "worst_drawdown_eur": -51.33,
+   "exits": {
+    "target": 11,
+    "stop": 19,
+    "close": 3
+   }
+  },
+  {
+   "filters": "vwap+mkt+rv+midday+be",
+   "target_r": 1.0,
+   "trades": 42,
+   "win_rate": 0.476,
+   "total_eur": -50.81,
+   "avg_eur": -1.21,
+   "avg_r": -0.203,
+   "worst_drawdown_eur": -51.33,
+   "exits": {
+    "target": 11,
+    "stop": 19,
+    "close": 3
+   }
+  },
+  {
+   "filters": "mkt+rv+be",
+   "target_r": 1.0,
+   "trades": 42,
+   "win_rate": 0.452,
+   "total_eur": -59.65,
+   "avg_eur": -1.42,
+   "avg_r": -0.254,
+   "worst_drawdown_eur": -60.17,
+   "exits": {
+    "target": 10,
+    "stop": 20,
+    "close": 3
+   }
+  },
+  {
+   "filters": "vwap+mkt+rv+be",
+   "target_r": 1.0,
+   "trades": 42,
+   "win_rate": 0.452,
+   "total_eur": -59.65,
+   "avg_eur": -1.42,
+   "avg_r": -0.254,
+   "worst_drawdown_eur": -60.17,
+   "exits": {
+    "target": 10,
+    "stop": 20,
+    "close": 3
+   }
+  },
+  {
+   "filters": "mkt+rv+midday+be",
+   "target_r": 1.5,
+   "trades": 42,
+   "win_rate": 0.476,
+   "total_eur": -59.72,
+   "avg_eur": -1.422,
+   "avg_r": -0.226,
+   "worst_drawdown_eur": -60.23,
+   "exits": {
+    "target": 6,
+    "stop": 19,
+    "close": 4
+   }
+  },
+  {
+   "filters": "vwap+mkt+rv+midday+be",
+   "target_r": 1.5,
+   "trades": 42,
+   "win_rate": 0.476,
+   "total_eur": -59.72,
+   "avg_eur": -1.422,
+   "avg_r": -0.226,
+   "worst_drawdown_eur": -60.23,
+   "exits": {
+    "target": 6,
+    "stop": 19,
+    "close": 4
+   }
+  },
+  {
+   "filters": "mkt+rv+be",
+   "target_r": 1.5,
+   "trades": 42,
+   "win_rate": 0.452,
+   "total_eur": -70.2,
+   "avg_eur": -1.672,
+   "avg_r": -0.289,
+   "worst_drawdown_eur": -70.72,
+   "exits": {
+    "target": 5,
+    "stop": 20,
+    "close": 4
+   }
+  },
+  {
+   "filters": "vwap+mkt+rv+be",
+   "target_r": 1.5,
+   "trades": 42,
+   "win_rate": 0.452,
+   "total_eur": -70.2,
+   "avg_eur": -1.672,
+   "avg_r": -0.289,
+   "worst_drawdown_eur": -70.72,
+   "exits": {
+    "target": 5,
+    "stop": 20,
+    "close": 4
+   }
+  },
+  {
+   "filters": "mkt+rv+midday",
+   "target_r": 1.5,
+   "trades": 42,
+   "win_rate": 0.262,
+   "total_eur": -76.81,
+   "avg_eur": -1.829,
+   "avg_r": -0.27,
+   "worst_drawdown_eur": -76.81,
+   "exits": {
+    "target": 9,
+    "stop": 24,
+    "close": 9
+   }
+  },
+  {
+   "filters": "vwap+mkt+rv+midday",
+   "target_r": 1.5,
+   "trades": 42,
+   "win_rate": 0.262,
+   "total_eur": -76.81,
+   "avg_eur": -1.829,
+   "avg_r": -0.27,
+   "worst_drawdown_eur": -76.81,
+   "exits": {
+    "target": 9,
+    "stop": 24,
+    "close": 9
+   }
+  },
+  {
+   "filters": "mkt+rv+midday",
+   "target_r": 1.0,
+   "trades": 42,
+   "win_rate": 0.31,
+   "total_eur": -77.81,
+   "avg_eur": -1.853,
+   "avg_r": -0.295,
+   "worst_drawdown_eur": -77.81,
+   "exits": {
+    "target": 13,
+    "stop": 23,
+    "close": 6
+   }
+  },
+  {
+   "filters": "vwap+mkt+rv+midday",
+   "target_r": 1.0,
+   "trades": 42,
+   "win_rate": 0.31,
+   "total_eur": -77.81,
+   "avg_eur": -1.853,
+   "avg_r": -0.295,
+   "worst_drawdown_eur": -77.81,
+   "exits": {
+    "target": 13,
+    "stop": 23,
+    "close": 6
+   }
+  },
+  {
+   "filters": "mkt+rv",
+   "target_r": 1.0,
+   "trades": 42,
+   "win_rate": 0.286,
+   "total_eur": -86.65,
+   "avg_eur": -2.063,
+   "avg_r": -0.346,
+   "worst_drawdown_eur": -86.65,
+   "exits": {
+    "target": 12,
+    "stop": 24,
+    "close": 6
+   }
+  },
+  {
+   "filters": "vwap+mkt+rv",
+   "target_r": 1.0,
+   "trades": 42,
+   "win_rate": 0.286,
+   "total_eur": -86.65,
+   "avg_eur": -2.063,
+   "avg_r": -0.346,
+   "worst_drawdown_eur": -86.65,
+   "exits": {
+    "target": 12,
+    "stop": 24,
+    "close": 6
+   }
+  },
+  {
+   "filters": "mkt+rv",
+   "target_r": 1.5,
+   "trades": 42,
+   "win_rate": 0.238,
+   "total_eur": -87.3,
+   "avg_eur": -2.079,
+   "avg_r": -0.333,
+   "worst_drawdown_eur": -87.3,
+   "exits": {
+    "target": 8,
+    "stop": 25,
+    "close": 9
+   }
+  },
+  {
+   "filters": "vwap+mkt+rv",
+   "target_r": 1.5,
+   "trades": 42,
+   "win_rate": 0.238,
+   "total_eur": -87.3,
+   "avg_eur": -2.079,
+   "avg_r": -0.333,
+   "worst_drawdown_eur": -87.3,
+   "exits": {
+    "target": 8,
+    "stop": 25,
+    "close": 9
+   }
+  }
+ ]
+}
