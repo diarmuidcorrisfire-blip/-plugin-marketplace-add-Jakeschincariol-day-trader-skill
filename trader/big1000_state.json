@@ -2,36 +2,36 @@
  "open": {
   "market": "EU",
   "currency": "EUR",
-  "fx": 1.0816657543182373,
-  "ticker": "DTGd_EQ",
-  "yahoo": "DTG.DE",
-  "qty": 20.59,
-  "entry": 46.01991258,
-  "stop": 45.84,
-  "target": 46.24,
+  "fx": 1.0806137323379517,
+  "ticker": "EOANd_EQ",
+  "yahoo": "EOAN.DE",
+  "qty": 49.28,
+  "entry": 19.25507305,
+  "stop": 19.17,
+  "target": 19.32,
   "date": "2026-12-04",
-  "opened_at": "2026-12-04T09:36:37+01:00",
+  "opened_at": "2026-12-04T11:05:25+01:00",
   "setup": {
    "market": "EU",
-   "yahoo": "DTG.DE",
-   "ticker": "DTGd_EQ",
-   "signal_close": 46.13,
-   "or_high": 46.07,
-   "or_low": 45.62,
-   "stop": 45.84,
-   "bar": "09:21",
-   "chg_pct": 0.83,
-   "traded_value": 1298244.4433631897
+   "yahoo": "EOAN.DE",
+   "ticker": "EOANd_EQ",
+   "signal_close": 19.275,
+   "or_high": 19.25,
+   "or_low": 19.105,
+   "stop": 19.17,
+   "bar": "10:48",
+   "chg_pct": 1.13,
+   "traded_value": 3065717.7007255554
   },
   "replay": {
-   "target": 46.35,
-   "p_target": 0.659,
-   "p_stop": 0.337,
+   "target": 19.34,
+   "p_target": 0.618,
+   "p_stop": 0.358,
    "sessions": 59,
-   "avg_eur": 0.969
+   "avg_eur": 0.111
   },
-  "buy_order_id": 61400576649,
-  "stop_id": 61400576666
+  "buy_order_id": 61400596456,
+  "stop_id": 61400596498
  },
  "trades": [
   {
@@ -376,6 +376,44 @@
    "pnl_eur": -3.02,
    "exit_reason": "stop-loss filled",
    "closed_at": "2026-12-03T15:32:06+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0816657543182373,
+   "ticker": "DTGd_EQ",
+   "yahoo": "DTG.DE",
+   "qty": 20.59,
+   "entry": 46.01991258,
+   "stop": 45.84,
+   "target": 46.24,
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04T09:36:37+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "DTG.DE",
+    "ticker": "DTGd_EQ",
+    "signal_close": 46.13,
+    "or_high": 46.07,
+    "or_low": 45.62,
+    "stop": 45.84,
+    "bar": "09:21",
+    "chg_pct": 0.83,
+    "traded_value": 1298244.4433631897
+   },
+   "replay": {
+    "target": 46.35,
+    "p_target": 0.659,
+    "p_stop": 0.337,
+    "sessions": 59,
+    "avg_eur": 0.969
+   },
+   "buy_order_id": 61400576649,
+   "stop_id": 61400576666,
+   "exit": 46.2,
+   "pnl_eur": 3.71,
+   "exit_reason": "target reached",
+   "closed_at": "2026-12-04T11:05:33+01:00"
   }
  ],
  "day_entries": {
@@ -383,7 +421,7 @@
   "2026-12-01": 4,
   "2026-12-02": 3,
   "2026-12-03": 1,
-  "2026-12-04": 1
+  "2026-12-04": 2
  },
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
