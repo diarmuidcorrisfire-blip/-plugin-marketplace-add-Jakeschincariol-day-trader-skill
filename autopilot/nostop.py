@@ -109,9 +109,13 @@ def main():
             continue
         ap.log("PICKED - buying now", ticker=s["ticker"], qty=qty, price=s["signal_close"], stop="none (user)",
                target=f"+EUR {TARGET:g}", value_eur=round(qty * s["signal_close"], 2))
+        st["open"] = {"ticker": s["ticker"], "pending": True}       # so the position guard never mistakes it for the user's
+        ap.save(STATE, st)
         code, d = ap.t212("POST", "/orders/market", {"ticker": s["ticker"], "quantity": qty})
         if code != 200:
             ap.log("BUY REJECTED", status=code, resp=d, ticker=s["ticker"])
+            st["open"] = None
+            ap.save(STATE, st)
             time.sleep(60)
             continue
         p = None
@@ -124,6 +128,8 @@ def main():
         if not p:
             ap.log("BUY NOT FILLED after 60s - cancelling", order_id=d.get("id"))
             ap.t212("DELETE", f"/orders/{d.get('id')}")
+            st["open"] = None
+            ap.save(STATE, st)
             continue
         entry, qty = p["averagePricePaid"], p["quantity"]
         lim = limit_price(entry, qty)

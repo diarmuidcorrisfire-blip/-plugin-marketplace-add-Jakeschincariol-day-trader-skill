@@ -92,6 +92,9 @@ def tick():
                           f"cost EUR {p['walletImpact']['totalCost']:.2f}; alerts at +EUR {PROFIT_EUR:g} / -EUR {LOSS_EUR:g}")
     # alerts and closes
     for t, w in list(st["watched"].items()):
+        if t in bots:                                    # a bot's trade picked up in a race: not the user's
+            del st["watched"][t]
+            continue
         p = pos.get(t)
         if not p or p["quantity"] <= st["baseline"].get(t, 0.0) * 1.001 + 1e-6:
             res = closed_result(t, w["since"]) or {}
