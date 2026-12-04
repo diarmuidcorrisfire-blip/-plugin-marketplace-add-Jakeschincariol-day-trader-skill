@@ -1,0 +1,197 @@
+{
+ "symbols": 63,
+ "variants": [
+  {
+   "max_loss_eur": 5,
+   "stop": "mid",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.627,
+   "total_eur": 53.2,
+   "avg_eur": 0.902,
+   "avg_r": 0.241,
+   "worst_drawdown_eur": -11.25,
+   "exits": {
+    "target": 36,
+    "stop": 21,
+    "close": 2
+   }
+  },
+  {
+   "max_loss_eur": 5,
+   "stop": "mid",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.525,
+   "total_eur": 53.69,
+   "avg_eur": 0.91,
+   "avg_r": 0.245,
+   "worst_drawdown_eur": -13.61,
+   "exits": {
+    "target": 24,
+    "stop": 24,
+    "close": 11
+   }
+  },
+  {
+   "max_loss_eur": 5,
+   "stop": "mid",
+   "target_r": 2.0,
+   "trades": 59,
+   "win_rate": 0.441,
+   "total_eur": 30.31,
+   "avg_eur": 0.514,
+   "avg_r": 0.142,
+   "worst_drawdown_eur": -22.36,
+   "exits": {
+    "target": 17,
+    "stop": 28,
+    "close": 14
+   }
+  },
+  {
+   "max_loss_eur": 5,
+   "stop": "low",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.559,
+   "total_eur": 33.08,
+   "avg_eur": 0.561,
+   "avg_r": 0.15,
+   "worst_drawdown_eur": -8.95,
+   "exits": {
+    "target": 27,
+    "stop": 16,
+    "close": 16
+   }
+  },
+  {
+   "max_loss_eur": 5,
+   "stop": "low",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.508,
+   "total_eur": 26.4,
+   "avg_eur": 0.447,
+   "avg_r": 0.12,
+   "worst_drawdown_eur": -20.02,
+   "exits": {
+    "target": 14,
+    "stop": 17,
+    "close": 28
+   }
+  },
+  {
+   "max_loss_eur": 5,
+   "stop": "low",
+   "target_r": 2.0,
+   "trades": 59,
+   "win_rate": 0.508,
+   "total_eur": 21.23,
+   "avg_eur": 0.36,
+   "avg_r": 0.097,
+   "worst_drawdown_eur": -23.23,
+   "exits": {
+    "target": 7,
+    "stop": 17,
+    "close": 35
+   }
+  },
+  {
+   "max_loss_eur": 10,
+   "stop": "mid",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.627,
+   "total_eur": 113.53,
+   "avg_eur": 1.924,
+   "avg_r": 0.241,
+   "worst_drawdown_eur": -21.82,
+   "exits": {
+    "target": 36,
+    "stop": 21,
+    "close": 2
+   }
+  },
+  {
+   "max_loss_eur": 10,
+   "stop": "mid",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.525,
+   "total_eur": 106.31,
+   "avg_eur": 1.802,
+   "avg_r": 0.245,
+   "worst_drawdown_eur": -22.34,
+   "exits": {
+    "target": 24,
+    "stop": 24,
+    "close": 11
+   }
+  },
+  {
+   "max_loss_eur": 10,
+   "stop": "mid",
+   "target_r": 2.0,
+   "trades": 59,
+   "win_rate": 0.441,
+   "total_eur": 67.52,
+   "avg_eur": 1.144,
+   "avg_r": 0.142,
+   "worst_drawdown_eur": -40.91,
+   "exits": {
+    "target": 17,
+    "stop": 28,
+    "close": 14
+   }
+  },
+  {
+   "max_loss_eur": 10,
+   "stop": "low",
+   "target_r": 1.0,
+   "trades": 59,
+   "win_rate": 0.559,
+   "total_eur": 65.91,
+   "avg_eur": 1.117,
+   "avg_r": 0.15,
+   "worst_drawdown_eur": -17.9,
+   "exits": {
+    "target": 27,
+    "stop": 16,
+    "close": 16
+   }
+  },
+  {
+   "max_loss_eur": 10,
+   "stop": "low",
+   "target_r": 1.5,
+   "trades": 59,
+   "win_rate": 0.508,
+   "total_eur": 49.56,
+   "avg_eur": 0.84,
+   "avg_r": 0.12,
+   "worst_drawdown_eur": -37.29,
+   "exits": {
+    "target": 14,
+    "stop": 17,
+    "close": 28
+   }
+  },
+  {
+   "max_loss_eur": 10,
+   "stop": "low",
+   "target_r": 2.0,
+   "trades": 59,
+   "win_rate": 0.508,
+   "total_eur": 43.8,
+   "avg_eur": 0.742,
+   "avg_r": 0.097,
+   "worst_drawdown_eur": -43.72,
+   "exits": {
+    "target": 7,
+    "stop": 17,
+    "close": 35
+   }
+  }
+ ]
+}
