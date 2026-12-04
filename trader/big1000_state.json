@@ -1,38 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.0845986604690552,
-  "ticker": "BASd_EQ",
-  "yahoo": "BAS.DE",
-  "qty": 17.44,
-  "entry": 51.56995413,
-  "stop": 51.11,
-  "target": 51.75,
-  "date": "2026-12-04",
-  "opened_at": "2026-12-04T14:30:24+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "BAS.DE",
-   "ticker": "BASd_EQ",
-   "signal_close": 51.54,
-   "or_high": 51.4,
-   "or_low": 50.82,
-   "stop": 51.11,
-   "bar": "14:15",
-   "chg_pct": 0.96,
-   "traded_value": 16184304.016910553
-  },
-  "replay": {
-   "target": 51.72,
-   "p_target": 0.647,
-   "p_stop": 0.183,
-   "sessions": 59,
-   "avg_eur": 0.276
-  },
-  "buy_order_id": 61402529209,
-  "stop_id": 61402529228
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -452,6 +419,44 @@
    "pnl_eur": 3.45,
    "exit_reason": "target reached",
    "closed_at": "2026-12-04T14:30:32+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0845986604690552,
+   "ticker": "BASd_EQ",
+   "yahoo": "BAS.DE",
+   "qty": 17.44,
+   "entry": 51.56995413,
+   "stop": 51.11,
+   "target": 51.75,
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04T14:30:24+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "BAS.DE",
+    "ticker": "BASd_EQ",
+    "signal_close": 51.54,
+    "or_high": 51.4,
+    "or_low": 50.82,
+    "stop": 51.11,
+    "bar": "14:15",
+    "chg_pct": 0.96,
+    "traded_value": 16184304.016910553
+   },
+   "replay": {
+    "target": 51.72,
+    "p_target": 0.647,
+    "p_stop": 0.183,
+    "sessions": 59,
+    "avg_eur": 0.276
+   },
+   "buy_order_id": 61402529209,
+   "stop_id": 61402529228,
+   "exit": 51.59,
+   "pnl_eur": 0.35,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-04T15:00:59+01:00"
   }
  ],
  "day_entries": {
