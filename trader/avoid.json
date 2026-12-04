@@ -12,6 +12,7 @@
   "CRM",
   "CRWV",
   "DASH",
+  "DDOG",
   "ETN",
   "F",
   "FCX",
@@ -20,10 +21,10 @@
   "MPC",
   "MRNA",
   "MSTR",
+  "MU",
   "NOW",
   "OKTA",
   "ORCL",
-  "PANW",
   "PFE",
   "SHOP",
   "SMCI",
@@ -49,6 +50,12 @@
    }
   ],
   "AMD": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street"
+   },
    {
     "why": [
      "plunge"
@@ -106,12 +113,6 @@
      "earnings"
     ],
     "title": "Credo Reports Strong Q2 Earnings: Buy, Sell or Hold the Stock?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Credo Technology (CRDO) Stock Slips After Q2 Results Highlight Customer Risk"
    }
   ],
   "CRM": [
@@ -156,6 +157,14 @@
      "legal"
     ],
     "title": "DoorDash-Instacart deal violates antitrust laws, lawmakers say- Reuters"
+   }
+  ],
+  "DDOG": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Datadog (DDOG) Cuts Guidance, Is The Stock Still A Bargain?"
    }
   ],
   "ETN": [
@@ -250,12 +259,14 @@
      "plunge"
     ],
     "title": "Elon Musk Calls the Encryption Push \u2018Very Important\u2019 as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
-   },
+   }
+  ],
+  "MU": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
+    "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street"
    }
   ],
   "NOW": [
@@ -280,14 +291,6 @@
      "plunge"
     ],
     "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target"
-   }
-  ],
-  "PANW": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys"
    }
   ],
   "PFE": [
