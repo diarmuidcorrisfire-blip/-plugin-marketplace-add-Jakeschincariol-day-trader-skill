@@ -90,15 +90,6 @@
    "cost_eur": 6036.7,
    "profit_alert": false,
    "loss_alert": true
-  },
-  "BMWd_EQ": {
-   "name": "Bayerische Motoren Werke",
-   "since": "2026-02-09T10:00:30.000+02:00",
-   "qty": 17.59795793,
-   "avg": 57.74363162,
-   "cost_eur": 1016.17,
-   "profit_alert": false,
-   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"

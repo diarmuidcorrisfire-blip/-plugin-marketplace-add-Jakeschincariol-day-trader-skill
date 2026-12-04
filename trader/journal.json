@@ -197,6 +197,15 @@
    "cost_eur": 1013.71,
    "proceeds_eur": 1014.86,
    "profit_after_fees_eur": 1.15
+  },
+  {
+   "ticker": "BMWd_EQ",
+   "name": "Bayerische Motoren Werke",
+   "opened": "2026-02-09T10:00:30.000+02:00",
+   "closed": "2026-12-04T14:08:18.000Z",
+   "cost_eur": 1016.17,
+   "proceeds_eur": 1009.42,
+   "profit_after_fees_eur": -6.75
   }
  ]
 }
