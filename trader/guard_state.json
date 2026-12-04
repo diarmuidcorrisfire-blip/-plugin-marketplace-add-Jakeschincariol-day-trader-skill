@@ -91,12 +91,12 @@
    "profit_alert": false,
    "loss_alert": true
   },
-  "ADSd_EQ": {
-   "name": "Adidas",
-   "since": "2026-10-26T10:00:21.000+02:00",
-   "qty": 5.91583938,
-   "avg": 171.35522702,
-   "cost_eur": 1013.71,
+  "BMWd_EQ": {
+   "name": "Bayerische Motoren Werke",
+   "since": "2026-02-09T10:00:30.000+02:00",
+   "qty": 17.59795793,
+   "avg": 57.74363162,
+   "cost_eur": 1016.17,
    "profit_alert": false,
    "loss_alert": false
   }

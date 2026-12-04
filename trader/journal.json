@@ -188,6 +188,15 @@
    "cost_eur": 1000.0,
    "proceeds_eur": 1000.32,
    "profit_after_fees_eur": 0.32
+  },
+  {
+   "ticker": "ADSd_EQ",
+   "name": "Adidas",
+   "opened": "2026-10-26T10:00:21.000+02:00",
+   "closed": "2026-12-04T14:06:25.000Z",
+   "cost_eur": 1013.71,
+   "proceeds_eur": 1014.86,
+   "profit_after_fees_eur": 1.15
   }
  ]
 }
