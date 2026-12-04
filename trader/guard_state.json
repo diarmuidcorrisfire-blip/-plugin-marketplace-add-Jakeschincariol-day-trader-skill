@@ -90,6 +90,15 @@
    "cost_eur": 6036.7,
    "profit_alert": false,
    "loss_alert": true
+  },
+  "MIRA_US_EQ": {
+   "name": "Mira Pharmaceuticals",
+   "since": "2026-12-04T15:50:11.259+02:00",
+   "qty": 897.17825686,
+   "avg": 0.2498946,
+   "cost_eur": 206.77,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
