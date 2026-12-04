@@ -1,0 +1,130 @@
+{
+ "generated_utc": "2026-12-04T20:33",
+ "listed_by_yahoo": 7869,
+ "liquid_researched": 710,
+ "signal_backtest_30d": {
+  "n": 6944,
+  "touched_plus20_pct": 8.1,
+  "touched_plus10_pct": 17.0,
+  "fell_10_first_pct": 14.6,
+  "avg_24h_result_pct": -1.61,
+  "median_24h_result_pct": -2.86,
+  "share_profitable_24h": 0.264
+ },
+ "any_hour_baseline_30d": {
+  "n": 79907,
+  "touched_plus20_pct": 3.2,
+  "touched_plus10_pct": 8.6,
+  "fell_10_first_pct": 9.1,
+  "avg_24h_result_pct": -0.87,
+  "median_24h_result_pct": -1.79,
+  "share_profitable_24h": 0.287
+ },
+ "live_breakouts_last_3h": [
+  {
+   "sym": "ACT33566-USD",
+   "name": "Act I : The AI Prophecy USD",
+   "price_usd": 0.008046217262744904,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 23.6,
+   "vol_24h_usd": 72562224,
+   "mcap_usd": 7629608,
+   "vol_x_avg": 3.3,
+   "stop_usd": 0.00683928,
+   "target_usd": 0.00965546,
+   "this_coin_past_signals": {
+    "n": 11,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 36.4,
+    "fell_10_first_pct": 27.3,
+    "avg_24h_result_pct": -1.61,
+    "median_24h_result_pct": -1.55,
+    "share_profitable_24h": 0.364
+   }
+  },
+  {
+   "sym": "VVV35509-USD",
+   "name": "Venice Token USD",
+   "price_usd": 22.81760025024414,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 1.1,
+   "vol_24h_usd": 59728028,
+   "mcap_usd": 1129917440,
+   "vol_x_avg": 32.0,
+   "stop_usd": 21.50489998,
+   "target_usd": 27.3811203,
+   "this_coin_past_signals": {
+    "n": 14,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 28.6,
+    "fell_10_first_pct": 28.6,
+    "avg_24h_result_pct": -1.94,
+    "median_24h_result_pct": -1.23,
+    "share_profitable_24h": 0.5
+   }
+  },
+  {
+   "sym": "BTW39158-USD",
+   "name": "Bitway USD",
+   "price_usd": 3.1205947399139404,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 39.3,
+   "vol_24h_usd": 48308732,
+   "mcap_usd": 9085296640,
+   "vol_x_avg": 13.3,
+   "stop_usd": 2.65250553,
+   "target_usd": 3.74471369,
+   "this_coin_past_signals": {
+    "n": 24,
+    "touched_plus20_pct": 20.8,
+    "touched_plus10_pct": 54.2,
+    "fell_10_first_pct": 50.0,
+    "avg_24h_result_pct": 2.01,
+    "median_24h_result_pct": -3.43,
+    "share_profitable_24h": 0.458
+   }
+  },
+  {
+   "sym": "MITO38204-USD",
+   "name": "Mitosis USD",
+   "price_usd": 0.003941013012081385,
+   "signal_hour_utc": "18:00",
+   "chg_24h_pct": 15.0,
+   "vol_24h_usd": 14733471,
+   "mcap_usd": 714399,
+   "vol_x_avg": 15.3,
+   "stop_usd": 0.00334986,
+   "target_usd": 0.00472922,
+   "this_coin_past_signals": {
+    "n": 13,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 46.2,
+    "fell_10_first_pct": 38.5,
+    "avg_24h_result_pct": -8.95,
+    "median_24h_result_pct": -10.76,
+    "share_profitable_24h": 0.077
+   }
+  },
+  {
+   "sym": "DHN-USD",
+   "name": "Dohrnii USD",
+   "price_usd": 542.2200927734375,
+   "signal_hour_utc": "19:00",
+   "chg_24h_pct": 1.0,
+   "vol_24h_usd": 9456556,
+   "mcap_usd": 813329792,
+   "vol_x_avg": 11.9,
+   "stop_usd": 521.61932373,
+   "target_usd": 650.66411133,
+   "this_coin_past_signals": {
+    "n": 8,
+    "touched_plus20_pct": 0.0,
+    "touched_plus10_pct": 0.0,
+    "fell_10_first_pct": 0.0,
+    "avg_24h_result_pct": -0.97,
+    "median_24h_result_pct": -1.8,
+    "share_profitable_24h": 0.25
+   }
+  }
+ ]
+}

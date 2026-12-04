@@ -3,8 +3,18 @@
  "momentum_base": 997.0,
  "crypto_breakout_book": {
   "capital": 72.0,
-  "cash": 85.68,
-  "open": null,
+  "cash": 0.0,
+  "open": {
+   "sym": "BTW39158-USD",
+   "name": "Bitway USD",
+   "t": 1796416365.7542162,
+   "date": "2026-12-04",
+   "entry": 3.1205947399139404,
+   "stop": 2.65250553,
+   "target": 3.7447136878967284,
+   "eur": 85.68,
+   "why_bought": "live breakout, own past signals positive"
+  },
   "closed": [
    {
     "sym": "FIGHT38963-USD",
@@ -34,7 +44,8 @@
    "stop": 0.13941433489322663,
    "target": null,
    "eur": 60.94,
-   "why_bought": "62% up a week later in markets like now"
+   "why_bought": "62% up a week later in markets like now",
+   "last": 0.14538227021694183
   },
   "closed": [
    {
@@ -81,49 +92,20 @@
    "bot": "paper_momentum",
    "label": "Paper momentum bot (\u20ac1,000)",
    "capital": 1000.0,
-   "equity": 1083.53,
-   "return_pct": 8.35,
-   "profit_eur": 83.53
-  },
-  {
-   "bot": "benchmark_spy",
-   "label": "Benchmark: hold S&P 500 (\u20ac1,000)",
-   "capital": 1000.0,
-   "equity": 1014.26,
-   "return_pct": 1.43,
-   "profit_eur": 14.26
-  },
-  {
-   "bot": "real_72",
-   "label": "REAL \u20ac72 challenge",
-   "capital": 72.0,
-   "equity": 72.42,
-   "trades": 2,
-   "wins": 1,
-   "open": null,
-   "return_pct": 0.58,
-   "profit_eur": 0.42
+   "equity": 1127.61,
+   "return_pct": 12.76,
+   "profit_eur": 127.61
   },
   {
    "bot": "real_1000",
    "label": "REAL \u20ac1,000 daily trade",
    "capital": 1000.0,
-   "equity": 1002.88,
-   "trades": 9,
-   "wins": 3,
+   "equity": 1012.79,
+   "trades": 13,
+   "wins": 7,
    "open": null,
-   "return_pct": 0.29,
-   "profit_eur": 2.88
-  },
-  {
-   "bot": "paper_breakout",
-   "label": "Paper breakout bot (\u20ac130)",
-   "capital": 130.0,
-   "equity": 130.29,
-   "trades": 2,
-   "wins": 1,
-   "return_pct": 0.22,
-   "profit_eur": 0.29
+   "return_pct": 1.28,
+   "profit_eur": 12.79
   },
   {
    "bot": "paper_dipbuy",
@@ -137,13 +119,42 @@
    "profit_eur": 0.0
   },
   {
+   "bot": "real_72",
+   "label": "REAL \u20ac72 challenge",
+   "capital": 72.0,
+   "equity": 71.97,
+   "trades": 3,
+   "wins": 1,
+   "open": null,
+   "return_pct": -0.04,
+   "profit_eur": -0.03
+  },
+  {
+   "bot": "benchmark_spy",
+   "label": "Benchmark: hold S&P 500 (\u20ac1,000)",
+   "capital": 1000.0,
+   "equity": 998.28,
+   "return_pct": -0.17,
+   "profit_eur": -1.72
+  },
+  {
+   "bot": "paper_breakout",
+   "label": "Paper breakout bot (\u20ac130)",
+   "capital": 130.0,
+   "equity": 129.45,
+   "trades": 3,
+   "wins": 1,
+   "return_pct": -0.42,
+   "profit_eur": -0.55
+  },
+  {
    "bot": "crypto_steady",
    "label": "Paper crypto steady bot (\u20ac72)",
    "capital": 72.0,
-   "equity": 60.94,
-   "return_pct": -15.36,
-   "profit_eur": -11.06
+   "equity": 59.1,
+   "return_pct": -17.92,
+   "profit_eur": -12.9
   }
  ],
- "updated": "2026-12-03T20:33"
+ "updated": "2026-12-04T20:33"
 }
