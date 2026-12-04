@@ -1,0 +1,7 @@
+{
+ "set": "2026-12-04",
+ "note": "user Dec 4: rename the bots; all buy EUR 1,000 per trade from January unless the user says otherwise",
+ "names": {"big1000": "Bot A", "de1000": "Bot B", "nostop": "Bot C", "week72": "Bot D"},
+ "plan_2027": {"deposits_eur_per_month": 500, "deposits_until": "2027-05", "bot_income_target_eur_per_month": [300, 400],
+  "deutsche_bank": "hold until the earlier loss is won back", "nvidia": "untouched", "bots_running_from": "2027-01", "budget_per_trade_eur": 1000}
+}
