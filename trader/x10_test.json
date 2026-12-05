@@ -1,0 +1,44 @@
+[
+ {
+  "setup": "EUR 1,000, max EUR 10 loss (Bot A now)",
+  "trades": 59,
+  "win_rate": 0.712,
+  "total_eur": 119.59,
+  "avg_eur": 2.027,
+  "avg_r": 0.253,
+  "worst_drawdown_eur": -12.52,
+  "exits": {
+   "target": 32,
+   "stop": 17,
+   "close": 0
+  }
+ },
+ {
+  "setup": "EUR 10,000, max EUR 10 loss",
+  "trades": 59,
+  "win_rate": 0.712,
+  "total_eur": 112.03,
+  "avg_eur": 1.899,
+  "avg_r": 0.253,
+  "worst_drawdown_eur": -15.36,
+  "exits": {
+   "target": 32,
+   "stop": 17,
+   "close": 0
+  }
+ },
+ {
+  "setup": "EUR 10,000, max EUR 100 loss (x10 risk)",
+  "trades": 59,
+  "win_rate": 0.712,
+  "total_eur": 1195.88,
+  "avg_eur": 20.269,
+  "avg_r": 0.253,
+  "worst_drawdown_eur": -125.16,
+  "exits": {
+   "target": 32,
+   "stop": 17,
+   "close": 0
+  }
+ }
+]
