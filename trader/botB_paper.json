@@ -1,0 +1,44 @@
+{
+ "_about": "Bot B PAPER (pretend money, user Dec 6). Old de1000 style scaled to EUR 1,000: German/Dutch breakouts, EUR 4/6/8 targets, stop, flat by 17:05. Goes real when Deutsche Bank sells at a profit.",
+ "enabled": true,
+ "start_date": "2026-12-07",
+ "end_date": "2027-12-31",
+ "budget_eur": 1000,
+ "risk_per_trade_eur": 10,
+ "min_risk_eur": 0.2,
+ "max_trades_per_day": 8,
+ "loss_cap_eur": 50,
+ "loss_cap_window_days": 7,
+ "never_trade": [
+  "NVDA_US_EQ",
+  "NVDd_EQ",
+  "NVDA",
+  "NVD.DE"
+ ],
+ "markets": {
+  "EU": {
+   "universe": "autopilot/zerotax_universe.json",
+   "tz": "Europe/Berlin",
+   "currency": "EUR",
+   "or": [
+    "09:00",
+    "09:15"
+   ],
+   "entry": [
+    "09:15",
+    "16:45"
+   ],
+   "flat_by": "17:05",
+   "min_price": 5,
+   "min_target_pct": 0,
+   "fx_fee_pct": 0,
+   "target_eur": [
+    4,
+    6,
+    8
+   ],
+   "min_p_target": 0.6
+  }
+ },
+ "stop_after_loss": true
+}

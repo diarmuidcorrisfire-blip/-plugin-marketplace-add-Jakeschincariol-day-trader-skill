@@ -22,8 +22,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import autopilot as ap  # noqa: E402
 
 ROOT = ap.ROOT
-BOOK = os.path.join(ROOT, "trader", "paper_state.json")
-CFG = ap.load(os.path.join(ROOT, "trader", "autopilot.json"), {})
+BOOK = os.path.join(ROOT, os.environ.get("PAPER_BOOK") or "trader/paper_state.json")
+CFG = ap.load(os.path.join(ROOT, os.environ.get("PAPER_CFG") or "trader/autopilot.json"), {})
+BOT = bool(os.environ.get("PAPER_CFG"))           # training a named bot with pretend money (user, Dec 6)
+NOSTOP = os.environ.get("PAPER_NOSTOP") == "1"     # Bot C style: no stop, only sell at the profit target
+if BOT:                                            # pretend cash: size to the bot's own budget, not the real free cash
+    _real_t212 = ap.t212
+    def _paper_t212(method, path, body=None):
+        if method == "GET" and path == "/account/summary":
+            return 200, {"cash": {"availableToTrade": 10 * CFG.get("budget_eur", 1000)}}
+        if method != "GET":
+            raise RuntimeError("paper bot must never send orders")
+        return _real_t212(method, path, body)
+    ap.t212 = _paper_t212
 FX_DEFAULT = 1.10
 SIZES = (2, 5, 20, 50)
 _cache = {}
@@ -52,6 +63,8 @@ ap.log = lambda msg, quiet=False, **kw: None      # keep the live log clean
 
 def markets():
     for name, mk in CFG["markets"].items():
+        if BOT and mk.get("enabled") is False:
+            continue
         yield name, {**mk, "name": name, "enabled": True}
 
 
@@ -78,11 +91,11 @@ def exit_trade(mk, tr, bars_after, flat):
     """Walk bars after entry: stop first (gap -> open), then target, else flat time / last bar."""
     for b in bars_after:
         lt, o, h, l, c = b[0], b[1], b[2], b[3], b[4]
-        if l <= tr["stop"]:
+        if not NOSTOP and l <= tr["stop"]:
             return min(tr["stop"], o), "stop", lt
         if h >= tr["target"]:
             return tr["target"], "target", lt
-        if lt.time() >= flat:
+        if not NOSTOP and lt.time() >= flat:
             return c, "close", lt
     return None
 
@@ -92,7 +105,8 @@ def finish(tr, mk, exit_p, why, when):
     fx = tr["fx"] if mk["currency"] == "USD" else 1.0
     pnl_ccy = (exit_p - tr["entry"]) * tr["qty"] - fee * (tr["entry"] + exit_p) * tr["qty"]
     tr.update({"exit": round(exit_p, 4), "why": why, "closed": when.strftime("%Y-%m-%d %H:%M"),
-               "pnl_eur": round(pnl_ccy / fx, 3), "r": round((exit_p - tr["entry"]) / (tr["entry"] - tr["stop"]), 2)})
+               "pnl_eur": round(pnl_ccy / fx, 3),
+               "r": round((exit_p - tr["entry"]) / (tr["entry"] - tr["stop"]), 2) if tr["entry"] > tr["stop"] else None})
     return tr
 
 
@@ -103,10 +117,15 @@ def try_day(name, mk, d, now_l, held, fx, decided_at=None):
         plan = ap.plan_trade({**CFG, "budget_eur": CFG["budget_eur"]}, mk, now_l.astimezone(ap.CET), setup, fx)
         if not plan:
             continue
-        return {"market": name, "date": d.isoformat(), "ticker": setup["ticker"], "yahoo": setup["yahoo"],
-                "opened": now_l.strftime("%Y-%m-%d %H:%M"), "entry": setup["signal_close"] * 1.0002,
-                "stop": setup["stop"], "target": plan["target"], "qty": plan["qty"], "fx": fx,
-                "replay": plan["replay"], "chg_pct": setup["chg_pct"]}
+        entry = setup["signal_close"] * 1.0002
+        tr = {"market": name, "date": d.isoformat(), "ticker": setup["ticker"], "yahoo": setup["yahoo"],
+              "opened": now_l.strftime("%Y-%m-%d %H:%M"), "entry": entry,
+              "stop": setup["stop"], "target": plan["target"], "qty": plan["qty"], "fx": fx,
+              "replay": plan["replay"], "chg_pct": setup["chg_pct"]}
+        if NOSTOP:                                    # like nostop.py: ~EUR budget, one profit limit, no stop
+            qty = math.floor(0.97 * CFG["budget_eur"] / entry * 100) / 100
+            tr.update(qty=qty, stop=0.0, target=math.ceil((entry + float(os.environ.get("PAPER_TARGET_EUR", 3)) / qty) * 100) / 100)
+        return tr
     return None
 
 
@@ -184,11 +203,16 @@ def run():
         today = now_l.date().isoformat()
         op = book["open"].get(name)
         if op:
-            bars = [b for b in day_bars(mk, op["yahoo"], dt.date.fromisoformat(op["date"]))
-                    if b[0].strftime("%Y-%m-%d %H:%M") > op["opened"]]
+            if NOSTOP:
+                rows = (chart(op["yahoo"], "60d") or {"rows": []})["rows"]
+                bars = [(r[0].astimezone(tz),) + r[1:] for r in rows]
+                bars = [b for b in bars if b[0].strftime("%Y-%m-%d %H:%M") > op["opened"]]
+            else:
+                bars = [b for b in day_bars(mk, op["yahoo"], dt.date.fromisoformat(op["date"]))
+                        if b[0].strftime("%Y-%m-%d %H:%M") > op["opened"]]
             done = [b for b in bars if b[0] + dt.timedelta(minutes=5) <= now_l]
             res = exit_trade(mk, op, done, ap.hm(mk["flat_by"]))
-            if not res and (now_l.date().isoformat() != op["date"] or now_l.time() >= ap.hm(mk["flat_by"])) and done:
+            if not res and not NOSTOP and (now_l.date().isoformat() != op["date"] or now_l.time() >= ap.hm(mk["flat_by"])) and done:
                 res = (done[-1][4], "close", done[-1][0])
             if res:
                 op["source"] = "live"
@@ -198,13 +222,18 @@ def run():
             continue
         if now_l.weekday() >= 5 or (name == "US" and today in ap.NYSE_EARLY_CLOSE):
             continue
-        if any(t["market"] == name and t["date"] == today for t in book["trades"]):
+        n_today = sum(1 for t in book["trades"] if t["market"] == name and t["date"] == today)
+        if n_today >= (CFG.get("max_trades_per_day", 1) if BOT else 1):
+            continue
+        if BOT and not NOSTOP and CFG.get("stop_after_loss") and any(
+                t["market"] == name and t["date"] == today and t["pnl_eur"] < 0 for t in book["trades"]):
             continue
         a, b = ap.hm(mk["entry"][0]), ap.hm(mk["entry"][1])
         if not (a <= now_l.time() <= b):
             continue
         fx = fx or ap.eurusd() or FX_DEFAULT
-        tr = try_day(name, mk, now_l.date(), now_l, real_held, fx)
+        held = real_held | {t["ticker"] for t in book["trades"] if t["market"] == name and t["date"] == today}
+        tr = try_day(name, mk, now_l.date(), now_l, held, fx)
         if tr:
             book["open"][name] = tr
             print("PAPER OPENED", name, tr["yahoo"], round(tr["entry"], 3), "stop", tr["stop"], "target", tr["target"])
@@ -229,6 +258,12 @@ def stats():
                       "worst_drawdown_at_eur2": round(dd, 2),
                       "scaled_total": {f"risk_eur_{s}": round(sum(pnl) * s / 2, 2) for s in SIZES},
                       "exits": {k: sum(1 for t in sel if t["why"] == k) for k in ("target", "stop", "close")}}
+    if BOT:                                  # named bots trade at their real size: plain euros, no scaling
+        for k in ("all", "EU", "US"):
+            v = out.get(k, {})
+            if v.get("trades"):
+                out[k] = {"trades": v["trades"], "win_rate": v["win_rate"], "total_eur": v["total_at_eur2"],
+                          "avg_eur": v["avg_at_eur2"], "worst_drawdown_eur": v["worst_drawdown_at_eur2"], "exits": v["exits"]}
     print(json.dumps(out, indent=1))
     return out
 

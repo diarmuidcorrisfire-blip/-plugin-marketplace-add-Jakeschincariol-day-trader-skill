@@ -1,7 +1,37 @@
 {
  "set": "2026-12-04",
  "note": "user Dec 4: rename the bots; all buy EUR 1,000 per trade from January unless the user says otherwise",
- "names": {"big1000": "Bot A", "de1000": "Bot B", "nostop": "Bot C", "week72": "Bot D"},
- "plan_2027": {"deposits_eur_per_month": 500, "deposits_until": "2027-05", "bot_income_target_eur_per_month": [300, 400],
-  "deutsche_bank": "hold until the earlier loss is won back", "nvidia": "untouched", "bots_running_from": "2027-01", "budget_per_trade_eur": 1000}
+ "names": {
+  "big1000": "Bot A",
+  "de1000": "Bot B",
+  "nostop": "Bot C",
+  "week72": "Bot D"
+ },
+ "plan_2027": {
+  "deposits_eur_per_month": 500,
+  "deposits_until": "2027-05",
+  "bot_income_target_eur_per_month": [
+   300,
+   400
+  ],
+  "deutsche_bank": "hold until the earlier loss is won back",
+  "nvidia": "untouched",
+  "bots_running_from": "2027-01",
+  "budget_per_trade_eur": 1000
+ },
+ "start_rules": {
+  "set": "2026-12-06",
+  "by": "user",
+  "Bot A": "real EUR 1,000; starts only once the Mercedes (DAId_EQ, Bot C's open trade, GTC limit 37.69) sells at a profit",
+  "Bot B": "pretend money (trader/botB_paper*.json) until the Deutsche Bank EUR 31.92 sell fills at a profit; then real EUR 1,000 (trader/botB.json, autopilot/botB.sh)",
+  "Bot C": "pretend money (trader/botC_paper*.json, profit-only) until the Deutsche Bank sell fills at a profit; then real EUR 1,000 (autopilot/nostop.py 3 17:00)",
+  "Bot D": "pretend money (trader/botD_paper*.json) until the main pot has EUR 1,000 spare (free cash >= EUR 1,000 after the other running bots' EUR 1,000 each); then real EUR 1,000 (trader/botD.json, autopilot/botD.sh)",
+  "others": "later, when the user says"
+ },
+ "started": {
+  "Bot A": null,
+  "Bot B": null,
+  "Bot C": null,
+  "Bot D": null
+ }
 }

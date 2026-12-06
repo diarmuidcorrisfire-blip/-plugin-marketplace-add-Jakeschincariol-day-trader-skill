@@ -1,0 +1,38 @@
+{
+ "_about": "Bot D REAL money (user Dec 6). week72 style scaled to EUR 1,000: one wider-EU breakout a day, targets 1-2R, stop, flat by 17:05 (the RSI swing part is not simulated). Started only once there is EUR 1,000 spare in the main pot.",
+ "enabled": true,
+ "start_date": "2026-12-07",
+ "end_date": "2027-12-31",
+ "budget_eur": 1000,
+ "risk_per_trade_eur": 10,
+ "min_risk_eur": 0.5,
+ "max_trades_per_day": 1,
+ "loss_cap_eur": 50,
+ "loss_cap_window_days": 7,
+ "never_trade": [
+  "NVDA_US_EQ",
+  "NVDd_EQ",
+  "NVDA",
+  "NVD.DE"
+ ],
+ "markets": {
+  "EU": {
+   "universe": "autopilot/eu_universe.json",
+   "tz": "Europe/Berlin",
+   "currency": "EUR",
+   "or": [
+    "09:05",
+    "09:30"
+   ],
+   "entry": [
+    "09:45",
+    "15:30"
+   ],
+   "flat_by": "17:05",
+   "min_price": 5,
+   "min_target_pct": 0,
+   "fx_fee_pct": 0
+  }
+ },
+ "stop_after_loss": true
+}
