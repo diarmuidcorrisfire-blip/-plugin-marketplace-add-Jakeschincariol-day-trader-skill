@@ -55,9 +55,40 @@ def lower_target(op):
         ap.log("LIMIT SELL REJECTED - holding, no stop", status=code, resp=o, ticker=op["ticker"])
 
 
+BE_DAYS = 5              # user, Sun 6 Dec: still unsold after 5 trading days -> sell at break-even (never a loss)
+
+
+def trading_days_since(d0):
+    d, n = dt.date.fromisoformat(d0), 0
+    while d < now().date():
+        d += dt.timedelta(days=1)
+        n += d.weekday() < 5
+    return n
+
+
+def to_break_even(op):
+    lim = math.ceil(op["entry"] * 100) / 100                # first cent at or above the price paid: no loss
+    if lim >= op.get("limit", 1e9):
+        op["be_lowered"] = True
+        return
+    if op.get("limit_id"):
+        ap.t212("DELETE", f"/orders/{op['limit_id']}")
+        time.sleep(3)
+    code, o = ap.t212("POST", "/orders/limit", {"ticker": op["ticker"], "quantity": -round(op["qty"], 8),
+                                                 "limitPrice": lim, "timeValidity": "GOOD_TILL_CANCEL"})
+    if code == 200:
+        op.update(limit=lim, limit_id=o.get("id"), be_lowered=True)
+        ap.log("TARGET LOWERED to break-even after 5 trading days", ticker=op["ticker"], limit=lim, entry=op["entry"])
+    else:
+        ap.log("LIMIT SELL REJECTED - holding, no stop", status=code, resp=o, ticker=op["ticker"])
+
+
 def watch_until_sold(st):
     op = st["open"]
     while True:
+        if not op.get("be_lowered") and trading_days_since(op["date"]) >= BE_DAYS and op["ticker"] in ap.positions():
+            to_break_even(op)
+            ap.save(STATE, st)
         age = (now() - dt.datetime.fromisoformat(op["opened_at"])).total_seconds() / 60
         if not op.get("lowered") and (age >= STALE_MIN or now().time() >= dt.time(17, 10)) and op["ticker"] in ap.positions():
             lower_target(op)
