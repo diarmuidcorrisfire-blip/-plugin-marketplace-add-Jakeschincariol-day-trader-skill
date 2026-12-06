@@ -55,3 +55,41 @@ Position: 55.585 sh @ $162.62 avg; Fri close $138.81 (-7.8% Fri); ~-€1,145; ~�
 - **Upside triggers:** the 10-Q is filed by Dec 9 clean; Broadcom's AI beat; Huang's Dec 10 testimony passes quietly; the Fed hike comes with mild guidance.
 - **Downside triggers:** another 10-Q delay or a restatement; a hawkish Fed (two hikes priced); DOJ or SEC widen to Nvidia itself; the auditor qualifies its report.
 - **Major-break check:** no (Huang still CEO, no restatement, no SEC action). **No push notification sent.**
+
+---
+# Part 2: Sunday briefing (Sun 6 Dec 2026, 19:00 Irish)
+
+## New since Saturday
+- Bloomberg (Dec 5): "Nvidia's brutal week shows challenge of containing Jensen Huang crisis". The crisis is "far from over". Senators from both parties grilled Huang at Thursday's Senate Banking hearing.
+- CNBC (Dec 5): the 10-Q delay adds to investor worry ahead of Huang's Dec 10 House testimony.
+- Benzinga weekend politics: Trump says Republicans *can* investigate Huang (softer support). Ex-DHS chief of staff Miles Taylor predicts Huang could leave again. That is opinion, not news.
+- No restatement, no SEC or DOJ action against Nvidia, no auditor exit, and Huang is still CEO.
+
+## Odds (updated)
+| Window | Better | Muddled | Worse |
+|---|---|---|---|
+| Next week (to Fri 11 Dec) | 45% | 30% | 25% |
+
+| In 2 months | $160+ | ~$150 | ~$130 | $110 or less |
+|---|---|---|---|---|
+| Probability | 15% | 30% | 30% | 25% |
+
+- Break-even ($161.50) by Christmas: ~10%. Within a year: ~45%.
+
+## Hold / sell comparison (55.585 sh, Fri close $138.81, ~€51 per $1 on the full position)
+| Option | Loss locked Monday (approx) | If NVDA -> $125 | If NVDA -> $150 |
+|---|---|---|---|
+| Hold all | €0 now (paper -€1,145) | lose ~€714 more | win back ~€561 |
+| Sell 1/3 (18.5 sh) | ~-€382 | saves ~€238 vs hold | misses ~€187 |
+| Sell 1/2 (27.8 sh) | ~-€572 | saves ~€357 | misses ~€280 |
+| Sell all | ~-€1,145 | saves ~€714 | misses ~€561 |
+
+**Irish tax**
+- A realised loss offsets other 2026 gains (~€92 net from trading), and the rest carries forward with no time limit.
+- Because of the €1,270 yearly exemption, the tax benefit only matters if future gains go above it. Treat it as a small bonus, not a reason to sell.
+- If you sell, don't rebuy NVDA within 4 weeks, or the loss can't be used against those shares.
+
+## Recommendation
+- Sell a third on Monday, ~15:30 Irish (an hour after the open). That cuts the risk before Wednesday's three-way event (10-Q, Fed, Broadcom) and Thursday's testimony, but keeps two-thirds for a relief bounce if the 10-Q comes in clean.
+- Hold the rest at least until the 10-Q is filed.
+- **Only with the user's yes. No trade made.**
