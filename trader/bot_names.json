@@ -33,5 +33,16 @@
   "Bot B": null,
   "Bot C": null,
   "Bot D": null
+ },
+ "prefs": {
+  "set": "2026-12-06",
+  "loss_cap": "EUR 50 per week for EACH bot separately",
+  "db_sale": "start Bot D too when DB sells",
+  "training_minimum": "none",
+  "deposit_500": "not decided - ask when it arrives",
+  "notifications": "only results (closed trades); no PICKED/OPENED pushes",
+  "nvidia": "no Nvidia notifications or sell prompts at all - the user checks it themselves; never trade NVDA",
+  "bot_a_us": "keep US at 80%+ odds",
+  "weekly_report": "Friday 18:00 Irish"
  }
 }
