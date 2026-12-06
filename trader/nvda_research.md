@@ -93,3 +93,12 @@ Position: 55.585 sh @ $162.62 avg; Fri close $138.81 (-7.8% Fri); ~-â‚¬1,145; ~â
 - Sell a third on Monday, ~15:30 Irish (an hour after the open). That cuts the risk before Wednesday's three-way event (10-Q, Fed, Broadcom) and Thursday's testimony, but keeps two-thirds for a relief bounce if the 10-Q comes in clean.
 - Hold the rest at least until the 10-Q is filed.
 - **Only with the user's yes. No trade made.**
+
+---
+## Sun 6 Dec, late update: DOJ says no evidence of crimes
+- Attorney General Todd Blanche on ABC "This Week" (Dec 6): DOJ has "absolutely" no evidence Nvidia or Huang committed a crime. Nvidia is not a subject; it is helping export-control probes into *other* companies.
+- Sources: Bloomberg, Washington Post, ABC News (2026-12-06).
+- This removes the biggest tail risk (criminal charges). Still open: the board's own probe, the 10-Q by Dec 9 (material weakness), the Fed hike, and Huang's closed House hearing on Dec 10.
+- Odds revised: next week better 55% / muddled 30% / worse 15%.
+- In 2 months: $160+ 20%, ~$150 35%, ~$130 30%, $110 or less 15%.
+- User said: "Don't do anything for now and update me Monday". No trade.
