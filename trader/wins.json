@@ -143,7 +143,16 @@
    "exit": 46.05,
    "pnl_eur": 0.41,
    "reason": "break-even stop"
+  },
+  {
+   "run": "botE",
+   "ticker": "BAYNd_EQ",
+   "date": "2026-12-07",
+   "entry": 55.43935927,
+   "exit": 55.48,
+   "pnl_eur": 0.18,
+   "reason": "profit limit filled"
   }
  ],
- "total_won_eur": 49.19
+ "total_won_eur": 49.37
 }
