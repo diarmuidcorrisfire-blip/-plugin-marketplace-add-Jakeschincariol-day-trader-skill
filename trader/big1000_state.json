@@ -2,38 +2,36 @@
  "open": {
   "market": "EU",
   "currency": "EUR",
-  "fx": 1.0854227542877197,
-  "ticker": "P911d_EQ",
-  "yahoo": "P911.DE",
-  "qty": 20.58,
-  "entry": 46.03012634,
-  "stop": 46.05,
-  "target": 46.25,
+  "fx": 1.0857763290405273,
+  "ticker": "SAPd_EQ",
+  "yahoo": "SAP.DE",
+  "qty": 4.13,
+  "entry": 191.92009685,
+  "stop": 189.73,
+  "target": 193.01,
   "date": "2026-12-07",
-  "opened_at": "2026-12-07T09:58:24+01:00",
+  "opened_at": "2026-12-07T10:32:48+01:00",
   "setup": {
    "market": "EU",
-   "yahoo": "P911.DE",
-   "ticker": "P911d_EQ",
-   "signal_close": 46.15,
-   "or_high": 46.13,
-   "or_low": 45.6,
-   "stop": 45.86,
-   "bar": "09:43",
-   "chg_pct": 1.18,
-   "traded_value": 755838.3218193054
+   "yahoo": "SAP.DE",
+   "ticker": "SAPd_EQ",
+   "signal_close": 191.38,
+   "or_high": 190.46,
+   "or_low": 189.0,
+   "stop": 189.73,
+   "bar": "10:17",
+   "chg_pct": 0.17,
+   "traded_value": 19388255.52861023
   },
   "replay": {
-   "target": 46.37,
-   "p_target": 0.603,
-   "p_stop": 0.397,
+   "target": 192.47,
+   "p_target": 0.639,
+   "p_stop": 0.35,
    "sessions": 59,
-   "avg_eur": 0.357
+   "avg_eur": 0.471
   },
-  "buy_order_id": 61551536451,
-  "stop_id": 61551543048,
-  "stop0": 45.86,
-  "be_done": true
+  "buy_order_id": 61551545145,
+  "stop_id": 61551545162
  },
  "trades": [
   {
@@ -570,6 +568,47 @@
    "exit_reason": "sold by the user in the app (iPhone, 09:57 CET)",
    "closed_at": "2026-12-07T09:57:55+01:00",
    "not_counted_as_loss": true
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0854227542877197,
+   "ticker": "P911d_EQ",
+   "yahoo": "P911.DE",
+   "qty": 20.58,
+   "entry": 46.03012634,
+   "stop": 46.05,
+   "target": 46.25,
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07T09:58:24+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "P911.DE",
+    "ticker": "P911d_EQ",
+    "signal_close": 46.15,
+    "or_high": 46.13,
+    "or_low": 45.6,
+    "stop": 45.86,
+    "bar": "09:43",
+    "chg_pct": 1.18,
+    "traded_value": 755838.3218193054
+   },
+   "replay": {
+    "target": 46.37,
+    "p_target": 0.603,
+    "p_stop": 0.397,
+    "sessions": 59,
+    "avg_eur": 0.357
+   },
+   "buy_order_id": 61551536451,
+   "stop_id": 61551543048,
+   "stop0": 45.86,
+   "be_done": true,
+   "not_counted_as_loss": true,
+   "exit": 46.05,
+   "pnl_eur": 0.41,
+   "exit_reason": "break-even stop",
+   "closed_at": "2026-12-07T10:32:49+01:00"
   }
  ],
  "day_entries": {
@@ -578,7 +617,7 @@
   "2026-12-02": 3,
   "2026-12-03": 1,
   "2026-12-04": 4,
-  "2026-12-07": 2
+  "2026-12-07": 3
  },
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
