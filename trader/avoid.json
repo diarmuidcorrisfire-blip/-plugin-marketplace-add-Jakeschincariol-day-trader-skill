@@ -5,8 +5,7 @@
   "ORCL",
   "PSX",
   "SMCI",
-  "TSM",
-  "UNH"
+  "TSM"
  ],
  "news": {
   "MU": [
@@ -53,14 +52,6 @@
      "plunge"
     ],
     "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments"
-   }
-  ],
-  "UNH": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "How Raised Profit Guidance Will Impact UnitedHealth Stock"
    }
   ]
  },
