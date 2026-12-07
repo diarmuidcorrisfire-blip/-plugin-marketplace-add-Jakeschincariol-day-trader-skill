@@ -1,21 +1,39 @@
 {
  "date": "2026-12-07",
  "avoid": [
+  "BE",
   "CIEN",
+  "COST",
   "GM",
   "MU",
   "ORCL",
-  "PSX",
   "SMCI",
+  "TSLA",
   "TSM"
  ],
  "news": {
+  "BE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Bloom Energy Sinks 9% as AI Spending Fears Return: Morningstar Calls It \u201cAt Best, Priced to Perfection\u201d"
+   }
+  ],
   "CIEN": [
    {
     "why": [
      "earnings"
     ],
     "title": "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?"
+   }
+  ],
+  "COST": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Seeking Clues to Costco (COST) Q1 Earnings? A Peek Into Wall Street Projections for Key Metrics"
    }
   ],
   "GM": [
@@ -31,13 +49,26 @@
     "why": [
      "downgrade"
     ],
-    "title": "Nvidia leads chip stocks lower as Micron gets a downgrade"
+    "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade"
    },
    {
     "why": [
-     "earnings"
+     "downgrade",
+     "plunge"
     ],
-    "title": "Samsung And SK Hynix Reportedly Face Pricier Parts \u2014 China\u2019s Micron Rival Tops AI Memory Yield Estimates"
+    "title": "Micron Sinks 10% as Bernstein Downgrades It, Saying Its Edge Has \u201cBeen Priced In\u201d"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "A 65-Year-Old Who Bought 1,000 Micron Shares at $237 a Year Ago Just Saw Bernstein\u2019s Downgrade Knock It Lower. Here\u2019s What\u2019s Left of His $49"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "MU Stock Alert: Bernstein Downgrades Micron and Delivers a Brutal 42% Target Cut"
    }
   ],
   "ORCL": [
@@ -54,20 +85,20 @@
     "title": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors"
    }
   ],
-  "PSX": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Is Phillips 66 (PSX) Still A Bargain After Strong Q3 Earnings?"
-   }
-  ],
   "SMCI": [
    {
     "why": [
      "legal"
     ],
     "title": "Super Micro Has More Riding on Nvidia\u2019s Probe of Its \u201cEx-Sales Chief\u201d Than Nvidia Does"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Tesla downgraded, Roblox upgraded: Wall Street's top analyst calls"
    }
   ],
   "TSM": [

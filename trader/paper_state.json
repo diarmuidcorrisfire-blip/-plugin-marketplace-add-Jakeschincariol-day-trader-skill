@@ -1065,10 +1065,8 @@
    "closed": "2026-12-04 11:00",
    "pnl_eur": -0.843,
    "r": -1.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-07",
    "ticker": "SAPd_EQ",
@@ -1086,8 +1084,15 @@
     "sessions": 59,
     "avg_eur": 0.121
    },
-   "chg_pct": 0.16
+   "chg_pct": 0.16,
+   "source": "live",
+   "exit": 189.86,
+   "why": "stop",
+   "closed": "2026-12-07 15:25",
+   "pnl_eur": -0.984,
+   "r": -1.0
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }

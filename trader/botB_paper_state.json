@@ -1,7 +1,6 @@
 {
- "trades": [],
- "open": {
-  "EU": {
+ "trades": [
+  {
    "market": "EU",
    "date": "2026-12-07",
    "ticker": "PHIAa_EQ",
@@ -19,8 +18,15 @@
     "sessions": 59,
     "avg_eur": 0.7
    },
-   "chg_pct": 0.97
+   "chg_pct": 0.97,
+   "source": "live",
+   "exit": 28.15,
+   "why": "target",
+   "closed": "2026-12-07 15:50",
+   "pnl_eur": 3.877,
+   "r": 0.58
   }
- },
+ ],
+ "open": {},
  "backfilled_through": null
 }
