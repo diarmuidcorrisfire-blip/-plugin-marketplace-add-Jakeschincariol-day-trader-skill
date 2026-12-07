@@ -43,7 +43,7 @@
   "db_sale": "start Bot D too when DB sells",
   "training_minimum": "none",
   "deposit_500": "not decided - ask when it arrives",
-  "notifications": "only results (closed trades); no PICKED/OPENED pushes",
+  "notifications": "one end-of-day summary push (~17:30 CET) while the user is hands-off; loss cap hits at once",
   "nvidia": "no Nvidia notifications or sell prompts at all - the user checks it themselves; never trade NVDA",
   "bot_a_us": "keep US at 80%+ odds",
   "weekly_report": "Friday 18:00 Irish",
@@ -54,6 +54,7 @@
   "db_alerts": "keep all (-15, 0, +5 and the sale)",
   "january": "talk on 5 Jan, no report beforehand",
   "holidays": "trade on 24 and 31 Dec where markets are open (Xetra is shut those days; Amsterdam/US open shortened)",
-  "chat_style": "short - one line per hourly check, details only for results"
+  "chat_style": "short - one line per hourly check, details only for results",
+  "hands_off": "Mon 7 Dec ~15:50 CET the user (upset about Nvidia): 'I'm going to let you do whatever with the cash in my trading 212. I've 700 there, use it to make me money with whatever bots suit best. I'm not looking at stocks for a week or two. Keep current tasks running.' -> free cash (~EUR 760 + Bot E's ~EUR 240) goes to Bot A (main, proven, sized to free cash) and Bot E (EUR 250, never sells at a loss). Same safety rules: Bot A max EUR 10 per trade, stop for the day after a loss, EUR 50/week cap; no bigger sizes, no new bots, never NVDA, never touch the user's holdings or the DB order. Pushes: ONE short end-of-day summary (~17:30 CET) instead of a push per trade; loss cap hit still pushed at once. US-open movers scan switched off (user not trading)."
  }
 }
