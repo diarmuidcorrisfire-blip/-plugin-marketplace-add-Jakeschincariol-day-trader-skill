@@ -3,10 +3,11 @@
   "ticker": "VOW3d_EQ",
   "qty": 3.72,
   "entry": 64.91935484,
-  "limit": 64.96,
+  "limit": 64.92,
   "date": "2026-12-07",
   "opened_at": "2026-12-07T12:46:33+01:00",
-  "limit_id": 61553417135
+  "limit_id": 61553420464,
+  "lowered": true
  },
  "trades": []
 }
