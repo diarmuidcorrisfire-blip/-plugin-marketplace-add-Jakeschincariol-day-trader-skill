@@ -1,7 +1,6 @@
 {
  "date": "2026-12-07",
  "avoid": [
-  "AAPL",
   "AMD",
   "BE",
   "BRK-B",
@@ -14,21 +13,15 @@
   "GM",
   "HD",
   "INTC",
+  "IREN",
   "MU",
   "OKTA",
   "ORCL",
   "SMCI",
-  "TSM"
+  "SPCX",
+  "TSLA"
  ],
  "news": {
-  "AAPL": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Apple maneuvers in wallet lawsuit"
-   }
-  ],
   "AMD": [
    {
     "why": [
@@ -132,7 +125,27 @@
     "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory \u201cNormalization\u201d"
    }
   ],
+  "IREN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
+   }
+  ],
   "MU": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Why Micron Stock Is Falling in Pre-Market After Bernstein Downgrade, December 7"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak"
+   },
    {
     "why": [
      "downgrade"
@@ -145,18 +158,6 @@
      "plunge"
     ],
     "title": "Micron Sinks 10% as Bernstein Downgrades It, Saying Its Edge Has \u201cBeen Priced In\u201d"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "A 65-Year-Old Who Bought 1,000 Micron Shares at $237 a Year Ago Just Saw Bernstein\u2019s Downgrade Knock It Lower. Here\u2019s What\u2019s Left of His $49"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "MU Stock Alert: Bernstein Downgrades Micron and Delivers a Brutal 42% Target Cut"
    }
   ],
   "OKTA": [
@@ -189,12 +190,20 @@
     "title": "Super Micro Has More Riding on Nvidia\u2019s Probe of Its \u201cEx-Sales Chief\u201d Than Nvidia Does"
    }
   ],
-  "TSM": [
+  "SPCX": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments"
+    "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout"
    }
   ]
  },
