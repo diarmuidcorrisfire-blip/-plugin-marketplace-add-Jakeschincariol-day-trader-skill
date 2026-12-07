@@ -9,7 +9,9 @@
   "CIEN",
   "COST",
   "CRM",
+  "CRWD",
   "CRWV",
+  "DASH",
   "GE",
   "GEV",
   "GM",
@@ -18,7 +20,6 @@
   "IREN",
   "MU",
   "OKTA",
-  "ORCL",
   "SMCI",
   "SPCX",
   "TSLA"
@@ -94,6 +95,14 @@
     "title": "Salesforce Sinks 11% After Hours as a Soft Q4 Guide Overshadows a Record $11.6 Billion Quarter"
    }
   ],
+  "CRWD": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Zscaler Sinks 7% as CrowdStrike Slides 8% and the Cybersecurity Rally Fades"
+   }
+  ],
   "CRWV": [
    {
     "why": [
@@ -102,7 +111,21 @@
     "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
    }
   ],
+  "DASH": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "DoorDash\u2019s Instacart Deal Faces Antitrust Hurdles. That Might Not Be Bad for the Stock."
+   }
+  ],
   "GE": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom."
+   },
    {
     "why": [
      "downgrade",
@@ -163,12 +186,6 @@
      "downgrade"
     ],
     "title": "Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory \u201cNormalization\u201d"
    }
   ],
   "OKTA": [
@@ -179,34 +196,20 @@
     "title": "Okta Q3 Earnings Call Details Spending Plans After Record Deals"
    }
   ],
-  "ORCL": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype"
-   }
-  ],
   "SMCI": [
    {
     "why": [
      "plunge"
     ],
     "title": "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?"
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Super Micro Has More Riding on Nvidia\u2019s Probe of Its \u201cEx-Sales Chief\u201d Than Nvidia Does"
    }
   ],
   "SPCX": [
    {
     "why": [
-     "plunge"
+     "downgrade"
     ],
-    "title": "Tesla Stock Crashes as SpaceX Merger Talks End\u2014What Happens to Their $1.4 Billion in Bitcoin?"
+    "title": "No Deal: Tesla Stock Downgraded Now That It\u2019s Losing the SpaceX Safety Net"
    }
   ],
   "TSLA": [
@@ -214,7 +217,13 @@
     "why": [
      "plunge"
     ],
-    "title": "Tesla Stock Crashes as SpaceX Merger Talks End\u2014What Happens to Their $1.4 Billion in Bitcoin?"
+    "title": "Update: US Equity Indexes Drop as Nvidia Mires Technology in Negative Sentiment, Tesla Plunges"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "No Deal: Tesla Stock Downgraded Now That It\u2019s Losing the SpaceX Safety Net"
    }
   ]
  },
