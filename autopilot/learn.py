@@ -36,6 +36,7 @@ SOURCES = [  # (state file, bot, real?, config the odds rule may tune)
     ("trader/botE_paper_state.json", "Bot E", False, None),
     ("trader/botB_state.json", "Bot B", True, "trader/botB.json"),
     ("trader/botD_state.json", "Bot D", True, "trader/botD.json"),
+    ("trader/botE_state.json", "Bot E", True, None),
     ("trader/de1000_state.json", "Bot B (old)", True, None),
     ("trader/week72_state.json", "Bot D (old)", True, None),
     ("trader/nostop_state.json", "Bot C", True, None),

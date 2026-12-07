@@ -7,7 +7,7 @@ the user's own and the bots', with profit or loss after fees. Open positions (e.
 import datetime as dt, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 START = dt.date.fromisoformat(sys.argv[1] if len(sys.argv) > 1 else "2026-11-23")
-BOTS = {"big1000": "Bot A", "botB": "Bot B", "de1000": "Bot B (old)", "nostop": "Bot C", "botD": "Bot D", "week72": "Bot D (old)"}
+BOTS = {"big1000": "Bot A", "botB": "Bot B", "de1000": "Bot B (old)", "nostop": "Bot C", "botD": "Bot D", "week72": "Bot D (old)", "botE": "Bot E"}
 
 
 def load(p, d):

@@ -12,14 +12,16 @@ is a different stock. A position still open at the close keeps its limit sell ov
 State: trader/nostop_state.json. Log lines carry "run": "nostop" (picked up by w72_events.sh).
 """
 import datetime as dt, json, math, os, sys, time
-os.environ.setdefault("AUTOPILOT_TAG", "nostop")
+os.environ.setdefault("AUTOPILOT_TAG", os.environ.get("NOSTOP_TAG", "nostop"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import autopilot as ap  # noqa: E402
 
 TARGET = float(sys.argv[1]) if len(sys.argv) > 1 else 3.0
 LAST = sys.argv[2] if len(sys.argv) > 2 else "17:00"
-BUDGET = 1000.0
-STATE = os.path.join(ap.ROOT, "trader", "nostop_state.json")
+BUDGET = float(os.environ.get("NOSTOP_BUDGET", 1000))            # Bot E (user, Dec 7): EUR 250
+STATE = os.path.join(ap.ROOT, os.environ.get("NOSTOP_STATE", "trader/nostop_state.json"))
+RUN = os.environ.get("NOSTOP_TAG", "nostop")
+EXCH = tuple(os.environ.get("NOSTOP_EXCH", "d_EQ").split(","))     # d_EQ = Xetra; Bot E also a_EQ (Amsterdam), both fee-free
 CFG = ap.load(os.path.join(ap.ROOT, "trader", "de1000.json"), {})
 MK = {**CFG["markets"]["EU"], "name": "EU"}
 
@@ -30,15 +32,19 @@ def now():
 
 def free_cash():
     s, a = ap.t212("GET", "/account/summary")
-    return (a.get("cash") or {}).get("availableToTrade", 0) if s == 200 and isinstance(a, dict) else 0
+    free = (a.get("cash") or {}).get("availableToTrade", 0) if s == 200 and isinstance(a, dict) else 0
+    rsv = ap.load(os.path.join(ap.ROOT, "trader", "reserve.json"), {})    # cash the user keeps free today
+    if rsv.get("date") == now().date().isoformat() and not rsv.get("withdrawn"):
+        free = max(0.0, free - rsv.get("eur", 0))
+    return free
 
 
 def limit_price(entry, qty):
     return math.ceil((entry * qty + TARGET) / qty * 100) / 100
 
 
-FALLBACK = 0.50          # user, Fri 4 Dec ~16:05 CET: "if a stock looks to not hit the 3+ target aim for 50 cent"
-STALE_MIN = 15           # after this many minutes without the +3 fill (or from 17:10 CET), drop the limit to +0.50
+FALLBACK = float(os.environ.get("NOSTOP_FALLBACK", 0.50))   # Bot C: "aim for 50 cent"; Bot E: 0 = break-even (user, Dec 7)
+STALE_MIN = float(os.environ.get("NOSTOP_STALE_MIN", 15))    # minutes without the target fill (or from 17:10 CET) before dropping to FALLBACK
 
 
 def lower_target(op):
@@ -50,7 +56,7 @@ def lower_target(op):
                                                  "limitPrice": lim, "timeValidity": "GOOD_TILL_CANCEL"})
     if code == 200:
         op.update(limit=lim, limit_id=o.get("id"), lowered=True)
-        ap.log("TARGET LOWERED to +EUR 0.50", ticker=op["ticker"], limit=lim, entry=op["entry"])
+        ap.log(f"TARGET LOWERED to +EUR {FALLBACK:.2f}", ticker=op["ticker"], limit=lim, entry=op["entry"])
     else:
         ap.log("LIMIT SELL REJECTED - holding, no stop", status=code, resp=o, ticker=op["ticker"])
 
@@ -103,7 +109,7 @@ def watch_until_sold(st):
             if pnl > 0:
                 wp = os.path.join(ap.ROOT, "trader", "wins.json")
                 w = ap.load(wp, {"wins": []})
-                w["wins"].append({"run": "nostop", "ticker": op["ticker"], "date": op["date"], "entry": op["entry"],
+                w["wins"].append({"run": RUN, "ticker": op["ticker"], "date": op["date"], "entry": op["entry"],
                                   "exit": px, "pnl_eur": pnl, "reason": "profit limit filled"})
                 w["total_won_eur"] = round(sum(x["pnl_eur"] for x in w["wins"]), 2)
                 ap.save(wp, w)
@@ -126,7 +132,7 @@ def main():
         held = set(ap.positions())
         done_today = {t["ticker"] for t in st["trades"] if t["date"] == now().date().isoformat()}
         setups = [s for s in ap.find_setups(CFG, MK, now(), held)
-                  if s["ticker"].endswith("d_EQ") and s["ticker"] not in done_today]   # German (Xetra) only
+                  if s["ticker"].endswith(EXCH) and s["ticker"] not in done_today]   # fee-free exchanges only
         if not setups:
             ap.log("no German breakout right now - checking again", quiet=True)
             time.sleep(60)
@@ -134,7 +140,7 @@ def main():
         s = setups[0]
         cash = min(BUDGET, 0.97 * free_cash())
         qty = math.floor(0.97 * cash / s["signal_close"] * 100) / 100
-        if qty * s["signal_close"] < 200:
+        if qty * s["signal_close"] < min(200, 0.8 * BUDGET):
             ap.log("not enough free cash for a trade - waiting", free_eur=round(cash, 2))
             time.sleep(60)
             continue

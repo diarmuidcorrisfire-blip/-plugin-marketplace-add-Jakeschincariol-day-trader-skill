@@ -203,7 +203,7 @@ def replay(mk, ysym, now_l, entry, stop, targets, n=4000):
 def other_bots_tickers():
     """Tickers held by the other challenge bots, so two pots never pile into the same stock."""
     out = set()
-    for f in ("week72_state.json", "big1000_state.json", "de1000_state.json", "bot3_state.json", "bot4_state.json", "nostop_state.json", "dip1000_state.json", "autopilot_state.json"):
+    for f in ("week72_state.json", "big1000_state.json", "de1000_state.json", "bot3_state.json", "bot4_state.json", "nostop_state.json", "dip1000_state.json", "autopilot_state.json", "botB_state.json", "botD_state.json", "botE_state.json"):
         p = os.path.join(ROOT, "trader", f)
         if os.path.abspath(p) == os.path.abspath(STATE):
             continue
