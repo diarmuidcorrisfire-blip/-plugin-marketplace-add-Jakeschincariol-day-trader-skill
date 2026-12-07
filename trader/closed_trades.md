@@ -1,6 +1,6 @@
 # Closed trades since Mon 23 Nov 2026
 
-Only trades that were bought **and** sold. Open positions are not included. Updated Sun 06 Dec 2026.
+Only trades that were bought **and** sold. Open positions are not included. Updated Mon 07 Dec 2026.
 
 ## Week of Mon 23 Nov
 
@@ -65,13 +65,25 @@ Only trades that were bought **and** sold. Open positions are not included. Upda
 
 **Week: +41.10 €** (wins 33, losses 14)
 
+## Week of Mon 07 Dec
+
+| Date | Who | Stock | Size € | Result € |
+|---|---|---|---|---|
+| Mon 07 Dec | You | Mercedes-Benz | 930 | +0.37 |
+| Mon 07 Dec | You | SAP | 179 | +0.06 |
+| Mon 07 Dec | You | Mercedes-Benz | 179 | +0.02 |
+| Mon 07 Dec | Bot A | Philips | 859 | -0.31 |
+| Mon 07 Dec | Bot C | Mercedes-Benz | 970 | +1.67 |
+
+**Week: +1.81 €** (wins 4, losses 1)
+
 ## Totals
 
 | Who | Trades | Wins | Losses | Won € | Lost € | Net € |
 |---|---|---|---|---|---|---|
-| You | 23 | 20 | 3 | +90.16 | -50.35 | +39.81 |
-| Bot A | 13 | 7 | 5 | +27.59 | -14.80 | +12.79 |
+| You | 26 | 23 | 3 | +90.61 | -50.35 | +40.26 |
+| Bot A | 14 | 7 | 6 | +27.59 | -15.11 | +12.48 |
 | Bot B (old) | 8 | 4 | 4 | +17.88 | -23.09 | -5.21 |
-| Bot C | 2 | 2 | 0 | +1.01 | +0.00 | +1.01 |
+| Bot C | 3 | 3 | 0 | +2.68 | +0.00 | +2.68 |
 | Bot D (old) | 3 | 1 | 2 | +0.63 | -0.66 | -0.03 |
-| **All** | 49 | 34 | 14 | +137.27 | -88.90 | **+48.37** |
+| **All** | 54 | 38 | 15 | +139.39 | -89.21 | **+50.18** |
