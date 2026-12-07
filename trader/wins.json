@@ -134,7 +134,16 @@
    "exit": 37.735,
    "pnl_eur": 1.67,
    "reason": "profit limit filled"
+  },
+  {
+   "run": "big1000",
+   "ticker": "P911d_EQ",
+   "date": "2026-12-07",
+   "entry": 46.03012634,
+   "exit": 46.05,
+   "pnl_eur": 0.41,
+   "reason": "break-even stop"
   }
  ],
- "total_won_eur": 48.78
+ "total_won_eur": 49.19
 }
