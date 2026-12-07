@@ -287,6 +287,15 @@
    "cost_eur": 267.0,
    "proceeds_eur": 266.91,
    "profit_after_fees_eur": -0.09
+  },
+  {
+   "ticker": "ASMLa_EQ",
+   "name": "ASML",
+   "opened": "2026-12-07T18:06:51.610+02:00",
+   "closed": "2026-12-07T16:10:04.000Z",
+   "cost_eur": 762.68,
+   "proceeds_eur": 762.56,
+   "profit_after_fees_eur": -0.12
   }
  ]
 }
