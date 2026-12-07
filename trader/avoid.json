@@ -1,18 +1,41 @@
 {
  "date": "2026-12-07",
  "avoid": [
+  "AMD",
   "BE",
   "CIEN",
   "COST",
+  "CRM",
+  "CRWV",
+  "GE",
+  "GEV",
   "GM",
+  "HD",
+  "INTC",
+  "IREN",
   "MU",
   "ORCL",
   "SMCI",
+  "SPCX",
   "TSLA",
   "TSM"
  ],
  "news": {
+  "AMD": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "AMD Sinks 5% as Chip Selloff Deepens and Analyst Calls It \u201cOverbought\u201d"
+   }
+  ],
   "BE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "A 65-Year-Old Who Bought 1,000 Bloom Energy Shares at $14 Just Watched It Tumble 9% After a SpaceX-Fueled 32% Week. Here\u2019s What\u2019s Left of Hi"
+   },
    {
     "why": [
      "plunge"
@@ -36,6 +59,39 @@
     "title": "Seeking Clues to Costco (COST) Q1 Earnings? A Peek Into Wall Street Projections for Key Metrics"
    }
   ],
+  "CRM": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Salesforce Sinks 11% After Hours as a Soft Q4 Guide Overshadows a Record $11.6 Billion Quarter"
+   }
+  ],
+  "CRWV": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
+   }
+  ],
+  "GE": [
+   {
+    "why": [
+     "downgrade",
+     "plunge"
+    ],
+    "title": "GE Vernova Sinks 7% on JPMorgan Downgrade: Analyst Flags \u201cPeaking Power Orders and FCF\u201d"
+   }
+  ],
+  "GEV": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "GEV Stock Gets A Downgrade From JPMorgan \u2014 Analyst Flags Valuation Concerns"
+   }
+  ],
   "GM": [
    {
     "why": [
@@ -44,12 +100,42 @@
     "title": "A Cyberattack Halted a Key Tesla and GM Battery Supplier. How Much Did It Actually Disrupt?"
    }
   ],
+  "HD": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD)"
+   }
+  ],
+  "INTC": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory \u201cNormalization\u201d"
+   }
+  ],
+  "IREN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
+   }
+  ],
   "MU": [
    {
     "why": [
      "downgrade"
     ],
     "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory \u201cNormalization\u201d"
    },
    {
     "why": [
@@ -77,15 +163,15 @@
      "legal"
     ],
     "title": "Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors"
    }
   ],
   "SMCI": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?"
+   },
    {
     "why": [
      "legal"
@@ -93,12 +179,20 @@
     "title": "Super Micro Has More Riding on Nvidia\u2019s Probe of Its \u201cEx-Sales Chief\u201d Than Nvidia Does"
    }
   ],
+  "SPCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation"
+   }
+  ],
   "TSLA": [
    {
     "why": [
-     "downgrade"
+     "plunge"
     ],
-    "title": "Tesla downgraded, Roblox upgraded: Wall Street's top analyst calls"
+    "title": "Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation"
    }
   ],
   "TSM": [
