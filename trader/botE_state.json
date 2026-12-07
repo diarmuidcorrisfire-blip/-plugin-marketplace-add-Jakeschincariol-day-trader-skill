@@ -6,7 +6,7 @@
   "limit": 43.3,
   "date": "2026-12-07",
   "opened_at": "2026-12-07T14:13:42+01:00",
-  "limit_id": 61553436011,
+  "limit_id": 61559847554,
   "lowered": true
  },
  "trades": [
@@ -48,5 +48,6 @@
    "pnl_eur": 0.05,
    "closed_at": "2026-12-07T14:12:36+01:00"
   }
- ]
+ ],
+ "on_hold": "user Dec 7 ~17:40 CET: Bot E on hold (user will fix it); Randstad break-even sell kept (GTC 43.30)"
 }
