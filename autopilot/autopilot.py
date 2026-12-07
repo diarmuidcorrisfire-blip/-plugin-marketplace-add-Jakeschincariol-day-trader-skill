@@ -314,6 +314,18 @@ def plan_trade(cfg, mk, now, setup, fx):
     if st_ == 200 and isinstance(acc, dict):
         free = (acc.get("cash") or {}).get("availableToTrade")
         if free is not None:
+            rsv = load(os.path.join(ROOT, "trader", "reserve.json"), {})   # user keeps some cash free (e.g. a withdrawal later today)
+            today_s = now.astimezone(CET).date().isoformat()
+            if rsv.get("date") == today_s and not rsv.get("withdrawn"):
+                st_t, tx = t212("GET", "/history/transactions?limit=20")
+                done = st_t == 200 and any(x.get("type", "").startswith("WITHDRAW") and x.get("dateTime", "")[:10] == today_s
+                                           for x in (tx or {}).get("items", []))
+                if done:                                     # the withdrawal happened: trade with everything that is left
+                    rsv["withdrawn"] = True
+                    save(os.path.join(ROOT, "trader", "reserve.json"), rsv)
+                    log("withdrawal seen - cash reserve released")
+                else:
+                    free = max(0.0, free - rsv.get("eur", 0))
             budget_eur = min(budget_eur, 0.97 * free)
     budget_ccy = budget_eur * fxr
     tax = buy_tax(setup["ticker"])
