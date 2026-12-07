@@ -2,10 +2,13 @@
  "date": "2026-12-07",
  "avoid": [
   "CIEN",
+  "GM",
   "MU",
   "ORCL",
   "PSX",
   "SMCI",
+  "SPCX",
+  "TSLA",
   "TSM"
  ],
  "news": {
@@ -15,6 +18,14 @@
      "earnings"
     ],
     "title": "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?"
+   }
+  ],
+  "GM": [
+   {
+    "why": [
+     "halt"
+    ],
+    "title": "A Cyberattack Halted a Key Tesla and GM Battery Supplier. How Much Did It Actually Disrupt?"
    }
   ],
   "MU": [
@@ -47,6 +58,28 @@
      "legal"
     ],
     "title": "Super Micro Has More Riding on Nvidia\u2019s Probe of Its \u201cEx-Sales Chief\u201d Than Nvidia Does"
+   }
+  ],
+  "SPCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla tumbles as Musk\u2019s SpaceX merger plan falls apart"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla tumbles as Musk\u2019s SpaceX merger plan falls apart"
+   },
+   {
+    "why": [
+     "halt"
+    ],
+    "title": "A Cyberattack Halted a Key Tesla and GM Battery Supplier. How Much Did It Actually Disrupt?"
    }
   ],
   "TSM": [
