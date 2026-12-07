@@ -266,6 +266,12 @@ def find_setups(cfg, mk, now, held):
     now_l = now.astimezone(tz)
     universe = load(os.path.join(ROOT, mk["universe"]), {})
     never = set(cfg.get("never_trade", [])) | set(load(AVOID, {}).get("avoid", []))
+    mem = load(os.path.join(ROOT, "trader", "shared_memory.json"), {})   # what all 5 bots learned together (autopilot/learn.py)
+    today_s = now_l.date().isoformat()
+    never |= {t for t, v in mem.get("avoid", {}).items() if v.get("until", "") >= today_s}
+    if now.astimezone(CET).strftime("%H") in {h for h, v in mem.get("bad_hours", {}).get(mk["name"], {}).items()
+                                              if v.get("until", "") >= today_s}:
+        return []                                    # the bots learned this hour has been losing for this market
     or_a, or_b = hm(mk["or"][0]), hm(mk["or"][1])
     picks = []
     for ysym, ticker in universe.items():
@@ -297,7 +303,9 @@ def find_setups(cfg, mk, now, held):
     # overnight research (autopilot/overnight.py): stocks where this breakout worked lately come first;
     # each still needs its own live breakout and a positive replay check
     focus = load(os.path.join(ROOT, "trader", "focus.json"), {}).get("focus", [])
+    favs = [t for t, v in mem.get("favourites", {}).items() if v.get("until", "") >= today_s]
     rank = {s: i for i, s in enumerate(focus)}
+    rank.update({p["yahoo"]: -1 for p in picks if p["ticker"] in favs})   # shared favourites first
     picks.sort(key=lambda p: (rank.get(p["yahoo"], 10_000), -p["chg_pct"], -p["traded_value"]))
     return picks
 
