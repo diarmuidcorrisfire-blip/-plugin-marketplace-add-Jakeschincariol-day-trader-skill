@@ -152,7 +152,16 @@
    "exit": 55.48,
    "pnl_eur": 0.18,
    "reason": "profit limit filled"
+  },
+  {
+   "run": "botE",
+   "ticker": "BASd_EQ",
+   "date": "2026-12-07",
+   "entry": 51.68017058,
+   "exit": 51.69,
+   "pnl_eur": 0.05,
+   "reason": "profit limit filled"
   }
  ],
- "total_won_eur": 49.37
+ "total_won_eur": 49.42
 }
