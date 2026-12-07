@@ -1067,6 +1067,27 @@
    "r": -1.0
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-07",
+   "ticker": "SAPd_EQ",
+   "yahoo": "SAP.DE",
+   "opened": "2026-12-07 10:14",
+   "entry": 191.39827200000002,
+   "stop": 189.86,
+   "target": 194.36,
+   "qty": 0.64,
+   "fx": 1.0862481594085693,
+   "replay": {
+    "target": 194.36,
+    "p_target": 0.296,
+    "p_stop": 0.544,
+    "sessions": 59,
+    "avg_eur": 0.121
+   },
+   "chg_pct": 0.16
+  }
+ },
  "backfilled_through": "2026-11-26"
 }
