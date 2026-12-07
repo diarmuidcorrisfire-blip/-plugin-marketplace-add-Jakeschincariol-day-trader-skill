@@ -1,7 +1,6 @@
 {
- "trades": [],
- "open": {
-  "EU": {
+ "trades": [
+  {
    "market": "EU",
    "date": "2026-12-07",
    "ticker": "VOW3d_EQ",
@@ -19,8 +18,15 @@
     "sessions": 59,
     "avg_eur": 0.181
    },
-   "chg_pct": 1.34
+   "chg_pct": 1.34,
+   "source": "live",
+   "exit": 65.23,
+   "why": "target",
+   "closed": "2026-12-07 10:25",
+   "pnl_eur": 5.227,
+   "r": 1.36
   }
- },
+ ],
+ "open": {},
  "backfilled_through": null
 }
