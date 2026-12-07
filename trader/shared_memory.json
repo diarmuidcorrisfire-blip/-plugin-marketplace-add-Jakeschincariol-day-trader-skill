@@ -13,28 +13,52 @@
    "why": "1/6 wins, -16.60 EUR across Bot A, Bot B, Bot D"
   }
  },
- "favourites": {},
+ "favourites": {
+  "BASd_EQ": {
+   "until": "2026-12-14",
+   "why": "3/3 wins, +4.28 EUR across Bot A, Bot B, Bot E"
+  }
+ },
  "bad_hours": {},
- "odds": {},
+ "odds": {
+  "Bot A": {
+   "date": "2026-12-07",
+   "change": [
+    "EU 0.60\u21920.62"
+   ]
+  },
+  "Bot B": {
+   "date": "2026-12-07",
+   "change": [
+    "EU 0.60\u21920.62"
+   ]
+  }
+ },
  "updated": "2026-12-07",
  "scoreboard_30d": [
   {
-   "bot": "Bot A",
-   "trades": 14,
-   "wins": 8,
-   "net_eur": 13.2
+   "bot": "Bot C",
+   "trades": 4,
+   "wins": 4,
+   "net_eur": 5.94
   },
   {
-   "bot": "Bot C",
-   "trades": 3,
-   "wins": 3,
-   "net_eur": 2.68
+   "bot": "Bot A",
+   "trades": 15,
+   "wins": 8,
+   "net_eur": 4.2
   },
   {
    "bot": "Bot D",
    "trades": 21,
    "wins": 9,
    "net_eur": 0.47
+  },
+  {
+   "bot": "Bot E",
+   "trades": 3,
+   "wins": 2,
+   "net_eur": 0.23
   },
   {
    "bot": "Bot D (old)",
@@ -50,9 +74,9 @@
   },
   {
    "bot": "Bot B",
-   "trades": 19,
-   "wins": 10,
-   "net_eur": -16.95
+   "trades": 20,
+   "wins": 11,
+   "net_eur": -13.07
   }
  ]
 }

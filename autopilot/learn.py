@@ -135,7 +135,7 @@ def main():
         low = [r for r in rs if r["p"] < 0.65]
         n, w, wr, net = stats(low)
         cfg = load(cfgp, None)
-        if not cfg or n < 6 or net >= 0 or new >= MAX_NEW:
+        if not cfg or n < 6 or net >= 0 or new >= MAX_NEW or mem["odds"].get(bot, {}).get("date") == ts:   # once a day
             continue
         changed = []
         for name, mk in cfg.get("markets", {}).items():
@@ -170,6 +170,10 @@ def main():
     head, _, rest = old.partition("\n\n")
     head2, _, rest2 = rest.partition("\n\n") if rest.startswith("One entry") else ("", "", rest)
     body = rest2 if head2 else rest
+    tag = f"## {today:%a %d %b %Y}"                 # re-run on the same day: replace that day's entry, don't duplicate
+    if body.startswith(tag):
+        nxt = body.find("\n## ", len(tag))
+        body = body[nxt + 1:] if nxt >= 0 else ""
     open(LOGMD, "w").write(head + "\n\n" + "One entry per trading day, newest first.\n\n" + "\n".join(out) + "\n" + body)
     print("\n".join(out))
 

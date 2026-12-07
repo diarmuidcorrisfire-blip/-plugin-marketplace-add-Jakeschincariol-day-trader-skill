@@ -37,7 +37,7 @@
     4.5,
     6
    ],
-   "min_p_target": 0.6
+   "min_p_target": 0.62
   },
   "US": {
    "universe": "autopilot/us_universe.json",
@@ -64,5 +64,8 @@
   }
  },
  "stop_after_loss": true,
- "breakeven_at_r": 0.6
+ "breakeven_at_r": 0.6,
+ "_learned": [
+  "2026-12-07: min odds EU 0.60\u21920.62 (low-odds trades 6/13 wins, -3.02 EUR)"
+ ]
 }
