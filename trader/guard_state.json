@@ -90,6 +90,15 @@
    "cost_eur": 6036.7,
    "profit_alert": false,
    "loss_alert": true
+  },
+  "DAId_EQ": {
+   "name": "Mercedes-Benz",
+   "since": "2026-12-07T11:01:15.984+02:00",
+   "qty": 2.97437259,
+   "avg": 37.65500004,
+   "cost_eur": 112.0,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
