@@ -1,39 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.0857763290405273,
-  "ticker": "SAPd_EQ",
-  "yahoo": "SAP.DE",
-  "qty": 4.13,
-  "entry": 191.92009685,
-  "stop": 189.73,
-  "target": 193.01,
-  "date": "2026-12-07",
-  "opened_at": "2026-12-07T10:32:48+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "SAP.DE",
-   "ticker": "SAPd_EQ",
-   "signal_close": 191.38,
-   "or_high": 190.46,
-   "or_low": 189.0,
-   "stop": 189.73,
-   "bar": "10:17",
-   "chg_pct": 0.17,
-   "traded_value": 19388255.52861023
-  },
-  "replay": {
-   "target": 192.47,
-   "p_target": 0.639,
-   "p_stop": 0.35,
-   "sessions": 59,
-   "avg_eur": 0.471
-  },
-  "buy_order_id": 61551545145,
-  "stop_id": 61551545162,
-  "stop0": 189.73
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -610,6 +576,45 @@
    "pnl_eur": 0.41,
    "exit_reason": "break-even stop",
    "closed_at": "2026-12-07T10:32:49+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0857763290405273,
+   "ticker": "SAPd_EQ",
+   "yahoo": "SAP.DE",
+   "qty": 4.13,
+   "entry": 191.92009685,
+   "stop": 189.73,
+   "target": 193.01,
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07T10:32:48+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "SAP.DE",
+    "ticker": "SAPd_EQ",
+    "signal_close": 191.38,
+    "or_high": 190.46,
+    "or_low": 189.0,
+    "stop": 189.73,
+    "bar": "10:17",
+    "chg_pct": 0.17,
+    "traded_value": 19388255.52861023
+   },
+   "replay": {
+    "target": 192.47,
+    "p_target": 0.639,
+    "p_stop": 0.35,
+    "sessions": 59,
+    "avg_eur": 0.471
+   },
+   "buy_order_id": 61551545145,
+   "stop_id": 61551545162,
+   "stop0": 189.73,
+   "exit": 189.74,
+   "pnl_eur": -9.0,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-07T15:27:23+01:00"
   }
  ],
  "day_entries": {
