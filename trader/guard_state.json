@@ -91,12 +91,12 @@
    "profit_alert": false,
    "loss_alert": true
   },
-  "DAId_EQ": {
-   "name": "Mercedes-Benz",
-   "since": "2026-12-07T11:01:15.984+02:00",
-   "qty": 2.97437259,
-   "avg": 37.65500004,
-   "cost_eur": 112.0,
+  "ADYENa_EQ": {
+   "name": "Adyen",
+   "since": "2026-12-07T11:02:00.606+02:00",
+   "qty": 0.1341998,
+   "avg": 834.80005186,
+   "cost_eur": 112.03,
    "profit_alert": false,
    "loss_alert": false
   }
