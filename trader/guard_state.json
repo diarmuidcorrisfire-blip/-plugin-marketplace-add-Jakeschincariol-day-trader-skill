@@ -91,12 +91,12 @@
    "profit_alert": false,
    "loss_alert": true
   },
-  "SAPd_EQ": {
-   "name": "SAP",
-   "since": "2026-12-07T10:55:05.490+02:00",
-   "qty": 0.93609219,
-   "avg": 190.90000099,
-   "cost_eur": 178.7,
+  "DAId_EQ": {
+   "name": "Mercedes-Benz",
+   "since": "2026-12-07T10:56:48.679+02:00",
+   "qty": 4.74605071,
+   "avg": 37.665,
+   "cost_eur": 178.76,
    "profit_alert": false,
    "loss_alert": false
   }

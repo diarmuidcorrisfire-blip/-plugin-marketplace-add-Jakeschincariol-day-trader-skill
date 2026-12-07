@@ -224,6 +224,15 @@
    "cost_eur": 930.23,
    "proceeds_eur": 930.6,
    "profit_after_fees_eur": 0.37
+  },
+  {
+   "ticker": "SAPd_EQ",
+   "name": "SAP",
+   "opened": "2026-12-07T10:55:05.490+02:00",
+   "closed": "2026-12-07T08:56:29.000Z",
+   "cost_eur": 178.7,
+   "proceeds_eur": 178.76,
+   "profit_after_fees_eur": 0.06
   }
  ]
 }
