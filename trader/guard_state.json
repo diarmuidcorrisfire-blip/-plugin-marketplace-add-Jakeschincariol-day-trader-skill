@@ -9,9 +9,9 @@
   "AMC_US_EQ": 20.0,
   "NFLX_US_EQ": 0.03770806,
   "GWW_US_EQ": 0.00332968,
-  "JNJd_EQ": 0.02634083,
+  "JNJd_EQ": 0.03277946,
   "CAT_US_EQ": 0.1641486,
-  "ULVRl_EQ": 0.10343966,
+  "ULVRl_EQ": 0.1292995,
   "EMR_US_EQ": 0.02767439,
   "ECL_US_EQ": 0.0174486,
   "WMT_US_EQ": 0.06466873,
@@ -90,24 +90,6 @@
    "cost_eur": 6036.7,
    "profit_alert": false,
    "loss_alert": true
-  },
-  "JNJd_EQ": {
-   "name": "Johnson & Johnson",
-   "since": "2026-02-09T10:04:56.000+02:00",
-   "qty": 0.03277946,
-   "avg": 234.29306035,
-   "cost_eur": 7.68,
-   "profit_alert": false,
-   "loss_alert": false
-  },
-  "ULVRl_EQ": {
-   "name": "Unilever",
-   "since": "2026-02-09T10:00:31.000+02:00",
-   "qty": 0.1292995,
-   "avg": 4992.98141137,
-   "cost_eur": 7.63,
-   "profit_alert": false,
-   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
