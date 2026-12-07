@@ -162,6 +162,15 @@
    "cost_eur": 13.3,
    "profit_alert": false,
    "loss_alert": false
+  },
+  "BRK_B_US_EQ": {
+   "name": "Berkshire Hathaway (Class B)",
+   "since": "2026-02-09T16:32:06.000+02:00",
+   "qty": 0.01679042,
+   "avg": 547.93149903,
+   "cost_eur": 8.16,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
