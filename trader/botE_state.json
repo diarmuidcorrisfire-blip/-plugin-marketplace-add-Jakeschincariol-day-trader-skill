@@ -1,5 +1,13 @@
 {
- "open": null,
+ "open": {
+  "ticker": "RANDa_EQ",
+  "qty": 5.61,
+  "entry": 43.29055258,
+  "limit": 43.32,
+  "date": "2026-12-07",
+  "opened_at": "2026-12-07T14:13:42+01:00",
+  "limit_id": 61553433658
+ },
  "trades": [
   {
    "ticker": "VOW3d_EQ",
