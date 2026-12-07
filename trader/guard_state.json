@@ -90,6 +90,78 @@
    "cost_eur": 6036.7,
    "profit_alert": false,
    "loss_alert": true
+  },
+  "MSFT_US_EQ": {
+   "name": "Microsoft",
+   "since": "2026-02-09T16:30:03.000+02:00",
+   "qty": 0.37258251,
+   "avg": 505.65980674,
+   "cost_eur": 166.89,
+   "profit_alert": false,
+   "loss_alert": true
+  },
+  "KO_US_EQ": {
+   "name": "Coca-Cola",
+   "since": "2026-02-09T16:30:04.000+02:00",
+   "qty": 0.14913933,
+   "avg": 86.49629846,
+   "cost_eur": 11.38,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "BXSL_US_EQ": {
+   "name": "Blackstone Secured Lending Fund",
+   "since": "2026-04-07T21:43:18.000+03:00",
+   "qty": 12.671569,
+   "avg": 23.91890065,
+   "cost_eur": 266.85,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "BLK_US_EQ": {
+   "name": "BlackRock",
+   "since": "2026-03-13T15:30:12.000+02:00",
+   "qty": 0.25656018,
+   "avg": 1072.8477038,
+   "cost_eur": 241.94,
+   "profit_alert": true,
+   "loss_alert": false
+  },
+  "LMT_US_EQ": {
+   "name": "Lockheed Martin",
+   "since": "2026-04-07T21:43:24.000+03:00",
+   "qty": 0.59686665,
+   "avg": 557.94707243,
+   "cost_eur": 290.49,
+   "profit_alert": true,
+   "loss_alert": false
+  },
+  "JPM_US_EQ": {
+   "name": "JPMorgan Chase & Co",
+   "since": "2026-03-13T15:30:02.000+02:00",
+   "qty": 1.37711676,
+   "avg": 330.28426725,
+   "cost_eur": 401.85,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "ANT_US_EQ": {
+   "name": "Anthropic",
+   "since": "2026-11-19T20:08:45.000+02:00",
+   "qty": 1.19669304,
+   "avg": 110.92234647,
+   "cost_eur": 121.92,
+   "profit_alert": true,
+   "loss_alert": false
+  },
+  "PEP_US_EQ": {
+   "name": "PepsiCo",
+   "since": "2026-02-09T16:30:00.000+02:00",
+   "qty": 0.10037263,
+   "avg": 149.54275882,
+   "cost_eur": 13.3,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
