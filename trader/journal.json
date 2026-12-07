@@ -251,6 +251,15 @@
    "cost_eur": 112.0,
    "proceeds_eur": 112.0,
    "profit_after_fees_eur": 0.0
+  },
+  {
+   "ticker": "ADYENa_EQ",
+   "name": "Adyen",
+   "opened": "2026-12-07T11:02:00.606+02:00",
+   "closed": "2026-12-07T09:08:51.000Z",
+   "cost_eur": 112.03,
+   "proceeds_eur": 111.94,
+   "profit_after_fees_eur": -0.09
   }
  ]
 }
