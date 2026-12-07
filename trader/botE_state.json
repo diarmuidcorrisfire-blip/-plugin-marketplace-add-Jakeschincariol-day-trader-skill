@@ -1,5 +1,13 @@
 {
- "open": null,
+ "open": {
+  "ticker": "BAYNd_EQ",
+  "qty": 4.37,
+  "entry": 55.43935927,
+  "limit": 55.48,
+  "date": "2026-12-07",
+  "opened_at": "2026-12-07T13:32:30+01:00",
+  "limit_id": 61553425908
+ },
  "trades": [
   {
    "ticker": "VOW3d_EQ",
