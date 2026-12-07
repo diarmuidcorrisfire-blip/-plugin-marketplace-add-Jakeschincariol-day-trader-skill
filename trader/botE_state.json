@@ -3,10 +3,11 @@
   "ticker": "BASd_EQ",
   "qty": 4.69,
   "entry": 51.68017058,
-  "limit": 51.72,
+  "limit": 51.69,
   "date": "2026-12-07",
   "opened_at": "2026-12-07T13:36:52+01:00",
-  "limit_id": 61553426580
+  "limit_id": 61553428912,
+  "lowered": true
  },
  "trades": [
   {
