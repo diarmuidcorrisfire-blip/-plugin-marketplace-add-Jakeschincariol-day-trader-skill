@@ -7,8 +7,6 @@
   "ORCL",
   "PSX",
   "SMCI",
-  "SPCX",
-  "TSLA",
   "TSM"
  ],
  "news": {
@@ -31,12 +29,24 @@
   "MU": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Nvidia leads chip stocks lower as Micron gets a downgrade"
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "Samsung And SK Hynix Reportedly Face Pricier Parts \u2014 China\u2019s Micron Rival Tops AI Memory Yield Estimates"
    }
   ],
   "ORCL": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype"
+   },
    {
     "why": [
      "earnings"
@@ -58,28 +68,6 @@
      "legal"
     ],
     "title": "Super Micro Has More Riding on Nvidia\u2019s Probe of Its \u201cEx-Sales Chief\u201d Than Nvidia Does"
-   }
-  ],
-  "SPCX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Tesla tumbles as Musk\u2019s SpaceX merger plan falls apart"
-   }
-  ],
-  "TSLA": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Tesla tumbles as Musk\u2019s SpaceX merger plan falls apart"
-   },
-   {
-    "why": [
-     "halt"
-    ],
-    "title": "A Cyberattack Halted a Key Tesla and GM Battery Supplier. How Much Did It Actually Disrupt?"
    }
   ],
   "TSM": [
