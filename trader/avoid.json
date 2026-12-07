@@ -1,8 +1,10 @@
 {
  "date": "2026-12-07",
  "avoid": [
+  "AAPL",
   "AMD",
   "BE",
+  "BRK-B",
   "CIEN",
   "COST",
   "CRM",
@@ -12,15 +14,21 @@
   "GM",
   "HD",
   "INTC",
-  "IREN",
   "MU",
+  "OKTA",
   "ORCL",
   "SMCI",
-  "SPCX",
-  "TSLA",
   "TSM"
  ],
  "news": {
+  "AAPL": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Apple maneuvers in wallet lawsuit"
+   }
+  ],
   "AMD": [
    {
     "why": [
@@ -41,6 +49,14 @@
      "plunge"
     ],
     "title": "Bloom Energy Sinks 9% as AI Spending Fears Return: Morningstar Calls It \u201cAt Best, Priced to Perfection\u201d"
+   }
+  ],
+  "BRK-B": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is Berkshire Hathaway B (BRK.B) Up 1.9% Since Last Earnings Report?"
    }
   ],
   "CIEN": [
@@ -116,21 +132,7 @@
     "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory \u201cNormalization\u201d"
    }
   ],
-  "IREN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
-   }
-  ],
   "MU": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade"
-   },
    {
     "why": [
      "downgrade"
@@ -157,6 +159,14 @@
     "title": "MU Stock Alert: Bernstein Downgrades Micron and Delivers a Brutal 42% Target Cut"
    }
   ],
+  "OKTA": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Okta Q3 Earnings Call Details Spending Plans After Record Deals"
+   }
+  ],
   "ORCL": [
    {
     "why": [
@@ -177,22 +187,6 @@
      "legal"
     ],
     "title": "Super Micro Has More Riding on Nvidia\u2019s Probe of Its \u201cEx-Sales Chief\u201d Than Nvidia Does"
-   }
-  ],
-  "SPCX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation"
-   }
-  ],
-  "TSLA": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation"
    }
   ],
   "TSM": [
