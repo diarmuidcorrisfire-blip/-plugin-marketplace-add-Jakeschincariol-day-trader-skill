@@ -211,7 +211,18 @@ def run():
                 bars = [b for b in day_bars(mk, op["yahoo"], dt.date.fromisoformat(op["date"]))
                         if b[0].strftime("%Y-%m-%d %H:%M") > op["opened"]]
             done = [b for b in bars if b[0] + dt.timedelta(minutes=5) <= now_l]
-            res = exit_trade(mk, op, done, ap.hm(mk["flat_by"]))
+            be_min = float(os.environ.get("PAPER_BE_MIN", 0))     # Bot E (user, Dec 7): no fill after N minutes -> sell at break-even
+            if NOSTOP and be_min:
+                t_open = dt.datetime.strptime(op["opened"], "%Y-%m-%d %H:%M").replace(tzinfo=tz)
+                cut = t_open + dt.timedelta(minutes=be_min)
+                res = exit_trade(mk, op, [b for b in done if b[0] < cut], ap.hm(mk["flat_by"]))
+                if not res and any(b[0] >= cut for b in done):
+                    be = math.ceil(op["entry"] * 100) / 100
+                    res = exit_trade(mk, {**op, "target": min(op["target"], be)}, [b for b in done if b[0] >= cut], ap.hm(mk["flat_by"]))
+                    if res:
+                        res = (res[0], "break-even", res[2])
+            else:
+                res = exit_trade(mk, op, done, ap.hm(mk["flat_by"]))
             if not res and not NOSTOP and (now_l.date().isoformat() != op["date"] or now_l.time() >= ap.hm(mk["flat_by"])) and done:
                 res = (done[-1][4], "close", done[-1][0])
             if res:
@@ -257,7 +268,7 @@ def stats():
                       "total_at_eur2": round(sum(pnl), 2), "avg_at_eur2": round(sum(pnl) / len(pnl), 3),
                       "worst_drawdown_at_eur2": round(dd, 2),
                       "scaled_total": {f"risk_eur_{s}": round(sum(pnl) * s / 2, 2) for s in SIZES},
-                      "exits": {k: sum(1 for t in sel if t["why"] == k) for k in ("target", "stop", "close")}}
+                      "exits": {k: sum(1 for t in sel if t["why"] == k) for k in ("target", "break-even", "stop", "close")}}
     if BOT:                                  # named bots trade at their real size: plain euros, no scaling
         for k in ("all", "EU", "US"):
             v = out.get(k, {})

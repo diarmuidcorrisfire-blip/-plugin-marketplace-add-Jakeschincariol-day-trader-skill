@@ -1,12 +1,12 @@
 {
- "_about": "Bot E PAPER (pretend money, user Dec 7). Profit-only like Bot C but EUR 250: German/Dutch breakout, no stop, only sells at +EUR 0.75; carries over days.",
+ "_about": "Bot E PAPER (pretend money, user Dec 7): quick tiny wins. EUR 250 per trade, German/Dutch breakout, no stop, sells at +EUR 0.15; if not filled within 30 min the sell drops to break-even (never a loss, held overnight if needed). Unlimited trades a day.",
  "enabled": true,
  "start_date": "2026-12-07",
  "end_date": "2027-12-31",
  "budget_eur": 250,
  "risk_per_trade_eur": 10,
  "min_risk_eur": 0.2,
- "max_trades_per_day": 8,
+ "max_trades_per_day": 999,
  "loss_cap_eur": 50,
  "loss_cap_window_days": 7,
  "never_trade": [

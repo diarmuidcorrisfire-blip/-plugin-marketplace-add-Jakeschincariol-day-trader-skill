@@ -9,6 +9,6 @@ while [ "$(date +%s)" -lt "$end" ]; do
   PAPER_CFG=trader/botB_paper.json PAPER_BOOK=trader/botB_paper_state.json python3 -W ignore autopilot/paper.py run 2>&1 | grep PAPER | sed 's/^/[Bot B] /'
   PAPER_CFG=trader/botC_paper.json PAPER_BOOK=trader/botC_paper_state.json PAPER_NOSTOP=1 PAPER_TARGET_EUR=3 python3 -W ignore autopilot/paper.py run 2>&1 | grep PAPER | sed 's/^/[Bot C] /'
   PAPER_CFG=trader/botD_paper.json PAPER_BOOK=trader/botD_paper_state.json python3 -W ignore autopilot/paper.py run 2>&1 | grep PAPER | sed 's/^/[Bot D] /'
-  PAPER_CFG=trader/botE_paper.json PAPER_BOOK=trader/botE_paper_state.json PAPER_NOSTOP=1 PAPER_TARGET_EUR=0.75 python3 -W ignore autopilot/paper.py run 2>&1 | grep PAPER | sed 's/^/[Bot E] /'
+  PAPER_CFG=trader/botE_paper.json PAPER_BOOK=trader/botE_paper_state.json PAPER_NOSTOP=1 PAPER_TARGET_EUR=0.15 PAPER_BE_MIN=30 python3 -W ignore autopilot/paper.py run 2>&1 | grep PAPER | sed 's/^/[Bot E] /'
   sleep 300
 done
