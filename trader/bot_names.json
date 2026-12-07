@@ -5,7 +5,8 @@
   "big1000": "Bot A",
   "de1000": "Bot B",
   "nostop": "Bot C",
-  "week72": "Bot D"
+  "week72": "Bot D",
+  "botE": "Bot E"
  },
  "plan_2027": {
   "deposits_eur_per_month": 500,
@@ -26,13 +27,15 @@
   "Bot B": "pretend money (trader/botB_paper*.json) until the Deutsche Bank EUR 31.92 sell fills at a profit; then real EUR 1,000 (trader/botB.json, autopilot/botB.sh)",
   "Bot C": "pretend money (trader/botC_paper*.json, profit-only) until the Deutsche Bank sell fills at a profit; then real EUR 1,000 (autopilot/nostop.py 3 17:00)",
   "Bot D": "pretend money (trader/botD_paper*.json) until the main pot has EUR 1,000 spare (free cash >= EUR 1,000 after the other running bots' EUR 1,000 each); then real EUR 1,000 (trader/botD.json, autopilot/botD.sh)",
-  "others": "later, when the user says"
+  "others": "later, when the user says",
+  "Bot E": "pretend money EUR 250, profit-only (+EUR 0.75 per sale, no stop) - real only when the user says and there is free cash (user Dec 7)"
  },
  "started": {
   "Bot A": "2026-12-07 09:15 CET (Mercedes sold +EUR 1.67)",
   "Bot B": null,
   "Bot C": null,
-  "Bot D": null
+  "Bot D": null,
+  "Bot E": null
  },
  "prefs": {
   "set": "2026-12-06",
