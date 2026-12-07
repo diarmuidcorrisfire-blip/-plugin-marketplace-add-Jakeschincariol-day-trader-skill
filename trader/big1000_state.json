@@ -1,39 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.0851871967315674,
-  "ticker": "PHIAa_EQ",
-  "yahoo": "PHIA.AS",
-  "qty": 30.6,
-  "entry": 28.08006536,
-  "stop": 27.84,
-  "target": 28.23,
-  "date": "2026-12-07",
-  "opened_at": "2026-12-07T09:37:50+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "PHIA.AS",
-   "ticker": "PHIAa_EQ",
-   "signal_close": 28.02,
-   "or_high": 27.97,
-   "or_low": 27.72,
-   "stop": 27.84,
-   "bar": "09:22",
-   "chg_pct": 0.94,
-   "traded_value": 1788586.4823951721
-  },
-  "replay": {
-   "target": 28.17,
-   "p_target": 0.601,
-   "p_stop": 0.37,
-   "sessions": 59,
-   "avg_eur": 0.701
-  },
-  "buy_order_id": 61551532968,
-  "stop_id": 61551532991,
-  "stop0": 27.84
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -529,6 +495,46 @@
    "pnl_eur": 2.4,
    "exit_reason": "target reached",
    "closed_at": "2026-12-04T15:39:09+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0851871967315674,
+   "ticker": "PHIAa_EQ",
+   "yahoo": "PHIA.AS",
+   "qty": 30.6,
+   "entry": 28.08006536,
+   "stop": 27.84,
+   "target": 28.23,
+   "date": "2026-12-07",
+   "opened_at": "2026-12-07T09:37:50+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "PHIA.AS",
+    "ticker": "PHIAa_EQ",
+    "signal_close": 28.02,
+    "or_high": 27.97,
+    "or_low": 27.72,
+    "stop": 27.84,
+    "bar": "09:22",
+    "chg_pct": 0.94,
+    "traded_value": 1788586.4823951721
+   },
+   "replay": {
+    "target": 28.17,
+    "p_target": 0.601,
+    "p_stop": 0.37,
+    "sessions": 59,
+    "avg_eur": 0.701
+   },
+   "buy_order_id": 61551532968,
+   "stop_id": 61551532991,
+   "stop0": 27.84,
+   "exit": 28.07,
+   "pnl_eur": -0.31,
+   "exit_reason": "sold by the user in the app (iPhone, 09:57 CET)",
+   "closed_at": "2026-12-07T09:57:55+01:00",
+   "not_counted_as_loss": true
   }
  ],
  "day_entries": {
