@@ -1,5 +1,38 @@
 {
- "open": null,
+ "open": {
+  "market": "EU",
+  "currency": "EUR",
+  "fx": 1.0854227542877197,
+  "ticker": "P911d_EQ",
+  "yahoo": "P911.DE",
+  "qty": 20.58,
+  "entry": 46.03012634,
+  "stop": 45.86,
+  "target": 46.25,
+  "date": "2026-12-07",
+  "opened_at": "2026-12-07T09:58:24+01:00",
+  "setup": {
+   "market": "EU",
+   "yahoo": "P911.DE",
+   "ticker": "P911d_EQ",
+   "signal_close": 46.15,
+   "or_high": 46.13,
+   "or_low": 45.6,
+   "stop": 45.86,
+   "bar": "09:43",
+   "chg_pct": 1.18,
+   "traded_value": 755838.3218193054
+  },
+  "replay": {
+   "target": 46.37,
+   "p_target": 0.603,
+   "p_stop": 0.397,
+   "sessions": 59,
+   "avg_eur": 0.357
+  },
+  "buy_order_id": 61551536451,
+  "stop_id": 61551536475
+ },
  "trades": [
   {
    "market": "EU",
@@ -543,7 +576,7 @@
   "2026-12-02": 3,
   "2026-12-03": 1,
   "2026-12-04": 4,
-  "2026-12-07": 1
+  "2026-12-07": 2
  },
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
