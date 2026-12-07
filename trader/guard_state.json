@@ -90,6 +90,24 @@
    "cost_eur": 6036.7,
    "profit_alert": false,
    "loss_alert": true
+  },
+  "JNJd_EQ": {
+   "name": "Johnson & Johnson",
+   "since": "2026-02-09T10:04:56.000+02:00",
+   "qty": 0.03277946,
+   "avg": 234.29306035,
+   "cost_eur": 7.68,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "ULVRl_EQ": {
+   "name": "Unilever",
+   "since": "2026-02-09T10:00:31.000+02:00",
+   "qty": 0.1292995,
+   "avg": 4992.98141137,
+   "cost_eur": 7.63,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"

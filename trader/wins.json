@@ -125,7 +125,16 @@
    "exit": 800.92,
    "pnl_eur": 0.5,
    "reason": "profit limit filled"
+  },
+  {
+   "run": "nostop",
+   "ticker": "DAId_EQ",
+   "date": "2026-12-04",
+   "entry": 37.67003106,
+   "exit": 37.735,
+   "pnl_eur": 1.67,
+   "reason": "profit limit filled"
   }
  ],
- "total_won_eur": 47.11
+ "total_won_eur": 48.78
 }

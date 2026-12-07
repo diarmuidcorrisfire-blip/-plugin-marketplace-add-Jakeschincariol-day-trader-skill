@@ -1,14 +1,5 @@
 {
- "open": {
-  "ticker": "DAId_EQ",
-  "qty": 25.76,
-  "entry": 37.67003106,
-  "limit": 37.69,
-  "date": "2026-12-04",
-  "opened_at": "2026-12-04T16:54:51+01:00",
-  "limit_id": 61409602251,
-  "lowered": true
- },
+ "open": null,
  "trades": [
   {
    "ticker": "BMWd_EQ",
@@ -35,6 +26,19 @@
    "exit": 800.92,
    "pnl_eur": 0.5,
    "closed_at": "2026-12-04T16:54:11+01:00"
+  },
+  {
+   "ticker": "DAId_EQ",
+   "qty": 25.76,
+   "entry": 37.67003106,
+   "limit": 37.69,
+   "date": "2026-12-04",
+   "opened_at": "2026-12-04T16:54:51+01:00",
+   "limit_id": 61409602251,
+   "lowered": true,
+   "exit": 37.735,
+   "pnl_eur": 1.67,
+   "closed_at": "2026-12-07T09:15:00+01:00"
   }
  ]
 }

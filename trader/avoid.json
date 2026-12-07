@@ -1,609 +1,69 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "avoid": [
-  "ADBE",
-  "ALAB",
-  "AMAT",
-  "AMD",
-  "AMGN",
-  "ANET",
-  "APP",
-  "ARM",
-  "AVGO",
-  "BAC",
-  "COIN",
-  "CRCL",
-  "CRDO",
-  "CRM",
-  "CRWV",
-  "CVS",
-  "DASH",
-  "DDOG",
-  "DELL",
-  "ETN",
-  "F",
-  "FCX",
-  "GLW",
-  "HOOD",
-  "INTC",
-  "IREN",
-  "KO",
-  "LITE",
-  "LRCX",
-  "MCD",
-  "MDB",
-  "MELI",
-  "MPC",
-  "MRNA",
-  "MRVL",
-  "MSTR",
   "MU",
-  "NET",
-  "NOW",
-  "PFE",
-  "QCOM",
-  "RIVN",
-  "SHOP",
+  "ORCL",
+  "PSX",
   "SMCI",
-  "SNOW",
-  "SNPS",
-  "STX",
-  "TWLO",
-  "UBER"
+  "TSM",
+  "UNH"
  ],
  "news": {
-  "ADBE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Michael Burry Adds BBW Stock After Earnings Crash: Compares Toy Retailer To Adobe, Lululemon"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Gear Up for Adobe (ADBE) Q4 Earnings: Wall Street Estimates for Key Metrics"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Adobe Q4 Results Seen Matching Consensus as Investors Focus on 2027 Outlook, RBC Says"
-   }
-  ],
-  "ALAB": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Coherent Sinks 7%, Astera Labs Down 7% as OpenAI Revenue Shortfall Report Hits AI Optics"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Is Astera Labs, Inc. (ALAB) Down 7.1% Since Last Earnings Report?"
-   }
-  ],
-  "AMAT": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks"
-   }
-  ],
-  "AMD": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears"
-   }
-  ],
-  "AMGN": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Amgen (AMGN) Up 0.8% Since Last Earnings Report: Can It Continue?"
-   }
-  ],
-  "ANET": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Is Arista Networks (ANET) Up 11.4% Since Last Earnings Report?"
-   }
-  ],
-  "APP": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "AppLovin (APP) Up 12.6% Since Last Earnings Report: Can It Continue?"
-   }
-  ],
-  "ARM": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Arm Holdings Stocks Tumble 9.85% as OpenAI Report Hits AI Chip Designers"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Arm Sinks 9% as OpenAI\u2019s Revenue Stalls Near $50 Billion, Nearly 20% Below Target"
-   }
-  ],
-  "AVGO": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Broadcom Sinks 9% as Report Says OpenAI\u2019s Revenue Stalled at $50 Billion"
-   }
-  ],
-  "BAC": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade"
-   }
-  ],
-  "COIN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Robinhood Falls 3%, Coinbase Sinks 10% as Bitcoin\u2019s Slide Hits Crypto Trading"
-   }
-  ],
-  "CRCL": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Is Circle Internet Group, Inc. (CRCL) Down 34.4% Since Last Earnings Report?"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
-   }
-  ],
-  "CRDO": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Credo Sinks 10% as Report of OpenAI Revenue Shortfall Hits AI Connectivity Stocks"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Credo Reports Strong Q2 Earnings: Buy, Sell or Hold the Stock?"
-   }
-  ],
-  "CRM": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce Beat Earnings but Is Down 10% and Nearly 28% This Year. Where Does the Stock Go From Here?"
-   },
-   {
-    "why": [
-     "earnings",
-     "plunge"
-    ],
-    "title": "Salesforce Stocks Plunge 10.38% as Fourth-Quarter Guidance Falls Short"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Should Salesforce Stock Be in Your Portfolio Post Solid Q3 Earnings?"
-   }
-  ],
-  "CRWV": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "CoreWeave Stocks Tumble 10.78% as OpenAI Report Tests a $132.5 Billion Backlog"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "CoreWeave Sinks 11% as OpenAI Trails Internal Revenue Target"
-   }
-  ],
-  "CVS": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Is CVS Health (CVS) Up 4.9% Since Last Earnings Report?"
-   }
-  ],
-  "DASH": [
-   {
-    "why": [
-     "legal",
-     "risk"
-    ],
-    "title": "DoorDash Says AI Was Used in November Data Breach; Launches Probe"
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "DoorDash-Instacart deal violates antitrust laws, lawmakers say- Reuters"
-   }
-  ],
-  "DDOG": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Datadog (DDOG) Up 9.1% Since Last Earnings Report: Can It Continue?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Datadog (DDOG) Cuts Guidance, Is The Stock Still A Bargain?"
-   }
-  ],
-  "DELL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Super Micro Sinks 6%, Dell Down 4% as Reported OpenAI Revenue Shortfall Hits AI Server Makers"
-   }
-  ],
-  "ETN": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Eaton (ETN) Down 0.3% Since Last Earnings Report: Can It Rebound?"
-   }
-  ],
-  "F": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "KBRA Releases Research \u2013 Ford Recall: Looking Under the Hood of Auto ABS"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
-   }
-  ],
-  "FCX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "FCX's Shares Tumble 27% in 3 Months: Buy, Sell or Hold the Stock?"
-   }
-  ],
-  "GLW": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Owens Corning (OC) Down 1.7% Since Last Earnings Report: Can It Rebound?"
-   }
-  ],
-  "HOOD": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Robinhood Falls 3%, Coinbase Sinks 10% as Bitcoin\u2019s Slide Hits Crypto Trading"
-   }
-  ],
-  "INTC": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Intel Sinks 6% as Report That OpenAI Missed Its Revenue Target Hits AI Chip Stocks"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Intel shares tumble despite a surprise lifeline from Tesla chip talks"
-   }
-  ],
-  "IREN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "IREN Sinks 9% as OpenAI Falls Behind Its Revenue Targets"
-   }
-  ],
-  "KO": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
-   }
-  ],
-  "LITE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Lumentum Sinks 7% as OpenAI\u2019s Reported Revenue Shortfall Hits AI Stocks"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Lumentum Sinks 14% in a Month. Its CEO Said Marvell\u2019s Numbers Would \u201cReally, Really Surprise.\u201d Did They?"
-   }
-  ],
-  "LRCX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks"
-   }
-  ],
-  "MCD": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Is McDonald's (MCD) Up 1.1% Since Last Earnings Report?"
-   }
-  ],
-  "MDB": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "MongoDB (MDB) Stock Fair Value Falls After Slower Customer Adds And Cautious Guidance"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Should MongoDB's Post-Earnings Drop Worry You?"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "MongoDB Crashes Again, Down 35% in 6 Months: This Sell Side Firm Says 70% Gains Lie Ahead After Latest Revisions"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Should You Invest in MongoDB Stock After Its Q3 Earnings Beat?"
-   }
-  ],
-  "MELI": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Is MercadoLibre (MELI) Down 2.2% Since Last Earnings Report?"
-   }
-  ],
-  "MPC": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Marathon Petroleum (MPC) Down 3.6% Since Last Earnings Report: Can It Rebound?"
-   }
-  ],
-  "MRNA": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No \u201cRealistic Scenario\u201d for Upside"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "MRNA Stock In Spotlight: Deutsche Bank Downgrades Moderna To Sell, Sees Limited Upside At Current Valuation"
-   }
-  ],
-  "MRVL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Marvell Sinks 7% as OpenAI Revenue Shortfall Report Hits AI Chip Stocks"
-   }
-  ],
-  "MSTR": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "How Much Financial Cushion Does Strategy Have After Bitcoin\u2019s Crash Below $52,000?"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Strategy Stocks Plunge 14.92% as Bitcoin Sinks to a Two-Year Low on Encryption Fears"
-   }
-  ],
   "MU": [
    {
     "why": [
-     "plunge"
-    ],
-    "title": "Micron Sinks 6% as Report of OpenAI Sales Shortfall Revives AI Spending Fears"
-   }
-  ],
-  "NET": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Billionaire who sued Zuckerberg considers Amazon over Cloudflare"
-   }
-  ],
-  "NOW": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "ServiceNow Sinks 5% as Salesforce\u2019s Weak Forecast Hits Software: Baird Says It \u201cWill Reignite Growth Fears\u201d"
-   }
-  ],
-  "PFE": [
-   {
-    "why": [
      "earnings"
     ],
-    "title": "Why Is Pfizer (PFE) Down 7.1% Since Last Earnings Report?"
-   }
-  ],
-  "QCOM": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Is Qualcomm (QCOM) Up 7.8% Since Last Earnings Report?"
+    "title": "Samsung And SK Hynix Reportedly Face Pricier Parts \u2014 China\u2019s Micron Rival Tops AI Memory Yield Estimates"
    },
    {
     "why": [
      "plunge"
     ],
-    "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?"
+    "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust \u2014 Beth Kindig Explains Why Wall Street Could Be Wrong"
    }
   ],
-  "RIVN": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Rivian and Ford upgraded, Coca-Cola downgraded: Wall Street's top analyst calls"
-   }
-  ],
-  "SHOP": [
+  "ORCL": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Why Is Shopify (SHOP) Down 6.8% Since Last Earnings Report?"
+    "title": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors"
+   }
+  ],
+  "PSX": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Is Phillips 66 (PSX) Still A Bargain After Strong Q3 Earnings?"
    }
   ],
   "SMCI": [
    {
     "why": [
+     "legal"
+    ],
+    "title": "Super Micro Has More Riding on Nvidia\u2019s Probe of Its \u201cEx-Sales Chief\u201d Than Nvidia Does"
+   }
+  ],
+  "TSM": [
+   {
+    "why": [
      "plunge"
     ],
-    "title": "Super Micro Sinks 6%, Dell Down 4% as Reported OpenAI Revenue Shortfall Hits AI Server Makers"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Super Micro (SMCI) Down 13.6% Since Last Earnings Report: Can It Rebound?"
+    "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments"
    }
   ],
-  "SNOW": [
+  "UNH": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Snowflake Dropped More Than 7% Over 3 Months: This Wall Street Pro Says 60% Returns In Order After Post-Earnings Reconciliation"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Snowflake Stocks Fall 4.6% Despite Raised Guidance and Bigger Microsoft Deal"
-   },
-   {
-    "why": [
-     "earnings",
-     "plunge"
-    ],
-    "title": "Snowflake (SNOW) Stock Price Sinks As Q3 Results Expose AI Margin Strain"
-   }
-  ],
-  "SNPS": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Synopsys (SNPS) Q4 Earnings Preview: What You Should Know Beyond the Headline Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "SNPS to Report Q4 Earnings: Should You Buy, Sell or Hold the Stock?"
-   }
-  ],
-  "STX": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Goldman Sachs Just Downgraded Seagate With a $700 Target, and It\u2019s Not About Demand"
-   }
-  ],
-  "TWLO": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Beat-and-Raise Q2 Financial Results Drive Twilio\u2019s (TWLO) Outperformance"
-   }
-  ],
-  "UBER": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Uber (UBER) Down 5% Since Last Earnings Report: Can It Rebound?"
+    "title": "How Raised Profit Guidance Will Impact UnitedHealth Stock"
    }
   ]
  },
- "manual": [
-  {
-   "sym": "CRM",
-   "why": "earnings this week (Yahoo 'What to expect this week: MRVL, OKTA, MDB, CRM')",
-   "until": "2026-12-04"
-  }
- ],
+ "manual": [],
  "errors": []
 }
