@@ -5,5 +5,5 @@
 cd "$(dirname "$0")/.."
 exec 9>trader/.botE.lock
 flock -n 9 || { echo "already running"; exit 0; }
-export NOSTOP_TAG=botE NOSTOP_BUDGET=250 NOSTOP_STATE=trader/botE_state.json NOSTOP_FALLBACK=0 NOSTOP_STALE_MIN=30 NOSTOP_EXCH=d_EQ,a_EQ
+export NOSTOP_TAG=botE NOSTOP_BUDGET=250 NOSTOP_STATE=trader/botE_state.json NOSTOP_FALLBACK=0 NOSTOP_STALE_MIN=15 NOSTOP_EXCH=d_EQ,a_EQ
 exec python3 -W ignore autopilot/nostop.py 0.15 "${1:-17:00}"

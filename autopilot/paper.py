@@ -89,12 +89,17 @@ def day_bars(mk, ysym, d):
 
 def exit_trade(mk, tr, bars_after, flat):
     """Walk bars after entry: stop first (gap -> open), then target, else flat time / last bar."""
+    stop, moved = tr["stop"], False
+    be_r = CFG.get("breakeven_at_r") if BOT else None    # like Bot A: once +be R up, the stop moves to the buy price
     for b in bars_after:
         lt, o, h, l, c = b[0], b[1], b[2], b[3], b[4]
-        if not NOSTOP and l <= tr["stop"]:
-            return min(tr["stop"], o), "stop", lt
+        if not NOSTOP and l <= stop:
+            return min(stop, o), ("break-even" if moved else "stop"), lt
         if h >= tr["target"]:
             return tr["target"], "target", lt
+        if be_r and not NOSTOP and not moved and tr["entry"] > tr["stop"] and h >= tr["entry"] + be_r * (tr["entry"] - tr["stop"]):
+            fee = mk.get("fx_fee_pct", 0) / 100
+            stop, moved = math.ceil(tr["entry"] * (1 + fee) / (1 - fee) * 100) / 100 + 0.01, True   # from the next bar on
         if not NOSTOP and lt.time() >= flat:
             return c, "close", lt
     return None

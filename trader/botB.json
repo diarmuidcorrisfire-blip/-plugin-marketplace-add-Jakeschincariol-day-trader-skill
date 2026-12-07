@@ -1,5 +1,5 @@
 {
- "_about": "Bot B REAL money (user Dec 6). Old de1000 style scaled to EUR 1,000: German/Dutch breakouts, EUR 4/6/8 targets, stop, flat by 17:05. Started only once Deutsche Bank sells at a profit.",
+ "_about": "Bot B REAL money (user Dec 6). Old de1000 style scaled to EUR 1,000: German/Dutch breakouts, EUR 4/6/8 targets, stop, flat by 17:05. Started only once Deutsche Bank sells at a profit. Mon 7 Dec ~17:30 CET the user fixed Bot B's losses (avg win EUR 4.43 < avg loss EUR 6.93): copy Bot D's style (targets 1-2R from the replay, no fixed EUR 4/6/8), stop moves to break-even at +0.6R like Bot A, entries from 10:00 ('each bot must work differently').",
  "enabled": true,
  "start_date": "2026-12-07",
  "end_date": "2027-12-31",
@@ -25,20 +25,16 @@
     "09:15"
    ],
    "entry": [
-    "09:15",
+    "10:00",
     "16:45"
    ],
    "flat_by": "17:05",
    "min_price": 5,
    "min_target_pct": 0,
    "fx_fee_pct": 0,
-   "target_eur": [
-    4,
-    6,
-    8
-   ],
    "min_p_target": 0.6
   }
  },
- "stop_after_loss": true
+ "stop_after_loss": true,
+ "breakeven_at_r": 0.6
 }
