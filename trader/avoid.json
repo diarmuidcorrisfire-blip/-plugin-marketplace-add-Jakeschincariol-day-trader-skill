@@ -1,9 +1,11 @@
 {
  "date": "2026-12-07",
  "avoid": [
+  "AAPL",
   "AMD",
   "BE",
   "BRK-B",
+  "CBRS",
   "CIEN",
   "COST",
   "CRM",
@@ -22,6 +24,14 @@
   "TSLA"
  ],
  "news": {
+  "AAPL": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Apple maneuvers in wallet lawsuit"
+   }
+  ],
   "AMD": [
    {
     "why": [
@@ -50,6 +60,14 @@
      "earnings"
     ],
     "title": "Why Is Berkshire Hathaway B (BRK.B) Up 1.9% Since Last Earnings Report?"
+   }
+  ],
+  "CBRS": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Cerebras Sinks 6%, Nvidia Down 6% as AI Chip Selloff Deepens Ahead of Fed"
    }
   ],
   "CIEN": [
@@ -151,13 +169,6 @@
      "downgrade"
     ],
     "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory \u201cNormalization\u201d"
-   },
-   {
-    "why": [
-     "downgrade",
-     "plunge"
-    ],
-    "title": "Micron Sinks 10% as Bernstein Downgrades It, Saying Its Edge Has \u201cBeen Priced In\u201d"
    }
   ],
   "OKTA": [
@@ -195,7 +206,7 @@
     "why": [
      "plunge"
     ],
-    "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout"
+    "title": "Tesla Stock Crashes as SpaceX Merger Talks End\u2014What Happens to Their $1.4 Billion in Bitcoin?"
    }
   ],
   "TSLA": [
@@ -203,7 +214,7 @@
     "why": [
      "plunge"
     ],
-    "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout"
+    "title": "Tesla Stock Crashes as SpaceX Merger Talks End\u2014What Happens to Their $1.4 Billion in Bitcoin?"
    }
   ]
  },
