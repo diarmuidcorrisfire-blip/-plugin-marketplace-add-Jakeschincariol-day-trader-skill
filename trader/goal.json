@@ -1,9 +1,29 @@
 {
- "set": "2026-12-04",
- "target_eur": 18500,
- "by": "2026-12-24",
- "start_value_eur": 16362.42,
- "deposit_planned_eur": 500,
- "path": {"deutsche_bank_break_even_eur": 31.65, "bots_per_day_eur": 10, "nvda_needed_usd": 163},
- "note": "user Dec 4: aim for 18,500 by Christmas; adds max EUR 500 of own money"
+ "set": "2026-12-08",
+ "target_eur": 20000,
+ "by": "2027-05-01",
+ "start_value_eur": 16011.93,
+ "deposits": {
+  "eur_per_week": 70,
+  "planned_total_eur": 1470,
+  "logged": []
+ },
+ "also": {
+  "dec31_floor_eur": 15000,
+  "note": "user Dec 8: wants >= EUR 15k invested on 31 Dec 2026"
+ },
+ "note": "user Dec 8: 'I want 20k before May 2027 that's all I really want'; deposits ~EUR 70/week until May. Bot F (EUR 1,000, for the user's girlfriend) is built in January and is NOT part of this goal.",
+ "previous": {
+  "set": "2026-12-04",
+  "target_eur": 18500,
+  "by": "2026-12-24",
+  "start_value_eur": 16362.42,
+  "deposit_planned_eur": 500,
+  "path": {
+   "deutsche_bank_break_even_eur": 31.65,
+   "bots_per_day_eur": 10,
+   "nvda_needed_usd": 163
+  },
+  "note": "user Dec 4: aim for 18,500 by Christmas; adds max EUR 500 of own money"
+ }
 }

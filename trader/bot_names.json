@@ -6,7 +6,8 @@
   "de1000": "Bot B",
   "nostop": "Bot C",
   "week72": "Bot D",
-  "botE": "Bot E"
+  "botE": "Bot E",
+  "Bot F": "Planned for January 2027: EUR 1,000 for the user's girlfriend, aim 'as much profit as possible' (user Dec 8). Not built yet; design it with the user in January (her own account + her own API key, or the user's account; still needs a weekly loss cap)."
  },
  "plan_2027": {
   "deposits_eur_per_month": 500,
@@ -56,6 +57,7 @@
   "holidays": "trade on 24 and 31 Dec where markets are open (Xetra is shut those days; Amsterdam/US open shortened)",
   "chat_style": "short - one line per hourly check, details only for results",
   "hands_off": "Mon 7 Dec ~15:50 CET the user (upset about Nvidia): 'I'm going to let you do whatever with the cash in my trading 212. I've 700 there, use it to make me money with whatever bots suit best. I'm not looking at stocks for a week or two. Keep current tasks running.' -> free cash (~EUR 760 + Bot E's ~EUR 240) goes to Bot A (main, proven, sized to free cash) and Bot E (EUR 250, never sells at a loss). Same safety rules: Bot A max EUR 10 per trade, stop for the day after a loss, EUR 50/week cap; no bigger sizes, no new bots, never NVDA, never touch the user's holdings or the DB order. Pushes: ONE short end-of-day summary (~17:30 CET) instead of a push per trade; loss cap hit still pushed at once. US-open movers scan switched off (user not trading).",
-  "bot_e_hold": "Mon 7 Dec ~17:40 CET the user: 'Bot A works with 1000 whilst Bot E on hold, I need to fix Bot E a bit'. Do NOT start autopilot/botE.sh until the user says. Its Randstad (RANDa_EQ 5.61) keeps a GTC break-even sell at EUR 43.30; when it fills, record it in trader/botE_state.json. Bot A uses up to EUR 1,000 of free cash."
+  "bot_e_hold": "Mon 7 Dec ~17:40 CET the user: 'Bot A works with 1000 whilst Bot E on hold, I need to fix Bot E a bit'. Do NOT start autopilot/botE.sh until the user says. Its Randstad (RANDa_EQ 5.61) keeps a GTC break-even sell at EUR 43.30; when it fills, record it in trader/botE_state.json. Bot A uses up to EUR 1,000 of free cash.",
+  "goal_20k": "user Dec 8: EUR 20,000 by 1 May 2027, depositing ~EUR 70/week; show 'Road to EUR 20k' in the Friday report"
  }
 }
