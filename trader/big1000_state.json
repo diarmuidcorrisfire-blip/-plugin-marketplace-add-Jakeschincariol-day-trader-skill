@@ -1,39 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.0853049755096436,
-  "ticker": "ASMa_EQ",
-  "yahoo": "ASM.AS",
-  "qty": 1.09,
-  "entry": 638.59633028,
-  "stop": 634.5,
-  "target": 641.35,
-  "date": "2026-12-08",
-  "opened_at": "2026-12-08T10:15:11+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "ASM.AS",
-   "ticker": "ASMa_EQ",
-   "signal_close": 638.6,
-   "or_high": 638.2,
-   "or_low": 630.8,
-   "stop": 634.5,
-   "bar": "10:00",
-   "chg_pct": 2.24,
-   "traded_value": 10318253.877319336
-  },
-  "replay": {
-   "target": 641.36,
-   "p_target": 0.651,
-   "p_stop": 0.349,
-   "sessions": 59,
-   "avg_eur": 0.399
-  },
-  "buy_order_id": 61600409231,
-  "stop_id": 61600409252,
-  "stop0": 634.5
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -687,6 +653,45 @@
    "pnl_eur": -0.97,
    "exit_reason": "fill too far from plan",
    "closed_at": "2026-12-08T10:06:05+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0853049755096436,
+   "ticker": "ASMa_EQ",
+   "yahoo": "ASM.AS",
+   "qty": 1.09,
+   "entry": 638.59633028,
+   "stop": 634.5,
+   "target": 641.35,
+   "date": "2026-12-08",
+   "opened_at": "2026-12-08T10:15:11+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "ASM.AS",
+    "ticker": "ASMa_EQ",
+    "signal_close": 638.6,
+    "or_high": 638.2,
+    "or_low": 630.8,
+    "stop": 634.5,
+    "bar": "10:00",
+    "chg_pct": 2.24,
+    "traded_value": 10318253.877319336
+   },
+   "replay": {
+    "target": 641.36,
+    "p_target": 0.651,
+    "p_stop": 0.349,
+    "sessions": 59,
+    "avg_eur": 0.399
+   },
+   "buy_order_id": 61600409231,
+   "stop_id": 61600409252,
+   "stop0": 634.5,
+   "exit": 634.4,
+   "pnl_eur": -4.57,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-08T11:34:08+01:00"
   }
  ],
  "day_entries": {
