@@ -25,10 +25,8 @@
    "closed": "2026-12-07 15:50",
    "pnl_eur": 3.264,
    "r": 0.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-08",
    "ticker": "SAPd_EQ",
@@ -46,7 +44,35 @@
     "sessions": 59,
     "avg_eur": 0.062
    },
-   "chg_pct": 0.5
+   "chg_pct": 0.5,
+   "source": "live",
+   "exit": 190.79,
+   "why": "target",
+   "closed": "2026-12-08 10:05",
+   "pnl_eur": 3.013,
+   "r": 0.0
+  }
+ ],
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-08",
+   "ticker": "ZALd_EQ",
+   "yahoo": "ZAL.DE",
+   "opened": "2026-12-08 10:59",
+   "entry": 28.635726,
+   "stop": 0.0,
+   "target": 28.73,
+   "qty": 33.87,
+   "fx": 1.0851871967315674,
+   "replay": {
+    "target": 28.77,
+    "p_target": 0.646,
+    "p_stop": 0.35,
+    "sessions": 59,
+    "avg_eur": 0.316
+   },
+   "chg_pct": 0.17
   }
  },
  "backfilled_through": null
