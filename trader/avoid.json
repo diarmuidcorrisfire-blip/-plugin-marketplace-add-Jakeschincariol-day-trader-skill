@@ -16,6 +16,7 @@
   "HOOD",
   "IREN",
   "JNJ",
+  "LRCX",
   "MRVL",
   "MS",
   "MSTR",
@@ -28,6 +29,8 @@
   "STX",
   "TMUS",
   "TSLA",
+  "TSM",
+  "UBER",
   "VZ",
   "WDC"
  ],
@@ -189,6 +192,14 @@
     "title": "Johnson & Johnson lifts long-term sales growth target but profit guidance falls short of expectations"
    }
   ],
+  "LRCX": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Lam Research Stocks Fall 3.09% as Memory Downgrades Hit Equipment Suppliers"
+   }
+  ],
   "MRVL": [
    {
     "why": [
@@ -266,6 +277,24 @@
   "SPCX": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Musk: Second SpaceX Launchpad Operational \u201cNext Month.\u201d That T-Mobile Downgrade Looks Downright Prescient"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Tesla Stock Extends Brutal Selloff as SpaceX Merger Collapse Triggers Fresh Downgrades"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Tesla Falls 3% as BNP Paribas Downgrades on SpaceX Merger Collapse: Analyst Sees \u201cImmense Pressure\u201d"
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation"
@@ -292,15 +321,49 @@
     "why": [
      "downgrade"
     ],
+    "title": "Musk: Second SpaceX Launchpad Operational \u201cNext Month.\u201d That T-Mobile Downgrade Looks Downright Prescient"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
     "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
    }
   ],
   "TSLA": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Tesla Stock Extends Brutal Selloff as SpaceX Merger Collapse Triggers Fresh Downgrades"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Tesla Falls 3% as BNP Paribas Downgrades on SpaceX Merger Collapse: Analyst Sees \u201cImmense Pressure\u201d"
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation"
+   }
+  ],
+  "TSM": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%"
+   }
+  ],
+  "UBER": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "UBER Stock Hits Fresh 20-Month Low: Analyst Calls Shares Cheap But Unlikely To Beat Earnings Estimates"
    }
   ],
   "VZ": [
