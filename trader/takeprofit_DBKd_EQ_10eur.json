@@ -1,9 +1,10 @@
 {
  "ticker": "DBKd_EQ",
  "target_eur": 10.0,
- "active": true,
+ "active": false,
  "limit_id": 61305448223,
  "limit_price": 31.7,
  "qty": 190.76315373,
- "placed": "2026-12-02T16:06:18+01:00"
+ "placed": "2026-12-02T16:06:18+01:00",
+ "note": "archived Dec 8: superseded by the user's own GTC sell at EUR 31.92 (trader/notify_DBKd_EQ.json); never place another DB sell"
 }

@@ -1,8 +1,10 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "avoid": [
   "AAPL",
-  "AMD",
+  "ADBE",
+  "AMZN",
+  "BA",
   "BE",
   "BRK-B",
   "CBRS",
@@ -10,7 +12,6 @@
   "COST",
   "CRM",
   "CRWD",
-  "CRWV",
   "DASH",
   "GE",
   "GEV",
@@ -18,27 +19,41 @@
   "HD",
   "INTC",
   "IREN",
-  "MU",
   "OKTA",
   "SMCI",
-  "SPCX",
-  "TSLA"
+  "SPOT"
  ],
  "news": {
   "AAPL": [
    {
     "why": [
-     "legal"
+     "plunge"
     ],
-    "title": "Apple maneuvers in wallet lawsuit"
+    "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas"
    }
   ],
-  "AMD": [
+  "ADBE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate"
+   }
+  ],
+  "AMZN": [
    {
     "why": [
      "plunge"
     ],
-    "title": "AMD Sinks 5% as Chip Selloff Deepens and Analyst Calls It \u201cOverbought\u201d"
+    "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas"
+   }
+  ],
+  "BA": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "What Is Boeing (BA) Telling Investors About Its 737 Lawsuit Risk?"
    }
   ],
   "BE": [
@@ -101,14 +116,6 @@
      "plunge"
     ],
     "title": "Zscaler Sinks 7% as CrowdStrike Slides 8% and the Cybersecurity Rally Fades"
-   }
-  ],
-  "CRWV": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
    }
   ],
   "DASH": [
@@ -174,20 +181,6 @@
     "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
    }
   ],
-  "MU": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Why Micron Stock Is Falling in Pre-Market After Bernstein Downgrade, December 7"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak"
-   }
-  ],
   "OKTA": [
    {
     "why": [
@@ -204,26 +197,12 @@
     "title": "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?"
    }
   ],
-  "SPCX": [
+  "SPOT": [
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "No Deal: Tesla Stock Downgraded Now That It\u2019s Losing the SpaceX Safety Net"
-   }
-  ],
-  "TSLA": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Update: US Equity Indexes Drop as Nvidia Mires Technology in Negative Sentiment, Tesla Plunges"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "No Deal: Tesla Stock Downgraded Now That It\u2019s Losing the SpaceX Safety Net"
+    "title": "Spotify Technology (SPOT) Following Strong Q3 Results Is The Stock Fully Valued"
    }
   ]
  },
