@@ -4,7 +4,7 @@
  "start_date": "2026-11-30",
  "end_date": "2027-12-31",
  "budget_eur": 1000,
- "risk_per_trade_eur": 10,
+ "risk_per_trade_eur": 7,
  "min_risk_eur": 0.2,
  "max_trades_per_day": 8,
  "loss_cap_eur": 50,
@@ -67,6 +67,7 @@
  "breakeven_at_r": 0.6,
  "_learned": [
   "2026-12-07: min odds EU 0.60\u21920.62 (low-odds trades 6/13 wins, -3.02 EUR)",
-  "2026-12-08 (user): opening-hour rule switched on - EU new entries only 09:15-10:30 CET (Bot A real: entries before 10:00 +EUR 20.9 over 8 trades, later -EUR 16.7 over 7; Bot D replay same pattern). Was 09:15-16:45. Open trades still managed and closed by 17:05 as before. US unchanged."
+  "2026-12-08 (user): opening-hour rule switched on - EU new entries only 09:15-10:30 CET (Bot A real: entries before 10:00 +EUR 20.9 over 8 trades, later -EUR 16.7 over 7; Bot D replay same pattern). Was 09:15-16:45. Open trades still managed and closed by 17:05 as before. US unchanged.",
+  "2026-12-08 (user): max loss per trade lowered EUR 10 -> EUR 7 (fees included). Week loss cap stays EUR 50."
  ]
 }

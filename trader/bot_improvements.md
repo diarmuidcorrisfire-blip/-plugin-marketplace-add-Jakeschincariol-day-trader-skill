@@ -19,7 +19,7 @@ Small samples - treat as hints, not proof (your 3-month rule from January still 
 
 **Bot A (the real one)**
 1. ✅ **SWITCHED ON 8 Dec (EU entries 09:15-10:30)** **Opening-hour focus**: new entries only 09:30-10:30 CET (both Bot A and Bot D's replay lose money on later entries).
-2. **Smaller worst case**: max stop €10 -> €7, so one bad trade (like SAP -€9) can't wipe out 3 wins.
+2. ✅ **SWITCHED ON 8 Dec (max loss €7)** **Smaller worst case**: max stop €10 -> €7, so one bad trade (like SAP -€9) can't wipe out 3 wins.
 3. **Keep** the break-even stop at 0.6R and "done for the day after a loss" - they're working (Porsche saved at +€0.41).
 
 **Bot B** - give it a clearly different job: e.g. **afternoon / US-open trades only** (15:30-17:30 CET), so it doesn't copy Bot A/D's morning style.

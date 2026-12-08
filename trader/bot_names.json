@@ -64,6 +64,7 @@
   "nvda_tripwire": "user Dec 8: one push if NVDA closes below $110 (scheduled task trig_016acAdQ8HvzC4LPJGzt5pm5). Their rule then: sell what's left. Only Nvidia alert allowed besides the Wed 10-Q checks.",
   "no_single_stock_pies": "user Dec 8: 'No more 1 stock fuelled pies' - never again one stock dominating; flag any single stock over 15% of the account in the Friday report (Nvidia and Deutsche Bank are already over it).",
   "deposits": "user Dec 8: ~EUR 70/week until May; unsure where it goes. Default: it sits as cash; Bot A still never uses more than EUR 1,000. Decide where deposits get invested in the January talk.",
-  "bot_a_opening_hour": "user Dec 8: switched on Bot A's opening-hour rule - EU entries 09:15-10:30 CET only."
+  "bot_a_opening_hour": "user Dec 8: switched on Bot A's opening-hour rule - EU entries 09:15-10:30 CET only.",
+  "bot_a_max_loss": "user Dec 8: Bot A max loss per trade EUR 7 (was EUR 10)."
  }
 }
