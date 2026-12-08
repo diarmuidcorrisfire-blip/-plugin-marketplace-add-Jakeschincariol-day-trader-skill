@@ -615,6 +615,44 @@
    "pnl_eur": -9.0,
    "exit_reason": "stop-loss filled",
    "closed_at": "2026-12-07T15:27:23+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0856584310531616,
+   "ticker": "BESIa_EQ",
+   "yahoo": "BESI.AS",
+   "qty": 4.86,
+   "entry": 143.69958848,
+   "stop": 141.67,
+   "target": 144.32,
+   "date": "2026-12-08",
+   "opened_at": "2026-12-08T10:05:09+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "BESI.AS",
+    "ticker": "BESIa_EQ",
+    "signal_close": 142.75,
+    "or_high": 142.45,
+    "or_low": 140.9,
+    "stop": 141.67,
+    "bar": "09:50",
+    "chg_pct": 2.07,
+    "traded_value": 8223471.297470093
+   },
+   "replay": {
+    "target": 143.37,
+    "p_target": 0.662,
+    "p_stop": 0.338,
+    "sessions": 59,
+    "avg_eur": 0.221
+   },
+   "buy_order_id": 61600408305,
+   "stop_id": null,
+   "exit": 143.5,
+   "pnl_eur": -0.97,
+   "exit_reason": "fill too far from plan",
+   "closed_at": "2026-12-08T10:06:05+01:00"
   }
  ],
  "day_entries": {
@@ -623,7 +661,8 @@
   "2026-12-02": 3,
   "2026-12-03": 1,
   "2026-12-04": 4,
-  "2026-12-07": 3
+  "2026-12-07": 3,
+  "2026-12-08": 1
  },
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
