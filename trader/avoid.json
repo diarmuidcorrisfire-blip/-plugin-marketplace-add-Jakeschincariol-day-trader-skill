@@ -23,9 +23,11 @@
   "ORCL",
   "PFE",
   "SMCI",
+  "SPCX",
   "SPOT",
   "STX",
   "TMUS",
+  "TSLA",
   "VZ",
   "WDC"
  ],
@@ -171,6 +173,12 @@
      "plunge"
     ],
     "title": "IREN Stock Plunges 67% QTD: Is It a Bargain Buy or a Value Trap?"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
    }
   ],
   "JNJ": [
@@ -198,6 +206,12 @@
    }
   ],
   "MSTR": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Michael Saylor\u2019s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles"
+   },
    {
     "why": [
      "plunge"
@@ -247,12 +261,14 @@
      "plunge"
     ],
     "title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to \u201cBlock Several Super Micro Opportunities\u201d"
-   },
+   }
+  ],
+  "SPCX": [
    {
     "why": [
      "plunge"
     ],
-    "title": "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?"
+    "title": "Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation"
    }
   ],
   "SPOT": [
@@ -277,6 +293,14 @@
      "downgrade"
     ],
     "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation"
    }
   ],
   "VZ": [
