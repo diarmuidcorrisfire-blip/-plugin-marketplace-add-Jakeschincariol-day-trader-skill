@@ -25,11 +25,12 @@
   "set": "2026-12-06",
   "by": "user",
   "Bot A": "real EUR 1,000; starts only once the Mercedes (DAId_EQ, Bot C's open trade, GTC limit 37.69) sells at a profit",
-  "Bot B": "pretend money (trader/botB_paper*.json) until the Deutsche Bank EUR 31.92 sell fills at a profit; then real EUR 1,000 (trader/botB.json, autopilot/botB.sh)",
-  "Bot C": "pretend money (trader/botC_paper*.json, profit-only) until the Deutsche Bank sell fills at a profit; then real EUR 1,000 (autopilot/nostop.py 3 17:00)",
-  "Bot D": "pretend money (trader/botD_paper*.json) until the main pot has EUR 1,000 spare (free cash >= EUR 1,000 after the other running bots' EUR 1,000 each); then real EUR 1,000 (trader/botD.json, autopilot/botD.sh)",
+  "Bot B": "pretend money (trader/botB_paper*.json) until the Deutsche Bank EUR 31.92 sell fills at a profit; then real EUR 1,000 (trader/botB.json, autopilot/botB.sh)  [SUPERSEDED Dec 8: stays pretend; does NOT go real when the DB sale fills]",
+  "Bot C": "pretend money (trader/botC_paper*.json, profit-only) until the Deutsche Bank sell fills at a profit; then real EUR 1,000 (autopilot/nostop.py 3 17:00)  [SUPERSEDED Dec 8: stays pretend; does NOT go real when the DB sale fills]",
+  "Bot D": "pretend money (trader/botD_paper*.json) until the main pot has EUR 1,000 spare (free cash >= EUR 1,000 after the other running bots' EUR 1,000 each); then real EUR 1,000 (trader/botD.json, autopilot/botD.sh)  [SUPERSEDED Dec 8: stays pretend; does NOT go real when the DB sale fills]",
   "others": "later, when the user says",
-  "Bot E": "REAL money soon (user Dec 7: 'Bot E is going to have real money shortly'): EUR 250 per trade, unlimited trades, +EUR 0.15 quick wins, no stop, break-even after 30 min (never a loss). Starts automatically (bash autopilot/botE.sh) once there is >= EUR 250 free cash after any withdrawal reserve; Bot A uses what is left. Pretend Bot E keeps running for comparison."
+  "Bot E": "REAL money soon (user Dec 7: 'Bot E is going to have real money shortly'): EUR 250 per trade, unlimited trades, +EUR 0.15 quick wins, no stop, break-even after 30 min (never a loss). Starts automatically (bash autopilot/botE.sh) once there is >= EUR 250 free cash after any withdrawal reserve; Bot A uses what is left. Pretend Bot E keeps running for comparison.",
+  "changed_2026-12-08": "user Dec 8: 'Bot A is the only one that runs after cash is made free' - when the Deutsche Bank sale (or Bot E's Randstad sale) frees cash, ONLY Bot A trades real money. Bots B, C and D stay PRETEND until the user says otherwise. Bot A size stays EUR 1,000 unless the user says (EUR 2,500 idea after January - ask first)."
  },
  "started": {
   "Bot A": "2026-12-07 09:15 CET (Mercedes sold +EUR 1.67)",
