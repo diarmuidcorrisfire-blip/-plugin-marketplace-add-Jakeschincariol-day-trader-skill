@@ -2,17 +2,18 @@
  "date": "2026-12-08",
  "avoid": [
   "ADBE",
+  "AVGO",
   "BA",
   "BE",
   "CBRS",
   "CIEN",
-  "CRWD",
   "DASH",
   "GE",
   "GEV",
   "GM",
   "HD",
   "IREN",
+  "JNJ",
   "MS",
   "MSTR",
   "OKTA",
@@ -32,7 +33,21 @@
     "why": [
      "earnings"
     ],
+    "title": "Adobe Stock Ahead of Q4 Earnings: To Buy or Not to Buy?"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate"
+   }
+  ],
+  "AVGO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?"
    }
   ],
   "BA": [
@@ -71,14 +86,6 @@
      "earnings"
     ],
     "title": "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?"
-   }
-  ],
-  "CRWD": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Zscaler Sinks 7% as CrowdStrike Slides 8% and the Cybersecurity Rally Fades"
    }
   ],
   "DASH": [
@@ -136,6 +143,14 @@
     "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
    }
   ],
+  "JNJ": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Johnson & Johnson lifts long-term sales growth target but profit guidance falls short of expectations"
+   }
+  ],
   "MS": [
    {
     "why": [
@@ -161,6 +176,12 @@
    }
   ],
   "ORCL": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Oracle Faces Data Center Execution, Regulatory Risks Ahead of Fiscal Q2 Results, RBC Says"
+   },
    {
     "why": [
      "plunge"
@@ -190,12 +211,6 @@
      "downgrade"
     ],
     "title": "Tesla Shares Fall 1.48% as BNP Paribas Downgrades Stock Following End of SpaceX Merger Talks"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $356 Five Years Ago Watched the SpaceX Merger Collapse Sink It 10% Monday. Here\u2019s What\u2019s Left"
    }
   ],
   "SPOT": [
@@ -240,12 +255,6 @@
      "downgrade"
     ],
     "title": "Tesla Shares Fall 1.48% as BNP Paribas Downgrades Stock Following End of SpaceX Merger Talks"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $356 Five Years Ago Watched the SpaceX Merger Collapse Sink It 10% Monday. Here\u2019s What\u2019s Left"
    }
   ],
   "VZ": [
