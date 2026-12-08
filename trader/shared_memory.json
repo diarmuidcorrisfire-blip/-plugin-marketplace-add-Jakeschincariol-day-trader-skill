@@ -11,6 +11,10 @@
   "PHIAa_EQ": {
    "until": "2026-12-14",
    "why": "1/6 wins, -16.60 EUR across Bot A, Bot B, Bot D"
+  },
+  "SAPd_EQ": {
+   "until": "2026-12-15",
+   "why": "1/3 wins, -6.44 EUR across Bot A, Bot C, Bot D (old)"
   }
  },
  "favourites": {
@@ -19,7 +23,18 @@
    "why": "3/3 wins, +4.28 EUR across Bot A, Bot B, Bot E"
   }
  },
- "bad_hours": {},
+ "bad_hours": {
+  "EU": {
+   "10": {
+    "until": "2026-12-15",
+    "why": "4/15 wins, -41.93 EUR"
+   },
+   "12": {
+    "until": "2026-12-15",
+    "why": "1/5 wins, -9.22 EUR"
+   }
+  }
+ },
  "odds": {
   "Bot A": {
    "date": "2026-12-07",
@@ -34,25 +49,13 @@
    ]
   }
  },
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "scoreboard_30d": [
   {
    "bot": "Bot C",
-   "trades": 4,
-   "wins": 4,
-   "net_eur": 5.94
-  },
-  {
-   "bot": "Bot A",
-   "trades": 15,
-   "wins": 8,
-   "net_eur": 4.2
-  },
-  {
-   "bot": "Bot D",
-   "trades": 21,
-   "wins": 9,
-   "net_eur": 0.47
+   "trades": 5,
+   "wins": 5,
+   "net_eur": 8.96
   },
   {
    "bot": "Bot E",
@@ -65,6 +68,18 @@
    "trades": 3,
    "wins": 1,
    "net_eur": -0.03
+  },
+  {
+   "bot": "Bot A",
+   "trades": 18,
+   "wins": 8,
+   "net_eur": -3.16
+  },
+  {
+   "bot": "Bot D",
+   "trades": 22,
+   "wins": 9,
+   "net_eur": -3.61
   },
   {
    "bot": "Bot B (old)",

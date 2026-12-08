@@ -2,6 +2,15 @@
 
 One entry per trading day, newest first.
 
+## Tue 08 Dec 2026
+
+🚫 **SAPd_EQ** keeps losing (1/3 wins, -6.44 €, Bot A, Bot C, Bot D (old)) - every bot skips it for 5 days.
+⏰ Entries at **10:00-10:59 CET** (EU) keep losing (4/15 wins, -41.93 €) - no new trades in that hour for 5 days.
+⏰ Entries at **12:00-12:59 CET** (EU) keep losing (1/5 wins, -9.22 €) - no new trades in that hour for 5 days.
+
+Active shared rules: 4 avoid, 1 favourites, 2 bad hours (7 total).
+Scoreboard (last 30 days, real + pretend): Bot C +8.96 € (5/5); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot A -3.16 € (8/18); Bot D -3.61 € (9/22); Bot B (old) -5.21 € (4/8); Bot B -13.07 € (11/20)
+
 ## Mon 07 Dec 2026
 
 ⭐ **BASd_EQ** keeps winning (3/3 wins, +4.28 €, Bot A, Bot B, Bot E) - every bot looks at it first for 5 days.
