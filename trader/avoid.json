@@ -1,7 +1,6 @@
 {
  "date": "2026-12-08",
  "avoid": [
-  "AAPL",
   "ADBE",
   "BA",
   "BE",
@@ -13,11 +12,12 @@
   "GEV",
   "GM",
   "HD",
-  "INTC",
   "IREN",
-  "MU",
+  "MS",
+  "MSTR",
   "OKTA",
   "ORCL",
+  "PFE",
   "SMCI",
   "SPCX",
   "SPOT",
@@ -27,14 +27,6 @@
   "VZ"
  ],
  "news": {
-  "AAPL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas"
-   }
-  ],
   "ADBE": [
    {
     "why": [
@@ -136,14 +128,6 @@
     "title": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD)"
    }
   ],
-  "INTC": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Intel Falls 4%, Nvidia Down 6% as Micron Downgrade Drags Chip Stocks: Bernstein Sees Memory \u201cNormalization\u201d"
-   }
-  ],
   "IREN": [
    {
     "why": [
@@ -152,12 +136,20 @@
     "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
    }
   ],
-  "MU": [
+  "MS": [
    {
     "why": [
-     "downgrade"
+     "plunge"
     ],
-    "title": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says."
+    "title": "Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees"
+   }
+  ],
+  "MSTR": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Strategy Sinks 18% in a Week to a New 52-Week Low on Bitcoin\u2019s Quantum Scare. Bernstein Still Sees $350"
    }
   ],
   "OKTA": [
@@ -173,7 +165,15 @@
     "why": [
      "plunge"
     ],
-    "title": "Oracle Sinks 14% in a Week to a 52-Week Low as OpenAI\u2019s Revenue Reportedly Stalls. Is the Selling Overdone?"
+    "title": "Citi\u2019s Tyler Radke Still Sees $270 for Oracle Even After Cutting His Target. The Stock Is Up 2% After a 50% Tumble This Year. Here\u2019s What It"
+   }
+  ],
+  "PFE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Pfizer Invites Public to View and Listen to Webcast of December 15 Conference Call with Analysts to Provide Full-Year 2027 Financial Guidanc"
    }
   ],
   "SMCI": [
@@ -187,9 +187,15 @@
   "SPCX": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Tesla Shares Fall 1.48% as BNP Paribas Downgrades Stock Following End of SpaceX Merger Talks"
+   },
+   {
+    "why": [
      "plunge"
     ],
-    "title": "Tesla Sinks 11% in a Week as SpaceX Talks End. Baird\u2019s Ben Kallo: \u201cI Don\u2019t Think It\u2019s Over Yet\u201d"
+    "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $356 Five Years Ago Watched the SpaceX Merger Collapse Sink It 10% Monday. Here\u2019s What\u2019s Left"
    }
   ],
   "SPOT": [
@@ -219,15 +225,27 @@
   "TSLA": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Ulta Beauty upgraded, Tesla downgraded: Wall Street's top analyst calls"
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble"
    },
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Tesla Shares Fall 1.48% as BNP Paribas Downgrades Stock Following End of SpaceX Merger Talks"
+   },
+   {
+    "why": [
      "plunge"
     ],
-    "title": "Tesla Sinks 11% in a Week as SpaceX Talks End. Baird\u2019s Ben Kallo: \u201cI Don\u2019t Think It\u2019s Over Yet\u201d"
+    "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $356 Five Years Ago Watched the SpaceX Merger Collapse Sink It 10% Monday. Here\u2019s What\u2019s Left"
    }
   ],
   "VZ": [
