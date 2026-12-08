@@ -7,25 +7,27 @@
   "BE",
   "CBRS",
   "CIEN",
+  "CRDO",
   "DASH",
   "GE",
   "GEV",
   "GM",
   "HD",
+  "HOOD",
   "IREN",
   "JNJ",
+  "MRVL",
   "MS",
   "MSTR",
   "OKTA",
   "ORCL",
   "PFE",
   "SMCI",
-  "SPCX",
   "SPOT",
-  "T",
+  "STX",
   "TMUS",
-  "TSLA",
-  "VZ"
+  "VZ",
+  "WDC"
  ],
  "news": {
   "ADBE": [
@@ -45,6 +47,12 @@
   "AVGO": [
    {
     "why": [
+     "plunge"
+    ],
+    "title": "A 65-Year-Old Who Bought 1,000 Broadcom Shares at $54 Five Years Ago Watched AI Fears Sink It 11% This Year. Here\u2019s What\u2019s Left of His $290,"
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?"
@@ -59,6 +67,12 @@
    }
   ],
   "BE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans"
+   },
    {
     "why": [
      "plunge"
@@ -86,6 +100,14 @@
      "earnings"
     ],
     "title": "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?"
+   }
+  ],
+  "CRDO": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming \u201cIndustry\u2019s Longest AEC Reach\u201d"
    }
   ],
   "DASH": [
@@ -135,12 +157,20 @@
     "title": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD)"
    }
   ],
+  "HOOD": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Robinhood\u2019s 3% Card Crossed \u201ca Million Cardholders,\u201d Says CEO Vlad Tenev. That\u2019s a Hedge as Crypto Crashes"
+   }
+  ],
   "IREN": [
    {
     "why": [
      "plunge"
     ],
-    "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
+    "title": "IREN Stock Plunges 67% QTD: Is It a Bargain Buy or a Value Trap?"
    }
   ],
   "JNJ": [
@@ -149,6 +179,14 @@
      "earnings"
     ],
     "title": "Johnson & Johnson lifts long-term sales growth target but profit guidance falls short of expectations"
+   }
+  ],
+  "MRVL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming \u201cIndustry\u2019s Longest AEC Reach\u201d"
    }
   ],
   "MS": [
@@ -178,6 +216,12 @@
   "ORCL": [
    {
     "why": [
+     "plunge"
+    ],
+    "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans"
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "Oracle Faces Data Center Execution, Regulatory Risks Ahead of Fiscal Q2 Results, RBC Says"
@@ -202,15 +246,13 @@
     "why": [
      "plunge"
     ],
-    "title": "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?"
-   }
-  ],
-  "SPCX": [
+    "title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to \u201cBlock Several Super Micro Opportunities\u201d"
+   },
    {
     "why": [
-     "downgrade"
+     "plunge"
     ],
-    "title": "Tesla Shares Fall 1.48% as BNP Paribas Downgrades Stock Following End of SpaceX Merger Talks"
+    "title": "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?"
    }
   ],
   "SPOT": [
@@ -221,12 +263,12 @@
     "title": "Spotify Technology (SPOT) Following Strong Q3 Results Is The Stock Fully Valued"
    }
   ],
-  "T": [
+  "STX": [
    {
     "why": [
      "downgrade"
     ],
-    "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
+    "title": "Seagate vs. Western Digital: After Goldman's Downgrade, Which AI Storage Dividend Stock Is the Better Buy?"
    }
   ],
   "TMUS": [
@@ -237,32 +279,20 @@
     "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
    }
   ],
-  "TSLA": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Ulta Beauty upgraded, Tesla downgraded: Wall Street's top analyst calls"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Tesla Shares Fall 1.48% as BNP Paribas Downgrades Stock Following End of SpaceX Merger Talks"
-   }
-  ],
   "VZ": [
    {
     "why": [
      "downgrade"
     ],
     "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
+   }
+  ],
+  "WDC": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Seagate vs. Western Digital: After Goldman's Downgrade, Which AI Storage Dividend Stock Is the Better Buy?"
    }
   ]
  },
