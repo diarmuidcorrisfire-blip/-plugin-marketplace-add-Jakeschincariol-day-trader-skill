@@ -3,11 +3,12 @@
   "ticker": "RANDa_EQ",
   "qty": 5.61,
   "entry": 43.29055258,
-  "limit": 43.3,
+  "limit": 43.4,
   "date": "2026-12-07",
   "opened_at": "2026-12-07T14:13:42+01:00",
-  "limit_id": 61559847554,
-  "lowered": true
+  "limit_id": 61564460540,
+  "lowered": true,
+  "note": "user Dec 8: Bot E sales must make a profit; limit raised 43.30->43.40 (~+EUR 0.59). When it fills, Bot E stays on hold and its EUR ~243 goes to Bot A's free cash."
  },
  "trades": [
   {

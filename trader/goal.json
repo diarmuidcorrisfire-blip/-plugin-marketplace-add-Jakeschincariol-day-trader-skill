@@ -9,8 +9,9 @@
   "logged": []
  },
  "also": {
-  "dec31_floor_eur": 15000,
-  "note": "user Dec 8: wants >= EUR 15k invested on 31 Dec 2026"
+  "christmas_floor_eur": 15000,
+  "by": "2026-12-24",
+  "note": "user Dec 8: '20k was my Xmas goal... As long as I have more than 15k for Xmas I'm alright' (also check 31 Dec)"
  },
  "note": "user Dec 8: 'I want 20k before May 2027 that's all I really want'; deposits ~EUR 70/week until May. Bot F (EUR 1,000, for the user's girlfriend) is built in January and is NOT part of this goal.",
  "previous": {
