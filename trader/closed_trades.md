@@ -1,6 +1,6 @@
 # Closed trades since Mon 23 Nov 2026
 
-Only trades that were bought **and** sold. Open positions are not included. Updated Mon 07 Dec 2026.
+Only trades that were bought **and** sold. Open positions are not included. Updated Tue 08 Dec 2026.
 
 ## Week of Mon 23 Nov
 
@@ -72,18 +72,30 @@ Only trades that were bought **and** sold. Open positions are not included. Upda
 | Mon 07 Dec | You | Mercedes-Benz | 930 | +0.37 |
 | Mon 07 Dec | You | SAP | 179 | +0.06 |
 | Mon 07 Dec | You | Mercedes-Benz | 179 | +0.02 |
+| Mon 07 Dec | You | Mercedes-Benz | 112 | +0.00 |
+| Mon 07 Dec | You | Adyen | 112 | -0.09 |
+| Mon 07 Dec | You | ASML | 267 | +0.09 |
+| Mon 07 Dec | You | Mercedes-Benz | 267 | +0.07 |
+| Mon 07 Dec | You | ASML | 267 | -0.09 |
+| Mon 07 Dec | You | ASML | 763 | -0.12 |
 | Mon 07 Dec | Bot A | Philips | 859 | -0.31 |
+| Mon 07 Dec | Bot A | P911d | 947 | +0.41 |
+| Mon 07 Dec | Bot A | SAP | 793 | -9.00 |
 | Mon 07 Dec | Bot C | Mercedes-Benz | 970 | +1.67 |
+| Mon 07 Dec | Bot E | Volkswagen | 242 | +0.00 |
+| Mon 07 Dec | Bot E | Bayer | 242 | +0.18 |
+| Mon 07 Dec | Bot E | BASF | 242 | +0.05 |
 
-**Week: +1.81 €** (wins 4, losses 1)
+**Week: -6.69 €** (wins 9, losses 5)
 
 ## Totals
 
 | Who | Trades | Wins | Losses | Won € | Lost € | Net € |
 |---|---|---|---|---|---|---|
-| You | 26 | 23 | 3 | +90.61 | -50.35 | +40.26 |
-| Bot A | 14 | 7 | 6 | +27.59 | -15.11 | +12.48 |
+| You | 32 | 25 | 6 | +90.77 | -50.65 | +40.12 |
+| Bot A | 16 | 8 | 7 | +28.00 | -24.11 | +3.89 |
 | Bot B (old) | 8 | 4 | 4 | +17.88 | -23.09 | -5.21 |
 | Bot C | 3 | 3 | 0 | +2.68 | +0.00 | +2.68 |
 | Bot D (old) | 3 | 1 | 2 | +0.63 | -0.66 | -0.03 |
-| **All** | 54 | 38 | 15 | +139.39 | -89.21 | **+50.18** |
+| Bot E | 3 | 2 | 0 | +0.23 | +0.00 | +0.23 |
+| **All** | 65 | 43 | 19 | +140.19 | -98.51 | **+41.68** |
