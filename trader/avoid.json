@@ -3,12 +3,10 @@
  "avoid": [
   "AAPL",
   "ADBE",
-  "AMZN",
   "BA",
   "BE",
   "CBRS",
   "CIEN",
-  "COST",
   "CRWD",
   "DASH",
   "GE",
@@ -19,10 +17,13 @@
   "IREN",
   "MU",
   "OKTA",
+  "ORCL",
   "SMCI",
+  "SPCX",
   "SPOT",
   "T",
   "TMUS",
+  "TSLA",
   "VZ"
  ],
  "news": {
@@ -40,14 +41,6 @@
      "earnings"
     ],
     "title": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate"
-   }
-  ],
-  "AMZN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas"
    }
   ],
   "BA": [
@@ -86,14 +79,6 @@
      "earnings"
     ],
     "title": "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?"
-   }
-  ],
-  "COST": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Seeking Clues to Costco (COST) Q1 Earnings? A Peek Into Wall Street Projections for Key Metrics"
    }
   ],
   "CRWD": [
@@ -183,12 +168,28 @@
     "title": "Okta Q3 Earnings Call Details Spending Plans After Record Deals"
    }
   ],
+  "ORCL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Oracle Sinks 14% in a Week to a 52-Week Low as OpenAI\u2019s Revenue Reportedly Stalls. Is the Selling Overdone?"
+   }
+  ],
   "SMCI": [
    {
     "why": [
      "plunge"
     ],
     "title": "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?"
+   }
+  ],
+  "SPCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla Sinks 11% in a Week as SpaceX Talks End. Baird\u2019s Ben Kallo: \u201cI Don\u2019t Think It\u2019s Over Yet\u201d"
    }
   ],
   "SPOT": [
@@ -213,6 +214,14 @@
      "downgrade"
     ],
     "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla Sinks 11% in a Week as SpaceX Talks End. Baird\u2019s Ben Kallo: \u201cI Don\u2019t Think It\u2019s Over Yet\u201d"
    }
   ],
   "VZ": [
