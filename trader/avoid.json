@@ -9,7 +9,6 @@
   "CBRS",
   "CIEN",
   "COST",
-  "CRM",
   "CRWD",
   "DASH",
   "GE",
@@ -18,9 +17,13 @@
   "HD",
   "INTC",
   "IREN",
+  "MU",
   "OKTA",
   "SMCI",
-  "SPOT"
+  "SPOT",
+  "T",
+  "TMUS",
+  "VZ"
  ],
  "news": {
   "AAPL": [
@@ -91,14 +94,6 @@
      "earnings"
     ],
     "title": "Seeking Clues to Costco (COST) Q1 Earnings? A Peek Into Wall Street Projections for Key Metrics"
-   }
-  ],
-  "CRM": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Salesforce Sinks 11% After Hours as a Soft Q4 Guide Overshadows a Record $11.6 Billion Quarter"
    }
   ],
   "CRWD": [
@@ -172,6 +167,14 @@
     "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says."
+   }
+  ],
   "OKTA": [
    {
     "why": [
@@ -194,6 +197,30 @@
      "earnings"
     ],
     "title": "Spotify Technology (SPOT) Following Strong Q3 Results Is The Stock Fully Valued"
+   }
+  ],
+  "T": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
+   }
+  ],
+  "TMUS": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
+   }
+  ],
+  "VZ": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
    }
   ]
  },
