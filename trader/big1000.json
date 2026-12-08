@@ -26,7 +26,7 @@
    ],
    "entry": [
     "09:15",
-    "16:45"
+    "10:30"
    ],
    "flat_by": "17:05",
    "min_price": 5,
@@ -66,6 +66,7 @@
  "stop_after_loss": true,
  "breakeven_at_r": 0.6,
  "_learned": [
-  "2026-12-07: min odds EU 0.60\u21920.62 (low-odds trades 6/13 wins, -3.02 EUR)"
+  "2026-12-07: min odds EU 0.60\u21920.62 (low-odds trades 6/13 wins, -3.02 EUR)",
+  "2026-12-08 (user): opening-hour rule switched on - EU new entries only 09:15-10:30 CET (Bot A real: entries before 10:00 +EUR 20.9 over 8 trades, later -EUR 16.7 over 7; Bot D replay same pattern). Was 09:15-16:45. Open trades still managed and closed by 17:05 as before. US unchanged."
  ]
 }
