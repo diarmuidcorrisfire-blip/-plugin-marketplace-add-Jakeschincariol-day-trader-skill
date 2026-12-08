@@ -143,7 +143,7 @@
    "avg": 330.28426725,
    "cost_eur": 401.85,
    "profit_alert": false,
-   "loss_alert": false
+   "loss_alert": true
   },
   "ANT_US_EQ": {
    "name": "Anthropic",
