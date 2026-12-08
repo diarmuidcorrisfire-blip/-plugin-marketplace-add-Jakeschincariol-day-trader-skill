@@ -7,7 +7,7 @@ Nothing below is switched on yet - pick what you want in the talk.
 
 | Bot | Data | Result | Pattern |
 |---|---|---|---|
-| Bot A (real) | 15 trades since 30 Nov | +€4.20 | Entries **09:30-09:59**: 9 trades, **+€20.6**. Entries **10:00 or later**: 6 trades, **-€16.7** (SAP -9.00, Deutsche Börse -5.91, VW -4.97) |
+| Bot A (real) | 15 trades since 30 Nov | +€4.20 | Entries **09:30-09:59**: 8 trades, **+€20.9**. Entries **10:00 or later**: 7 trades, **-€16.7** (SAP -9.00, Deutsche Börse -5.91, VW -4.97) |
 | Bot D (30-day replay) | 30 trades | +€46.58 | Entries in the **09:00 hour: +€69.5**; 10:00 and later: **-€22.9** |
 | Bot B (30-day replay) | 29 trades | +€3.48 | No clear time edge; new rules replayed worse (-€28.28) |
 | Bot E (real) | 3 trades + Randstad stuck | +€0.23 | Wins too small (€0.15 target); one stuck trade freezes all its money |
