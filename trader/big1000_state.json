@@ -667,7 +667,8 @@
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
   "2026-12-01": 2,
-  "2026-12-02": 2
+  "2026-12-02": 2,
+  "2026-12-08": 2
  },
  "markets_today": {
   "2026-12-01": [
