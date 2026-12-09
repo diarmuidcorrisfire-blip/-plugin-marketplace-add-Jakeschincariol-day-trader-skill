@@ -1,41 +1,47 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "avoid": [
+  "AAL",
   "ADBE",
   "AVGO",
   "BA",
   "BE",
-  "CBRS",
-  "CIEN",
   "CRDO",
-  "DASH",
-  "GE",
-  "GEV",
-  "GM",
-  "HD",
+  "F",
   "HOOD",
   "IREN",
-  "JNJ",
   "LRCX",
   "MRVL",
   "MS",
   "MSTR",
-  "OKTA",
   "ORCL",
   "PFE",
   "SMCI",
-  "SPCX",
+  "SNOW",
+  "SNPS",
   "SPOT",
   "STX",
   "TMUS",
-  "TSLA",
   "TSM",
   "UBER",
-  "VZ",
   "WDC"
  ],
  "news": {
+  "AAL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "American Airlines (AAL) Stock Sinks As Market Gains: What You Should Know"
+   }
+  ],
   "ADBE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?"
+   },
    {
     "why": [
      "earnings"
@@ -52,9 +58,9 @@
   "AVGO": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "A 65-Year-Old Who Bought 1,000 Broadcom Shares at $54 Five Years Ago Watched AI Fears Sink It 11% This Year. Here\u2019s What\u2019s Left of His $290,"
+    "title": "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?"
    }
   ],
   "BA": [
@@ -71,34 +77,6 @@
      "plunge"
     ],
     "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "A 65-Year-Old Who Bought 1,000 Bloom Energy Shares at $14 Just Watched It Tumble 9% After a SpaceX-Fueled 32% Week. Here\u2019s What\u2019s Left of Hi"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Bloom Energy Sinks 9% as AI Spending Fears Return: Morningstar Calls It \u201cAt Best, Priced to Perfection\u201d"
-   }
-  ],
-  "CBRS": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Cerebras Sinks 6%, Nvidia Down 6% as AI Chip Selloff Deepens Ahead of Fed"
-   }
-  ],
-  "CIEN": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?"
    }
   ],
   "CRDO": [
@@ -109,51 +87,12 @@
     "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming \u201cIndustry\u2019s Longest AEC Reach\u201d"
    }
   ],
-  "DASH": [
+  "F": [
    {
     "why": [
-     "legal"
+     "risk"
     ],
-    "title": "DoorDash\u2019s Instacart Deal Faces Antitrust Hurdles. That Might Not Be Bad for the Stock."
-   }
-  ],
-  "GE": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom."
-   },
-   {
-    "why": [
-     "downgrade",
-     "plunge"
-    ],
-    "title": "GE Vernova Sinks 7% on JPMorgan Downgrade: Analyst Flags \u201cPeaking Power Orders and FCF\u201d"
-   }
-  ],
-  "GEV": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "GEV Stock Gets A Downgrade From JPMorgan \u2014 Analyst Flags Valuation Concerns"
-   }
-  ],
-  "GM": [
-   {
-    "why": [
-     "halt"
-    ],
-    "title": "A Cyberattack Halted a Key Tesla and GM Battery Supplier. How Much Did It Actually Disrupt?"
-   }
-  ],
-  "HD": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD)"
+    "title": "Ford CEO admitted quality isn't fixed, and recall count agrees"
    }
   ],
   "HOOD": [
@@ -170,20 +109,6 @@
      "plunge"
     ],
     "title": "IREN Stock Plunges 67% QTD: Is It a Bargain Buy or a Value Trap?"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
-   }
-  ],
-  "JNJ": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Johnson & Johnson lifts long-term sales growth target but profit guidance falls short of expectations"
    }
   ],
   "LRCX": [
@@ -216,20 +141,6 @@
      "plunge"
     ],
     "title": "Michael Saylor\u2019s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Strategy Sinks 18% in a Week to a New 52-Week Low on Bitcoin\u2019s Quantum Scare. Bernstein Still Sees $350"
-   }
-  ],
-  "OKTA": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Okta Q3 Earnings Call Details Spending Plans After Record Deals"
    }
   ],
   "ORCL": [
@@ -238,12 +149,6 @@
      "plunge"
     ],
     "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Oracle Faces Data Center Execution, Regulatory Risks Ahead of Fiscal Q2 Results, RBC Says"
    }
   ],
   "PFE": [
@@ -262,24 +167,62 @@
     "title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to \u201cBlock Several Super Micro Opportunities\u201d"
    }
   ],
-  "SPCX": [
+  "SNOW": [
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "Musk: Second SpaceX Launchpad Operational \u201cNext Month.\u201d That T-Mobile Downgrade Looks Downright Prescient"
+    "title": "Snowflake Stock Has The Bull Case Changed After Raised Guidance"
+   }
+  ],
+  "SNPS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "SNPS Stock Jumps After Q4 Beat, Strong Guidance: CEO Says FY26 Marked \u2018Emergence Of A New Synopsys\u2019"
    },
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "Tesla Stock Extends Brutal Selloff as SpaceX Merger Collapse Triggers Fresh Downgrades"
+    "title": "How Investors Are Reacting To Synopsys (SNPS) Earnings And 2027 Guidance"
    },
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "Tesla Falls 3% as BNP Paribas Downgrades on SpaceX Merger Collapse: Analyst Sees \u201cImmense Pressure\u201d"
+    "title": "Synopsys Q4 Earnings Call Highlights"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Synopsys Inc (SNPS) (Q4 2026) Earnings Call Highlights: Record $14 Billion Backlog and 39% ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Compared to Estimates, Synopsys (SNPS) Q4 Earnings: A Look at Key Metrics"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Synopsys: Fiscal Q4 Earnings Snapshot"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Synopsys (SNPS) Q4 Earnings and Revenues Beat Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026"
    }
   ],
   "SPOT": [
@@ -312,26 +255,6 @@
     "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
    }
   ],
-  "TSLA": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Tesla Stock Extends Brutal Selloff as SpaceX Merger Collapse Triggers Fresh Downgrades"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Tesla Falls 3% as BNP Paribas Downgrades on SpaceX Merger Collapse: Analyst Sees \u201cImmense Pressure\u201d"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation"
-   }
-  ],
   "TSM": [
    {
     "why": [
@@ -346,14 +269,6 @@
      "earnings"
     ],
     "title": "UBER Stock Hits Fresh 20-Month Low: Analyst Calls Shares Cheap But Unlikely To Beat Earnings Estimates"
-   }
-  ],
-  "VZ": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
    }
   ],
   "WDC": [
