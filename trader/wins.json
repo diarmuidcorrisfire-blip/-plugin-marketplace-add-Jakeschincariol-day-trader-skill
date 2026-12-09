@@ -161,7 +161,16 @@
    "exit": 51.69,
    "pnl_eur": 0.05,
    "reason": "profit limit filled"
+  },
+  {
+   "run": "big1000",
+   "ticker": "PRXa_EQ",
+   "date": "2026-12-09",
+   "entry": 31.94502229,
+   "exit": 32.132,
+   "pnl_eur": 3.78,
+   "reason": "target reached"
   }
  ],
- "total_won_eur": 49.42
+ "total_won_eur": 53.2
 }
