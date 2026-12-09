@@ -1117,10 +1117,8 @@
    "closed": "2026-12-08 10:40",
    "pnl_eur": -0.364,
    "r": -1.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-09",
    "ticker": "BAYNd_EQ",
@@ -1138,8 +1136,15 @@
     "sessions": 59,
     "avg_eur": 0.004
    },
-   "chg_pct": 2.65
+   "chg_pct": 2.65,
+   "source": "live",
+   "exit": 55.34,
+   "why": "stop",
+   "closed": "2026-12-09 11:20",
+   "pnl_eur": -0.399,
+   "r": -1.0
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
