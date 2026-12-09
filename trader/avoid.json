@@ -24,6 +24,7 @@
   "TMUS",
   "TSM",
   "UBER",
+  "VRT",
   "WDC"
  ],
  "news": {
@@ -167,12 +168,6 @@
      "plunge"
     ],
     "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming \u201cIndustry\u2019s Longest AEC Reach\u201d"
    }
   ],
   "MSTR": [
@@ -255,12 +250,6 @@
      "earnings"
     ],
     "title": "Synopsys Inc (SNPS) (Q4 2026) Earnings Call Highlights: Record $14 Billion Backlog and 39% ..."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Compared to Estimates, Synopsys (SNPS) Q4 Earnings: A Look at Key Metrics"
    }
   ],
   "STX": [
@@ -299,6 +288,14 @@
      "downgrade"
     ],
     "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls"
+   }
+  ],
+  "VRT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Vertiv Sinks 12% in a Week on AI Spending Fears. Is a Capex \u201cPlateau\u201d Already in the Price?"
    }
   ],
   "WDC": [
