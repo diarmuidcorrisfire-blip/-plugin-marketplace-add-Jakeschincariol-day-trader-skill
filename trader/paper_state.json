@@ -1119,6 +1119,27 @@
    "r": -1.0
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-09",
+   "ticker": "BAYNd_EQ",
+   "yahoo": "BAYN.DE",
+   "opened": "2026-12-09 11:15",
+   "entry": 55.751148,
+   "stop": 55.34,
+   "target": 56.54,
+   "qty": 0.97,
+   "fx": 1.087311029434204,
+   "replay": {
+    "target": 56.54,
+    "p_target": 0.254,
+    "p_stop": 0.568,
+    "sessions": 59,
+    "avg_eur": 0.004
+   },
+   "chg_pct": 2.65
+  }
+ },
  "backfilled_through": "2026-11-26"
 }
