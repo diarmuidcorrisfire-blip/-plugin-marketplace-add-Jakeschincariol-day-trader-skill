@@ -1,39 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.0866022109985352,
-  "ticker": "SRT3d_EQ",
-  "yahoo": "SRT3.DE",
-  "qty": 2.26,
-  "entry": 308.10176991,
-  "stop": 305.22,
-  "target": 309.43,
-  "date": "2026-12-09",
-  "opened_at": "2026-12-09T09:36:17+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "SRT3.DE",
-   "ticker": "SRT3d_EQ",
-   "signal_close": 307.5,
-   "or_high": 306.6,
-   "or_low": 303.85,
-   "stop": 305.22,
-   "bar": "09:21",
-   "chg_pct": 0.42,
-   "traded_value": 266852.9558105469
-  },
-  "replay": {
-   "target": 308.83,
-   "p_target": 0.705,
-   "p_stop": 0.295,
-   "sessions": 59,
-   "avg_eur": 0.595
-  },
-  "buy_order_id": 61610074004,
-  "stop_id": 61610074019,
-  "stop0": 305.22
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -765,6 +731,45 @@
    "pnl_eur": -1.82,
    "exit_reason": "flat by close",
    "closed_at": "2026-12-08T17:05:23+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0866022109985352,
+   "ticker": "SRT3d_EQ",
+   "yahoo": "SRT3.DE",
+   "qty": 2.26,
+   "entry": 308.10176991,
+   "stop": 305.22,
+   "target": 309.43,
+   "date": "2026-12-09",
+   "opened_at": "2026-12-09T09:36:17+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "SRT3.DE",
+    "ticker": "SRT3d_EQ",
+    "signal_close": 307.5,
+    "or_high": 306.6,
+    "or_low": 303.85,
+    "stop": 305.22,
+    "bar": "09:21",
+    "chg_pct": 0.42,
+    "traded_value": 266852.9558105469
+   },
+   "replay": {
+    "target": 308.83,
+    "p_target": 0.705,
+    "p_stop": 0.295,
+    "sessions": 59,
+    "avg_eur": 0.595
+   },
+   "buy_order_id": 61610074004,
+   "stop_id": 61610074019,
+   "stop0": 305.22,
+   "exit": 305.2,
+   "pnl_eur": -6.56,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-09T11:33:25+01:00"
   }
  ],
  "day_entries": {
