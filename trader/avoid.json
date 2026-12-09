@@ -3,11 +3,11 @@
  "avoid": [
   "AAL",
   "ADBE",
-  "AVGO",
-  "BA",
   "BE",
+  "CLS",
   "CRDO",
   "F",
+  "GS",
   "HOOD",
   "IREN",
   "LRCX",
@@ -15,6 +15,7 @@
   "MS",
   "MSTR",
   "MU",
+  "ORCL",
   "PFE",
   "SMCI",
   "SNOW",
@@ -48,28 +49,6 @@
      "earnings"
     ],
     "title": "Adobe Stock Ahead of Q4 Earnings: To Buy or Not to Buy?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate"
-   }
-  ],
-  "AVGO": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?"
-   }
-  ],
-  "BA": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "What Is Boeing (BA) Telling Investors About Its 737 Lawsuit Risk?"
    }
   ],
   "BE": [
@@ -78,6 +57,14 @@
      "plunge"
     ],
     "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans"
+   }
+  ],
+  "CLS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Celestica (CLS): 2027 Revenue Guidance Is 90% Higher, but Cash Flow Is Under Pressure"
    }
   ],
   "CRDO": [
@@ -93,13 +80,21 @@
     "why": [
      "risk"
     ],
-    "title": "Ford CEO admitted quality isn't fixed, and recall count agrees"
+    "title": "Ford hit with two lawsuits related to recent exhaust recall"
    },
    {
     "why": [
      "risk"
     ],
-    "title": "Ford hit with two lawsuits related to recent exhaust recall"
+    "title": "Ford CEO admitted quality isn't fixed, and recall count agrees"
+   }
+  ],
+  "GS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Lululemon Stock Slides To April 2018 Levels After Q3 Results: Goldman Sachs Sees Limited Recovery Visibility"
    }
   ],
   "HOOD": [
@@ -119,6 +114,12 @@
    }
   ],
   "LRCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Lam Research Plunges 41% in Six Months: Buy, Sell or Hold the Stock?"
+   },
    {
     "why": [
      "downgrade"
@@ -158,6 +159,14 @@
     "title": "Prediction: Micron Stock Will Do This After Its December Earnings Report"
    }
   ],
+  "ORCL": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Oracle\u2019s Credit Swaps Imply \u201cRoughly a 30% Probability of Default\u201d in Five Years. Shareholders Stand Behind the Bondholders"
+   }
+  ],
   "PFE": [
    {
     "why": [
@@ -183,6 +192,12 @@
    }
   ],
   "SNPS": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump"
+   },
    {
     "why": [
      "earnings"
