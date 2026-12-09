@@ -1,5 +1,38 @@
 {
- "open": null,
+ "open": {
+  "market": "EU",
+  "currency": "EUR",
+  "fx": 1.0877841711044312,
+  "ticker": "PRXa_EQ",
+  "yahoo": "PRX.AS",
+  "qty": 20.19,
+  "entry": 31.94502229,
+  "stop": 31.62,
+  "target": 32.1,
+  "date": "2026-12-09",
+  "opened_at": "2026-12-09T13:52:34+01:00",
+  "setup": {
+   "market": "EU",
+   "yahoo": "PRX.AS",
+   "ticker": "PRXa_EQ",
+   "signal_close": 31.88,
+   "or_high": 31.87,
+   "or_low": 31.385,
+   "stop": 31.62,
+   "bar": "13:37",
+   "chg_pct": 1.69,
+   "traded_value": 25214696.05321884
+  },
+  "replay": {
+   "target": 32.03,
+   "p_target": 0.63,
+   "p_stop": 0.303,
+   "sessions": 59,
+   "avg_eur": 0.244
+  },
+  "buy_order_id": 61652503398,
+  "stop_id": 61652503415
+ },
  "trades": [
   {
    "market": "EU",
@@ -780,7 +813,7 @@
   "2026-12-04": 4,
   "2026-12-07": 3,
   "2026-12-08": 3,
-  "2026-12-09": 1
+  "2026-12-09": 2
  },
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
