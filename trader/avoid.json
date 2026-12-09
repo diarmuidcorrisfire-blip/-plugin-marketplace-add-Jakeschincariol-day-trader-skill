@@ -14,16 +14,13 @@
   "MRVL",
   "MS",
   "MSTR",
-  "MU",
   "ORCL",
   "PFE",
-  "SMCI",
   "SNOW",
   "SNPS",
-  "SPOT",
+  "SPCX",
   "STX",
   "TMUS",
-  "TSLA",
   "TSM",
   "UBER",
   "WDC"
@@ -151,15 +148,13 @@
     "title": "Michael Saylor\u2019s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles"
    }
   ],
-  "MU": [
+  "ORCL": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Prediction: Micron Stock Will Do This After Its December Earnings Report"
-   }
-  ],
-  "ORCL": [
+    "title": "Gear Up for Oracle (ORCL) Q2 Earnings: Wall Street Estimates for Key Metrics"
+   },
    {
     "why": [
      "risk"
@@ -175,14 +170,6 @@
     "title": "Pfizer Invites Public to View and Listen to Webcast of December 15 Conference Call with Analysts to Provide Full-Year 2027 Financial Guidanc"
    }
   ],
-  "SMCI": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to \u201cBlock Several Super Micro Opportunities\u201d"
-   }
-  ],
   "SNOW": [
    {
     "why": [
@@ -192,6 +179,12 @@
    }
   ],
   "SNPS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Synopsys (SNPS) Q4 2026 Earnings Call Transcript"
+   },
    {
     "why": [
      "plunge"
@@ -253,12 +246,12 @@
     "title": "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026"
    }
   ],
-  "SPOT": [
+  "SPCX": [
    {
     "why": [
-     "earnings"
+     "downgrade"
     ],
-    "title": "Spotify Technology (SPOT) Following Strong Q3 Results Is The Stock Fully Valued"
+    "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls"
    }
   ],
   "STX": [
@@ -283,14 +276,6 @@
     "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
    }
   ],
-  "TSLA": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Two Firms Downgraded Tesla in Two Days, and BNP Paribas Exane Sees $268. Is the Selloff Overdone?"
-   }
-  ],
   "TSM": [
    {
     "why": [
@@ -300,6 +285,12 @@
    }
   ],
   "UBER": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls"
+   },
    {
     "why": [
      "downgrade"
