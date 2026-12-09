@@ -3,8 +3,11 @@
  "avoid": [
   "AAL",
   "ADBE",
+  "BABA",
   "BE",
+  "CEG",
   "CLS",
+  "COST",
   "CRDO",
   "F",
   "GS",
@@ -12,7 +15,6 @@
   "IREN",
   "LRCX",
   "MRVL",
-  "MS",
   "MSTR",
   "ORCL",
   "PFE",
@@ -22,8 +24,7 @@
   "STX",
   "TMUS",
   "TSM",
-  "UBER",
-  "WDC"
+  "UBER"
  ],
  "news": {
   "AAL": [
@@ -48,12 +49,34 @@
     "title": "Adobe Stock Ahead of Q4 Earnings: To Buy or Not to Buy?"
    }
   ],
+  "BABA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Alibaba Stock Sinks 40.7% Year to Date: Is Holding the Right Move Now?"
+   }
+  ],
   "BE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Prediction: Bloom Energy Stock Could Have Another Big Year After 3 Guidance Raises"
+   },
    {
     "why": [
      "plunge"
     ],
     "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans"
+   }
+  ],
+  "CEG": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Constellation Energy Corporation (CEG) Down 10.3% Since Last Earnings Report: Can It Rebound?"
    }
   ],
   "CLS": [
@@ -64,7 +87,21 @@
     "title": "Celestica (CLS): 2027 Revenue Guidance Is 90% Higher, but Cash Flow Is Under Pressure"
    }
   ],
+  "COST": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "How Investors Should Play Costco Stock Ahead of Q1 Earnings Report?"
+   }
+  ],
   "CRDO": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
+   },
    {
     "why": [
      "plunge"
@@ -129,15 +166,13 @@
     "why": [
      "plunge"
     ],
-    "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming \u201cIndustry\u2019s Longest AEC Reach\u201d"
-   }
-  ],
-  "MS": [
+    "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
+   },
    {
     "why": [
      "plunge"
     ],
-    "title": "Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees"
+    "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming \u201cIndustry\u2019s Longest AEC Reach\u201d"
    }
   ],
   "MSTR": [
@@ -154,12 +189,6 @@
      "earnings"
     ],
     "title": "Gear Up for Oracle (ORCL) Q2 Earnings: Wall Street Estimates for Key Metrics"
-   },
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Oracle\u2019s Credit Swaps Imply \u201cRoughly a 30% Probability of Default\u201d in Five Years. Shareholders Stand Behind the Bondholders"
    }
   ],
   "PFE": [
@@ -226,6 +255,12 @@
      "earnings"
     ],
     "title": "Synopsys Inc (SNPS) (Q4 2026) Earnings Call Highlights: Record $14 Billion Backlog and 39% ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Compared to Estimates, Synopsys (SNPS) Q4 Earnings: A Look at Key Metrics"
    }
   ],
   "SPCX": [
@@ -250,12 +285,6 @@
      "downgrade"
     ],
     "title": "Musk: Second SpaceX Launchpad Operational \u201cNext Month.\u201d That T-Mobile Downgrade Looks Downright Prescient"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
    }
   ],
   "TSM": [
@@ -278,14 +307,6 @@
      "downgrade"
     ],
     "title": "Arete Downgrades Uber, Lyft To \u2018Sell,\u2019 Warns Of Autonomous Vehicle Disruption \u2014What Investors Need To Know"
-   }
-  ],
-  "WDC": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Seagate vs. Western Digital: After Goldman's Downgrade, Which AI Storage Dividend Stock Is the Better Buy?"
    }
   ]
  },
