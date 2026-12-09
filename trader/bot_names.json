@@ -66,6 +66,6 @@
   "deposits": "user Dec 8: ~EUR 70/week until May; unsure where it goes. Default: it sits as cash; Bot A still never uses more than EUR 1,000. Decide where deposits get invested in the January talk.",
   "bot_a_opening_hour": "user Dec 8: switched on Bot A's opening-hour rule - EU entries 09:15-10:30 CET only.",
   "bot_a_max_loss": "user Dec 8: Bot A max loss per trade EUR 7 (was EUR 10).",
-  "nvda_sell_if_no_10q": "Wed 9 Dec ~20:35 CET the user: 'If Nvidia doesn't get its sec filed today sell it'. The 23:45 CET check (trig_01Y4deUu1iaFSH3ztNzK1Ptb): no 10-Q with filing date 2026-12-09 -> one market sell of all NVDA_US_EQ shares not in a pie (fills Thu open); 10-Q filed -> keep holding. One-off order for this filing only; bots still never trade NVDA."
+  "nvda_sell_if_no_10q": "CANCELLED Wed 9 Dec ~22:40 CET by the user: 'Do not sell Nvidia I repeat do not sell. Leave it I will decide what to do in morning.' (Earlier conditional sell order from ~20:35 CET withdrawn.) Never sell or trade NVDA; the user decides."
  }
 }
