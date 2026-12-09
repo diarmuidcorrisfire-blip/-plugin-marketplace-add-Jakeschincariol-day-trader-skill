@@ -79,6 +79,27 @@
    "r": 0.0
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-09",
+   "ticker": "DB1d_EQ",
+   "yahoo": "DB1.DE",
+   "opened": "2026-12-09 09:41",
+   "entry": 323.5647,
+   "stop": 0.0,
+   "target": 324.57,
+   "qty": 2.99,
+   "fx": 1.0866022109985352,
+   "replay": {
+    "target": 324.53,
+    "p_target": 0.625,
+    "p_stop": 0.376,
+    "sessions": 59,
+    "avg_eur": 0.234
+   },
+   "chg_pct": 1.67
+  }
+ },
  "backfilled_through": null
 }
