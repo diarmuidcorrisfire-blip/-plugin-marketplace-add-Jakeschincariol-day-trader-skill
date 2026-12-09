@@ -16,15 +16,15 @@
   "LRCX",
   "MRVL",
   "MSTR",
-  "ORCL",
+  "PANW",
   "PFE",
   "SNOW",
   "SNPS",
-  "SPCX",
   "STX",
   "TMUS",
   "TSM",
-  "UBER"
+  "UBER",
+  "WDC"
  ],
  "news": {
   "AAL": [
@@ -183,12 +183,12 @@
     "title": "Michael Saylor\u2019s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles"
    }
   ],
-  "ORCL": [
+  "PANW": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Gear Up for Oracle (ORCL) Q2 Earnings: Wall Street Estimates for Key Metrics"
+    "title": "Is Palo Alto Networks (PANW) Overvalued After The NSA Quantum Warning And Guidance Lift?"
    }
   ],
   "PFE": [
@@ -263,15 +263,13 @@
     "title": "Compared to Estimates, Synopsys (SNPS) Q4 Earnings: A Look at Key Metrics"
    }
   ],
-  "SPCX": [
+  "STX": [
    {
     "why": [
-     "downgrade"
+     "plunge"
     ],
-    "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls"
-   }
-  ],
-  "STX": [
+    "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There \u201cMuch, Much Less Risk\u201d in Hard Drives?"
+   },
    {
     "why": [
      "downgrade"
@@ -301,12 +299,14 @@
      "downgrade"
     ],
     "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls"
-   },
+   }
+  ],
+  "WDC": [
    {
     "why": [
-     "downgrade"
+     "plunge"
     ],
-    "title": "Arete Downgrades Uber, Lyft To \u2018Sell,\u2019 Warns Of Autonomous Vehicle Disruption \u2014What Investors Need To Know"
+    "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There \u201cMuch, Much Less Risk\u201d in Hard Drives?"
    }
   ]
  },
