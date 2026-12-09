@@ -16,6 +16,7 @@
   "LRCX",
   "MRVL",
   "MSTR",
+  "NET",
   "PANW",
   "PFE",
   "SNOW",
@@ -178,6 +179,14 @@
     "title": "Michael Saylor\u2019s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles"
    }
   ],
+  "NET": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Cloudflare Sinks 7% as Crypto Backlash Spreads Breach Rumors: Company Says They Have \u201cZero Merit\u201d"
+   }
+  ],
   "PANW": [
    {
     "why": [
@@ -203,6 +212,12 @@
    }
   ],
   "SNPS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog"
+   },
    {
     "why": [
      "earnings"
