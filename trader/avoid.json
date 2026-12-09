@@ -14,6 +14,7 @@
   "MRVL",
   "MS",
   "MSTR",
+  "MU",
   "PFE",
   "SMCI",
   "SNOW",
@@ -21,6 +22,7 @@
   "SPOT",
   "STX",
   "TMUS",
+  "TSLA",
   "TSM",
   "UBER",
   "WDC"
@@ -92,6 +94,12 @@
      "risk"
     ],
     "title": "Ford CEO admitted quality isn't fixed, and recall count agrees"
+   },
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Ford hit with two lawsuits related to recent exhaust recall"
    }
   ],
   "HOOD": [
@@ -142,6 +150,14 @@
     "title": "Michael Saylor\u2019s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Prediction: Micron Stock Will Do This After Its December Earnings Report"
+   }
+  ],
   "PFE": [
    {
     "why": [
@@ -167,6 +183,12 @@
    }
   ],
   "SNPS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Synopsys Shares Rise More Than 7% as Fourth-Quarter Results and FY2027 Guidance Exceed Expectations"
+   },
    {
     "why": [
      "earnings"
@@ -246,6 +268,14 @@
     "title": "Goldman Downgrades Deutsche Telekom Over Starlink\u2019s Threat to T-Mobile. Verizon and AT&T Face It Too"
    }
   ],
+  "TSLA": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Two Firms Downgraded Tesla in Two Days, and BNP Paribas Exane Sees $268. Is the Selloff Overdone?"
+   }
+  ],
   "TSM": [
    {
     "why": [
@@ -255,6 +285,12 @@
    }
   ],
   "UBER": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Arete Downgrades Uber, Lyft To \u2018Sell,\u2019 Warns Of Autonomous Vehicle Disruption \u2014What Investors Need To Know"
+   },
    {
     "why": [
      "earnings"
