@@ -116,7 +116,7 @@
    "avg": 23.91890065,
    "cost_eur": 266.85,
    "profit_alert": false,
-   "loss_alert": false
+   "loss_alert": true
   },
   "BLK_US_EQ": {
    "name": "BlackRock",
