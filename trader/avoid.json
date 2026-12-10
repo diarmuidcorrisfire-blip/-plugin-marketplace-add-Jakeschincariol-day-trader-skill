@@ -4,6 +4,7 @@
   "AAOI",
   "ACN",
   "ADBE",
+  "AMAT",
   "AMD",
   "AVGO",
   "BA",
@@ -15,7 +16,6 @@
   "CIEN",
   "CLS",
   "COIN",
-  "COST",
   "CRDO",
   "CRWV",
   "CSCO",
@@ -96,6 +96,14 @@
     "title": "ADBE Q4 Earnings Beat Estimates on AI and Enterprise Strength"
    }
   ],
+  "AMAT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month"
+   }
+  ],
   "AMD": [
    {
     "why": [
@@ -110,12 +118,6 @@
      "earnings"
     ],
     "title": "Top Midday Stories: Nscale Pauses Work on Anthropic Data Center; Broadcom's Q4 Earnings, Q1 Guidance Top Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "AMD Falls 4% Despite Broadcom Gaining 4% After an Upbeat Earnings Report, as AI Chip Stocks Go Their Separate Ways"
    }
   ],
   "BA": [
@@ -153,12 +155,6 @@
     "why": [
      "plunge"
     ],
-    "title": "Stock Market Today: Dow Drops 1,400 Points On Inflation Data; Caterpillar Sinks (Live Coverage)"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
     "title": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal: \u201cA Managed Ramp-Down\u201d"
    }
   ],
@@ -189,7 +185,13 @@
     "why": [
      "plunge"
     ],
-    "title": "Own the iShares Telecom ETF? Ciena\u2019s 11% Plunge Just Hit About 2.6% of Your Fund"
+    "title": "Ciena Stocks Plunge 10.81% as Fourth-Quarter Earnings Miss by 19 Cents"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Own the iShares Telecom ETF? Ciena's 11% Plunge Just Hit About 2.6% of Your Fund"
    },
    {
     "why": [
@@ -250,12 +252,6 @@
      "earnings"
     ],
     "title": "Ciena (CIEN) Misses Q4 Earnings Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena Reports Fiscal Fourth Quarter 2026 and Year-End Financial Results"
    }
   ],
   "CLS": [
@@ -272,14 +268,6 @@
      "plunge"
     ],
     "title": "Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It \u201cWould Go to Zero\u201d"
-   }
-  ],
-  "COST": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Is Costco Stock a Buy Ahead of Q1 Earnings?"
    }
   ],
   "CRDO": [
