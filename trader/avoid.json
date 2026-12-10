@@ -4,6 +4,7 @@
   "AAOI",
   "ACN",
   "ADBE",
+  "AMD",
   "AVGO",
   "BA",
   "BABA",
@@ -94,24 +95,26 @@
     "title": "ADBE Q4 Earnings Beat Estimates on AI and Enterprise Strength"
    }
   ],
+  "AMD": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "AMD Falls 4% Despite Broadcom Gaining 4% After an Upbeat Earnings Report, as AI Chip Stocks Go Their Separate Ways"
+   }
+  ],
   "AVGO": [
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns"
+    "title": "Top Midday Stories: Nscale Pauses Work on Anthropic Data Center; Broadcom's Q4 Earnings, Q1 Guidance Top Estimates"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Broadcom (AVGO) Q4 2026 Earnings Call Transcript"
+    "title": "AMD Falls 4% Despite Broadcom Gaining 4% After an Upbeat Earnings Report, as AI Chip Stocks Go Their Separate Ways"
    }
   ],
   "BA": [
@@ -183,6 +186,18 @@
   "CIEN": [
    {
     "why": [
+     "earnings"
+    ],
+    "title": "What Ciena (CIEN) Said on Its Q4 Earnings Call"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Ciena Stock Tumbles as AI Selloff Deepens. Why the CEO Isn\u2019t Worried."
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "Ciena Sinks 11% on Inventory-Driven Earnings Miss: CEO Insists \u201cAI Cannot Scale Without the Network\u201d"
@@ -250,12 +265,6 @@
      "earnings"
     ],
     "title": "Is Costco Stock a Buy Ahead of Q1 Earnings?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "How Investors Should Play Costco Stock Ahead of Q1 Earnings Report?"
    }
   ],
   "CRDO": [
@@ -368,6 +377,12 @@
    }
   ],
   "NKE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Will Nike (NKE) Beat Estimates Again in Its Next Earnings Report?"
+   },
    {
     "why": [
      "earnings"
