@@ -5,6 +5,7 @@
   "AVGO",
   "BABA",
   "BE",
+  "CBRS",
   "CEG",
   "CIEN",
   "CLS",
@@ -12,6 +13,7 @@
   "CRDO",
   "CSCO",
   "F",
+  "GE",
   "GS",
   "ISRG",
   "LRCX",
@@ -20,6 +22,7 @@
   "NET",
   "NKE",
   "PANW",
+  "PFE",
   "RIVN",
   "SNOW",
   "SNPS",
@@ -31,6 +34,13 @@
  ],
  "news": {
   "ADBE": [
+   {
+    "why": [
+     "downgrade",
+     "earnings"
+    ],
+    "title": "Adobe valuation and growth analysis after guidance miss and analyst downgrades"
+   },
    {
     "why": [
      "earnings"
@@ -93,6 +103,14 @@
     "title": "Prediction: Bloom Energy Stock Could Have Another Big Year After 3 Guidance Raises"
    }
   ],
+  "CBRS": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Cerebras Sinks 13% in a Week as OpenAI Reportedly Trails Its Revenue Target. Time to Sell, or Load Up?"
+   }
+  ],
   "CEG": [
    {
     "why": [
@@ -106,6 +124,12 @@
     "why": [
      "earnings"
     ],
+    "title": "Ciena beats on revenue and lifts 2027 guidance, but earnings miss sends shares lower"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Ciena stock drops after Q4 earnings miss estimates"
    },
    {
@@ -113,6 +137,12 @@
      "earnings"
     ],
     "title": "Ciena: Fiscal Q4 Earnings Snapshot"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Ciena (CIEN) Misses Q4 Earnings Estimates"
    },
    {
     "why": [
@@ -186,6 +216,14 @@
     "title": "Ford CEO admitted quality isn't fixed, and recall count agrees"
    }
   ],
+  "GE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "GE Aerospace Is Up 12% in 2026 After Raising Its Guidance Twice. Is It Still a Buy Before the 2027 Guide?"
+   }
+  ],
   "GS": [
    {
     "why": [
@@ -248,6 +286,14 @@
      "earnings"
     ],
     "title": "Is Palo Alto Networks (PANW) Overvalued After The NSA Quantum Warning And Guidance Lift?"
+   }
+  ],
+  "PFE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Pfizer Is Up 12% in a Year After Raising Its Guidance. Is It a Buy Before Its 2027 Outlook?"
    }
   ],
   "RIVN": [
