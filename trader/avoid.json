@@ -3,6 +3,7 @@
  "avoid": [
   "ADBE",
   "AVGO",
+  "BA",
   "BABA",
   "BE",
   "CBRS",
@@ -21,19 +22,31 @@
   "MS",
   "NET",
   "NKE",
+  "ORCL",
   "PANW",
   "PFE",
   "RIVN",
   "SNOW",
   "SNPS",
   "STX",
-  "TSLA",
   "UBER",
   "VRT",
   "WDC"
  ],
  "news": {
   "ADBE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Bernstein cuts Adobe to Market Perform after weak FY27 guidance"
+   },
    {
     "why": [
      "downgrade",
@@ -45,26 +58,13 @@
     "why": [
      "earnings"
     ],
+    "title": "ADBE Q4 Earnings Beat Estimates on AI and Enterprise Strength"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Adobe Shares Fall More Than 5% as Annual Recurring Revenue Misses Guidance and FY2027 Revenue Outlook Trails Expectations"
-   },
-   {
-    "why": [
-     "earnings",
-     "plunge"
-    ],
-    "title": "Adobe Sinks 6% as Software Slides Before Q4 Earnings: Morgan Stanley Sees \u201cLimited Catalysts\u201d"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Adobe Q4 Earnings Call Highlights"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Adobe Inc (ADBE) (Q4 2026) Earnings Call Highlights: Record Revenue and Surging AI-First ..."
    },
    {
     "why": [
@@ -78,13 +78,15 @@
     "why": [
      "earnings"
     ],
-    "title": "Broadcom stock jumps as AI chip boom doubles sales and lifts guidance"
-   },
+    "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates"
+   }
+  ],
+  "BA": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance"
+    "title": "Missile Guidance System Market Forecast to Grow from $3.62 Billion (2026) to $4.79 Billion by 2030, Profiling RTX, Lockheed Martin, Boeing, "
    }
   ],
   "BABA": [
@@ -96,6 +98,12 @@
    }
   ],
   "BE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?"
+   },
    {
     "why": [
      "earnings"
@@ -114,6 +122,12 @@
   "CEG": [
    {
     "why": [
+     "plunge"
+    ],
+    "title": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up?"
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "Constellation Energy Corporation (CEG) Down 10.3% Since Last Earnings Report: Can It Rebound?"
@@ -125,6 +139,12 @@
      "earnings"
     ],
     "title": "Ciena beats on revenue and lifts 2027 guidance, but earnings miss sends shares lower"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Here's What Key Metrics Tell Us About Ciena (CIEN) Q4 Earnings"
    },
    {
     "why": [
@@ -208,12 +228,6 @@
      "risk"
     ],
     "title": "Ford hit with two lawsuits related to recent exhaust recall"
-   },
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Ford CEO admitted quality isn't fixed, and recall count agrees"
    }
   ],
   "GE": [
@@ -280,6 +294,14 @@
     "title": "Nike Stock: Why BofA Says to Sell Ahead of Q2 Earnings"
    }
   ],
+  "ORCL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?"
+   }
+  ],
   "PANW": [
    {
     "why": [
@@ -317,6 +339,12 @@
     "why": [
      "earnings"
     ],
+    "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog"
    },
    {
@@ -342,24 +370,6 @@
      "plunge"
     ],
     "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Synopsys Shares Rise More Than 7% as Fourth-Quarter Results and FY2027 Guidance Exceed Expectations"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "SNPS Stock Jumps After Q4 Beat, Strong Guidance: CEO Says FY26 Marked \u2018Emergence Of A New Synopsys\u2019"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "How Investors Are Reacting To Synopsys (SNPS) Earnings And 2027 Guidance"
    }
   ],
   "STX": [
@@ -368,14 +378,6 @@
      "plunge"
     ],
     "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There \u201cMuch, Much Less Risk\u201d in Hard Drives?"
-   }
-  ],
-  "TSLA": [
-   {
-    "why": [
-     "halt"
-    ],
-    "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?"
    }
   ],
   "UBER": [

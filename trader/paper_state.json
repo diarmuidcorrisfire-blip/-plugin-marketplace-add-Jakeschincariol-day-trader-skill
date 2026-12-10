@@ -1143,10 +1143,8 @@
    "closed": "2026-12-09 11:20",
    "pnl_eur": -0.399,
    "r": -1.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-10",
    "ticker": "HEN3d_EQ",
@@ -1164,8 +1162,15 @@
     "sessions": 59,
     "avg_eur": 0.085
    },
-   "chg_pct": 0.22
+   "chg_pct": 0.22,
+   "source": "live",
+   "exit": 88.83,
+   "why": "stop",
+   "closed": "2026-12-10 15:40",
+   "pnl_eur": -0.425,
+   "r": -1.0
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
