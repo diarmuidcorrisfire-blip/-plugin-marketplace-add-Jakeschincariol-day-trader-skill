@@ -1,7 +1,6 @@
 {
  "date": "2026-12-10",
  "avoid": [
-  "AAL",
   "ADBE",
   "AVGO",
   "BABA",
@@ -16,7 +15,6 @@
   "ISRG",
   "LRCX",
   "MRVL",
-  "MU",
   "NET",
   "NKE",
   "PANW",
@@ -31,20 +29,12 @@
   "WDC"
  ],
  "news": {
-  "AAL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "American Airlines (AAL) Stock Sinks As Market Gains: What You Should Know"
-   }
-  ],
   "ADBE": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Adobe stock sinks as 2027 revenue forecast disappoints"
+    "title": "Adobe Shares Fall More Than 5% as Annual Recurring Revenue Misses Guidance and FY2027 Revenue Outlook Trails Expectations"
    },
    {
     "why": [
@@ -94,15 +84,15 @@
      "earnings"
     ],
     "title": "Adobe Systems (ADBE) Q4 Earnings and Revenues Top Estimates"
-   },
+   }
+  ],
+  "AVGO": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Adobe: Fiscal Q4 Earnings Snapshot"
-   }
-  ],
-  "AVGO": [
+    "title": "Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance"
+   },
    {
     "why": [
      "earnings"
@@ -120,18 +110,6 @@
      "earnings"
     ],
     "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ..."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast"
    }
   ],
   "BABA": [
@@ -253,14 +231,6 @@
      "plunge"
     ],
     "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "MU Stock Warning: Why This Analyst Just Downgraded Micron Stock"
    }
   ],
   "NET": [
