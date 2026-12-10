@@ -14,6 +14,7 @@
   "CEG",
   "CIEN",
   "CLS",
+  "COIN",
   "COST",
   "CRDO",
   "CRWV",
@@ -152,7 +153,7 @@
     "why": [
      "plunge"
     ],
-    "title": "Stock Market Today: Dow Drops 1,100 Points On Inflation Data; Caterpillar Sinks (Live Coverage)"
+    "title": "Stock Market Today: Dow Drops 1,400 Points On Inflation Data; Caterpillar Sinks (Live Coverage)"
    },
    {
     "why": [
@@ -184,6 +185,12 @@
    }
   ],
   "CIEN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Own the iShares Telecom ETF? Ciena\u2019s 11% Plunge Just Hit About 2.6% of Your Fund"
+   },
    {
     "why": [
      "earnings"
@@ -257,6 +264,14 @@
      "earnings"
     ],
     "title": "Celestica (CLS): 2027 Revenue Guidance Is 90% Higher, but Cash Flow Is Under Pressure"
+   }
+  ],
+  "COIN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It \u201cWould Go to Zero\u201d"
    }
   ],
   "COST": [
@@ -500,12 +515,6 @@
      "plunge"
     ],
     "title": "Rivian Sinks 12% in a Week After AI Day. Its Uber Robotaxi Won\u2019t Carry Riders Until 2028"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says \u201cIt Does Everything\u201d"
    }
   ],
   "VRT": [
