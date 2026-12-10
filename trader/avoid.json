@@ -1,29 +1,31 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "avoid": [
   "AAL",
   "ADBE",
+  "AVGO",
   "BABA",
   "BE",
   "CEG",
   "CLS",
   "COST",
   "CRDO",
+  "CSCO",
   "F",
   "GS",
-  "HOOD",
-  "IREN",
+  "ISRG",
   "LRCX",
   "MRVL",
-  "MSTR",
+  "MU",
   "NET",
+  "NKE",
   "PANW",
-  "PFE",
+  "RIVN",
   "SNOW",
   "SNPS",
+  "SPCX",
   "STX",
-  "TMUS",
-  "TSM",
+  "TSLA",
   "UBER",
   "VRT",
   "WDC"
@@ -40,15 +42,90 @@
   "ADBE": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?"
+    "title": "Adobe stock sinks as 2027 revenue forecast disappoints"
+   },
+   {
+    "why": [
+     "earnings",
+     "plunge"
+    ],
+    "title": "Adobe Sinks 6% as Software Slides Before Q4 Earnings: Morgan Stanley Sees \u201cLimited Catalysts\u201d"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Adobe Stock Ahead of Q4 Earnings: To Buy or Not to Buy?"
+    "title": "Adobe Q4 Earnings Call Highlights"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Adobe Inc (ADBE) (Q4 2026) Earnings Call Highlights: Record Revenue and Surging AI-First ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Adobe Inc. Q4 2026 Earnings Call: Live Updates of $ADBE Earnings, Stock Forecast"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Adobe Stock Has The Bull Case Changed After Soft 2027 Guidance"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Adobe forecast disappoints despite strong Q4 results"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Adobe Systems (ADBE) Q4 Earnings and Revenues Top Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Adobe: Fiscal Q4 Earnings Snapshot"
+   }
+  ],
+  "AVGO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "\u2018Absolutely Crushes It\u2019: Analysts Laud Broadcom\u2019s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Broadcom Q4 Earnings Call Highlights"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Broadcom Inc. Q4 2026 Earnings Call: Recap of $AVGO Earnings, Stock Forecast"
    }
   ],
   "BABA": [
@@ -65,12 +142,6 @@
      "earnings"
     ],
     "title": "Prediction: Bloom Energy Stock Could Have Another Big Year After 3 Guidance Raises"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Bloom Energy Sinks 7% as Some Oracle Lenders Look to Sell Slices of $18 Billion Data Center Loans"
    }
   ],
   "CEG": [
@@ -94,6 +165,12 @@
     "why": [
      "earnings"
     ],
+    "title": "Is Costco Stock a Buy Ahead of Q1 Earnings?"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "How Investors Should Play Costco Stock Ahead of Q1 Earnings Report?"
    }
   ],
@@ -103,15 +180,30 @@
      "plunge"
     ],
     "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
-   },
+   }
+  ],
+  "CSCO": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Credo Sinks 6% as Marvell Launches Rival Cables Claiming \u201cIndustry\u2019s Longest AEC Reach\u201d"
+    "title": "Cisco Systems Sees No AI Spending Slowdown as Hyperscale Revenue Guidance Hits $9 Billion"
    }
   ],
   "F": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Ford (F) Stock Could Be 13% Above Fair Value After Recall News"
+   },
+   {
+    "why": [
+     "legal",
+     "risk"
+    ],
+    "title": "Ford Motor (F) Following Lawsuit And Recall Pressure Is The Undervalued Case Still Intact"
+   },
    {
     "why": [
      "risk"
@@ -133,20 +225,12 @@
     "title": "Lululemon Stock Slides To April 2018 Levels After Q3 Results: Goldman Sachs Sees Limited Recovery Visibility"
    }
   ],
-  "HOOD": [
+  "ISRG": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Robinhood\u2019s 3% Card Crossed \u201ca Million Cardholders,\u201d Says CEO Vlad Tenev. That\u2019s a Hedge as Crypto Crashes"
-   }
-  ],
-  "IREN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "IREN Stock Plunges 67% QTD: Is It a Bargain Buy or a Value Trap?"
+    "title": "Intuitive Surgical, Inc. (ISRG) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
   "LRCX": [
@@ -155,12 +239,6 @@
      "plunge"
     ],
     "title": "Lam Research Plunges 41% in Six Months: Buy, Sell or Hold the Stock?"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Lam Research Stocks Fall 3.09% as Memory Downgrades Hit Equipment Suppliers"
    }
   ],
   "MRVL": [
@@ -171,12 +249,12 @@
     "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
    }
   ],
-  "MSTR": [
+  "MU": [
    {
     "why": [
-     "plunge"
+     "downgrade"
     ],
-    "title": "Michael Saylor\u2019s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles"
+    "title": "MU Stock Warning: Why This Analyst Just Downgraded Micron Stock"
    }
   ],
   "NET": [
@@ -187,6 +265,14 @@
     "title": "Cloudflare Sinks 7% as Crypto Backlash Spreads Breach Rumors: Company Says They Have \u201cZero Merit\u201d"
    }
   ],
+  "NKE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Nike Stock: Why BofA Says to Sell Ahead of Q2 Earnings"
+   }
+  ],
   "PANW": [
    {
     "why": [
@@ -195,12 +281,12 @@
     "title": "Is Palo Alto Networks (PANW) Overvalued After The NSA Quantum Warning And Guidance Lift?"
    }
   ],
-  "PFE": [
+  "RIVN": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Pfizer Invites Public to View and Listen to Webcast of December 15 Conference Call with Analysts to Provide Full-Year 2027 Financial Guidanc"
+    "title": "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says \u201cIt Does Everything\u201d"
    }
   ],
   "SNOW": [
@@ -267,42 +353,36 @@
     "title": "Synopsys Inc (SNPS) (Q4 2026) Earnings Call Highlights: Record $14 Billion Backlog and 39% ..."
    }
   ],
+  "SPCX": [
+   {
+    "why": [
+     "halt"
+    ],
+    "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?"
+   }
+  ],
   "STX": [
    {
     "why": [
      "plunge"
     ],
     "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There \u201cMuch, Much Less Risk\u201d in Hard Drives?"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Seagate vs. Western Digital: After Goldman's Downgrade, Which AI Storage Dividend Stock Is the Better Buy?"
    }
   ],
-  "TMUS": [
+  "TSLA": [
    {
     "why": [
-     "downgrade"
+     "halt"
     ],
-    "title": "Musk: Second SpaceX Launchpad Operational \u201cNext Month.\u201d That T-Mobile Downgrade Looks Downright Prescient"
-   }
-  ],
-  "TSM": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%"
+    "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?"
    }
   ],
   "UBER": [
    {
     "why": [
-     "downgrade"
+     "plunge"
     ],
-    "title": "Uber downgraded, SpaceX initiated: Wall Street's top analyst calls"
+    "title": "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says \u201cIt Does Everything\u201d"
    }
   ],
   "VRT": [
