@@ -13,7 +13,8 @@
   "qty": 157.76315373,
   "type": "GTC limit",
   "set": "2026-12-04",
-  "note": "user Dec 4 ~18:30 CET: 'move to 31.92' (wins back the earlier -43.40 too); replaced the 31.65 order 61409626376"
+  "note": "user Dec 4 ~18:30 CET: 'move to 31.92' (wins back the earlier -43.40 too); replaced the 31.65 order 61409626376",
+  "status": "CANCELLED (found at hourly check Thu 10 Dec 13:13 CET; not cancelled by any bot - none of them touch this id). Not re-placed: waiting for the user."
  },
  "near_break_even_note": "user Dec 4 ~18:30 CET: 'notify me when it hits slightly below break even' -> alert once at -EUR 15 (about EUR 31.55)"
 }

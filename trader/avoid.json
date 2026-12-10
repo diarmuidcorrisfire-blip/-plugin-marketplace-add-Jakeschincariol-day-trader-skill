@@ -6,6 +6,7 @@
   "BABA",
   "BE",
   "CEG",
+  "CIEN",
   "CLS",
   "COST",
   "CRDO",
@@ -81,9 +82,9 @@
    },
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Adobe Systems (ADBE) Q4 Earnings and Revenues Top Estimates"
+    "title": "Adobe shares plunge after new CEO delivers weak 2027 outlook"
    }
   ],
   "AVGO": [
@@ -91,25 +92,13 @@
     "why": [
      "earnings"
     ],
+    "title": "Broadcom stock jumps as AI chip boom doubles sales and lifts guidance"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "\u2018Absolutely Crushes It\u2019: Analysts Laud Broadcom\u2019s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Broadcom Q4 Earnings Call Highlights"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights: Record $35. ..."
    }
   ],
   "BABA": [
@@ -134,6 +123,14 @@
      "earnings"
     ],
     "title": "Constellation Energy Corporation (CEG) Down 10.3% Since Last Earnings Report: Can It Rebound?"
+   }
+  ],
+  "CIEN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Ciena Reports Fiscal Fourth Quarter 2026 and Year-End Financial Results"
    }
   ],
   "CLS": [
@@ -294,6 +291,12 @@
    },
    {
     "why": [
+     "earnings"
+    ],
+    "title": "Synopsys, Inc. Q4 2026 Earnings Call Summary"
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump"
@@ -321,12 +324,6 @@
      "earnings"
     ],
     "title": "Synopsys Q4 Earnings Call Highlights"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Synopsys Inc (SNPS) (Q4 2026) Earnings Call Highlights: Record $14 Billion Backlog and 39% ..."
    }
   ],
   "SPCX": [
