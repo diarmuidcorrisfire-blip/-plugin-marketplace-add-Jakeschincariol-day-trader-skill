@@ -1,6 +1,7 @@
 {
  "date": "2026-12-10",
  "avoid": [
+  "ACN",
   "ADBE",
   "AVGO",
   "BA",
@@ -16,9 +17,10 @@
   "F",
   "GE",
   "GS",
+  "HPE",
+  "INTC",
   "ISRG",
   "LRCX",
-  "MRVL",
   "MS",
   "NET",
   "NKE",
@@ -26,7 +28,6 @@
   "PANW",
   "PFE",
   "RIVN",
-  "SNOW",
   "SNPS",
   "STX",
   "UBER",
@@ -34,6 +35,14 @@
   "WDC"
  ],
  "news": {
+  "ACN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Accenture (ACN) Expected to Beat Earnings Estimates: Should You Buy?"
+   }
+  ],
   "ADBE": [
    {
     "why": [
@@ -45,7 +54,19 @@
     "why": [
      "earnings"
     ],
+    "title": "Adobe (ADBE) Q4 2026 Earnings Call Transcript"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Bernstein cuts Adobe to Market Perform after weak FY27 guidance"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Adobe Q4 Earnings Call Highlights Slowing Growth and AI Transition"
    },
    {
     "why": [
@@ -62,12 +83,6 @@
    },
    {
     "why": [
-     "earnings"
-    ],
-    "title": "Adobe Shares Fall More Than 5% as Annual Recurring Revenue Misses Guidance and FY2027 Revenue Outlook Trails Expectations"
-   },
-   {
-    "why": [
      "plunge"
     ],
     "title": "Adobe shares plunge after new CEO delivers weak 2027 outlook"
@@ -76,9 +91,21 @@
   "AVGO": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Broadcom stock pares gains as BofA cuts price target on 2028 AI spending concerns"
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Broadcom (AVGO) Q4 2026 Earnings Call Transcript"
    }
   ],
   "BA": [
@@ -134,6 +161,18 @@
    }
   ],
   "CIEN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Ciena Corp (CIEN) Q4 2026 Earnings Call Highlights: Record $6.5 Billion Revenue, $10. ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "CIEN Q4 Earnings Miss as Inventory Charge Weighs on Margins"
+   },
    {
     "why": [
      "earnings"
@@ -246,6 +285,22 @@
     "title": "Lululemon Stock Slides To April 2018 Levels After Q3 Results: Goldman Sachs Sees Limited Recovery Visibility"
    }
   ],
+  "HPE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "HPE Plunges 36% From Its 52-Week High: Hold or Fold the Stock?"
+   }
+  ],
+  "INTC": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is \u201cStill on the Supply Side\u201d"
+   }
+  ],
   "ISRG": [
    {
     "why": [
@@ -260,14 +315,6 @@
      "plunge"
     ],
     "title": "Lam Research Plunges 41% in Six Months: Buy, Sell or Hold the Stock?"
-   }
-  ],
-  "MRVL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
    }
   ],
   "MS": [
@@ -292,6 +339,12 @@
      "earnings"
     ],
     "title": "Nike Stock: Why BofA Says to Sell Ahead of Q2 Earnings"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Nike (NKE) Expected to Beat Earnings Estimates: Can the Stock Move Higher?"
    }
   ],
   "ORCL": [
@@ -324,14 +377,6 @@
      "plunge"
     ],
     "title": "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says \u201cIt Does Everything\u201d"
-   }
-  ],
-  "SNOW": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Snowflake Stock Has The Bull Case Changed After Raised Guidance"
    }
   ],
   "SNPS": [
