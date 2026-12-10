@@ -16,13 +16,13 @@
   "ISRG",
   "LRCX",
   "MRVL",
+  "MS",
   "NET",
   "NKE",
   "PANW",
   "RIVN",
   "SNOW",
   "SNPS",
-  "SPCX",
   "STX",
   "TSLA",
   "UBER",
@@ -55,30 +55,6 @@
      "earnings"
     ],
     "title": "Adobe Inc (ADBE) (Q4 2026) Earnings Call Highlights: Record Revenue and Surging AI-First ..."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Adobe Inc. Q4 2026 Earnings Call: Live Updates of $ADBE Earnings, Stock Forecast"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Adobe Stock Has The Bull Case Changed After Soft 2027 Guidance"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Adobe forecast disappoints despite strong Q4 results"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Adobe shares slump as ARR misses guidance and FY27 outlook disappoints"
    },
    {
     "why": [
@@ -126,6 +102,18 @@
    }
   ],
   "CIEN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Ciena stock drops after Q4 earnings miss estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Ciena: Fiscal Q4 Earnings Snapshot"
+   },
    {
     "why": [
      "earnings"
@@ -230,6 +218,14 @@
     "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
    }
   ],
+  "MS": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Morgan Stanley downgrades Michelin as FY27 expectations look too high; shares dip"
+   }
+  ],
   "NET": [
    {
     "why": [
@@ -318,20 +314,6 @@
      "earnings"
     ],
     "title": "How Investors Are Reacting To Synopsys (SNPS) Earnings And 2027 Guidance"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Synopsys Q4 Earnings Call Highlights"
-   }
-  ],
-  "SPCX": [
-   {
-    "why": [
-     "halt"
-    ],
-    "title": "Is Space Exploration Technologies (SPCX) Undervalued After Tesla Halted Merger Talks?"
    }
   ],
   "STX": [
