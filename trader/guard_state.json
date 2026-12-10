@@ -171,6 +171,15 @@
    "cost_eur": 8.16,
    "profit_alert": false,
    "loss_alert": false
+  },
+  "DB1d_EQ": {
+   "name": "Deutsche Boerse",
+   "since": "2026-12-10T13:11:22.702+02:00",
+   "qty": 2.35517996,
+   "avg": 319.50000118,
+   "cost_eur": 752.48,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
