@@ -2,6 +2,14 @@
 
 One entry per trading day, newest first.
 
+## Thu 10 Dec 2026
+
+🚫 **IFXd_EQ** keeps losing (3/10 wins, -26.34 €, Bot A, Bot B, Bot B (old), Bot D) - every bot skips it for 5 days.
+🎯 **Bot B**'s lower-odds trades lost (6/12 wins, -14.57 €) - it now needs better odds: EU 0.64→0.66.
+
+Active shared rules: 5 avoid, 2 favourites, 2 bad hours (9 total).
+Scoreboard (last 30 days, real + pretend): Bot C +12.15 € (6/6); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B (old) -5.21 € (4/8); Bot A -5.94 € (9/20); Bot B -21.07 € (10/19); Bot D -26.85 € (8/23)
+
 ## Wed 09 Dec 2026
 
 ⭐ **ZALd_EQ** keeps winning (3/4 wins, +14.40 €, Bot B, Bot C, Bot D) - every bot looks at it first for 5 days.
