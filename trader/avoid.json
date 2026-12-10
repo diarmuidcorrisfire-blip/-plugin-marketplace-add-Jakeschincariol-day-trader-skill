@@ -1,18 +1,21 @@
 {
  "date": "2026-12-10",
  "avoid": [
+  "AAOI",
   "ACN",
   "ADBE",
   "AVGO",
   "BA",
   "BABA",
   "BE",
+  "CAT",
   "CBRS",
   "CEG",
   "CIEN",
   "CLS",
   "COST",
   "CRDO",
+  "CRWV",
   "CSCO",
   "F",
   "GE",
@@ -30,11 +33,20 @@
   "RIVN",
   "SNPS",
   "STX",
+  "TMUS",
   "UBER",
   "VRT",
   "WDC"
  ],
  "news": {
+  "AAOI": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?"
+   }
+  ],
   "ACN": [
    {
     "why": [
@@ -80,12 +92,6 @@
      "earnings"
     ],
     "title": "ADBE Q4 Earnings Beat Estimates on AI and Enterprise Strength"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Adobe shares plunge after new CEO delivers weak 2027 outlook"
    }
   ],
   "AVGO": [
@@ -138,6 +144,20 @@
     "title": "Prediction: Bloom Energy Stock Could Have Another Big Year After 3 Guidance Raises"
    }
   ],
+  "CAT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Stock Market Today: Dow Drops 1,100 Points On Inflation Data; Caterpillar Sinks (Live Coverage)"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal: \u201cA Managed Ramp-Down\u201d"
+   }
+  ],
   "CBRS": [
    {
     "why": [
@@ -161,6 +181,12 @@
    }
   ],
   "CIEN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Ciena Sinks 11% on Inventory-Driven Earnings Miss: CEO Insists \u201cAI Cannot Scale Without the Network\u201d"
+   },
    {
     "why": [
      "earnings"
@@ -238,6 +264,14 @@
      "plunge"
     ],
     "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
+   }
+  ],
+  "CRWV": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "CoreWeave (CRWV) Down 22.8% Since Last Earnings Report: Can It Rebound?"
    }
   ],
   "CSCO": [
@@ -350,6 +384,12 @@
   "ORCL": [
    {
     "why": [
+     "earnings"
+    ],
+    "title": "Oracle Before Q2 Earnings: Should You Buy, Sell or Hold the Stock?"
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?"
@@ -372,6 +412,12 @@
    }
   ],
   "RIVN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Rivian Sinks 12% in a Week After AI Day. Its Uber Robotaxi Won\u2019t Carry Riders Until 2028"
+   },
    {
     "why": [
      "plunge"
@@ -425,7 +471,21 @@
     "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There \u201cMuch, Much Less Risk\u201d in Hard Drives?"
    }
   ],
+  "TMUS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "T-Mobile to Host Q4 and Full Year 2026 Earnings Call on January 28, 2027"
+   }
+  ],
   "UBER": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Rivian Sinks 12% in a Week After AI Day. Its Uber Robotaxi Won\u2019t Carry Riders Until 2028"
+   },
    {
     "why": [
      "plunge"
