@@ -1,5 +1,30 @@
 {
- "open": [],
+ "open": [
+  {
+   "yahoo": "ADS.DE",
+   "ticker": "ADSd_EQ",
+   "date": "2026-12-10",
+   "entry": 164.95,
+   "rsi": 7.1,
+   "eur": 43.333333333333336
+  },
+  {
+   "yahoo": "PHIA.AS",
+   "ticker": "PHIAa_EQ",
+   "date": "2026-12-10",
+   "entry": 26.02,
+   "rsi": 11.6,
+   "eur": 43.333333333333336
+  },
+  {
+   "yahoo": "SAN.PA",
+   "ticker": "SANp_EQ",
+   "date": "2026-12-10",
+   "entry": 97.3,
+   "rsi": 14.8,
+   "eur": 43.333333333333336
+  }
+ ],
  "closed": [],
  "started": "2026-11-26"
 }
