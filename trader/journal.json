@@ -296,6 +296,15 @@
    "cost_eur": 762.68,
    "proceeds_eur": 762.56,
    "profit_after_fees_eur": -0.12
+  },
+  {
+   "ticker": "DB1d_EQ",
+   "name": "Deutsche Boerse",
+   "opened": "2026-12-10T13:11:22.702+02:00",
+   "closed": "2026-12-10T13:28:36.000Z",
+   "cost_eur": 752.48,
+   "proceeds_eur": 753.42,
+   "profit_after_fees_eur": 0.94
   }
  ]
 }
