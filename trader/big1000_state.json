@@ -1,5 +1,38 @@
 {
- "open": null,
+ "open": {
+  "market": "EU",
+  "currency": "EUR",
+  "fx": 1.0829542875289917,
+  "ticker": "VOW3d_EQ",
+  "yahoo": "VOW3.DE",
+  "qty": 10.89,
+  "entry": 63.66023875,
+  "stop": 63.26,
+  "target": 63.94,
+  "date": "2026-12-11",
+  "opened_at": "2026-12-11T09:45:26+01:00",
+  "setup": {
+   "market": "EU",
+   "yahoo": "VOW3.DE",
+   "ticker": "VOW3d_EQ",
+   "signal_close": 63.74,
+   "or_high": 63.54,
+   "or_low": 62.98,
+   "stop": 63.26,
+   "bar": "09:30",
+   "chg_pct": 0.76,
+   "traded_value": 2137242.538356781
+  },
+  "replay": {
+   "target": 64.02,
+   "p_target": 0.676,
+   "p_stop": 0.323,
+   "sessions": 59,
+   "avg_eur": 0.374
+  },
+  "buy_order_id": 61712894331,
+  "stop_id": 61712894357
+ },
  "trades": [
   {
    "market": "EU",
@@ -819,7 +852,8 @@
   "2026-12-04": 4,
   "2026-12-07": 3,
   "2026-12-08": 3,
-  "2026-12-09": 2
+  "2026-12-09": 2,
+  "2026-12-11": 1
  },
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
