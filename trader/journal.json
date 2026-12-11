@@ -320,9 +320,10 @@
    "name": "Apple",
    "opened": "2026-02-09T16:30:00.000+02:00",
    "closed": "2026-12-11T14:53:24.000Z",
-   "cost_eur": 131.61,
+   "cost_eur": 6.07,
    "proceeds_eur": 6.63,
-   "profit_after_fees_eur": -124.98
+   "profit_after_fees_eur": 0.56,
+   "note": "Corrected: only a tiny pie auto-sell of 0.021 shares (Trading 212 realised +EUR 0.56); the guard misread it as the whole holding. The user still holds 0.4335 Apple shares."
   }
  ]
 }
