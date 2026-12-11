@@ -5,18 +5,19 @@
   "ACN",
   "ADBE",
   "AMAT",
-  "AMD",
   "AVGO",
   "BA",
   "BE",
-  "CAT",
   "CBRS",
   "CEG",
   "CIEN",
   "COIN",
   "COST",
   "CRDO",
+  "CRM",
+  "CRWV",
   "CVX",
+  "DELL",
   "F",
   "GE",
   "HPE",
@@ -28,6 +29,7 @@
   "MS",
   "MSTR",
   "NEM",
+  "NFLX",
   "NKE",
   "RIVN",
   "SNPS",
@@ -57,6 +59,12 @@
   "ADBE": [
    {
     "why": [
+     "plunge"
+    ],
+    "title": "Adobe Is \u201cthe Poster Child of AI Disruption\u201d as Software Sinks, per CNBC\u2019s Oliver Renick. Salesforce Wears the Same Label"
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "Adobe (ADBE) Stock Faces Q4 Results Reckoning On Slower ARR Growth"
@@ -76,20 +84,12 @@
     "title": "Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month"
    }
   ],
-  "AMD": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic\u2019s $45 Billion Data Center"
-   }
-  ],
   "AVGO": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation"
+    "title": "Should You Buy, Sell or Hold Broadcom Stock Post Q4 Earnings Beat?"
    }
   ],
   "BA": [
@@ -114,14 +114,6 @@
     "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?"
    }
   ],
-  "CAT": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal: \u201cA Managed Ramp-Down\u201d"
-   }
-  ],
   "CBRS": [
    {
     "why": [
@@ -139,6 +131,12 @@
    }
   ],
   "CIEN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Ciena Slides 12% After Q4 Earnings: Is It Time to Buy the Stock?"
+   },
    {
     "why": [
      "earnings"
@@ -196,37 +194,31 @@
     "why": [
      "earnings"
     ],
+    "title": "Costco Q1 earnings beat estimates with tariff refunds, gas prices"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Costco Beat Estimates as Holiday Demand Held Up. Is the Stock Still a Buy After a 28% Run This Year?"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Costco beats estimates as shoppers stock up and gas station traffic grows"
    },
    {
     "why": [
      "earnings"
     ],
+    "title": "Costco Q1 Earnings Beat Estimates, Membership and Digital Sales Surge"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Costco (COST) Q1 2027 Earnings Call Transcript"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "What Costco Wholesale (COST) Said on Its Q1 Earnings Call"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco Wholesale Corp (COST) (Q1 2027) Earnings Call Highlights: Double-Digit Sales Growth, ..."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco Wholesale Corp. Q1 2027 Earnings Call: Live Updates of $COST Earnings, Stock Forecast"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Here's What Key Metrics Tell Us About Costco (COST) Q1 Earnings"
    }
   ],
   "CRDO": [
@@ -237,12 +229,36 @@
     "title": "Credo Sinks 8% as Ciena\u2019s Earnings Miss Deepens AI Networking Selloff: Barclays Sees \u201cEndless Pessimism\u201d"
    }
   ],
+  "CRM": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Adobe Is \u201cthe Poster Child of AI Disruption\u201d as Software Sinks, per CNBC\u2019s Oliver Renick. Salesforce Wears the Same Label"
+   }
+  ],
+  "CRWV": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "CoreWeave Sinks 20% in a Week on OpenAI Worries as Michael Burry Warns of a \u201cRapidly Tightening Lending Environment\u201d"
+   }
+  ],
   "CVX": [
    {
     "why": [
      "plunge"
     ],
     "title": "Chevron and Exxon Stocks Fall as Oil Prices Sink. 2 Reasons Why."
+   }
+  ],
+  "DELL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Dell Sinks 9% as Nvidia Rents Rather Than Sells AI Systems in \u201cStunning Change\u201d"
    }
   ],
   "F": [
@@ -344,6 +360,14 @@
      "plunge"
     ],
     "title": "Newmont Sinks 6% as Gold Slides Below $3,800 on Fed\u2019s Rate-Hike Signal"
+   }
+  ],
+  "NFLX": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Netflix downgraded, Roblox upgraded: Wall Street's top analyst calls"
    }
   ],
   "NKE": [
