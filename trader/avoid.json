@@ -2,6 +2,7 @@
  "date": "2026-12-11",
  "avoid": [
   "AAOI",
+  "AAPL",
   "ACN",
   "ADBE",
   "AMAT",
@@ -22,6 +23,7 @@
   "GE",
   "HPE",
   "INTC",
+  "IREN",
   "LRCX",
   "MDB",
   "MELI",
@@ -33,7 +35,9 @@
   "NFLX",
   "NKE",
   "NOW",
+  "ORCL",
   "RIVN",
+  "SMCI",
   "SNPS",
   "SPCX",
   "TMUS",
@@ -49,6 +53,14 @@
      "plunge"
     ],
     "title": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?"
+   }
+  ],
+  "AAPL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here"
    }
   ],
   "ACN": [
@@ -90,9 +102,9 @@
   "AVGO": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Should You Buy, Sell or Hold Broadcom Stock Post Q4 Earnings Beat?"
+    "title": "IREN Sinks 8% as Broadcom Snubs Neoclouds: \u201cWe Are Not Interested\u201d"
    }
   ],
   "BA": [
@@ -233,12 +245,25 @@
   "CRWV": [
    {
     "why": [
+     "risk"
+    ],
+    "title": "Oracle\u2019s Default Swaps Are \u201cOver 400 Basis Points at a Record High.\u201d CoreWeave Is Flashing the Same Warning"
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "CoreWeave Sinks 20% in a Week on OpenAI Worries as Michael Burry Warns of a \u201cRapidly Tightening Lending Environment\u201d"
    }
   ],
   "DELL": [
+   {
+    "why": [
+     "legal",
+     "plunge"
+    ],
+    "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA\u2019s Testimony and a Taiwan Export Probe"
+   },
    {
     "why": [
      "plunge"
@@ -276,6 +301,14 @@
      "plunge"
     ],
     "title": "Citi\u2019s $90 Target Says Intel\u2019s 63% Plunge Went Too Far. It All Comes Down to 2028"
+   }
+  ],
+  "IREN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "IREN Sinks 8% as Broadcom Snubs Neoclouds: \u201cWe Are Not Interested\u201d"
    }
   ],
   "LRCX": [
@@ -384,12 +417,29 @@
     "title": "ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments"
    }
   ],
+  "ORCL": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Oracle\u2019s Default Swaps Are \u201cOver 400 Basis Points at a Record High.\u201d CoreWeave Is Flashing the Same Warning"
+   }
+  ],
   "RIVN": [
    {
     "why": [
      "plunge"
     ],
     "title": "Rivian Sinks 12% in a Week After AI Day. Its Uber Robotaxi Won\u2019t Carry Riders Until 2028"
+   }
+  ],
+  "SMCI": [
+   {
+    "why": [
+     "legal",
+     "plunge"
+    ],
+    "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA\u2019s Testimony and a Taiwan Export Probe"
    }
   ],
   "SNPS": [
