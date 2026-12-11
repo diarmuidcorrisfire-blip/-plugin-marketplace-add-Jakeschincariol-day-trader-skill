@@ -1,38 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.0829542875289917,
-  "ticker": "VOW3d_EQ",
-  "yahoo": "VOW3.DE",
-  "qty": 10.89,
-  "entry": 63.66023875,
-  "stop": 63.26,
-  "target": 63.94,
-  "date": "2026-12-11",
-  "opened_at": "2026-12-11T09:45:26+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "VOW3.DE",
-   "ticker": "VOW3d_EQ",
-   "signal_close": 63.74,
-   "or_high": 63.54,
-   "or_low": 62.98,
-   "stop": 63.26,
-   "bar": "09:30",
-   "chg_pct": 0.76,
-   "traded_value": 2137242.538356781
-  },
-  "replay": {
-   "target": 64.02,
-   "p_target": 0.676,
-   "p_stop": 0.323,
-   "sessions": 59,
-   "avg_eur": 0.374
-  },
-  "buy_order_id": 61712894331,
-  "stop_id": 61712894357
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -842,6 +809,45 @@
    "pnl_eur": 3.78,
    "exit_reason": "target reached",
    "closed_at": "2026-12-09T15:31:02+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0829542875289917,
+   "ticker": "VOW3d_EQ",
+   "yahoo": "VOW3.DE",
+   "qty": 10.89,
+   "entry": 63.66023875,
+   "stop": 63.26,
+   "target": 63.94,
+   "date": "2026-12-11",
+   "opened_at": "2026-12-11T09:45:26+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "VOW3.DE",
+    "ticker": "VOW3d_EQ",
+    "signal_close": 63.74,
+    "or_high": 63.54,
+    "or_low": 62.98,
+    "stop": 63.26,
+    "bar": "09:30",
+    "chg_pct": 0.76,
+    "traded_value": 2137242.538356781
+   },
+   "replay": {
+    "target": 64.02,
+    "p_target": 0.676,
+    "p_stop": 0.323,
+    "sessions": 59,
+    "avg_eur": 0.374
+   },
+   "buy_order_id": 61712894331,
+   "stop_id": 61712894357,
+   "stop0": 63.26,
+   "exit": 63.26,
+   "pnl_eur": -4.36,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-11T09:55:15+01:00"
   }
  ],
  "day_entries": {
