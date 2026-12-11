@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "avoid": [
   "AAOI",
   "ACN",
@@ -8,37 +8,36 @@
   "AMD",
   "AVGO",
   "BA",
-  "BABA",
   "BE",
   "CAT",
   "CBRS",
   "CEG",
   "CIEN",
-  "CLS",
   "COIN",
+  "COST",
   "CRDO",
   "CRWV",
   "CSCO",
   "F",
   "GE",
-  "GS",
   "HPE",
+  "IBM",
   "INTC",
   "ISRG",
   "LRCX",
+  "MRVL",
   "MS",
-  "NET",
+  "MSTR",
+  "NEM",
   "NKE",
   "ORCL",
-  "PANW",
   "PFE",
   "RIVN",
   "SNPS",
-  "STX",
   "TMUS",
   "UBER",
-  "VRT",
-  "WDC"
+  "UNH",
+  "VRT"
  ],
  "news": {
   "AAOI": [
@@ -62,41 +61,22 @@
     "why": [
      "earnings"
     ],
-    "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates"
+    "title": "Adobe (ADBE) Stock Faces Q4 Results Reckoning On Slower ARR Growth"
    },
    {
     "why": [
      "earnings"
     ],
     "title": "Adobe (ADBE) Q4 2026 Earnings Call Transcript"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Bernstein cuts Adobe to Market Perform after weak FY27 guidance"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Adobe Q4 Earnings Call Highlights Slowing Growth and AI Transition"
-   },
-   {
-    "why": [
-     "downgrade",
-     "earnings"
-    ],
-    "title": "Adobe valuation and growth analysis after guidance miss and analyst downgrades"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "ADBE Q4 Earnings Beat Estimates on AI and Enterprise Strength"
    }
   ],
   "AMAT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff"
+   },
    {
     "why": [
      "plunge"
@@ -105,6 +85,12 @@
    }
   ],
   "AMD": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic\u2019s $45 Billion Data Center"
+   },
    {
     "why": [
      "earnings"
@@ -117,7 +103,13 @@
     "why": [
      "earnings"
     ],
-    "title": "Top Midday Stories: Nscale Pauses Work on Anthropic Data Center; Broadcom's Q4 Earnings, Q1 Guidance Top Estimates"
+    "title": "Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance"
    }
   ],
   "BA": [
@@ -128,26 +120,18 @@
     "title": "Missile Guidance System Market Forecast to Grow from $3.62 Billion (2026) to $4.79 Billion by 2030, Profiling RTX, Lockheed Martin, Boeing, "
    }
   ],
-  "BABA": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Alibaba Stock Sinks 40.7% Year to Date: Is Holding the Right Move Now?"
-   }
-  ],
   "BE": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?"
+    "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble \u201cSecuring Land and Power\u201d"
    },
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Prediction: Bloom Energy Stock Could Have Another Big Year After 3 Guidance Raises"
+    "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?"
    }
   ],
   "CAT": [
@@ -172,15 +156,27 @@
      "plunge"
     ],
     "title": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up?"
+   }
+  ],
+  "CIEN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Ciena Corporation Q4 2026 Earnings Call Summary"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Constellation Energy Corporation (CEG) Down 10.3% Since Last Earnings Report: Can It Rebound?"
-   }
-  ],
-  "CIEN": [
+    "title": "Ciena (CIEN) Q4 2026 Earnings Call Transcript"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Credo Sinks 8% as Ciena\u2019s Earnings Miss Deepens AI Networking Selloff: Barclays Sees \u201cEndless Pessimism\u201d"
+   },
    {
     "why": [
      "plunge"
@@ -191,7 +187,7 @@
     "why": [
      "plunge"
     ],
-    "title": "Own the iShares Telecom ETF? Ciena's 11% Plunge Just Hit About 2.6% of Your Fund"
+    "title": "Own the iShares Telecom ETF? Ciena\u2019s 11% Plunge Just Hit About 2.6% of Your Fund"
    },
    {
     "why": [
@@ -225,41 +221,10 @@
    },
    {
     "why": [
-     "earnings"
+     "earnings",
+     "plunge"
     ],
-    "title": "Ciena beats on revenue and lifts 2027 guidance, but earnings miss sends shares lower"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Here's What Key Metrics Tell Us About Ciena (CIEN) Q4 Earnings"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena stock drops after Q4 earnings miss estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena: Fiscal Q4 Earnings Snapshot"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena (CIEN) Misses Q4 Earnings Estimates"
-   }
-  ],
-  "CLS": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Celestica (CLS): 2027 Revenue Guidance Is 90% Higher, but Cash Flow Is Under Pressure"
+    "title": "Ciena (CIEN) Stock Sinks As Q4 Results Expose Margin Strain"
    }
   ],
   "COIN": [
@@ -270,20 +235,70 @@
     "title": "Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It \u201cWould Go to Zero\u201d"
    }
   ],
+  "COST": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Costco (COST) Q1 2027 Earnings Call Transcript"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "What Costco Wholesale (COST) Said on Its Q1 Earnings Call"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Costco Wholesale Corp (COST) (Q1 2027) Earnings Call Highlights: Double-Digit Sales Growth, ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Costco Wholesale Corp. Q1 2027 Earnings Call: Live Updates of $COST Earnings, Stock Forecast"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Here's What Key Metrics Tell Us About Costco (COST) Q1 Earnings"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Costco: Fiscal Q1 Earnings Snapshot"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Costco (COST) Q1 Earnings and Revenues Surpass Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Costco Wholesale Corporation Reports First Quarter Fiscal Year 2027 Operating Results"
+   }
+  ],
   "CRDO": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims \u201cIndustry\u2019s Longest Copper Reach.\u201d Time to Buy?"
+    "title": "Credo Sinks 8% as Ciena\u2019s Earnings Miss Deepens AI Networking Selloff: Barclays Sees \u201cEndless Pessimism\u201d"
    }
   ],
   "CRWV": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "CoreWeave (CRWV) Down 22.8% Since Last Earnings Report: Can It Rebound?"
+    "title": "CoreWeave Sinks 5% as Nvidia Flags Neocloud Financing Delays: Cramer Calls Neoclouds \u201cThe Most Endangered\u201d"
    }
   ],
   "CSCO": [
@@ -307,12 +322,6 @@
      "risk"
     ],
     "title": "Ford Motor (F) Following Lawsuit And Recall Pressure Is The Undervalued Case Still Intact"
-   },
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Ford hit with two lawsuits related to recent exhaust recall"
    }
   ],
   "GE": [
@@ -323,14 +332,6 @@
     "title": "GE Aerospace Is Up 12% in 2026 After Raising Its Guidance Twice. Is It Still a Buy Before the 2027 Guide?"
    }
   ],
-  "GS": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Lululemon Stock Slides To April 2018 Levels After Q3 Results: Goldman Sachs Sees Limited Recovery Visibility"
-   }
-  ],
   "HPE": [
    {
     "why": [
@@ -339,7 +340,21 @@
     "title": "HPE Plunges 36% From Its 52-Week High: Hold or Fold the Stock?"
    }
   ],
+  "IBM": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "D-Wave Sinks 7%, IonQ Down 6% as Market Sell-Off Swamps IBM\u2019s Quantum Day"
+   }
+  ],
   "INTC": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Citi\u2019s $90 Target Says Intel\u2019s 63% Plunge Went Too Far. It All Comes Down to 2028"
+   },
    {
     "why": [
      "plunge"
@@ -358,9 +373,23 @@
   "LRCX": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Lam Research Stocks Fall 4.13% as Citi Cuts Its Target to $335"
+   },
+   {
+    "why": [
      "plunge"
     ],
-    "title": "Lam Research Plunges 41% in Six Months: Buy, Sell or Hold the Stock?"
+    "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff"
+   }
+  ],
+  "MRVL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Marvell Sinks 6% on Nvidia\u2019s Neocloud Warning; CEO Says Demand Isn\u2019t Slowing"
    }
   ],
   "MS": [
@@ -371,12 +400,20 @@
     "title": "Morgan Stanley downgrades Michelin as FY27 expectations look too high; shares dip"
    }
   ],
-  "NET": [
+  "MSTR": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Cloudflare Sinks 7% as Crypto Backlash Spreads Breach Rumors: Company Says They Have \u201cZero Merit\u201d"
+    "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin\u2019s Quantum Rally: Gundlach Says Bitcoin Would \u201cGo to Zero\u201d"
+   }
+  ],
+  "NEM": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Newmont Sinks 6% as Gold Slides Below $3,800 on Fed\u2019s Rate-Hike Signal"
    }
   ],
   "NKE": [
@@ -405,20 +442,6 @@
      "earnings"
     ],
     "title": "Oracle Before Q2 Earnings: Should You Buy, Sell or Hold the Stock?"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?"
-   }
-  ],
-  "PANW": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Is Palo Alto Networks (PANW) Overvalued After The NSA Quantum Warning And Guidance Lift?"
    }
   ],
   "PFE": [
@@ -435,12 +458,6 @@
      "plunge"
     ],
     "title": "Rivian Sinks 12% in a Week After AI Day. Its Uber Robotaxi Won\u2019t Carry Riders Until 2028"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Rivian Sinks 9% After AI Day Unveils Uber Robotaxi: CEO Says \u201cIt Does Everything\u201d"
    }
   ],
   "SNPS": [
@@ -449,44 +466,6 @@
      "earnings"
     ],
     "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Synopsys (SNPS) Q4 2026 Earnings Call Transcript"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Synopsys Q4 Earnings Surpass Estimates, Revenues Rise Y/Y"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Synopsys, Inc. Q4 2026 Earnings Call Summary"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump"
-   }
-  ],
-  "STX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There \u201cMuch, Much Less Risk\u201d in Hard Drives?"
    }
   ],
   "TMUS": [
@@ -505,20 +484,20 @@
     "title": "Rivian Sinks 12% in a Week After AI Day. Its Uber Robotaxi Won\u2019t Carry Riders Until 2028"
    }
   ],
+  "UNH": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "UnitedHealth Group (UNH) Stock Gets Fair Value Trim After Guidance And Medicare Update"
+   }
+  ],
   "VRT": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Vertiv Sinks 12% in a Week on AI Spending Fears. Is a Capex \u201cPlateau\u201d Already in the Price?"
-   }
-  ],
-  "WDC": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Seagate Sinks 13%, Western Digital Down 11% in a Week. Is There \u201cMuch, Much Less Risk\u201d in Hard Drives?"
+    "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders"
    }
   ]
  },
