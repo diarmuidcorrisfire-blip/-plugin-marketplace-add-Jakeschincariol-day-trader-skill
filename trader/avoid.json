@@ -16,8 +16,6 @@
   "COIN",
   "COST",
   "CRDO",
-  "CRWV",
-  "CSCO",
   "F",
   "GE",
   "HPE",
@@ -207,12 +205,6 @@
    },
    {
     "why": [
-     "earnings"
-    ],
-    "title": "CIEN Q4 Earnings Miss as Inventory Charge Weighs on Margins"
-   },
-   {
-    "why": [
      "earnings",
      "plunge"
     ],
@@ -289,22 +281,6 @@
      "plunge"
     ],
     "title": "Credo Sinks 8% as Ciena\u2019s Earnings Miss Deepens AI Networking Selloff: Barclays Sees \u201cEndless Pessimism\u201d"
-   }
-  ],
-  "CRWV": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "CoreWeave Sinks 5% as Nvidia Flags Neocloud Financing Delays: Cramer Calls Neoclouds \u201cThe Most Endangered\u201d"
-   }
-  ],
-  "CSCO": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Cisco Systems Sees No AI Spending Slowdown as Hyperscale Revenue Guidance Hits $9 Billion"
    }
   ],
   "F": [
