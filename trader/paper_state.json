@@ -1171,6 +1171,27 @@
    "r": -1.0
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-11",
+   "ticker": "ZALd_EQ",
+   "yahoo": "ZAL.DE",
+   "opened": "2026-12-11 13:14",
+   "entry": 28.225644,
+   "stop": 27.96,
+   "target": 28.61,
+   "qty": 1.82,
+   "fx": 1.0829542875289917,
+   "replay": {
+    "target": 28.61,
+    "p_target": 0.274,
+    "p_stop": 0.374,
+    "sessions": 59,
+    "avg_eur": 0.055
+   },
+   "chg_pct": 0.32
+  }
+ },
  "backfilled_through": "2026-11-26"
 }

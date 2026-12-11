@@ -16,6 +16,7 @@
   "COIN",
   "COST",
   "CRDO",
+  "CVX",
   "F",
   "GE",
   "HPE",
@@ -27,11 +28,12 @@
   "MSTR",
   "NEM",
   "NKE",
-  "ORCL",
   "PFE",
   "RIVN",
   "SNPS",
   "TMUS",
+  "TSLA",
+  "UBER",
   "UNH",
   "VRT"
  ],
@@ -261,18 +263,6 @@
      "earnings"
     ],
     "title": "Costco: Fiscal Q1 Earnings Snapshot"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco (COST) Q1 Earnings and Revenues Surpass Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco Wholesale Corporation Reports First Quarter Fiscal Year 2027 Operating Results"
    }
   ],
   "CRDO": [
@@ -281,6 +271,14 @@
      "plunge"
     ],
     "title": "Credo Sinks 8% as Ciena\u2019s Earnings Miss Deepens AI Networking Selloff: Barclays Sees \u201cEndless Pessimism\u201d"
+   }
+  ],
+  "CVX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Oil Prices Sink, Sending Chevron and Exxon Stocks Lower. There Are 2 Reasons Why."
    }
   ],
   "F": [
@@ -328,12 +326,6 @@
      "plunge"
     ],
     "title": "Citi\u2019s $90 Target Says Intel\u2019s 63% Plunge Went Too Far. It All Comes Down to 2028"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is \u201cStill on the Supply Side\u201d"
    }
   ],
   "LRCX": [
@@ -396,14 +388,6 @@
     "title": "Nike (NKE) Expected to Beat Earnings Estimates: Can the Stock Move Higher?"
    }
   ],
-  "ORCL": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Oracle Before Q2 Earnings: Should You Buy, Sell or Hold the Stock?"
-   }
-  ],
   "PFE": [
    {
     "why": [
@@ -434,6 +418,22 @@
      "earnings"
     ],
     "title": "T-Mobile to Host Q4 and Full Year 2026 Earnings Call on January 28, 2027"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition \u2014 Downgrades Lyft"
+   }
+  ],
+  "UBER": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition \u2014 Downgrades Lyft"
    }
   ],
   "UNH": [
