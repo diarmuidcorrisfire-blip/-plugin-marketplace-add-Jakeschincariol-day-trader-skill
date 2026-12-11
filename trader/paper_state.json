@@ -1169,10 +1169,8 @@
    "closed": "2026-12-10 15:40",
    "pnl_eur": -0.425,
    "r": -1.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-11",
    "ticker": "ZALd_EQ",
@@ -1190,8 +1188,15 @@
     "sessions": 59,
     "avg_eur": 0.055
    },
-   "chg_pct": 0.32
+   "chg_pct": 0.32,
+   "source": "live",
+   "exit": 28.21,
+   "why": "close",
+   "closed": "2026-12-11 16:59",
+   "pnl_eur": -0.028,
+   "r": -0.06
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }

@@ -8,6 +8,7 @@
   "AVGO",
   "BA",
   "BE",
+  "CAT",
   "CBRS",
   "CEG",
   "CIEN",
@@ -16,23 +17,25 @@
   "CRDO",
   "CRM",
   "CRWV",
-  "CVX",
   "DELL",
   "F",
   "GE",
   "HPE",
-  "IBM",
   "INTC",
   "LRCX",
+  "MDB",
   "MELI",
   "MRVL",
   "MS",
   "MSTR",
   "NEM",
+  "NET",
   "NFLX",
   "NKE",
+  "NOW",
   "RIVN",
   "SNPS",
+  "SPCX",
   "TMUS",
   "TSLA",
   "UBER",
@@ -114,6 +117,14 @@
     "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?"
    }
   ],
+  "CAT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause"
+   }
+  ],
   "CBRS": [
    {
     "why": [
@@ -131,6 +142,12 @@
    }
   ],
   "CIEN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Ciena Q4 Earnings Call Highlights AI Demand and Supply Constraints"
+   },
    {
     "why": [
      "earnings"
@@ -157,18 +174,6 @@
    },
    {
     "why": [
-     "plunge"
-    ],
-    "title": "Ciena Stocks Plunge 10.81% as Fourth-Quarter Earnings Miss by 19 Cents"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Own the iShares Telecom ETF? Ciena\u2019s 11% Plunge Just Hit About 2.6% of Your Fund"
-   },
-   {
-    "why": [
      "earnings",
      "plunge"
     ],
@@ -181,12 +186,6 @@
      "plunge"
     ],
     "title": "Federal Staking Rule Sinks Washington\u2019s $4 Million Case Against Coinbase"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It \u201cWould Go to Zero\u201d"
    }
   ],
   "COST": [
@@ -213,12 +212,6 @@
      "earnings"
     ],
     "title": "Costco Q1 Earnings Beat Estimates, Membership and Digital Sales Surge"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco (COST) Q1 2027 Earnings Call Transcript"
    }
   ],
   "CRDO": [
@@ -245,14 +238,6 @@
     "title": "CoreWeave Sinks 20% in a Week on OpenAI Worries as Michael Burry Warns of a \u201cRapidly Tightening Lending Environment\u201d"
    }
   ],
-  "CVX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Chevron and Exxon Stocks Fall as Oil Prices Sink. 2 Reasons Why."
-   }
-  ],
   "DELL": [
    {
     "why": [
@@ -267,13 +252,6 @@
      "risk"
     ],
     "title": "Ford (F) Stock Could Be 13% Above Fair Value After Recall News"
-   },
-   {
-    "why": [
-     "legal",
-     "risk"
-    ],
-    "title": "Ford Motor (F) Following Lawsuit And Recall Pressure Is The Undervalued Case Still Intact"
    }
   ],
   "GE": [
@@ -290,14 +268,6 @@
      "plunge"
     ],
     "title": "HPE Plunges 36% From Its 52-Week High: Hold or Fold the Stock?"
-   }
-  ],
-  "IBM": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "D-Wave Sinks 7%, IonQ Down 6% as Market Sell-Off Swamps IBM\u2019s Quantum Day"
    }
   ],
   "INTC": [
@@ -320,6 +290,14 @@
      "plunge"
     ],
     "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff"
+   }
+  ],
+  "MDB": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Will Raised Guidance Change MongoDB (MDB) Stock Narrative"
    }
   ],
   "MELI": [
@@ -362,7 +340,21 @@
     "title": "Newmont Sinks 6% as Gold Slides Below $3,800 on Fed\u2019s Rate-Hike Signal"
    }
   ],
+  "NET": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Cloudflare\u2019s President Sold $35 Million of Stock as Hack Rumors Hit"
+   }
+  ],
   "NFLX": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Netflix Stock Downgraded As Viewer Engagement Wanes"
+   },
    {
     "why": [
      "downgrade"
@@ -384,6 +376,14 @@
     "title": "Nike (NKE) Expected to Beat Earnings Estimates: Can the Stock Move Higher?"
    }
   ],
+  "NOW": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments"
+   }
+  ],
   "RIVN": [
    {
     "why": [
@@ -400,6 +400,14 @@
     "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?"
    }
   ],
+  "SPCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review"
+   }
+  ],
   "TMUS": [
    {
     "why": [
@@ -411,9 +419,9 @@
   "TSLA": [
    {
     "why": [
-     "downgrade"
+     "plunge"
     ],
-    "title": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition \u2014 Downgrades Lyft"
+    "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review"
    }
   ],
   "UBER": [
