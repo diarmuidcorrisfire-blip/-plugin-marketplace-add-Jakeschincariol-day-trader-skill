@@ -69,6 +69,9 @@
   "2026-12-07: min odds EU 0.60\u21920.62 (low-odds trades 6/13 wins, -3.02 EUR)",
   "2026-12-08 (user): opening-hour rule switched on - EU new entries only 09:15-10:30 CET (Bot A real: entries before 10:00 +EUR 20.9 over 8 trades, later -EUR 16.7 over 7; Bot D replay same pattern). Was 09:15-16:45. Open trades still managed and closed by 17:05 as before. US unchanged.",
   "2026-12-08 (user): max loss per trade lowered EUR 10 -> EUR 7 (fees included). Week loss cap stays EUR 50.",
-  "2026-12-11: min odds EU 0.62\u21920.64 (low-odds trades 8/16 wins, -2.72 EUR)"
- ]
+  "2026-12-11: min odds EU 0.62\u21920.64 (low-odds trades 8/16 wins, -2.72 EUR)",
+  "2026-12-11 (user: 'make the changes'): change 3 ON - only take a trade when the target is at least 1.5x the distance to the stop (min_reward_risk 1.5). Change 4 ON - a trade closing within EUR 1 of break-even does not count as the day's loss (scratch_eur 1). Starts Mon 14 Dec."
+ ],
+ "min_reward_risk": 1.5,
+ "scratch_eur": 1
 }

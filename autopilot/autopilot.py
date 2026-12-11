@@ -354,6 +354,14 @@ def plan_trade(cfg, mk, now, setup, fx):
     best = max(rp["results"], key=lambda x: x["avg_per_share"])
     if mk.get("min_p_target") is not None:                # "safest option": only clear favourites
         ok = [x for x in rp["results"] if x["p_target"] >= mk["min_p_target"] and x["p_target"] > x["p_stop"]]
+        rr = cfg.get("min_reward_risk")                    # user Dec 11: a win must pay at least rr x the loss at the stop
+        if rr and ok:
+            ok2 = [x for x in ok if x["target"] - px >= rr * r]
+            if not ok2:
+                log("target too small for the stop - skipping", ticker=setup["ticker"], min_reward_risk=rr,
+                    best_reward_risk=round(max(x["target"] - px for x in ok) / r, 2))
+                return None
+            ok = ok2
         if not ok:
             log("replay odds too low - skipping", ticker=setup["ticker"], best_p_target=max(x["p_target"] for x in rp["results"]))
             return None
@@ -615,7 +623,7 @@ def one_pass(cfg, state, now, max_trades, day_cap=None):
     day_pnl = sum(t.get("pnl_eur", 0) for t in state["trades"] if t["date"] == today)
     if day_cap is not None and day_pnl <= -day_cap:
         return "day loss cap reached"
-    losses = sum(1 for t in state["trades"] if t["date"] == today and t.get("pnl_eur", 0) <= 0 and not t.get("not_counted_as_loss")
+    losses = sum(1 for t in state["trades"] if t["date"] == today and (t.get("pnl_eur", 0) < -cfg["scratch_eur"] if cfg.get("scratch_eur") else t.get("pnl_eur", 0) <= 0) and not t.get("not_counted_as_loss")
                  and not (t.get("exit_reason") == "fill too far from plan" and abs(t.get("pnl_eur", 0)) < 0.5))   # an instant unwind after a slipped buy is not a real loss
     if cfg.get("stop_after_loss") and losses >= state.get("losses_allowed", {}).get(today, 1):
         return "done for today"                       # winning streak rule: keep trading after wins, stop at the first loss

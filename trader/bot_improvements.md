@@ -34,3 +34,7 @@ Small samples - treat as hints, not proof (your 3-month rule from January still 
 - c) **Opening-hour only** like Bot A's best trades.
 
 **All bots** - the shared learning already skips losing stocks (E.ON, Philips, Siemens Energy) and favours BASF; add a shared "no new entries after 10:30" lesson if the pattern holds another 2 weeks.
+
+**Switched ON Fri 11 Dec (user: "make the changes"), from Mon 14 Dec - Bot A:**
+- Change 3: only take a trade when the target is at least 1.5x the distance to the stop (`min_reward_risk: 1.5`).
+- Change 4: a trade closing within EUR 1 of break-even doesn't count as the day's loss (`scratch_eur: 1`).
