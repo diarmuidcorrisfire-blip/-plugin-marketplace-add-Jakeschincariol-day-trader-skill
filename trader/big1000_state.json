@@ -1,5 +1,39 @@
 {
- "open": null,
+ "open": {
+  "market": "EU",
+  "currency": "EUR",
+  "fx": 1.0849517583847046,
+  "ticker": "ADa_EQ",
+  "yahoo": "AD.AS",
+  "qty": 19.16,
+  "entry": 36.10020877,
+  "stop": 35.76,
+  "target": 36.26,
+  "date": "2026-12-11",
+  "opened_at": "2026-12-11T11:09:43+01:00",
+  "setup": {
+   "market": "EU",
+   "yahoo": "AD.AS",
+   "ticker": "ADa_EQ",
+   "signal_close": 36.02,
+   "or_high": 35.95,
+   "or_low": 35.58,
+   "stop": 35.76,
+   "bar": "10:54",
+   "chg_pct": 1.49,
+   "traded_value": 10234087.931980133
+  },
+  "replay": {
+   "target": 36.18,
+   "p_target": 0.644,
+   "p_stop": 0.23,
+   "sessions": 59,
+   "avg_eur": 0.714
+  },
+  "buy_order_id": 61751562179,
+  "stop_id": 61751562256,
+  "stop0": 35.76
+ },
  "trades": [
   {
    "market": "EU",
@@ -859,7 +893,7 @@
   "2026-12-07": 3,
   "2026-12-08": 3,
   "2026-12-09": 2,
-  "2026-12-11": 1
+  "2026-12-11": 2
  },
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
