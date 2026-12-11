@@ -171,15 +171,6 @@
    "cost_eur": 8.16,
    "profit_alert": false,
    "loss_alert": false
-  },
-  "AAPL_US_EQ": {
-   "name": "Apple",
-   "since": "2026-02-09T16:30:00.000+02:00",
-   "qty": 0.45453284,
-   "avg": 327.76509614,
-   "cost_eur": 131.41,
-   "profit_alert": true,
-   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
