@@ -23,12 +23,12 @@
   "IBM",
   "INTC",
   "LRCX",
+  "MELI",
   "MRVL",
   "MS",
   "MSTR",
   "NEM",
   "NKE",
-  "PFE",
   "RIVN",
   "SNPS",
   "TMUS",
@@ -82,12 +82,6 @@
      "plunge"
     ],
     "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic\u2019s $45 Billion Data Center"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "AMD Falls 4% Despite Broadcom Gaining 4% After an Upbeat Earnings Report, as AI Chip Stocks Go Their Separate Ways"
    }
   ],
   "AVGO": [
@@ -198,12 +192,6 @@
      "plunge"
     ],
     "title": "Ciena Sinks 11% on Inventory-Driven Earnings Miss: CEO Insists \u201cAI Cannot Scale Without the Network\u201d"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena Corp (CIEN) Q4 2026 Earnings Call Highlights: Record $6.5 Billion Revenue, $10. ..."
    },
    {
     "why": [
@@ -342,6 +330,14 @@
     "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff"
    }
   ],
+  "MELI": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "MercadoLibre Plummets 30% in 2026: Here\u2019s Why One Canadian Bank Predicts 60% Gains Moving Forward"
+   }
+  ],
   "MRVL": [
    {
     "why": [
@@ -386,14 +382,6 @@
      "earnings"
     ],
     "title": "Nike (NKE) Expected to Beat Earnings Estimates: Can the Stock Move Higher?"
-   }
-  ],
-  "PFE": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Pfizer Is Up 12% in a Year After Raising Its Guidance. Is It a Buy Before Its 2027 Outlook?"
    }
   ],
   "RIVN": [
