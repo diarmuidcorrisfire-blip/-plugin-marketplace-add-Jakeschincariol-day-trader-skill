@@ -103,10 +103,8 @@
    "closed": "2026-12-10 10:11",
    "pnl_eur": -4.459,
    "r": -1.28
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-11",
    "ticker": "BMWd_EQ",
@@ -124,8 +122,15 @@
     "sessions": 59,
     "avg_eur": 0.809
    },
-   "chg_pct": 0.82
+   "chg_pct": 0.82,
+   "source": "live",
+   "exit": 57.04,
+   "why": "target",
+   "closed": "2026-12-11 16:30",
+   "pnl_eur": 12.631,
+   "r": 1.91
   }
- },
+ ],
+ "open": {},
  "backfilled_through": null
 }
