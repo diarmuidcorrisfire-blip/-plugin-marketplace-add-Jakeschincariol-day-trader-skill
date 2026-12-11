@@ -1,6 +1,12 @@
 {
  "ticker": "ASMLa_EQ",
- "notify_at_eur": [0],
+ "notify_at_eur": [
+  0
+ ],
  "active": true,
- "note": "user Fri 11 Dec ~14:30 CET: 'Notify me when asml goes profit' -> one push the first time the user's ASML position is above EUR 0 profit. Notify only, never sell."
+ "note": "user Fri 11 Dec ~14:30 CET: 'Notify me when asml goes profit' -> one push the first time the user's ASML position is above EUR 0 profit. Notify only, never sell.",
+ "fired": [
+  0
+ ],
+ "fired_at": "2026-12-11 ~14:50 CET at 1168.10 (+EUR 0.06)"
 }
