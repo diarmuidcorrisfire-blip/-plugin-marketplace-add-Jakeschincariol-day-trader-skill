@@ -105,6 +105,27 @@
    "r": -1.28
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-11",
+   "ticker": "BMWd_EQ",
+   "yahoo": "BMW.DE",
+   "opened": "2026-12-11 11:36",
+   "entry": 56.291256,
+   "stop": 55.9,
+   "target": 57.04,
+   "qty": 16.87,
+   "fx": 1.0837758779525757,
+   "replay": {
+    "target": 57.04,
+    "p_target": 0.269,
+    "p_stop": 0.496,
+    "sessions": 59,
+    "avg_eur": 0.809
+   },
+   "chg_pct": 0.82
+  }
+ },
  "backfilled_through": null
 }
