@@ -30,6 +30,7 @@
   "MRVL",
   "MS",
   "MSTR",
+  "MU",
   "NEM",
   "NET",
   "NFLX",
@@ -211,19 +212,13 @@
     "why": [
      "earnings"
     ],
+    "title": "Costco Q1 Earnings Call Highlights Price Cuts and Growth Priorities"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Costco Beat Estimates as Holiday Demand Held Up. Is the Stock Still a Buy After a 28% Run This Year?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco beats estimates as shoppers stock up and gas station traffic grows"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco Q1 Earnings Beat Estimates, Membership and Digital Sales Surge"
    }
   ],
   "CRDO": [
@@ -248,12 +243,6 @@
      "risk"
     ],
     "title": "Oracle\u2019s Default Swaps Are \u201cOver 400 Basis Points at a Record High.\u201d CoreWeave Is Flashing the Same Warning"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "CoreWeave Sinks 20% in a Week on OpenAI Worries as Michael Burry Warns of a \u201cRapidly Tightening Lending Environment\u201d"
    }
   ],
   "DELL": [
@@ -296,6 +285,12 @@
    }
   ],
   "INTC": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside"
+   },
    {
     "why": [
      "plunge"
@@ -363,6 +358,14 @@
      "plunge"
     ],
     "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin\u2019s Quantum Rally: Gundlach Says Bitcoin Would \u201cGo to Zero\u201d"
+   }
+  ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Micron (MU) Could Beat Earnings Estimates Again"
    }
   ],
   "NEM": [
@@ -480,6 +483,12 @@
      "downgrade"
     ],
     "title": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition \u2014 Downgrades Lyft"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Uber Faces Downgrade as Robotaxi Competition Grows"
    }
   ],
   "UNH": [
