@@ -19,7 +19,6 @@
   "CRM",
   "CRWV",
   "DELL",
-  "F",
   "GE",
   "HPE",
   "INTC",
@@ -37,12 +36,10 @@
   "NKE",
   "NOW",
   "ORCL",
-  "RIVN",
   "SMCI",
   "SNPS",
   "SPCX",
   "TMUS",
-  "TSLA",
   "UBER",
   "UNH",
   "VRT"
@@ -260,14 +257,6 @@
     "title": "Dell Sinks 9% as Nvidia Rents Rather Than Sells AI Systems in \u201cStunning Change\u201d"
    }
   ],
-  "F": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Ford (F) Stock Could Be 13% Above Fair Value After Recall News"
-   }
-  ],
   "GE": [
    {
     "why": [
@@ -428,14 +417,6 @@
     "title": "Oracle\u2019s Default Swaps Are \u201cOver 400 Basis Points at a Record High.\u201d CoreWeave Is Flashing the Same Warning"
    }
   ],
-  "RIVN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Rivian Sinks 12% in a Week After AI Day. Its Uber Robotaxi Won\u2019t Carry Riders Until 2028"
-   }
-  ],
   "SMCI": [
    {
     "why": [
@@ -467,14 +448,6 @@
      "earnings"
     ],
     "title": "T-Mobile to Host Q4 and Full Year 2026 Earnings Call on January 28, 2027"
-   }
-  ],
-  "TSLA": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review"
    }
   ],
   "UBER": [
