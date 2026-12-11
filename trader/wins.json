@@ -179,7 +179,16 @@
    "exit": 36.14,
    "pnl_eur": 0.76,
    "reason": "stop-loss filled"
+  },
+  {
+   "run": "big1000",
+   "ticker": "PRXa_EQ",
+   "date": "2026-12-11",
+   "entry": 31.83486239,
+   "exit": 31.88,
+   "pnl_eur": 0.98,
+   "reason": "stop-loss filled"
   }
  ],
- "total_won_eur": 53.96
+ "total_won_eur": 54.94
 }
