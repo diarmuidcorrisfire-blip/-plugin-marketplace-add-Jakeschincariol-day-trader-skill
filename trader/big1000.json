@@ -37,7 +37,7 @@
     4.5,
     6
    ],
-   "min_p_target": 0.62
+   "min_p_target": 0.64
   },
   "US": {
    "universe": "autopilot/us_universe.json",
@@ -68,6 +68,7 @@
  "_learned": [
   "2026-12-07: min odds EU 0.60\u21920.62 (low-odds trades 6/13 wins, -3.02 EUR)",
   "2026-12-08 (user): opening-hour rule switched on - EU new entries only 09:15-10:30 CET (Bot A real: entries before 10:00 +EUR 20.9 over 8 trades, later -EUR 16.7 over 7; Bot D replay same pattern). Was 09:15-16:45. Open trades still managed and closed by 17:05 as before. US unchanged.",
-  "2026-12-08 (user): max loss per trade lowered EUR 10 -> EUR 7 (fees included). Week loss cap stays EUR 50."
+  "2026-12-08 (user): max loss per trade lowered EUR 10 -> EUR 7 (fees included). Week loss cap stays EUR 50.",
+  "2026-12-11: min odds EU 0.62\u21920.64 (low-odds trades 8/16 wins, -2.72 EUR)"
  ]
 }

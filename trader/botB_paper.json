@@ -32,7 +32,7 @@
    "min_price": 5,
    "min_target_pct": 0,
    "fx_fee_pct": 0,
-   "min_p_target": 0.66
+   "min_p_target": 0.68
   }
  },
  "stop_after_loss": true,
@@ -40,6 +40,7 @@
  "_learned": [
   "2026-12-07: min odds EU 0.60\u21920.62 (low-odds trades 7/13 wins, -6.57 EUR)",
   "2026-12-09: min odds EU 0.62\u21920.64 (low-odds trades 7/13 wins, -6.57 EUR)",
-  "2026-12-10: min odds EU 0.64\u21920.66 (low-odds trades 6/12 wins, -14.57 EUR)"
+  "2026-12-10: min odds EU 0.64\u21920.66 (low-odds trades 6/12 wins, -14.57 EUR)",
+  "2026-12-11: min odds EU 0.66\u21920.68 (low-odds trades 6/11 wins, -7.11 EUR)"
  ]
 }
