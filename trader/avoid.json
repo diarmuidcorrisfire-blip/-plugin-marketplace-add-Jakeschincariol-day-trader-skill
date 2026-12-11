@@ -6,13 +6,13 @@
   "ACN",
   "ADBE",
   "AMAT",
-  "AVGO",
   "BA",
   "BE",
   "CAT",
   "CBRS",
   "CEG",
   "CIEN",
+  "COF",
   "COIN",
   "COST",
   "CRDO",
@@ -38,11 +38,12 @@
   "ORCL",
   "SMCI",
   "SNPS",
-  "SPCX",
   "TMUS",
+  "TSLA",
   "UBER",
   "UNH",
-  "VRT"
+  "VRT",
+  "WFC"
  ],
  "news": {
   "AAOI": [
@@ -95,14 +96,6 @@
      "plunge"
     ],
     "title": "Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month"
-   }
-  ],
-  "AVGO": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "IREN Sinks 8% as Broadcom Snubs Neoclouds: \u201cWe Are Not Interested\u201d"
    }
   ],
   "BA": [
@@ -190,6 +183,14 @@
     "title": "Ciena (CIEN) Stock Sinks As Q4 Results Expose Margin Strain"
    }
   ],
+  "COF": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says"
+   }
+  ],
   "COIN": [
    {
     "why": [
@@ -203,19 +204,7 @@
     "why": [
      "earnings"
     ],
-    "title": "Costco Q1 earnings beat estimates with tariff refunds, gas prices"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
     "title": "Costco Q1 Earnings Call Highlights Price Cuts and Growth Priorities"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco Beat Estimates as Holiday Demand Held Up. Is the Stock Still a Buy After a 28% Run This Year?"
    }
   ],
   "CRDO": [
@@ -352,6 +341,12 @@
   "MU": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Custom HBM Brings \u201cHigher Value, Higher Margins\u201d, Says Micron\u2019s CEO. Bernstein\u2019s Downgrade Judges Today\u2019s Mix"
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "Why Micron (MU) Could Beat Earnings Estimates Again"
@@ -434,14 +429,6 @@
     "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?"
    }
   ],
-  "SPCX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review"
-   }
-  ],
   "TMUS": [
    {
     "why": [
@@ -450,7 +437,21 @@
     "title": "T-Mobile to Host Q4 and Full Year 2026 Earnings Call on January 28, 2027"
    }
   ],
+  "TSLA": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade"
+   }
+  ],
   "UBER": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade"
+   },
    {
     "why": [
      "downgrade"
@@ -478,6 +479,14 @@
      "plunge"
     ],
     "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders"
+   }
+  ],
+  "WFC": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade"
    }
   ]
  },
