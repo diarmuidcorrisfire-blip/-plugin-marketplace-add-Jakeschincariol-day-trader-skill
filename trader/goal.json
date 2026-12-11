@@ -6,7 +6,17 @@
  "deposits": {
   "eur_per_week": 70,
   "planned_total_eur": 1470,
-  "logged": []
+  "logged": [
+   {
+    "date": "2026-12-08",
+    "eur": -343.25,
+    "type": "WITHDRAW"
+   }
+  ],
+  "week_ending_2026-12-11": {
+   "account_eur": 15569.98,
+   "net_deposits_since_start_eur": -343.25
+  }
  },
  "also": {
   "christmas_floor_eur": 15000,

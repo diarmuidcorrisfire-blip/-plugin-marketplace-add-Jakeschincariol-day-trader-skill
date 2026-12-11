@@ -1,6 +1,6 @@
 # Closed trades since Mon 23 Nov 2026
 
-Only trades that were bought **and** sold. Open positions are not included. Updated Tue 08 Dec 2026.
+Only trades that were bought **and** sold. Open positions are not included. Updated Fri 11 Dec 2026.
 
 ## Week of Mon 23 Nov
 
@@ -85,17 +85,29 @@ Only trades that were bought **and** sold. Open positions are not included. Upda
 | Mon 07 Dec | Bot E | Volkswagen | 242 | +0.00 |
 | Mon 07 Dec | Bot E | Bayer | 242 | +0.18 |
 | Mon 07 Dec | Bot E | BASF | 242 | +0.05 |
+| Tue 08 Dec | Bot A | BESIa | 698 | -0.97 |
+| Tue 08 Dec | Bot A | ASMa | 696 | -4.57 |
+| Tue 08 Dec | Bot A | HNR1d | 684 | -1.82 |
+| Wed 09 Dec | Bot A | SRT3d | 696 | -6.56 |
+| Wed 09 Dec | Bot A | PRXa | 645 | +3.78 |
+| Thu 10 Dec | You | Deutsche Boerse | 752 | +0.94 |
+| Fri 11 Dec | You | ASML | 747 | +0.26 |
+| Fri 11 Dec | You | Apple | 6 | +0.56 |
+| Fri 11 Dec | Bot A | Volkswagen | 693 | -4.36 |
+| Fri 11 Dec | Bot A | ADa | 692 | +0.76 |
+| Fri 11 Dec | Bot A | PRXa | 694 | +0.98 |
+| Fri 11 Dec | Bot A | BMW | 628 | -4.24 |
 
-**Week: -6.69 €** (wins 9, losses 5)
+**Week: -21.93 €** (wins 15, losses 11)
 
 ## Totals
 
 | Who | Trades | Wins | Losses | Won € | Lost € | Net € |
 |---|---|---|---|---|---|---|
-| You | 32 | 25 | 6 | +90.77 | -50.65 | +40.12 |
-| Bot A | 16 | 8 | 7 | +28.00 | -24.11 | +3.89 |
+| You | 35 | 28 | 6 | +92.53 | -50.65 | +41.88 |
+| Bot A | 25 | 11 | 13 | +33.52 | -46.63 | -13.11 |
 | Bot B (old) | 8 | 4 | 4 | +17.88 | -23.09 | -5.21 |
 | Bot C | 3 | 3 | 0 | +2.68 | +0.00 | +2.68 |
 | Bot D (old) | 3 | 1 | 2 | +0.63 | -0.66 | -0.03 |
 | Bot E | 3 | 2 | 0 | +0.23 | +0.00 | +0.23 |
-| **All** | 65 | 43 | 19 | +140.19 | -98.51 | **+41.68** |
+| **All** | 77 | 49 | 25 | +147.47 | -121.03 | **+26.44** |
