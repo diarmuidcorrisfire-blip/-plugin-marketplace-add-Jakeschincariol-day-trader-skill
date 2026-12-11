@@ -23,7 +23,6 @@
   "HPE",
   "IBM",
   "INTC",
-  "ISRG",
   "LRCX",
   "MRVL",
   "MS",
@@ -35,7 +34,6 @@
   "RIVN",
   "SNPS",
   "TMUS",
-  "UBER",
   "UNH",
   "VRT"
  ],
@@ -226,6 +224,12 @@
     "why": [
      "plunge"
     ],
+    "title": "Federal Staking Rule Sinks Washington\u2019s $4 Million Case Against Coinbase"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Coinbase Sinks 8% as Bitcoin Slides Again: Gundlach Says It \u201cWould Go to Zero\u201d"
    }
   ],
@@ -356,14 +360,6 @@
     "title": "Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is \u201cStill on the Supply Side\u201d"
    }
   ],
-  "ISRG": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Intuitive Surgical, Inc. (ISRG) Stock Sinks As Market Gains: What You Should Know"
-   }
-  ],
   "LRCX": [
    {
     "why": [
@@ -462,14 +458,6 @@
      "earnings"
     ],
     "title": "T-Mobile to Host Q4 and Full Year 2026 Earnings Call on January 28, 2027"
-   }
-  ],
-  "UBER": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Rivian Sinks 12% in a Week After AI Day. Its Uber Robotaxi Won\u2019t Carry Riders Until 2028"
    }
   ],
   "UNH": [
