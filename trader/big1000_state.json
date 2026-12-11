@@ -2,37 +2,36 @@
  "open": {
   "market": "EU",
   "currency": "EUR",
-  "fx": 1.0833063125610352,
-  "ticker": "PRXa_EQ",
-  "yahoo": "PRX.AS",
-  "qty": 21.8,
-  "entry": 31.83486239,
-  "stop": 31.52,
-  "target": 31.98,
+  "fx": 1.0828369855880737,
+  "ticker": "BMWd_EQ",
+  "yahoo": "BMW.DE",
+  "qty": 11.17,
+  "entry": 56.25962399,
+  "stop": 55.89,
+  "target": 56.53,
   "date": "2026-12-11",
-  "opened_at": "2026-12-11T11:50:46+01:00",
+  "opened_at": "2026-12-11T13:31:32+01:00",
   "setup": {
    "market": "EU",
-   "yahoo": "PRX.AS",
-   "ticker": "PRXa_EQ",
-   "signal_close": 31.7,
-   "or_high": 31.59,
-   "or_low": 31.35,
-   "stop": 31.47,
-   "bar": "11:35",
-   "chg_pct": 0.79,
-   "traded_value": 15581323.439922333
+   "yahoo": "BMW.DE",
+   "ticker": "BMWd_EQ",
+   "signal_close": 56.36,
+   "or_high": 56.1,
+   "or_low": 55.7,
+   "stop": 55.89,
+   "bar": "13:15",
+   "chg_pct": 0.97,
+   "traded_value": 13725758.861305237
   },
   "replay": {
-   "target": 31.84,
-   "p_target": 0.685,
+   "target": 56.63,
+   "p_target": 0.623,
    "p_stop": 0.302,
    "sessions": 59,
-   "avg_eur": 0.555
+   "avg_eur": 0.192
   },
-  "buy_order_id": 61751570537,
-  "stop_id": 61751570560,
-  "stop0": 31.52
+  "buy_order_id": 61751585195,
+  "stop_id": 61751585202
  },
  "trades": [
   {
@@ -921,6 +920,45 @@
    "pnl_eur": 0.76,
    "exit_reason": "stop-loss filled",
    "closed_at": "2026-12-11T11:50:46+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0833063125610352,
+   "ticker": "PRXa_EQ",
+   "yahoo": "PRX.AS",
+   "qty": 21.8,
+   "entry": 31.83486239,
+   "stop": 31.52,
+   "target": 31.98,
+   "date": "2026-12-11",
+   "opened_at": "2026-12-11T11:50:46+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "PRX.AS",
+    "ticker": "PRXa_EQ",
+    "signal_close": 31.7,
+    "or_high": 31.59,
+    "or_low": 31.35,
+    "stop": 31.47,
+    "bar": "11:35",
+    "chg_pct": 0.79,
+    "traded_value": 15581323.439922333
+   },
+   "replay": {
+    "target": 31.84,
+    "p_target": 0.685,
+    "p_stop": 0.302,
+    "sessions": 59,
+    "avg_eur": 0.555
+   },
+   "buy_order_id": 61751570537,
+   "stop_id": 61751570560,
+   "stop0": 31.52,
+   "exit": 31.88,
+   "pnl_eur": 0.98,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-11T13:31:33+01:00"
   }
  ],
  "day_entries": {
@@ -932,7 +970,7 @@
   "2026-12-07": 3,
   "2026-12-08": 3,
   "2026-12-09": 2,
-  "2026-12-11": 3
+  "2026-12-11": 4
  },
  "wait_note": "user, Wed 2 Dec ~10:10 CET: 'if Mercedes goes up I'll sell it and you can do 2500 trades and look for 8-12 euro return but until then no trading'",
  "losses_allowed": {
