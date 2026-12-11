@@ -1,39 +1,5 @@
 {
- "open": {
-  "market": "EU",
-  "currency": "EUR",
-  "fx": 1.0828369855880737,
-  "ticker": "BMWd_EQ",
-  "yahoo": "BMW.DE",
-  "qty": 11.17,
-  "entry": 56.25962399,
-  "stop": 55.89,
-  "target": 56.53,
-  "date": "2026-12-11",
-  "opened_at": "2026-12-11T13:31:32+01:00",
-  "setup": {
-   "market": "EU",
-   "yahoo": "BMW.DE",
-   "ticker": "BMWd_EQ",
-   "signal_close": 56.36,
-   "or_high": 56.1,
-   "or_low": 55.7,
-   "stop": 55.89,
-   "bar": "13:15",
-   "chg_pct": 0.97,
-   "traded_value": 13725758.861305237
-  },
-  "replay": {
-   "target": 56.63,
-   "p_target": 0.623,
-   "p_stop": 0.302,
-   "sessions": 59,
-   "avg_eur": 0.192
-  },
-  "buy_order_id": 61751585195,
-  "stop_id": 61751585202,
-  "stop0": 55.89
- },
+ "open": null,
  "trades": [
   {
    "market": "EU",
@@ -960,6 +926,45 @@
    "pnl_eur": 0.98,
    "exit_reason": "stop-loss filled",
    "closed_at": "2026-12-11T13:31:33+01:00"
+  },
+  {
+   "market": "EU",
+   "currency": "EUR",
+   "fx": 1.0828369855880737,
+   "ticker": "BMWd_EQ",
+   "yahoo": "BMW.DE",
+   "qty": 11.17,
+   "entry": 56.25962399,
+   "stop": 55.89,
+   "target": 56.53,
+   "date": "2026-12-11",
+   "opened_at": "2026-12-11T13:31:32+01:00",
+   "setup": {
+    "market": "EU",
+    "yahoo": "BMW.DE",
+    "ticker": "BMWd_EQ",
+    "signal_close": 56.36,
+    "or_high": 56.1,
+    "or_low": 55.7,
+    "stop": 55.89,
+    "bar": "13:15",
+    "chg_pct": 0.97,
+    "traded_value": 13725758.861305237
+   },
+   "replay": {
+    "target": 56.63,
+    "p_target": 0.623,
+    "p_stop": 0.302,
+    "sessions": 59,
+    "avg_eur": 0.192
+   },
+   "buy_order_id": 61751585195,
+   "stop_id": 61751585202,
+   "stop0": 55.89,
+   "exit": 55.88,
+   "pnl_eur": -4.24,
+   "exit_reason": "stop-loss filled",
+   "closed_at": "2026-12-11T14:02:45+01:00"
   }
  ],
  "day_entries": {
