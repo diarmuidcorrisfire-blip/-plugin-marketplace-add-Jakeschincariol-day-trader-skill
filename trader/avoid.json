@@ -5,7 +5,8 @@
   "CRM",
   "CSCO",
   "F",
-  "MCHP"
+  "MCHP",
+  "WMT"
  ],
  "news": {
   "BABA": [
@@ -52,6 +53,14 @@
      "earnings"
     ],
     "title": "Microchip Technology (MCHP) Could Be 31% Undervalued After DCS Spin Out And Raised Guidance"
+   }
+  ],
+  "WMT": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Walmart Is Sued Over $2.9 Billion in Trump Tariff Refunds. That\u2019s a Risk to Walmart\u2019s Margin Windfall"
    }
   ]
  },
