@@ -6,12 +6,15 @@
   "AVGO",
   "BA",
   "COST",
+  "DASH",
   "F",
   "GE",
+  "INTC",
   "IREN",
   "MCHP",
   "MRVL",
   "NKE",
+  "ORCL",
   "WMT"
  ],
  "news": {
@@ -50,6 +53,12 @@
     "why": [
      "plunge"
     ],
+    "title": "Archer Aviation Sinks 7% on 235 Million-Share Resale Registration After Boeing Deal"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
    }
   ],
@@ -64,13 +73,15 @@
     "why": [
      "downgrade"
     ],
-    "title": "Costco Stock Gets a Downgrade. Why Its Rally May Have Run Out of Road."
-   },
+    "title": "Anthropic initiated, Costco downgraded: Wall Street's top analyst calls"
+   }
+  ],
+  "DASH": [
    {
     "why": [
-     "downgrade"
+     "legal"
     ],
-    "title": "Anthropic initiated, Costco downgraded: Wall Street's top analyst calls"
+    "title": "DoorDash is sued over AI-assisted cyberattack"
    }
   ],
   "F": [
@@ -87,6 +98,14 @@
      "plunge"
     ],
     "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
+   }
+  ],
+  "INTC": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Stock Market Today: Major Indexes Turn Lower as Chip Stocks Slide; Nvidia and Intel Tumble"
    }
   ],
   "IREN": [
@@ -119,6 +138,14 @@
      "earnings"
     ],
     "title": "NIKE Q2 Earnings Preview: Opportunity or Risk for Investors?"
+   }
+  ],
+  "ORCL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm"
    }
   ],
   "WMT": [
