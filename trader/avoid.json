@@ -1,16 +1,26 @@
 {
  "date": "2026-12-14",
  "avoid": [
+  "AVGO",
   "BABA",
   "CRM",
   "CSCO",
   "F",
   "MCHP",
+  "MRVL",
   "MU",
   "TSLA",
   "WMT"
  ],
  "news": {
+  "AVGO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate"
+   }
+  ],
   "BABA": [
    {
     "why": [
@@ -55,6 +65,14 @@
      "earnings"
     ],
     "title": "Microchip Technology (MCHP) Could Be 31% Undervalued After DCS Spin Out And Raised Guidance"
+   }
+  ],
+  "MRVL": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate"
    }
   ],
   "MU": [
