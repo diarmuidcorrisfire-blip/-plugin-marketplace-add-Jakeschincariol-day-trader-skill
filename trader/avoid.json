@@ -9,10 +9,8 @@
   "DASH",
   "F",
   "GE",
-  "INTC",
   "IREN",
   "MCHP",
-  "MRVL",
   "NKE",
   "ORCL",
   "WMT"
@@ -43,12 +41,6 @@
    }
   ],
   "BA": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Boeing stock sinks as the 777X's latest setback puts 2027 deliveries at risk"
-   },
    {
     "why": [
      "plunge"
@@ -100,14 +92,6 @@
     "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
    }
   ],
-  "INTC": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Stock Market Today: Major Indexes Turn Lower as Chip Stocks Slide; Nvidia and Intel Tumble"
-   }
-  ],
   "IREN": [
    {
     "why": [
@@ -122,14 +106,6 @@
      "earnings"
     ],
     "title": "Microchip Technology (MCHP) Could Be 31% Undervalued After DCS Spin Out And Raised Guidance"
-   }
-  ],
-  "MRVL": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate"
    }
   ],
   "NKE": [
@@ -149,6 +125,12 @@
    }
   ],
   "WMT": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Walmart sued for allegedly keeping $3B in tariff refunds from customers"
+   },
    {
     "why": [
      "legal"
