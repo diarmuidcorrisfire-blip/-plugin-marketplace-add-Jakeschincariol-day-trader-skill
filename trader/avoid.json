@@ -7,6 +7,8 @@
   "BABA",
   "COST",
   "F",
+  "GE",
+  "IREN",
   "MCHP",
   "MRVL",
   "NKE",
@@ -25,9 +27,9 @@
   "AVGO": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Prediction: This Will Be Broadcom\u2019s Stock Price in 2027 After Its Phenomenal Q4 Results"
+    "title": "IREN Sinks 12% on Broadcom\u2019s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse"
    }
   ],
   "BA": [
@@ -36,6 +38,12 @@
      "plunge"
     ],
     "title": "Boeing stock sinks as the 777X's latest setback puts 2027 deliveries at risk"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
    }
   ],
   "BABA": [
@@ -66,6 +74,22 @@
      "legal"
     ],
     "title": "What Is Ford Motor (F) Facing In This New Catalytic Converter Lawsuit?"
+   }
+  ],
+  "GE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
+   }
+  ],
+  "IREN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "IREN Sinks 12% on Broadcom\u2019s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse"
    }
   ],
   "MCHP": [
