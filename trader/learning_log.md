@@ -2,6 +2,13 @@
 
 One entry per trading day, newest first.
 
+## Mon 14 Dec 2026
+
+🎯 **Bot A**'s lower-odds trades lost (8/16 wins, -2.72 €) - it now needs better odds: EU 0.64→0.66.
+
+Active shared rules: 5 avoid, 2 favourites, 2 bad hours (9 total).
+Scoreboard (last 30 days, real + pretend): Bot C +12.15 € (6/6); Bot B +6.19 € (10/15); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B (old) -5.21 € (4/8); Bot D -9.20 € (8/21); Bot A -12.80 € (11/24)
+
 ## Fri 11 Dec 2026
 
 🎯 **Bot A**'s lower-odds trades lost (8/16 wins, -2.72 €) - it now needs better odds: EU 0.62→0.64.
@@ -44,3 +51,5 @@ Scoreboard (last 30 days, real + pretend): Bot C +8.96 € (5/5); Bot E +0.23 �
 Active shared rules: 3 avoid, 1 favourites, 0 bad hours (4 total).
 Scoreboard (last 30 days, real + pretend): Bot C +5.94 € (4/4); Bot A +4.20 € (8/15); Bot D +0.47 € (9/21); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B (old) -5.21 € (4/8); Bot B -13.07 € (11/20)
 
+
+_Reviewed Mon 14 Dec: the Bot A odds raise (0.64→0.66) was undone. It reused Friday's exact evidence (8/16, −2.72 €); Bot A made no trades today, so there was nothing new to learn from. Bot A stays at 0.64 plus the new 1.5× reward:risk rule._

@@ -57,13 +57,19 @@
    ]
   }
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "scoreboard_30d": [
   {
    "bot": "Bot C",
    "trades": 6,
    "wins": 6,
    "net_eur": 12.15
+  },
+  {
+   "bot": "Bot B",
+   "trades": 15,
+   "wins": 10,
+   "net_eur": 6.19
   },
   {
    "bot": "Bot E",
@@ -85,21 +91,15 @@
   },
   {
    "bot": "Bot D",
-   "trades": 23,
-   "wins": 9,
-   "net_eur": -10.24
+   "trades": 21,
+   "wins": 8,
+   "net_eur": -9.2
   },
   {
    "bot": "Bot A",
    "trades": 24,
    "wins": 11,
    "net_eur": -12.8
-  },
-  {
-   "bot": "Bot B",
-   "trades": 18,
-   "wins": 10,
-   "net_eur": -13.61
   }
  ]
 }
