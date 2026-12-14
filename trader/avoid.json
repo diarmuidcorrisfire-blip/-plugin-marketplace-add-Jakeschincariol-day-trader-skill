@@ -1,9 +1,10 @@
 {
  "date": "2026-12-14",
  "avoid": [
+  "AMAT",
   "AVGO",
   "BABA",
-  "CRM",
+  "COST",
   "F",
   "MCHP",
   "MRVL",
@@ -12,6 +13,14 @@
   "WMT"
  ],
  "news": {
+  "AMAT": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say"
+   }
+  ],
   "AVGO": [
    {
     "why": [
@@ -40,12 +49,12 @@
     "title": "Alibaba Group Holding (BABA) Could Be 64% Undervalued On Class Action Lawsuit Concerns"
    }
   ],
-  "CRM": [
+  "COST": [
    {
     "why": [
-     "plunge"
+     "downgrade"
     ],
-    "title": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is St"
+    "title": "Anthropic initiated, Costco downgraded: Wall Street's top analyst calls"
    }
   ],
   "F": [
@@ -77,7 +86,7 @@
     "why": [
      "earnings"
     ],
-    "title": "Micron Q1 Earnings Preview: What To Expect From Upcoming Report"
+    "title": "Micron Likely to Beat Q1 Earnings Estimates: How to Play MU Stock?"
    }
   ],
   "TSLA": [
