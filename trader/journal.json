@@ -324,6 +324,15 @@
    "proceeds_eur": 6.63,
    "profit_after_fees_eur": 0.56,
    "note": "Corrected: only a tiny pie auto-sell of 0.021 shares (Trading 212 realised +EUR 0.56); the guard misread it as the whole holding. The user still holds 0.4335 Apple shares."
+  },
+  {
+   "ticker": "ASMLa_EQ",
+   "name": "ASML",
+   "opened": "2026-12-14T13:48:11.113+02:00",
+   "closed": "2026-12-14T12:57:32.000Z",
+   "cost_eur": 750.0,
+   "proceeds_eur": 745.62,
+   "profit_after_fees_eur": -4.38
   }
  ]
 }
