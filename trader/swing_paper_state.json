@@ -9,19 +9,19 @@
    "eur": 43.333333333333336
   },
   {
-   "yahoo": "PHIA.AS",
-   "ticker": "PHIAa_EQ",
-   "date": "2026-12-10",
-   "entry": 26.02,
-   "rsi": 11.6,
-   "eur": 43.333333333333336
-  },
-  {
    "yahoo": "ALV.DE",
    "ticker": "ALVd_EQ",
    "date": "2026-12-11",
    "entry": 451.9,
    "rsi": 13.1,
+   "eur": 43.333333333333336
+  },
+  {
+   "yahoo": "DHL.DE",
+   "ticker": "DPWd_EQ",
+   "date": "2026-12-14",
+   "entry": 57.12,
+   "rsi": 11.1,
    "eur": 43.333333333333336
   }
  ],
@@ -38,6 +38,19 @@
    "days": 1,
    "ret_pct": 1.06,
    "pnl_eur": 0.46
+  },
+  {
+   "yahoo": "PHIA.AS",
+   "ticker": "PHIAa_EQ",
+   "date": "2026-12-10",
+   "entry": 26.02,
+   "rsi": 11.6,
+   "eur": 43.333333333333336,
+   "exit": 26.36,
+   "exit_date": "2026-12-14",
+   "days": 2,
+   "ret_pct": 1.31,
+   "pnl_eur": 0.57
   }
  ],
  "started": "2026-11-26"
