@@ -1,10 +1,10 @@
 {
  "date": "2026-12-14",
  "avoid": [
+  "ADBE",
   "AMAT",
   "AVGO",
   "BA",
-  "BABA",
   "COST",
   "F",
   "GE",
@@ -12,10 +12,17 @@
   "MCHP",
   "MRVL",
   "NKE",
-  "TSLA",
   "WMT"
  ],
  "news": {
+  "ADBE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Should You Hold or Fold Adobe Stock Post Q4 Earnings Beat?"
+   }
+  ],
   "AMAT": [
    {
     "why": [
@@ -46,21 +53,19 @@
     "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
    }
   ],
-  "BABA": [
+  "COST": [
    {
     "why": [
-     "legal"
+     "downgrade"
     ],
-    "title": "Is Lawsuit Over Undisclosed Ties Altering The Investment Case For Alibaba Stock?"
+    "title": "Costco Stocks Move Lower After Jefferies Downgrade to Hold"
    },
    {
     "why": [
-     "legal"
+     "downgrade"
     ],
-    "title": "Alibaba Group Holding (BABA) Could Be 64% Undervalued On Class Action Lawsuit Concerns"
-   }
-  ],
-  "COST": [
+    "title": "Costco Stock Gets a Downgrade. Why Its Rally May Have Run Out of Road."
+   },
    {
     "why": [
      "downgrade"
@@ -114,14 +119,6 @@
      "earnings"
     ],
     "title": "NIKE Q2 Earnings Preview: Opportunity or Risk for Investors?"
-   }
-  ],
-  "TSLA": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Trade Officials Probe Battery Imports. Tesla\u2019s Megapack Business Has a Big Problem"
    }
   ],
   "WMT": [
