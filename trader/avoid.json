@@ -1,218 +1,25 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "avoid": [
-  "AAOI",
-  "AAPL",
-  "ACN",
-  "ADBE",
-  "AMAT",
-  "BA",
-  "BE",
-  "CAT",
-  "CBRS",
-  "CEG",
-  "CIEN",
-  "COF",
-  "COIN",
-  "COST",
-  "CRDO",
+  "BABA",
   "CRM",
-  "CRWV",
-  "DELL",
-  "GE",
-  "HPE",
-  "INTC",
-  "IREN",
-  "LRCX",
-  "MDB",
-  "MELI",
-  "MRVL",
-  "MS",
-  "MSTR",
-  "MU",
-  "NEM",
-  "NET",
-  "NFLX",
-  "NKE",
-  "NOW",
-  "ORCL",
-  "SMCI",
-  "SNPS",
-  "TMUS",
-  "TSLA",
-  "UBER",
-  "UNH",
-  "VRT",
-  "WFC"
+  "CSCO",
+  "F",
+  "MCHP"
  ],
  "news": {
-  "AAOI": [
+  "BABA": [
    {
     "why": [
-     "plunge"
+     "legal"
     ],
-    "title": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?"
-   }
-  ],
-  "AAPL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here"
-   }
-  ],
-  "ACN": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture (ACN) Expected to Beat Earnings Estimates: Should You Buy?"
-   }
-  ],
-  "ADBE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Adobe Is \u201cthe Poster Child of AI Disruption\u201d as Software Sinks, per CNBC\u2019s Oliver Renick. Salesforce Wears the Same Label"
+    "title": "Is Lawsuit Over Undisclosed Ties Altering The Investment Case For Alibaba Stock?"
    },
    {
     "why": [
-     "earnings"
+     "legal"
     ],
-    "title": "Adobe (ADBE) Stock Faces Q4 Results Reckoning On Slower ARR Growth"
-   }
-  ],
-  "AMAT": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month"
-   }
-  ],
-  "BA": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Missile Guidance System Market Forecast to Grow from $3.62 Billion (2026) to $4.79 Billion by 2030, Profiling RTX, Lockheed Martin, Boeing, "
-   }
-  ],
-  "BE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble \u201cSecuring Land and Power\u201d"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?"
-   }
-  ],
-  "CAT": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause"
-   }
-  ],
-  "CBRS": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Cerebras Sinks 13% in a Week as OpenAI Reportedly Trails Its Revenue Target. Time to Sell, or Load Up?"
-   }
-  ],
-  "CEG": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up?"
-   }
-  ],
-  "CIEN": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena Q4 Earnings Call Highlights AI Demand and Supply Constraints"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena Slides 12% After Q4 Earnings: Is It Time to Buy the Stock?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena Corporation Q4 2026 Earnings Call Summary"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Ciena (CIEN) Q4 2026 Earnings Call Transcript"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Credo Sinks 8% as Ciena\u2019s Earnings Miss Deepens AI Networking Selloff: Barclays Sees \u201cEndless Pessimism\u201d"
-   },
-   {
-    "why": [
-     "earnings",
-     "plunge"
-    ],
-    "title": "Ciena (CIEN) Stock Sinks As Q4 Results Expose Margin Strain"
-   }
-  ],
-  "COF": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Capital One Financial Nears Post-Discover Earnings Target Ahead of Schedule, CEO Says"
-   }
-  ],
-  "COIN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Federal Staking Rule Sinks Washington\u2019s $4 Million Case Against Coinbase"
-   }
-  ],
-  "COST": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco Q1 Earnings Call Highlights Price Cuts and Growth Priorities"
-   }
-  ],
-  "CRDO": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Credo Sinks 8% as Ciena\u2019s Earnings Miss Deepens AI Networking Selloff: Barclays Sees \u201cEndless Pessimism\u201d"
+    "title": "Alibaba Group Holding (BABA) Could Be 64% Undervalued On Class Action Lawsuit Concerns"
    }
   ],
   "CRM": [
@@ -220,273 +27,31 @@
     "why": [
      "plunge"
     ],
-    "title": "Adobe Is \u201cthe Poster Child of AI Disruption\u201d as Software Sinks, per CNBC\u2019s Oliver Renick. Salesforce Wears the Same Label"
+    "title": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is St"
    }
   ],
-  "CRWV": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Oracle\u2019s Default Swaps Are \u201cOver 400 Basis Points at a Record High.\u201d CoreWeave Is Flashing the Same Warning"
-   }
-  ],
-  "DELL": [
-   {
-    "why": [
-     "legal",
-     "plunge"
-    ],
-    "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA\u2019s Testimony and a Taiwan Export Probe"
-   },
+  "CSCO": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Dell Sinks 9% as Nvidia Rents Rather Than Sells AI Systems in \u201cStunning Change\u201d"
+    "title": "\u2018The Majority of AI Companies Will Fail,\u2019 Former Cisco CEO John Chambers Just Said. He Ran It Through the Dot-Com Crash. Here\u2019s What the Wil"
    }
   ],
-  "GE": [
+  "F": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "What Is Ford Motor (F) Facing In This New Catalytic Converter Lawsuit?"
+   }
+  ],
+  "MCHP": [
    {
     "why": [
      "earnings"
     ],
-    "title": "GE Aerospace Is Up 12% in 2026 After Raising Its Guidance Twice. Is It Still a Buy Before the 2027 Guide?"
-   }
-  ],
-  "HPE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "HPE Plunges 36% From Its 52-Week High: Hold or Fold the Stock?"
-   }
-  ],
-  "INTC": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Citi\u2019s $90 Target Says Intel\u2019s 63% Plunge Went Too Far. It All Comes Down to 2028"
-   }
-  ],
-  "IREN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "IREN Sinks 8% as Broadcom Snubs Neoclouds: \u201cWe Are Not Interested\u201d"
-   }
-  ],
-  "LRCX": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Lam Research Stocks Fall 4.13% as Citi Cuts Its Target to $335"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff"
-   }
-  ],
-  "MDB": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Will Raised Guidance Change MongoDB (MDB) Stock Narrative"
-   }
-  ],
-  "MELI": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "MercadoLibre Plummets 30% in 2026: Here\u2019s Why One Canadian Bank Predicts 60% Gains Moving Forward"
-   }
-  ],
-  "MRVL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Marvell Sinks 6% on Nvidia\u2019s Neocloud Warning; CEO Says Demand Isn\u2019t Slowing"
-   }
-  ],
-  "MS": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Morgan Stanley downgrades Michelin as FY27 expectations look too high; shares dip"
-   }
-  ],
-  "MSTR": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin\u2019s Quantum Rally: Gundlach Says Bitcoin Would \u201cGo to Zero\u201d"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Custom HBM Brings \u201cHigher Value, Higher Margins\u201d, Says Micron\u2019s CEO. Bernstein\u2019s Downgrade Judges Today\u2019s Mix"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Micron (MU) Could Beat Earnings Estimates Again"
-   }
-  ],
-  "NEM": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Newmont Sinks 6% as Gold Slides Below $3,800 on Fed\u2019s Rate-Hike Signal"
-   }
-  ],
-  "NET": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Cloudflare\u2019s President Sold $35 Million of Stock as Hack Rumors Hit"
-   }
-  ],
-  "NFLX": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Netflix Stock Downgraded As Viewer Engagement Wanes"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Netflix downgraded, Roblox upgraded: Wall Street's top analyst calls"
-   }
-  ],
-  "NKE": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Will Nike (NKE) Beat Estimates Again in Its Next Earnings Report?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike (NKE) Expected to Beat Earnings Estimates: Can the Stock Move Higher?"
-   }
-  ],
-  "NOW": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "ServiceNow Dropped Nearly 40% Over 3 Months: This Analyst Predicts 130% Gains Following Post-Earnings Adjustments"
-   }
-  ],
-  "ORCL": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Oracle\u2019s Default Swaps Are \u201cOver 400 Basis Points at a Record High.\u201d CoreWeave Is Flashing the Same Warning"
-   }
-  ],
-  "SMCI": [
-   {
-    "why": [
-     "legal",
-     "plunge"
-    ],
-    "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA\u2019s Testimony and a Taiwan Export Probe"
-   }
-  ],
-  "SNPS": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?"
-   }
-  ],
-  "TMUS": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "T-Mobile to Host Q4 and Full Year 2026 Earnings Call on January 28, 2027"
-   }
-  ],
-  "TSLA": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade"
-   }
-  ],
-  "UBER": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition \u2014 Downgrades Lyft"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Uber Faces Downgrade as Robotaxi Competition Grows"
-   }
-  ],
-  "UNH": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "UnitedHealth Group (UNH) Stock Gets Fair Value Trim After Guidance And Medicare Update"
-   }
-  ],
-  "VRT": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders"
-   }
-  ],
-  "WFC": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade"
+    "title": "Microchip Technology (MCHP) Could Be 31% Undervalued After DCS Spin Out And Raised Guidance"
    }
   ]
  },
