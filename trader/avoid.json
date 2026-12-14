@@ -6,6 +6,8 @@
   "CSCO",
   "F",
   "MCHP",
+  "MU",
+  "TSLA",
   "WMT"
  ],
  "news": {
@@ -53,6 +55,22 @@
      "earnings"
     ],
     "title": "Microchip Technology (MCHP) Could Be 31% Undervalued After DCS Spin Out And Raised Guidance"
+   }
+  ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Micron Q1 Earnings Preview: What To Expect From Upcoming Report"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Trade Officials Probe Battery Imports. Tesla\u2019s Megapack Business Has a Big Problem"
    }
   ],
   "WMT": [
