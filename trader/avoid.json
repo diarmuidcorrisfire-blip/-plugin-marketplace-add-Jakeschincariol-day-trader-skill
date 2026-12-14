@@ -4,7 +4,6 @@
   "AVGO",
   "BABA",
   "CRM",
-  "CSCO",
   "F",
   "MCHP",
   "MRVL",
@@ -14,6 +13,12 @@
  ],
  "news": {
   "AVGO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Prediction: This Will Be Broadcom\u2019s Stock Price in 2027 After Its Phenomenal Q4 Results"
+   },
    {
     "why": [
      "earnings"
@@ -41,14 +46,6 @@
      "plunge"
     ],
     "title": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is St"
-   }
-  ],
-  "CSCO": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "\u2018The Majority of AI Companies Will Fail,\u2019 Former Cisco CEO John Chambers Just Said. He Ran It Through the Dot-Com Crash. Here\u2019s What the Wil"
    }
   ],
   "F": [
