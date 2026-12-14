@@ -3,12 +3,13 @@
  "avoid": [
   "AMAT",
   "AVGO",
+  "BA",
   "BABA",
   "COST",
   "F",
   "MCHP",
   "MRVL",
-  "MU",
+  "NKE",
   "TSLA",
   "WMT"
  ],
@@ -27,12 +28,14 @@
      "earnings"
     ],
     "title": "Prediction: This Will Be Broadcom\u2019s Stock Price in 2027 After Its Phenomenal Q4 Results"
-   },
+   }
+  ],
+  "BA": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate"
+    "title": "Boeing stock sinks as the 777X's latest setback puts 2027 deliveries at risk"
    }
   ],
   "BABA": [
@@ -81,12 +84,12 @@
     "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate"
    }
   ],
-  "MU": [
+  "NKE": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Micron Likely to Beat Q1 Earnings Estimates: How to Play MU Stock?"
+    "title": "NIKE Q2 Earnings Preview: Opportunity or Risk for Investors?"
    }
   ],
   "TSLA": [

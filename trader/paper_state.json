@@ -1195,10 +1195,8 @@
    "closed": "2026-12-11 16:59",
    "pnl_eur": -0.028,
    "r": -0.06
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-14",
    "ticker": "BASd_EQ",
@@ -1216,8 +1214,15 @@
     "sessions": 59,
     "avg_eur": 0.046
    },
-   "chg_pct": 0.49
+   "chg_pct": 0.49,
+   "source": "live",
+   "exit": 49.585,
+   "why": "close",
+   "closed": "2026-12-14 16:59",
+   "pnl_eur": 0.15,
+   "r": 0.17
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
