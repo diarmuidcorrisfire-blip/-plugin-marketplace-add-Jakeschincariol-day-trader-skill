@@ -389,6 +389,15 @@
    "cost_eur": 1000.0,
    "proceeds_eur": 1000.5,
    "profit_after_fees_eur": 0.5
+  },
+  {
+   "ticker": "ASMLa_EQ",
+   "name": "ASML",
+   "opened": "2026-12-15T13:13:05.000Z",
+   "closed": "2026-12-15T~13:20Z",
+   "cost_eur": 1000.0,
+   "profit_after_fees_eur": 0.01,
+   "note": "sold by the user-requested limit sell at 1204.82 (+~EUR 0.01). Guard had logged a duplicate of the previous +0.50 trade; corrected. Order history had not yet listed the fill - re-check."
   }
  ]
 }
