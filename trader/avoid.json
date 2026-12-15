@@ -1,6 +1,7 @@
 {
  "date": "2026-12-15",
  "avoid": [
+  "AAOI",
   "ADBE",
   "AMAT",
   "BA",
@@ -22,6 +23,14 @@
   "WMT"
  ],
  "news": {
+  "AAOI": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Applied Optoelectronics Sinks 8% Despite Piper Sandler\u2019s David O\u2019Connor Saying the Stock \u2018Discounts Too Much\u2019 at Current Levels"
+   }
+  ],
   "ADBE": [
    {
     "why": [
@@ -52,12 +61,6 @@
      "downgrade"
     ],
     "title": "Costco Stocks Move Lower After Jefferies Downgrade to Hold"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Anthropic initiated, Costco downgraded: Wall Street's top analyst calls"
    }
   ],
   "CRM": [
@@ -171,10 +174,16 @@
     "why": [
      "earnings"
     ],
-    "title": "Oracle Beats Earnings Estimates as Cloud Revenue Surges 80%"
+    "title": "Oracle (ORCL) Q2 2027 Earnings Call Transcript"
    }
   ],
   "PFE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Pfizer stock falls slightly as 2027 profit guidance misses expectations"
+   },
    {
     "why": [
      "earnings"
