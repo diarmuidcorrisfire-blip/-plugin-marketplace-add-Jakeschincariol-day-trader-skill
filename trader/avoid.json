@@ -11,10 +11,12 @@
   "INTC",
   "IREN",
   "MU",
+  "NET",
   "NKE",
   "NOW",
   "ORCL",
   "PFE",
+  "UBER",
   "WMT"
  ],
  "news": {
@@ -107,6 +109,12 @@
     "why": [
      "earnings"
     ],
+    "title": "Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum?"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "HBM4E Could Bring \u201c53% More Revenue per Stack,\u201d per Shay Boloor. Micron\u2019s Guidance Should Show the Same Lift"
    },
    {
@@ -114,6 +122,14 @@
      "earnings"
     ],
     "title": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17"
+   }
+  ],
+  "NET": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Cloudflare Sinks 14% in a Week on Breach Rumors It Says Have \u201cZero Merit.\u201d Time to Buy?"
    }
   ],
   "NKE": [
@@ -137,7 +153,7 @@
     "why": [
      "earnings"
     ],
-    "title": "Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)"
+    "title": "Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)"
    }
   ],
   "PFE": [
@@ -146,6 +162,14 @@
      "earnings"
     ],
     "title": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance"
+   }
+  ],
+  "UBER": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "After Four Downgrades in a Week, Jefferies Still Sees 49% Upside in Uber"
    }
   ],
   "WMT": [
