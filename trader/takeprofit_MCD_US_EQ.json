@@ -1,0 +1,9 @@
+{
+ "ticker": "MCD_US_EQ",
+ "active": true,
+ "limit_id": 61955582862,
+ "limit_price": 285.35,
+ "qty": 3.77295667,
+ "placed": "2026-12-15T17:54:03+01:00",
+ "note": "user Tue 15 Dec: 'Sell McDonald's at 285.35' - GTC limit sell, whole position"
+}
