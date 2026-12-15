@@ -8,6 +8,7 @@
   "COIN",
   "COST",
   "CRCL",
+  "CRDO",
   "CRM",
   "CRWV",
   "DASH",
@@ -18,7 +19,6 @@
   "IREN",
   "LITE",
   "MRVL",
-  "NET",
   "NKE",
   "NOW",
   "ORCL",
@@ -81,6 +81,14 @@
      "plunge"
     ],
     "title": "Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations"
+   }
+  ],
+  "CRDO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Credo Technology Group Holding (CRDO) Issued Fresh Guidance, Is The Stock Still Undervalued?"
    }
   ],
   "CRM": [
@@ -181,15 +189,13 @@
     "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
    }
   ],
-  "NET": [
+  "NKE": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Cloudflare Sinks 14% in a Week on Breach Rumors It Says Have \u201cZero Merit.\u201d Time to Buy?"
-   }
-  ],
-  "NKE": [
+    "title": "Nike Expected to Meet Lowered Q2 Earnings Projections"
+   },
    {
     "why": [
      "plunge"
@@ -201,12 +207,6 @@
      "earnings"
     ],
     "title": "Countdown to Nike (NKE) Q2 Earnings: Wall Street Forecasts for Key Metrics"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "NIKE Q2 Earnings Preview: Opportunity or Risk for Investors?"
    }
   ],
   "NOW": [
@@ -226,15 +226,9 @@
   "ORCL": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Oracle's Cloud Infrastructure Outperformance Drives Strong Fiscal Q2 Results, RBC Says"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Oracle (ORCL) Q2 2027 Earnings Call Transcript"
+    "title": "Oracle Keeps Delivering Results Despite Stock Price Plunge, UBS Says"
    }
   ],
   "PFE": [
