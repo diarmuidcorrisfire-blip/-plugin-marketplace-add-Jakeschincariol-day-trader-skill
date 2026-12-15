@@ -1223,6 +1223,27 @@
    "r": 0.17
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-15",
+   "ticker": "EOANd_EQ",
+   "yahoo": "EOAN.DE",
+   "opened": "2026-12-15 11:14",
+   "entry": 18.978795,
+   "stop": 18.86,
+   "target": 19.21,
+   "qty": 6.5,
+   "fx": 1.0743446350097656,
+   "replay": {
+    "target": 19.21,
+    "p_target": 0.131,
+    "p_stop": 0.418,
+    "sessions": 59,
+    "avg_eur": 0.04
+   },
+   "chg_pct": 0.42
+  }
+ },
  "backfilled_through": "2026-11-26"
 }
