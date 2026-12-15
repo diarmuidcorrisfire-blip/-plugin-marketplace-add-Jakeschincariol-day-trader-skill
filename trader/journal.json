@@ -351,6 +351,16 @@
    "cost_eur": 1000.0,
    "profit_after_fees_eur": 0.17,
    "note": "user's quick trade, from order history"
+  },
+  {
+   "ticker": "ASMLa_EQ",
+   "name": "ASML",
+   "opened": "2026-12-15T12:51:05.000Z",
+   "closed": "2026-12-15T12:54:30.000Z",
+   "cost_eur": 1000.0,
+   "proceeds_eur": 1001.0,
+   "profit_after_fees_eur": 1.0,
+   "note": "user's quick trade; guard wrongly summed 3 buys (-1999), corrected from order history"
   }
  ]
 }
