@@ -3,14 +3,16 @@
  "avoid": [
   "ADBE",
   "AMAT",
+  "BA",
   "COST",
+  "CRM",
   "CRWV",
   "DASH",
+  "DELL",
   "F",
   "GE",
   "INTC",
   "IREN",
-  "MU",
   "NET",
   "NKE",
   "NOW",
@@ -36,6 +38,14 @@
     "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say"
    }
   ],
+  "BA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?"
+   }
+  ],
   "COST": [
    {
     "why": [
@@ -48,6 +58,14 @@
      "downgrade"
     ],
     "title": "Anthropic initiated, Costco downgraded: Wall Street's top analyst calls"
+   }
+  ],
+  "CRM": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
    }
   ],
   "CRWV": [
@@ -66,6 +84,14 @@
     "title": "DoorDash is sued over AI-assisted cyberattack"
    }
   ],
+  "DELL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Dell Sinks 11% in a Week as Nvidia Plans to \u201cRetain Ownership\u201d of AI Systems. Time to Buy?"
+   }
+  ],
   "F": [
    {
     "why": [
@@ -79,6 +105,12 @@
     "why": [
      "plunge"
     ],
+    "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
    }
   ],
@@ -88,12 +120,6 @@
      "plunge"
     ],
     "title": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Markets News, Dec. 14, 2026: Major Indexes Tumble to Start Week as Nvidia, Intel Lead Chip Stock Sell-Off"
    }
   ],
   "IREN": [
@@ -102,26 +128,6 @@
      "plunge"
     ],
     "title": "IREN Sinks 12% on Broadcom\u2019s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "HBM4E Could Bring \u201c53% More Revenue per Stack,\u201d per Shay Boloor. Micron\u2019s Guidance Should Show the Same Lift"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17"
    }
   ],
   "NET": [
@@ -137,10 +143,22 @@
     "why": [
      "earnings"
     ],
+    "title": "Countdown to Nike (NKE) Q2 Earnings: Wall Street Forecasts for Key Metrics"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "NIKE Q2 Earnings Preview: Opportunity or Risk for Investors?"
    }
   ],
   "NOW": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
+   },
    {
     "why": [
      "legal"
@@ -153,7 +171,7 @@
     "why": [
      "earnings"
     ],
-    "title": "Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)"
+    "title": "Oracle Beats Earnings Estimates as Cloud Revenue Surges 80%"
    }
   ],
   "PFE": [
