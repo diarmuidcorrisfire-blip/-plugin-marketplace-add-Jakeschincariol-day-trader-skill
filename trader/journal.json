@@ -368,8 +368,9 @@
    "opened": "2026-12-15T14:55:47.345+02:00",
    "closed": "2026-12-15T12:58:25.000Z",
    "cost_eur": 1000.0,
-   "proceeds_eur": 1000.27,
-   "profit_after_fees_eur": 0.27
+   "proceeds_eur": 1000.37,
+   "profit_after_fees_eur": 0.37,
+   "note": "user says sold for 1000.37 (API showed 1000.27); user's figure used"
   }
  ]
 }
