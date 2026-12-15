@@ -171,6 +171,15 @@
    "cost_eur": 8.16,
    "profit_alert": false,
    "loss_alert": false
+  },
+  "MCD_US_EQ": {
+   "name": "McDonald's",
+   "since": "2026-02-09T16:30:03.000+02:00",
+   "qty": 3.7922242,
+   "avg": 284.86184968,
+   "cost_eur": 1003.74,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
