@@ -1,0 +1,9 @@
+{
+ "ticker": "EOANd_EQ",
+ "notify_at_eur": [
+  0
+ ],
+ "active": true,
+ "fired": [],
+ "note": "user Tue 15 Dec ~14:10 Irish: 'Send me a notification when E.ON hits positive' (53.04 @ 18.86, cost EUR 1000). One push the first time above EUR 0. Notify only, never sell. Word it by the money: 'Your EUR 1,000 of E.ON is now worth ...'"
+}
