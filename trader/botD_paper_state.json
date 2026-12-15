@@ -155,10 +155,8 @@
    "closed": "2026-12-14 11:25",
    "pnl_eur": -3.446,
    "r": -1.07
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-15",
    "ticker": "MUV2d_EQ",
@@ -176,8 +174,15 @@
     "sessions": 59,
     "avg_eur": 1.025
    },
-   "chg_pct": 0.91
+   "chg_pct": 0.91,
+   "source": "live",
+   "exit": 575.39,
+   "why": "stop",
+   "closed": "2026-12-15 13:45",
+   "pnl_eur": -4.47,
+   "r": -1.0
   }
- },
+ ],
+ "open": {},
  "backfilled_through": null
 }
