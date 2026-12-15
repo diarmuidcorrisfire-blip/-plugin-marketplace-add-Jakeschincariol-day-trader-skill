@@ -354,7 +354,7 @@ def plan_trade(cfg, mk, now, setup, fx):
     best = max(rp["results"], key=lambda x: x["avg_per_share"])
     if mk.get("min_p_target") is not None:                # "safest option": only clear favourites
         ok = [x for x in rp["results"] if x["p_target"] >= mk["min_p_target"] and x["p_target"] > x["p_stop"]]
-        rr = cfg.get("min_reward_risk")                    # user Dec 11: a win must pay at least rr x the loss at the stop
+        rr = mk.get("min_reward_risk", cfg.get("min_reward_risk"))                    # user Dec 11: a win must pay at least rr x the loss at the stop
         if rr and ok:
             ok2 = [x for x in ok if x["target"] - px >= rr * r]
             if not ok2:
