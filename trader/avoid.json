@@ -3,7 +3,6 @@
  "avoid": [
   "ADBE",
   "AMAT",
-  "AVGO",
   "COST",
   "CRWV",
   "DASH",
@@ -33,14 +32,6 @@
      "earnings"
     ],
     "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say"
-   }
-  ],
-  "AVGO": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "IREN Sinks 12% on Broadcom\u2019s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse"
    }
   ],
   "COST": [
@@ -116,13 +107,13 @@
     "why": [
      "earnings"
     ],
-    "title": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17"
+    "title": "HBM4E Could Bring \u201c53% More Revenue per Stack,\u201d per Shay Boloor. Micron\u2019s Guidance Should Show the Same Lift"
    },
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade"
+    "title": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17"
    }
   ],
   "NKE": [
@@ -146,7 +137,7 @@
     "why": [
      "earnings"
     ],
-    "title": "5 Things Oracle Revealed on Its Q2 Earnings Call"
+    "title": "Stock Market Today: Dow Rises Ahead Of Critical Inflation Report; Oracle Jumps On Earnings News (Live Coverage)"
    }
   ],
   "PFE": [
