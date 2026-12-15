@@ -1,5 +1,5 @@
 {
- "_about": "ONE-OFF Tue 15 Dec 2026: the user asked 'Do E.ON if odds are still high' -> Bot A's EU side watches E.ON only until 16:45, same rules (64% odds, target >= 1.5x stop, max EUR 7 at the stop). US side unchanged. Delete after today.",
+ "_about": "ONE-OFF Tue 15 Dec 2026: the user asked 'watch everything in US and German markets' -> Bot A watches all German/Dutch stocks until 16:45 (instead of 10:30) plus US as normal, same rules (EU 64% odds, US 80%, target >= 1.5x stop, max EUR 7 at the stop). Delete after today.",
  "enabled": true,
  "start_date": "2026-11-30",
  "end_date": "2027-12-31",
@@ -17,7 +17,7 @@
  ],
  "markets": {
   "EU": {
-   "universe": "trader/eon_universe.json",
+   "universe": "autopilot/zerotax_universe.json",
    "tz": "Europe/Berlin",
    "currency": "EUR",
    "or": [
