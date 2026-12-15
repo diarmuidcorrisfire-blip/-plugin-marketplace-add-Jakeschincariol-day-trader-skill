@@ -157,6 +157,27 @@
    "r": -1.07
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-15",
+   "ticker": "MUV2d_EQ",
+   "yahoo": "MUV2.DE",
+   "opened": "2026-12-15 09:51",
+   "entry": 578.1156,
+   "stop": 575.39,
+   "target": 583.22,
+   "qty": 1.64,
+   "fx": 1.0743446350097656,
+   "replay": {
+    "target": 583.22,
+    "p_target": 0.335,
+    "p_stop": 0.505,
+    "sessions": 59,
+    "avg_eur": 1.025
+   },
+   "chg_pct": 0.91
+  }
+ },
  "backfilled_through": null
 }
