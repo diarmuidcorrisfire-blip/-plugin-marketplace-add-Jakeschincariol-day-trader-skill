@@ -1,17 +1,20 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "avoid": [
   "ADBE",
   "AMAT",
   "AVGO",
   "BA",
   "COST",
+  "CRWV",
   "DASH",
   "F",
   "GE",
+  "INTC",
   "IREN",
-  "MCHP",
+  "MU",
   "NKE",
+  "NOW",
   "ORCL",
   "WMT"
  ],
@@ -46,12 +49,6 @@
      "plunge"
     ],
     "title": "Archer Aviation Sinks 7% on 235 Million-Share Resale Registration After Boeing Deal"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
    }
   ],
   "COST": [
@@ -66,6 +63,14 @@
      "downgrade"
     ],
     "title": "Anthropic initiated, Costco downgraded: Wall Street's top analyst calls"
+   }
+  ],
+  "CRWV": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity"
    }
   ],
   "DASH": [
@@ -92,6 +97,20 @@
     "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
    }
   ],
+  "INTC": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Markets News, Dec. 14, 2026: Major Indexes Tumble to Start Week as Nvidia, Intel Lead Chip Stock Sell-Off"
+   }
+  ],
   "IREN": [
    {
     "why": [
@@ -100,12 +119,18 @@
     "title": "IREN Sinks 12% on Broadcom\u2019s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse"
    }
   ],
-  "MCHP": [
+  "MU": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade"
+   },
    {
     "why": [
      "earnings"
     ],
-    "title": "Microchip Technology (MCHP) Could Be 31% Undervalued After DCS Spin Out And Raised Guidance"
+    "title": "Should You Buy, Hold, or Sell Micron Stock Ahead of Q1 Earnings?"
    }
   ],
   "NKE": [
@@ -116,12 +141,26 @@
     "title": "NIKE Q2 Earnings Preview: Opportunity or Risk for Investors?"
    }
   ],
+  "NOW": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Class Action Lawsuit Could Be A Big Test For ServiceNow Stock (NOW)"
+   }
+  ],
   "ORCL": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm"
+    "title": "Oracle's Q2 Earnings Beat Estimates. One Number Went the Wrong Way"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "What Oracle (ORCL) Said on Its Q2 Earnings Call"
    }
   ],
   "WMT": [
