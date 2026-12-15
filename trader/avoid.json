@@ -15,6 +15,7 @@
   "NKE",
   "NOW",
   "ORCL",
+  "PFE",
   "WMT"
  ],
  "news": {
@@ -122,12 +123,6 @@
      "plunge"
     ],
     "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Should You Buy, Hold, or Sell Micron Stock Ahead of Q1 Earnings?"
    }
   ],
   "NKE": [
@@ -152,12 +147,14 @@
      "earnings"
     ],
     "title": "5 Things Oracle Revealed on Its Q2 Earnings Call"
-   },
+   }
+  ],
+  "PFE": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Oracle's Q2 Earnings Beat Estimates. One Number Went the Wrong Way"
+    "title": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance"
    }
   ],
   "WMT": [
