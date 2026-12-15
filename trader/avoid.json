@@ -5,7 +5,9 @@
   "ADBE",
   "AMAT",
   "BA",
+  "COIN",
   "COST",
+  "CRCL",
   "CRM",
   "CRWV",
   "DASH",
@@ -14,13 +16,15 @@
   "GE",
   "INTC",
   "IREN",
+  "LITE",
+  "MRVL",
   "NET",
   "NKE",
   "NOW",
   "ORCL",
   "PFE",
   "UBER",
-  "WMT"
+  "WDC"
  ],
  "news": {
   "AAOI": [
@@ -55,12 +59,28 @@
     "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?"
    }
   ],
+  "COIN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations"
+   }
+  ],
   "COST": [
    {
     "why": [
      "downgrade"
     ],
     "title": "Costco Stocks Move Lower After Jefferies Downgrade to Hold"
+   }
+  ],
+  "CRCL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations"
    }
   ],
   "CRM": [
@@ -72,6 +92,12 @@
    }
   ],
   "CRWV": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Opinion: Neoclouds \u201cAre Going to Default Next Year,\u201d per Ed Elson. CoreWeave\u2019s Shareholders Stand Behind Its Bondholders"
+   },
    {
     "why": [
      "plunge"
@@ -88,6 +114,12 @@
    }
   ],
   "DELL": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Dell Technologies (DELL): AI Server Sales Double as Full-Year Revenue Guidance Boosted by $25 Billion"
+   },
    {
     "why": [
      "plunge"
@@ -133,6 +165,22 @@
     "title": "IREN Sinks 12% on Broadcom\u2019s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse"
    }
   ],
+  "LITE": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
+   }
+  ],
+  "MRVL": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
+   }
+  ],
   "NET": [
    {
     "why": [
@@ -142,6 +190,12 @@
    }
   ],
   "NKE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Nike Stock Faces Crucial Earnings Test After 46% Plunge"
+   },
    {
     "why": [
      "earnings"
@@ -174,6 +228,12 @@
     "why": [
      "earnings"
     ],
+    "title": "Oracle's Cloud Infrastructure Outperformance Drives Strong Fiscal Q2 Results, RBC Says"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Oracle (ORCL) Q2 2027 Earnings Call Transcript"
    }
   ],
@@ -183,12 +243,6 @@
      "earnings"
     ],
     "title": "Pfizer stock falls slightly as 2027 profit guidance misses expectations"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance"
    }
   ],
   "UBER": [
@@ -199,12 +253,12 @@
     "title": "After Four Downgrades in a Week, Jefferies Still Sees 49% Upside in Uber"
    }
   ],
-  "WMT": [
+  "WDC": [
    {
     "why": [
-     "legal"
+     "plunge"
     ],
-    "title": "Walmart sued for allegedly keeping $3B in tariff refunds from customers"
+    "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?"
    }
   ]
  },
