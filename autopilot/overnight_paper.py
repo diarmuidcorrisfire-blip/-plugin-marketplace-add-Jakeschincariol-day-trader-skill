@@ -1,4 +1,4 @@
-"""Overnight test (PRETEND money only, never places orders).
+"""Bot F - overnight test (PRETEND money only, never places orders).
 
 User Mon 14 Dec 2026: "Trades bought before market close and sold at market open are better than the
 opposite - research it", then "test it". Research: over 2 years the DAX made +31% overnight vs -5% in the
@@ -54,19 +54,19 @@ def main():
     now = dt.datetime.now(CET)
     if cmd == "buy":
         if b["open"]:
-            print("OVERNIGHT already holding"); return
+            print("BOT F OVERNIGHT already holding"); return
         px, t = quote()
         if t.date() != now.date() or now.weekday() >= 5:
-            print("OVERNIGHT market closed today - no buy"); return
+            print("BOT F OVERNIGHT market closed today - no buy"); return
         b["open"] = {"date": now.date().isoformat(), "time": now.strftime("%H:%M"), "price": px}
-        print(f"OVERNIGHT BOUGHT {TICKER} at {px} (pretend EUR {SIZE:.0f})")
+        print(f"BOT F OVERNIGHT BOUGHT {TICKER} at {px} (pretend EUR {SIZE:.0f})")
     elif cmd == "sell":
         op = b["open"]
         if not op:
-            print("OVERNIGHT nothing held"); return
+            print("BOT F OVERNIGHT nothing held"); return
         px, t = quote()
         if t.date() != now.date() or now.weekday() >= 5:
-            print("OVERNIGHT market closed today - keep holding"); return
+            print("BOT F OVERNIGHT market closed today - keep holding"); return
         gross = px / op["price"] - 1
         night = {"bought": op["date"], "sold": now.date().isoformat(), "entry": op["price"], "exit": px,
                  "move_pct": round(100 * gross, 3)}
@@ -75,7 +75,7 @@ def main():
         b["nights"].append(night)
         b["open"] = None
         s = stats(b)
-        print(f"OVERNIGHT SOLD {TICKER} {night['move_pct']:+.2f}% = EUR {night['no_cost']:+.2f} before costs, "
+        print(f"BOT F OVERNIGHT SOLD {TICKER} {night['move_pct']:+.2f}% = EUR {night['no_cost']:+.2f} before costs, "
               f"{night['cost_0.10pct']:+.2f} after 0.10%. Running total after 0.10% costs: "
               f"EUR {s['cost_0.10pct']['total_eur']:+.2f} over {s['nights']} nights")
     json.dump(b, open(BOOK, "w"), indent=1)

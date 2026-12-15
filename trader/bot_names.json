@@ -7,7 +7,8 @@
   "nostop": "Bot C",
   "week72": "Bot D",
   "botE": "Bot E",
-  "Bot F": "Planned for January 2027: EUR 1,000 for the user's girlfriend, aim 'as much profit as possible' (user Dec 8). Not built yet; design it with the user in January (her own account + her own API key, or the user's account; still needs a weekly loss cap)."
+  "Bot F": "Overnight test (user Mon 14 Dec: 'Bot F for this'): PRETEND EUR 1,000 in the iShares DAX ETF (EXS1), bought 17:25, sold 09:05 next trading day. autopilot/overnight_paper.py, trader/overnight_paper_state.json. Verdict Fri 8 Jan 2027. Pretend only until the user decides.",
+  "Bot K": "The user's girlfriend's bot (renamed from Bot F by the user Mon 14 Dec: 'Make Bot K for my girlfriend'). Planned for January 2027: EUR 1,000 for the user's girlfriend, aim 'as much profit as possible' (user Dec 8). Not built yet; design it with the user in January (her own account + her own API key, or the user's account; still needs a weekly loss cap)."
  },
  "plan_2027": {
   "deposits_eur_per_month": 500,
