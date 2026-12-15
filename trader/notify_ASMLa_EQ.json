@@ -3,9 +3,10 @@
  "notify_at_eur": [
   0
  ],
- "active": true,
+ "active": false,
  "note": "user Tue 15 Dec ~14:20 CET: 'Notify me when asml goes green' (0.83 @ 1204.80, EUR 1000). One push the first time above EUR 0. Notify only, never sell. Word it by the money.",
  "fired": [],
  "previous": "Fri 11 Dec alert fired at 1168.10; that position was sold +EUR 0.26",
- "fired_at": "Tue 15 Dec 1203.50 +EUR 0.42"
+ "fired_at": "Tue 15 Dec 1203.50 +EUR 0.42",
+ "closed": "Tue 15 Dec: replaced by takeprofit - user: 'Sell asml when it goes green for me'"
 }
