@@ -1,50 +1,93 @@
 """Bot F - overnight test (PRETEND money only, never places orders).
 
 User Mon 14 Dec 2026: "Trades bought before market close and sold at market open are better than the
-opposite - research it", then "test it". Research: over 2 years the DAX made +31% overnight vs -5% in the
-day, but the edge is ~EUR 0.60 a night on EUR 1,000 before costs, so costs decide it.
+opposite - research it", then "test it", then "Bot F for this". Tue 15 Dec: "It can use any stock from US
+to German".
 
-This pretend bot buys EUR 1,000 of the iShares Core DAX ETF (EXS1.DE, Trading 212 EXS1d_EQ) just before
-the Xetra close and sells it just after the next open, every trading day, and books the result three ways:
-no costs, 0.05% round-trip cost and 0.10% round-trip cost (spread at the open/close).
+Research (2 years of daily prices): the DAX made +31% overnight vs -5% in the day, ~EUR 0.60 a night on
+EUR 1,000 before costs, so costs decide it. Picking the stock with the best 60-day overnight record each
+night: German/Dutch +EUR 329 over 2 years after 0.10% costs, BUT +545 in year 1 and -217 in year 2, worst
+night -EUR 225 (one stock gapping down). US stocks: -EUR 1,007 after Trading 212's 0.15% currency fee each
+way, so the US is left out (no point testing a trade the fee is known to kill).
 
-  python3 autopilot/overnight_paper.py buy    # ~17:25 CET weekdays
-  python3 autopilot/overnight_paper.py sell   # ~09:05 CET weekdays
-  python3 autopilot/overnight_paper.py stats
+Two pretend tracks, EUR 1,000 each, bought ~17:25 CET and sold ~09:05 CET next trading day:
+  etf   - iShares Core DAX ETF (EXS1.DE), booked at no cost / 0.05% / 0.10% round-trip cost
+  pick  - the German/Dutch stock (autopilot/zerotax_universe.json, minus the bad-news avoid list) with the
+          best average overnight move over the last 60 sessions, only if that beats the 0.10% cost
+
+  python3 autopilot/overnight_paper.py buy | sell | stats
 """
-import datetime as dt, json, os, subprocess, sys
+import datetime as dt, json, os, statistics as S, subprocess, sys
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOK = os.path.join(ROOT, "trader", "overnight_paper_state.json")
 CET = ZoneInfo("Europe/Berlin")
-TICKER, SIZE = "EXS1.DE", 1000.0
+ETF, SIZE, PICK_COST = "EXS1.DE", 1000.0, 0.0010
 COSTS = {"no_cost": 0.0, "cost_0.05pct": 0.0005, "cost_0.10pct": 0.0010}
+NEVER = {"NVDA", "NVD.DE"}
 
 
-def quote():
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{TICKER}?range=1d&interval=1m"
+def chart(t, rng="1d", interval="1m"):
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range={rng}&interval={interval}"
     r = subprocess.run(["curl", "-s", "-m", "20", "-A", "Mozilla/5.0", url], capture_output=True, text=True).stdout
-    m = json.loads(r)["chart"]["result"][0]["meta"]
-    t = dt.datetime.fromtimestamp(m["regularMarketTime"], CET)
-    return float(m["regularMarketPrice"]), t
+    return json.loads(r)["chart"]["result"][0]
+
+
+def quote(t):
+    m = chart(t)["meta"]
+    return float(m["regularMarketPrice"]), dt.datetime.fromtimestamp(m["regularMarketTime"], CET)
+
+
+def best_pick():
+    """The stock with the best average overnight move over the last 60 sessions (must beat the cost)."""
+    try:
+        avoid = set(json.load(open(os.path.join(ROOT, "trader", "avoid.json"))).get("avoid", []))
+    except Exception:
+        avoid = set()
+    best = None
+    for y in json.load(open(os.path.join(ROOT, "autopilot", "zerotax_universe.json"))):
+        if y in NEVER or y in avoid or y.split(".")[0] in avoid:
+            continue
+        try:
+            q = chart(y, "6mo", "1d")
+            o = q["indicators"]["quote"][0]
+            rows = [(a, b) for a, b in zip(o["open"], o["close"]) if a and b]
+        except Exception:
+            continue
+        ov = [rows[i][0] / rows[i - 1][1] - 1 for i in range(1, len(rows))][-61:-1]   # skip today's (not closed yet)
+        if len(ov) < 50:
+            continue
+        m = S.mean(ov)
+        if best is None or m > best[1]:
+            best = (y, m)
+    return best if best and best[1] > PICK_COST else None
 
 
 def load():
     try:
-        return json.load(open(BOOK))
+        b = json.load(open(BOOK))
     except Exception:
-        return {"started": dt.date.today().isoformat(), "ticker": TICKER, "size_eur": SIZE, "open": None, "nights": []}
+        b = {}
+    if "tracks" not in b:                                  # new layout (Tue 15 Dec): two tracks
+        b = {"started": b.get("started", dt.date.today().isoformat()), "size_eur": SIZE,
+             "tracks": {"etf": {"open": b.get("open"), "nights": b.get("nights", [])},
+                        "pick": {"open": None, "nights": []}},
+             **({"pushed_working": b["pushed_working"]} if "pushed_working" in b else {})}
+    return b
 
 
 def stats(b):
-    n = b["nights"]
-    out = {"nights": len(n), "open": b["open"]}
-    for k in COSTS:
-        tot = round(sum(x[k] for x in n), 2)
-        out[k] = {"total_eur": tot, "wins": sum(x[k] > 0 for x in n)}
-    if n:
-        out["worst_night_eur"] = min(x["no_cost"] for x in n)
+    out = {}
+    for name, tr in b["tracks"].items():
+        n = tr["nights"]
+        keys = COSTS if name == "etf" else {"no_cost": 0, "net": 0}
+        s = {"nights": len(n), "open": tr["open"]}
+        for k in keys:
+            s[k] = {"total_eur": round(sum(x[k] for x in n), 2), "wins": sum(x[k] > 0 for x in n)}
+        if n:
+            s["worst_night_eur"] = min(x["no_cost"] for x in n)
+        out[name] = s
     return out
 
 
@@ -52,32 +95,48 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "stats"
     b = load()
     now = dt.datetime.now(CET)
+    T = b["tracks"]
     if cmd == "buy":
-        if b["open"]:
-            print("BOT F OVERNIGHT already holding"); return
-        px, t = quote()
+        px, t = quote(ETF)
         if t.date() != now.date() or now.weekday() >= 5:
-            print("BOT F OVERNIGHT market closed today - no buy"); return
-        b["open"] = {"date": now.date().isoformat(), "time": now.strftime("%H:%M"), "price": px}
-        print(f"BOT F OVERNIGHT BOUGHT {TICKER} at {px} (pretend EUR {SIZE:.0f})")
+            print("BOT F market closed today - no buy")
+        else:
+            if not T["etf"]["open"]:
+                T["etf"]["open"] = {"ticker": ETF, "date": now.date().isoformat(), "price": px}
+                print(f"BOT F BOUGHT (etf) {ETF} at {px}")
+            if not T["pick"]["open"]:
+                p = best_pick()
+                if p:
+                    ppx, _ = quote(p[0])
+                    T["pick"]["open"] = {"ticker": p[0], "date": now.date().isoformat(), "price": ppx,
+                                         "avg60_overnight_pct": round(100 * p[1], 3)}
+                    print(f"BOT F BOUGHT (pick) {p[0]} at {ppx} (60-day avg overnight {100 * p[1]:+.2f}%)")
+                else:
+                    print("BOT F pick: no stock beats the 0.10% cost tonight - stays in cash")
     elif cmd == "sell":
-        op = b["open"]
-        if not op:
-            print("BOT F OVERNIGHT nothing held"); return
-        px, t = quote()
-        if t.date() != now.date() or now.weekday() >= 5:
-            print("BOT F OVERNIGHT market closed today - keep holding"); return
-        gross = px / op["price"] - 1
-        night = {"bought": op["date"], "sold": now.date().isoformat(), "entry": op["price"], "exit": px,
-                 "move_pct": round(100 * gross, 3)}
-        for k, c in COSTS.items():
-            night[k] = round(SIZE * (gross - c), 2)
-        b["nights"].append(night)
-        b["open"] = None
+        for name, tr in T.items():
+            op = tr["open"]
+            if not op:
+                continue
+            px, t = quote(op["ticker"])
+            if t.date() != now.date() or now.weekday() >= 5:
+                print(f"BOT F {name}: market closed - keep holding"); continue
+            g = px / op["price"] - 1
+            night = {"ticker": op["ticker"], "bought": op["date"], "sold": now.date().isoformat(),
+                     "entry": op["price"], "exit": px, "move_pct": round(100 * g, 3), "no_cost": round(SIZE * g, 2)}
+            if name == "etf":
+                for k, c in COSTS.items():
+                    night[k] = round(SIZE * (g - c), 2)
+                after = night["cost_0.10pct"]
+            else:
+                night["net"] = after = round(SIZE * (g - PICK_COST), 2)
+            tr["nights"].append(night)
+            tr["open"] = None
+            print(f"BOT F SOLD ({name}) {op['ticker']} {night['move_pct']:+.2f}% = EUR {night['no_cost']:+.2f} "
+                  f"before costs, {after:+.2f} after 0.10%")
         s = stats(b)
-        print(f"BOT F OVERNIGHT SOLD {TICKER} {night['move_pct']:+.2f}% = EUR {night['no_cost']:+.2f} before costs, "
-              f"{night['cost_0.10pct']:+.2f} after 0.10%. Running total after 0.10% costs: "
-              f"EUR {s['cost_0.10pct']['total_eur']:+.2f} over {s['nights']} nights")
+        print(f"BOT F running totals after 0.10% costs: etf EUR {s['etf']['cost_0.10pct']['total_eur']:+.2f} "
+              f"({s['etf']['nights']} nights), pick EUR {s['pick']['net']['total_eur']:+.2f} ({s['pick']['nights']} nights)")
     json.dump(b, open(BOOK, "w"), indent=1)
     print(json.dumps(stats(b)))
 
