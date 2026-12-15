@@ -4,7 +4,10 @@
   "AAOI",
   "ADBE",
   "AMAT",
+  "AMD",
+  "AVGO",
   "BA",
+  "BAC",
   "COIN",
   "COST",
   "CRCL",
@@ -13,17 +16,17 @@
   "CRWV",
   "DASH",
   "DELL",
-  "F",
   "GE",
-  "INTC",
   "IREN",
   "LITE",
   "MRVL",
+  "MU",
   "NKE",
   "NOW",
   "ORCL",
   "PFE",
   "UBER",
+  "VZ",
   "WDC"
  ],
  "news": {
@@ -51,12 +54,36 @@
     "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say"
    }
   ],
+  "AMD": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "AMD Stocks Move Lower After Bank of America Cuts Target to $550"
+   }
+  ],
+  "AVGO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidance"
+   }
+  ],
   "BA": [
    {
     "why": [
      "plunge"
     ],
     "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?"
+   }
+  ],
+  "BAC": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "AMD Stocks Move Lower After Bank of America Cuts Target to $550"
    }
   ],
   "COIN": [
@@ -135,14 +162,6 @@
     "title": "Dell Sinks 11% in a Week as Nvidia Plans to \u201cRetain Ownership\u201d of AI Systems. Time to Buy?"
    }
   ],
-  "F": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "What Is Ford Motor (F) Facing In This New Catalytic Converter Lawsuit?"
-   }
-  ],
   "GE": [
    {
     "why": [
@@ -155,14 +174,6 @@
      "plunge"
     ],
     "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
-   }
-  ],
-  "INTC": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity"
    }
   ],
   "IREN": [
@@ -187,6 +198,14 @@
      "downgrade"
     ],
     "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
+   }
+  ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Micron Stocks Rise 2.23% as Chipmakers Rebound Ahead of Thursday's Earnings Report"
    }
   ],
   "NKE": [
@@ -237,6 +256,12 @@
      "earnings"
     ],
     "title": "Pfizer stock falls slightly as 2027 profit guidance misses expectations"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Pfizer Stocks Fall 3.25% After 2027 Guidance Points to Lower Revenue and Earnings"
    }
   ],
   "UBER": [
@@ -245,6 +270,14 @@
      "downgrade"
     ],
     "title": "After Four Downgrades in a Week, Jefferies Still Sees 49% Upside in Uber"
+   }
+  ],
+  "VZ": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Verizon Stocks Move Lower After Wolfe Research Downgrades to Underperform"
    }
   ],
   "WDC": [
