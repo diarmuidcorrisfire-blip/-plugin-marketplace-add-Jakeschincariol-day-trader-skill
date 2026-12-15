@@ -2,6 +2,15 @@
 
 One entry per trading day, newest first.
 
+## Tue 15 Dec 2026
+
+🚫 **ENRd_EQ** keeps losing (1/4 wins, -15.07 €, Bot A, Bot B (old), Bot D) - every bot skips it for 5 days.
+🚫 **EOANd_EQ** keeps losing (1/3 wins, -8.71 €, Bot A, Bot B (old), Bot D) - every bot skips it for 5 days.
+⭐ **BASd_EQ** keeps winning (3/3 wins, +4.28 €, Bot A, Bot B, Bot E) - every bot looks at it first for 5 days.
+
+Active shared rules: 4 avoid, 2 favourites, 2 bad hours (8 total).
+Scoreboard (last 30 days, real + pretend): Bot C +12.15 € (6/6); Bot B +6.19 € (10/15); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B (old) -5.21 € (4/8); Bot A -12.80 € (11/24); Bot D -13.67 € (8/22)
+
 ## Mon 14 Dec 2026
 
 🎯 **Bot A**'s lower-odds trades lost (8/16 wins, -2.72 €) - it now needs better odds: EU 0.64→0.66.
