@@ -361,6 +361,15 @@
    "proceeds_eur": 1001.0,
    "profit_after_fees_eur": 1.0,
    "note": "user's quick trade; guard wrongly summed 3 buys (-1999), corrected from order history"
+  },
+  {
+   "ticker": "EOANd_EQ",
+   "name": "E.ON",
+   "opened": "2026-12-15T14:55:47.345+02:00",
+   "closed": "2026-12-15T12:58:25.000Z",
+   "cost_eur": 1000.0,
+   "proceeds_eur": 1000.27,
+   "profit_after_fees_eur": 0.27
   }
  ]
 }

@@ -171,15 +171,6 @@
    "cost_eur": 8.16,
    "profit_alert": false,
    "loss_alert": false
-  },
-  "EOANd_EQ": {
-   "name": "E.ON",
-   "since": "2026-12-15T14:55:47.345+02:00",
-   "qty": 53.02226935,
-   "avg": 18.86,
-   "cost_eur": 1000.0,
-   "profit_alert": false,
-   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
