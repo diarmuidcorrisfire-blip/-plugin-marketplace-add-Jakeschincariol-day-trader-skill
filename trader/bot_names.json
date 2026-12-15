@@ -68,6 +68,7 @@
   "bot_a_opening_hour": "user Dec 8: switched on Bot A's opening-hour rule - EU entries 09:15-10:30 CET only.",
   "bot_a_max_loss": "user Dec 8: Bot A max loss per trade EUR 7 (was EUR 10).",
   "nvda_sell_if_no_10q": "CANCELLED. Thu 10 Dec 2026: the user says 'Do not touch Nvidia. I'm happy enough with leaving it.' Never sell or trade NVDA; the user decides.",
-  "count_all_sold": "Mon 14 Dec: the user sold ASML (-4.38) because it was stuck too long: 'count them as losses, count every trade I've done that's sold, and keep going with the bots'. Weekly report counts every closed trade (user's and bots') at its real result."
+  "count_all_sold": "Mon 14 Dec: the user sold ASML (-4.38) because it was stuck too long: 'count them as losses, count every trade I've done that's sold, and keep going with the bots'. Weekly report counts every closed trade (user's and bots') at its real result.",
+  "alert_wording": "User Tue 15 Dec: profit alerts in terms of what they bought, not the share price. Say e.g. 'Your EUR 1,000 of ASML is now worth EUR 1,000.42 (+EUR 0.42)'. Don't lead with the per-share price."
  }
 }
