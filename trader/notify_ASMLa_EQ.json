@@ -5,6 +5,9 @@
  ],
  "active": true,
  "note": "user Tue 15 Dec ~14:20 CET: 'Send me a notification when asml goes into profit' (new position 0.8317 @ 1202.40, cost EUR 1000) -> one push the first time it is above EUR 0 profit. Notify only, never sell.",
- "fired": [],
- "previous": "Fri 11 Dec alert fired at 1168.10; that position was sold +EUR 0.26"
+ "fired": [
+  0
+ ],
+ "previous": "Fri 11 Dec alert fired at 1168.10; that position was sold +EUR 0.26",
+ "fired_at": "Tue 15 Dec 1203.50 +EUR 0.42"
 }
