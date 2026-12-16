@@ -180,6 +180,15 @@
    "cost_eur": 1003.74,
    "profit_alert": false,
    "loss_alert": true
+  },
+  "NVDA_US_EQ": {
+   "name": "Nvidia",
+   "since": "2026-09-01T16:30:03.000+03:00",
+   "qty": 55.68614383,
+   "avg": 162.54510328,
+   "cost_eur": 8280.86,
+   "profit_alert": false,
+   "loss_alert": true
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
