@@ -2,8 +2,8 @@
  "date": "2026-12-16",
  "avoid": [
   "AAOI",
+  "ADBE",
   "ARM",
-  "BAC",
   "CAT",
   "CRCL",
   "CRDO",
@@ -17,14 +17,14 @@
   "GOOGL",
   "LITE",
   "MRVL",
+  "MS",
   "MSTR",
-  "MU",
   "NKE",
   "NOW",
   "ORCL",
   "PFE",
   "SPCX",
-  "TSLA",
+  "STX",
   "UBER",
   "UNH",
   "VZ",
@@ -39,20 +39,20 @@
     "title": "Applied Optoelectronics Sinks 8% Despite Piper Sandler\u2019s David O\u2019Connor Saying the Stock \u2018Discounts Too Much\u2019 at Current Levels"
    }
   ],
+  "ADBE": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls"
+   }
+  ],
   "ARM": [
    {
     "why": [
      "plunge"
     ],
     "title": "Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?"
-   }
-  ],
-  "BAC": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "AMD Stocks Move Lower After Bank of America Cuts Target to $550"
    }
   ],
   "CAT": [
@@ -86,6 +86,12 @@
    }
   ],
   "CRM": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls"
+   },
    {
     "why": [
      "downgrade"
@@ -177,20 +183,20 @@
     "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
    }
   ],
+  "MS": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views"
+   }
+  ],
   "MSTR": [
    {
     "why": [
      "plunge"
     ],
     "title": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: \u2018We Did Over-Issue\u2019"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "\u2018The Market Is Often Wrong,\u2019 Says Elon Musk About Memory Makers\u2019 Valuations. Micron Just Rose 7% Ahead of Its Earnings Report"
    }
   ],
   "NKE": [
@@ -217,12 +223,6 @@
      "plunge"
     ],
     "title": "Nike Stock Faces Crucial Earnings Test After 46% Plunge"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Countdown to Nike (NKE) Q2 Earnings: Wall Street Forecasts for Key Metrics"
    }
   ],
   "NOW": [
@@ -239,12 +239,6 @@
      "plunge"
     ],
     "title": "Buy Oracle Under $110: After a 9% Surge, a $638B Backlog Says the 50% Crash Is Over"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "ETFs in Focus as Oracle Jumps 10% Following Q2 Earnings Beat"
    }
   ],
   "PFE": [
@@ -275,12 +269,12 @@
     "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
    }
   ],
-  "TSLA": [
+  "STX": [
    {
     "why": [
      "plunge"
     ],
-    "title": "\u2018More Fake News\u2019: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn"
+    "title": "Seagate Stock Plunges 52% in 6 Months: How Should Investors Play Now?"
    }
   ],
   "UBER": [

@@ -1247,10 +1247,8 @@
    "closed": "2026-12-15 11:25",
    "pnl_eur": -0.772,
    "r": -1.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-16",
    "ticker": "HNR1d_EQ",
@@ -1268,8 +1266,15 @@
     "sessions": 59,
     "avg_eur": 0.05
    },
-   "chg_pct": 0.28
+   "chg_pct": 0.28,
+   "source": "live",
+   "exit": 289.0,
+   "why": "close",
+   "closed": "2026-12-16 16:58",
+   "pnl_eur": -0.024,
+   "r": -0.05
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
