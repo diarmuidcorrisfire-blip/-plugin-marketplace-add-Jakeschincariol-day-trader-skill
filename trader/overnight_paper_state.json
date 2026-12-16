@@ -3,7 +3,11 @@
  "size_eur": 1000.0,
  "tracks": {
   "etf": {
-   "open": null,
+   "open": {
+    "ticker": "EXS1.DE",
+    "date": "2026-12-16",
+    "price": 204.4
+   },
    "nights": [
     {
      "ticker": "EXS1.DE",
@@ -19,7 +23,12 @@
    ]
   },
   "pick": {
-   "open": null,
+   "open": {
+    "ticker": "HEI.DE",
+    "date": "2026-12-16",
+    "price": 167.15,
+    "avg60_overnight_pct": 0.278
+   },
    "nights": [
     {
      "ticker": "HEI.DE",
