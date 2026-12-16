@@ -2,11 +2,9 @@
  "date": "2026-12-16",
  "avoid": [
   "AAOI",
-  "AMD",
   "ARM",
   "BAC",
   "CAT",
-  "COIN",
   "CRCL",
   "CRDO",
   "CRM",
@@ -15,14 +13,17 @@
   "CVX",
   "DELL",
   "GE",
+  "GOOG",
+  "GOOGL",
   "LITE",
   "MRVL",
-  "MSFT",
   "MSTR",
+  "MU",
   "NKE",
   "NOW",
   "ORCL",
   "PFE",
+  "SPCX",
   "TSLA",
   "UBER",
   "UNH",
@@ -36,14 +37,6 @@
      "plunge"
     ],
     "title": "Applied Optoelectronics Sinks 8% Despite Piper Sandler\u2019s David O\u2019Connor Saying the Stock \u2018Discounts Too Much\u2019 at Current Levels"
-   }
-  ],
-  "AMD": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "AMD Stocks Move Lower After Bank of America Cuts Target to $550"
    }
   ],
   "ARM": [
@@ -68,14 +61,6 @@
      "plunge"
     ],
     "title": "Caterpillar Sinks 12% in a Month as Its Nscale Exposure \u201cCould Be Billions,\u201d per Barclays. Time to Load Up?"
-   }
-  ],
-  "COIN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations"
    }
   ],
   "CRCL": [
@@ -160,6 +145,22 @@
     "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?"
    }
   ],
+  "GOOG": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
+   }
+  ],
+  "GOOGL": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
+   }
+  ],
   "LITE": [
    {
     "why": [
@@ -176,20 +177,20 @@
     "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
    }
   ],
-  "MSFT": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?"
-   }
-  ],
   "MSTR": [
    {
     "why": [
      "plunge"
     ],
     "title": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: \u2018We Did Over-Issue\u2019"
+   }
+  ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "\u2018The Market Is Often Wrong,\u2019 Says Elon Musk About Memory Makers\u2019 Valuations. Micron Just Rose 7% Ahead of Its Earnings Report"
    }
   ],
   "NKE": [
@@ -238,6 +239,12 @@
      "plunge"
     ],
     "title": "Buy Oracle Under $110: After a 9% Surge, a $638B Backlog Says the 50% Crash Is Over"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "ETFs in Focus as Oracle Jumps 10% Following Q2 Earnings Beat"
    }
   ],
   "PFE": [
@@ -252,6 +259,20 @@
      "earnings"
     ],
     "title": "Pfizer Stocks Fall 3.25% After 2027 Guidance Points to Lower Revenue and Earnings"
+   }
+  ],
+  "SPCX": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Dem Lawmakers Want to Freeze Govt. Funding For SpaceX to Conduct a Ukraine Starlink Probe. Its Stock is Climbing Anyway."
+   },
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
    }
   ],
   "TSLA": [
