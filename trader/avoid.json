@@ -6,6 +6,7 @@
   "ADBE",
   "APP",
   "ARM",
+  "AVGO",
   "CAT",
   "COIN",
   "COST",
@@ -14,11 +15,11 @@
   "CRM",
   "CRWD",
   "CVX",
-  "DELL",
   "GE",
   "LITE",
   "MS",
   "MSTR",
+  "MU",
   "NKE",
   "NOW",
   "PFE",
@@ -80,6 +81,14 @@
      "plunge"
     ],
     "title": "Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?"
+   }
+  ],
+  "AVGO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally."
    }
   ],
   "CAT": [
@@ -159,14 +168,6 @@
     "title": "Chevron Is Up 28% in a Year. J.P. Morgan Just Cut Its Target But Still Sees Another 16%"
    }
   ],
-  "DELL": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Dell Technologies (DELL): AI Server Sales Double as Full-Year Revenue Guidance Boosted by $25 Billion"
-   }
-  ],
   "GE": [
    {
     "why": [
@@ -203,6 +204,14 @@
      "plunge"
     ],
     "title": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: \u2018We Did Over-Issue\u2019"
+   }
+  ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Is Micron the Best High-Growth Memory Chip Stock as Q1 Earnings Approach?"
    }
   ],
   "NKE": [
