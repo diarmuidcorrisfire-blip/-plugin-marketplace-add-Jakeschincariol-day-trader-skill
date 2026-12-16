@@ -2,6 +2,15 @@
 
 One entry per trading day, newest first.
 
+## Wed 16 Dec 2026
+
+🚫 **SAPd_EQ** keeps losing (1/3 wins, -6.44 €, Bot A, Bot C, Bot D (old)) - every bot skips it for 5 days.
+⏰ Entries at **12:00-12:59 CET** (EU) keep losing (1/5 wins, -9.22 €) - no new trades in that hour for 5 days.
+🎯 **Bot A**'s lower-odds trades lost (8/16 wins, -2.72 €) - it now needs better odds: EU 0.64→0.66.
+
+Active shared rules: 4 avoid, 2 favourites, 1 bad hours (7 total).
+Scoreboard (last 30 days, real + pretend): Bot C +12.15 € (6/6); Bot B +6.19 € (10/15); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B (old) -5.21 € (4/8); Bot A -12.80 € (11/24); Bot D -16.78 € (8/23)
+
 ## Tue 15 Dec 2026
 
 🚫 **ENRd_EQ** keeps losing (1/4 wins, -15.07 €, Bot A, Bot B (old), Bot D) - every bot skips it for 5 days.
@@ -62,3 +71,5 @@ Scoreboard (last 30 days, real + pretend): Bot C +5.94 € (4/4); Bot A +4.20 �
 
 
 _Reviewed Mon 14 Dec: the Bot A odds raise (0.64→0.66) was undone. It reused Friday's exact evidence (8/16, −2.72 €); Bot A made no trades today, so there was nothing new to learn from. Bot A stays at 0.64 plus the new 1.5× reward:risk rule._
+
+_Reviewed Wed 16 Dec: the Bot A odds raise (0.64→0.66) was undone again. Same old evidence (8/16, −2.72 €), and Bot A made no trades today. SAP and the 12:00 hour are back on the avoid list for caution (old evidence, but avoiding only lowers risk)._
