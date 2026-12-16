@@ -2,26 +2,25 @@
  "date": "2026-12-16",
  "avoid": [
   "AAOI",
+  "ACN",
   "ADBE",
+  "APP",
   "ARM",
   "CAT",
+  "COST",
   "CRCL",
   "CRDO",
   "CRM",
   "CRWD",
-  "CRWV",
   "CVX",
   "DELL",
   "GE",
-  "GOOG",
-  "GOOGL",
   "LITE",
   "MRVL",
   "MS",
   "MSTR",
   "NKE",
   "NOW",
-  "ORCL",
   "PFE",
   "SPCX",
   "STX",
@@ -39,12 +38,34 @@
     "title": "Applied Optoelectronics Sinks 8% Despite Piper Sandler\u2019s David O\u2019Connor Saying the Stock \u2018Discounts Too Much\u2019 at Current Levels"
    }
   ],
+  "ACN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Accenture Seen Posting Inline Q1 Results, Reaffirming Fiscal 2027 Guidance, RBC Says"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Accenture to Report Q1 Earnings: Here's What Investors Should Know"
+   }
+  ],
   "ADBE": [
    {
     "why": [
      "downgrade"
     ],
     "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls"
+   }
+  ],
+  "APP": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "AppLovin (APP) Posts Strong Q3 2026 Results And Expands $3.6 Billion Buyback"
    }
   ],
   "ARM": [
@@ -61,6 +82,14 @@
      "plunge"
     ],
     "title": "Caterpillar Sinks 12% in a Month as Its Nscale Exposure \u201cCould Be Billions,\u201d per Barclays. Time to Load Up?"
+   }
+  ],
+  "COST": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report"
    }
   ],
   "CRCL": [
@@ -94,15 +123,9 @@
    },
    {
     "why": [
-     "downgrade"
+     "earnings"
     ],
-    "title": "Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
+    "title": "Salesforce (CRM) Stock Fair Value Falls As Soft Guidance And M And A Risks Weigh"
    }
   ],
   "CRWD": [
@@ -111,14 +134,6 @@
      "plunge"
     ],
     "title": "Zscaler Sinks 10% in a Week as Michael Burry Warns CrowdStrike\u2019s Model Is \u201cVulnerable as AI Iterates\u201d"
-   }
-  ],
-  "CRWV": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Opinion: Neoclouds \u201cAre Going to Default Next Year,\u201d per Ed Elson. CoreWeave\u2019s Shareholders Stand Behind Its Bondholders"
    }
   ],
   "CVX": [
@@ -135,12 +150,6 @@
      "earnings"
     ],
     "title": "Dell Technologies (DELL): AI Server Sales Double as Full-Year Revenue Guidance Boosted by $25 Billion"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Dell Sinks 11% in a Week as Nvidia Plans to \u201cRetain Ownership\u201d of AI Systems. Time to Buy?"
    }
   ],
   "GE": [
@@ -149,22 +158,6 @@
      "plunge"
     ],
     "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?"
-   }
-  ],
-  "GOOG": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
-   }
-  ],
-  "GOOGL": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
    }
   ],
   "LITE": [
@@ -196,6 +189,12 @@
     "why": [
      "plunge"
     ],
+    "title": "Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a \u201cDouble Whammy\u201d"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: \u2018We Did Over-Issue\u2019"
    }
   ],
@@ -217,12 +216,6 @@
      "earnings"
     ],
     "title": "Nike Expected to Meet Lowered Q2 Earnings Projections"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Nike Stock Faces Crucial Earnings Test After 46% Plunge"
    }
   ],
   "NOW": [
@@ -231,14 +224,6 @@
      "plunge"
     ],
     "title": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
-   }
-  ],
-  "ORCL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Buy Oracle Under $110: After a 9% Surge, a $638B Backlog Says the 50% Crash Is Over"
    }
   ],
   "PFE": [
