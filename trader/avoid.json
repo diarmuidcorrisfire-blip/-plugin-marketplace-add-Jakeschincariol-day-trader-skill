@@ -14,12 +14,9 @@
   "GE",
   "LITE",
   "MRVL",
-  "MSFT",
   "MSTR",
-  "MU",
   "NKE",
   "NOW",
-  "ORCL",
   "PFE",
   "UBER",
   "UNH",
@@ -137,28 +134,12 @@
     "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
    }
   ],
-  "MSFT": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone"
-   }
-  ],
   "MSTR": [
    {
     "why": [
      "plunge"
     ],
     "title": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: \u2018We Did Over-Issue\u2019"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Micron Stocks Rise 2.23% as Chipmakers Rebound Ahead of Thursday's Earnings Report"
    }
   ],
   "NKE": [
@@ -199,20 +180,6 @@
      "plunge"
     ],
     "title": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Class Action Lawsuit Could Be A Big Test For ServiceNow Stock (NOW)"
-   }
-  ],
-  "ORCL": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Oracle (ORCL) Stock Jumps As Q2 Results Clash With CapEx Risk"
    }
   ],
   "PFE": [
