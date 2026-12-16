@@ -1,31 +1,29 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "avoid": [
   "AAOI",
-  "ADBE",
-  "AMAT",
   "AMD",
   "AVGO",
   "BA",
   "BAC",
   "COIN",
-  "COST",
   "CRCL",
   "CRDO",
   "CRM",
   "CRWV",
-  "DASH",
   "DELL",
   "GE",
-  "IREN",
   "LITE",
   "MRVL",
+  "MSFT",
+  "MSTR",
   "MU",
   "NKE",
   "NOW",
   "ORCL",
   "PFE",
   "UBER",
+  "UNH",
   "VZ",
   "WDC"
  ],
@@ -36,22 +34,6 @@
      "plunge"
     ],
     "title": "Applied Optoelectronics Sinks 8% Despite Piper Sandler\u2019s David O\u2019Connor Saying the Stock \u2018Discounts Too Much\u2019 at Current Levels"
-   }
-  ],
-  "ADBE": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Should You Hold or Fold Adobe Stock Post Q4 Earnings Beat?"
-   }
-  ],
-  "AMAT": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say"
    }
   ],
   "AMD": [
@@ -94,14 +76,6 @@
     "title": "Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations"
    }
   ],
-  "COST": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Costco Stocks Move Lower After Jefferies Downgrade to Hold"
-   }
-  ],
   "CRCL": [
    {
     "why": [
@@ -132,20 +106,6 @@
      "risk"
     ],
     "title": "Opinion: Neoclouds \u201cAre Going to Default Next Year,\u201d per Ed Elson. CoreWeave\u2019s Shareholders Stand Behind Its Bondholders"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity"
-   }
-  ],
-  "DASH": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "DoorDash is sued over AI-assisted cyberattack"
    }
   ],
   "DELL": [
@@ -168,20 +128,6 @@
      "plunge"
     ],
     "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Boeing and GE Aerospace Shares Tumble as 777X Engine Fix Fails Critical Test"
-   }
-  ],
-  "IREN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "IREN Sinks 12% on Broadcom\u2019s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse"
    }
   ],
   "LITE": [
@@ -198,6 +144,22 @@
      "downgrade"
     ],
     "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
+   }
+  ],
+  "MSFT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone"
+   }
+  ],
+  "MSTR": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: \u2018We Did Over-Issue\u2019"
    }
   ],
   "MU": [
@@ -257,9 +219,15 @@
   "ORCL": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Oracle Keeps Delivering Results Despite Stock Price Plunge, UBS Says"
+    "title": "Oracle (ORCL) Stock Jumps As Q2 Results Clash With CapEx Risk"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Stock Market Today, Dec. 15: Oracle Jumps on Strong Fiscal Q2 Results and Raised Guidance"
    }
   ],
   "PFE": [
@@ -267,7 +235,7 @@
     "why": [
      "earnings"
     ],
-    "title": "Pfizer stock falls slightly as 2027 profit guidance misses expectations"
+    "title": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates"
    },
    {
     "why": [
@@ -282,6 +250,14 @@
      "downgrade"
     ],
     "title": "After Four Downgrades in a Week, Jefferies Still Sees 49% Upside in Uber"
+   }
+  ],
+  "UNH": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "UnitedHealth\u2019s 2027 Profit View Tops Estimates by a Hair"
    }
   ],
   "VZ": [
