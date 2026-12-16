@@ -7,6 +7,7 @@
   "APP",
   "ARM",
   "CAT",
+  "COIN",
   "COST",
   "CRCL",
   "CRDO",
@@ -16,7 +17,6 @@
   "DELL",
   "GE",
   "LITE",
-  "MRVL",
   "MS",
   "MSTR",
   "NKE",
@@ -82,6 +82,15 @@
      "plunge"
     ],
     "title": "Caterpillar Sinks 12% in a Month as Its Nscale Exposure \u201cCould Be Billions,\u201d per Barclays. Time to Load Up?"
+   }
+  ],
+  "COIN": [
+   {
+    "why": [
+     "plunge",
+     "risk"
+    ],
+    "title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think \u201cBitcoin Can Be Hacked\u201d"
    }
   ],
   "COST": [
@@ -161,14 +170,6 @@
    }
   ],
   "LITE": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
-   }
-  ],
-  "MRVL": [
    {
     "why": [
      "downgrade"
