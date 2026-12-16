@@ -10,14 +10,18 @@
   "CRCL",
   "CRDO",
   "CRM",
+  "CRWD",
   "CRWV",
+  "CVX",
   "DELL",
   "GE",
   "LITE",
   "MRVL",
+  "MSFT",
   "MSTR",
   "NKE",
   "NOW",
+  "ORCL",
   "PFE",
   "TSLA",
   "UBER",
@@ -99,9 +103,23 @@
   "CRM": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software"
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
+   }
+  ],
+  "CRWD": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Zscaler Sinks 10% in a Week as Michael Burry Warns CrowdStrike\u2019s Model Is \u201cVulnerable as AI Iterates\u201d"
    }
   ],
   "CRWV": [
@@ -110,6 +128,14 @@
      "risk"
     ],
     "title": "Opinion: Neoclouds \u201cAre Going to Default Next Year,\u201d per Ed Elson. CoreWeave\u2019s Shareholders Stand Behind Its Bondholders"
+   }
+  ],
+  "CVX": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Chevron Is Up 28% in a Year. J.P. Morgan Just Cut Its Target But Still Sees Another 16%"
    }
   ],
   "DELL": [
@@ -148,6 +174,14 @@
      "downgrade"
     ],
     "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
+   }
+  ],
+  "MSFT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?"
    }
   ],
   "MSTR": [
@@ -196,6 +230,14 @@
      "plunge"
     ],
     "title": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
+   }
+  ],
+  "ORCL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Buy Oracle Under $110: After a 9% Surge, a $638B Backlog Says the 50% Crash Is Over"
    }
   ],
   "PFE": [
