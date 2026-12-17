@@ -2,9 +2,9 @@
  "date": "2026-12-17",
  "avoid": [
   "AAOI",
-  "AAPL",
   "ACN",
   "ADBE",
+  "AMGN",
   "APP",
   "ARM",
   "BAC",
@@ -22,7 +22,6 @@
   "NOW",
   "PFE",
   "SBUX",
-  "SPCX",
   "TSLA"
  ],
  "news": {
@@ -34,15 +33,25 @@
     "title": "Applied Optoelectronics Sinks 10% in a Week: \u201cHow You Finance Growth Matters Just as Much as Underlying Demand\u201d"
    }
   ],
-  "AAPL": [
+  "ACN": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Apple Stock Sinks to Its Lowest Since September"
-   }
-  ],
-  "ACN": [
+    "title": "Accenture (ACN) Q1 2027 Earnings Call Transcript"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Accenture plc Q1 2027 Earnings Call Summary"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Accenture's Q1 Earnings Beat Estimates, Revenues Increase 3.7% Y/Y"
+   },
    {
     "why": [
      "earnings"
@@ -66,18 +75,6 @@
      "earnings"
     ],
     "title": "Accenture (ACN) Q1 Earnings and Revenues Surpass Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture tops Q1 estimates, shares rise on strong results"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture: Fiscal Q1 Earnings Snapshot"
    }
   ],
   "ADBE": [
@@ -88,7 +85,21 @@
     "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls"
    }
   ],
+  "AMGN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Is Amgen (AMGN) Fully Valued Following Its Dividend Rise And Higher Guidance?"
+   }
+  ],
   "APP": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "APP Stock Sinks 36% in a Year: Buy, Hold or Sell the Stock?"
+   },
    {
     "why": [
      "earnings"
@@ -246,14 +257,6 @@
      "plunge"
     ],
     "title": "Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know"
-   }
-  ],
-  "SPCX": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Musk Tells ARK Bulls to Assume \u201cFailure Is the Default Outcome.\u201d ARK Sees SpaceX Winning AI Anyway"
    }
   ],
   "TSLA": [
