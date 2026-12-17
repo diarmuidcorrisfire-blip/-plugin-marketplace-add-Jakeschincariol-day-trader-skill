@@ -1,6 +1,7 @@
 {
  "date": "2026-12-17",
  "avoid": [
+  "AAPL",
   "ACN",
   "ADBE",
   "APP",
@@ -17,6 +18,7 @@
   "GEV",
   "MS",
   "MSTR",
+  "MU",
   "NFLX",
   "NKE",
   "NOW",
@@ -26,6 +28,14 @@
   "STX"
  ],
  "news": {
+  "AAPL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Apple Stock Sinks to Its Lowest Since September"
+   }
+  ],
   "ACN": [
    {
     "why": [
@@ -56,12 +66,6 @@
      "earnings"
     ],
     "title": "Accenture Seen Posting Inline Q1 Results, Reaffirming Fiscal 2027 Guidance, RBC Says"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture to Report Q1 Earnings: Here's What Investors Should Know"
    }
   ],
   "ADBE": [
@@ -203,6 +207,21 @@
     "title": "Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a \u201cDouble Whammy\u201d"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "downgrade",
+     "earnings"
+    ],
+    "title": "Wells Fargo downgrades Micron to Equal Weight ahead of earnings report"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls"
+   }
+  ],
   "NFLX": [
    {
     "why": [
@@ -244,6 +263,12 @@
    }
   ],
   "SPCX": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Musk Tells ARK Bulls to Assume \u201cFailure Is the Default Outcome.\u201d ARK Sees SpaceX Winning AI Anyway"
+   },
    {
     "why": [
      "plunge"

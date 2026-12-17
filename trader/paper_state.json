@@ -1273,10 +1273,8 @@
    "closed": "2026-12-16 16:58",
    "pnl_eur": -0.024,
    "r": -0.05
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-17",
    "ticker": "RWEd_EQ",
@@ -1294,8 +1292,15 @@
     "sessions": 59,
     "avg_eur": 0.045
    },
-   "chg_pct": 1.66
+   "chg_pct": 1.66,
+   "source": "live",
+   "exit": 58.46,
+   "why": "stop",
+   "closed": "2026-12-17 15:05",
+   "pnl_eur": -0.861,
+   "r": -1.0
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
