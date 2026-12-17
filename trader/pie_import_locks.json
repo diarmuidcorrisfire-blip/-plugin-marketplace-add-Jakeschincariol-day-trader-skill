@@ -1,0 +1,30 @@
+{
+ "AMC_US_EQ": {
+  "order_id": 62051864274,
+  "qty": 20.0,
+  "limit": 10.59,
+  "price_at_lock": 3.53,
+  "why": "user 17 Dec: lock shares out of the Daily Dividends pie import; cancel after"
+ },
+ "DBKd_EQ": {
+  "order_id": 62051864296,
+  "qty": 157.76315373,
+  "limit": 57.37,
+  "price_at_lock": 28.683,
+  "why": "user 17 Dec: lock shares out of the Daily Dividends pie import; cancel after"
+ },
+ "NVDA_US_EQ": {
+  "order_id": 62051864317,
+  "qty": 54.71543278,
+  "limit": 258.32,
+  "price_at_lock": 129.16,
+  "why": "user 17 Dec: lock shares out of the Daily Dividends pie import; cancel after"
+ },
+ "MCD_US_EQ": {
+  "order_id": 62051864350,
+  "qty": 0.01926753,
+  "limit": 551.6,
+  "price_at_lock": 275.8,
+  "why": "user 17 Dec: lock shares out of the Daily Dividends pie import; cancel after"
+ }
+}
