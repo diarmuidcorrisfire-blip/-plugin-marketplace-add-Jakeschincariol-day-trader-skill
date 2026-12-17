@@ -1,6 +1,7 @@
 {
  "date": "2026-12-17",
  "avoid": [
+  "AAOI",
   "AAPL",
   "ACN",
   "ADBE",
@@ -9,13 +10,12 @@
   "BAC",
   "COIN",
   "COST",
-  "CRCL",
   "CRM",
   "CRWD",
+  "DIS",
   "GE",
   "GEV",
   "MS",
-  "MSTR",
   "MU",
   "NFLX",
   "NKE",
@@ -23,10 +23,17 @@
   "PFE",
   "SBUX",
   "SPCX",
-  "STX",
   "TSLA"
  ],
  "news": {
+  "AAOI": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Applied Optoelectronics Sinks 10% in a Week: \u201cHow You Finance Growth Matters Just as Much as Underlying Demand\u201d"
+   }
+  ],
   "AAPL": [
    {
     "why": [
@@ -36,6 +43,12 @@
    }
   ],
   "ACN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "What Accenture (ACN) Said on Its Q1 Earnings Call"
+   },
    {
     "why": [
      "earnings"
@@ -65,12 +78,6 @@
      "earnings"
     ],
     "title": "Accenture: Fiscal Q1 Earnings Snapshot"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture Reports First-Quarter Fiscal 2027 Results"
    }
   ],
   "ADBE": [
@@ -82,6 +89,12 @@
    }
   ],
   "APP": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Gaming Softness and Guidance Miss Weighed on AppLovin Corp. (APP)"
+   },
    {
     "why": [
      "earnings"
@@ -111,13 +124,6 @@
      "plunge"
     ],
     "title": "Coinbase Sinks 19% in a Week to a 52-Week Low as Bitcoin Slides. Dead Money, or Due for a Bounce?"
-   },
-   {
-    "why": [
-     "plunge",
-     "risk"
-    ],
-    "title": "Coinbase Sinks 5% as Bitcoin Slides: Cramer Says Bears Think \u201cBitcoin Can Be Hacked\u201d"
    }
   ],
   "COST": [
@@ -126,14 +132,6 @@
      "earnings"
     ],
     "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report"
-   }
-  ],
-  "CRCL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Circle Sinks 12% in a Week to a New 52-Week Low. Is the Selling Overdone?"
    }
   ],
   "CRM": [
@@ -156,6 +154,14 @@
      "plunge"
     ],
     "title": "Zscaler Sinks 10% in a Week as Michael Burry Warns CrowdStrike\u2019s Model Is \u201cVulnerable as AI Iterates\u201d"
+   }
+  ],
+  "DIS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Disney (DIS) Up 3.2% Since Last Earnings Report: Can It Continue?"
    }
   ],
   "GE": [
@@ -188,23 +194,21 @@
     "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views"
    }
   ],
-  "MSTR": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a \u201cDouble Whammy\u201d"
-   }
-  ],
   "MU": [
    {
     "why": [
      "downgrade"
     ],
-    "title": "Micron downgraded, Dollar General upgraded: Wall Street's top analyst calls"
+    "title": "Wells Fargo\u2019s Joe Quatrochi Just Downgraded Micron and Slashed Its Target to $860. The Stock Is Climbing 4% Anyway on a $600 Million Wolfspe"
    }
   ],
   "NFLX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Barron\u2019s Says Netflix\u2019s 55% Plunge Is a Buying Opportunity. Is It Right?"
+   },
    {
     "why": [
      "plunge"
@@ -250,14 +254,6 @@
      "risk"
     ],
     "title": "Musk Tells ARK Bulls to Assume \u201cFailure Is the Default Outcome.\u201d ARK Sees SpaceX Winning AI Anyway"
-   }
-  ],
-  "STX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Seagate Stock Plunges 52% in 6 Months: How Should Investors Play Now?"
    }
   ],
   "TSLA": [
