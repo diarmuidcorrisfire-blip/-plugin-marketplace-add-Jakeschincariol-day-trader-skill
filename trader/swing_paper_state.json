@@ -1,27 +1,27 @@
 {
  "open": [
   {
-   "yahoo": "ADS.DE",
-   "ticker": "ADSd_EQ",
-   "date": "2026-12-10",
-   "entry": 164.95,
-   "rsi": 7.1,
+   "yahoo": "ZAL.DE",
+   "ticker": "ZALd_EQ",
+   "date": "2026-12-17",
+   "entry": 26.09,
+   "rsi": 3.1,
    "eur": 43.333333333333336
   },
   {
-   "yahoo": "ALV.DE",
-   "ticker": "ALVd_EQ",
-   "date": "2026-12-11",
-   "entry": 451.9,
-   "rsi": 13.1,
+   "yahoo": "HEN3.DE",
+   "ticker": "HEN3d_EQ",
+   "date": "2026-12-17",
+   "entry": 85.7,
+   "rsi": 3.6,
    "eur": 43.333333333333336
   },
   {
-   "yahoo": "DHL.DE",
-   "ticker": "DPWd_EQ",
-   "date": "2026-12-14",
-   "entry": 57.12,
-   "rsi": 11.1,
+   "yahoo": "EOAN.DE",
+   "ticker": "EOANd_EQ",
+   "date": "2026-12-17",
+   "entry": 18.645,
+   "rsi": 10.2,
    "eur": 43.333333333333336
   }
  ],
@@ -51,6 +51,45 @@
    "days": 2,
    "ret_pct": 1.31,
    "pnl_eur": 0.57
+  },
+  {
+   "yahoo": "ADS.DE",
+   "ticker": "ADSd_EQ",
+   "date": "2026-12-10",
+   "entry": 164.95,
+   "rsi": 7.1,
+   "eur": 43.333333333333336,
+   "exit": 157.8,
+   "exit_date": "2026-12-17",
+   "days": 5,
+   "ret_pct": -4.33,
+   "pnl_eur": -1.88
+  },
+  {
+   "yahoo": "ALV.DE",
+   "ticker": "ALVd_EQ",
+   "date": "2026-12-11",
+   "entry": 451.9,
+   "rsi": 13.1,
+   "eur": 43.333333333333336,
+   "exit": 454.0,
+   "exit_date": "2026-12-17",
+   "days": 4,
+   "ret_pct": 0.46,
+   "pnl_eur": 0.2
+  },
+  {
+   "yahoo": "DHL.DE",
+   "ticker": "DPWd_EQ",
+   "date": "2026-12-14",
+   "entry": 57.12,
+   "rsi": 11.1,
+   "eur": 43.333333333333336,
+   "exit": 56.1,
+   "exit_date": "2026-12-17",
+   "days": 3,
+   "ret_pct": -1.79,
+   "pnl_eur": -0.77
   }
  ],
  "started": "2026-11-26"
