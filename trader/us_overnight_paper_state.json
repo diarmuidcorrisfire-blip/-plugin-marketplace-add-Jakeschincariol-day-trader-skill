@@ -1,0 +1,98 @@
+{
+ "started": "2026-12-17",
+ "size_eur": 1000.0,
+ "tracks": {
+  "SPY": [
+   {
+    "bought": "2026-12-11",
+    "sold": "2026-12-14",
+    "close": 705.37,
+    "pre": 709.25,
+    "open": 707.55,
+    "pre_gross": 5.5,
+    "pre_net": 1.5,
+    "open_gross": 3.09,
+    "open_net": 0.09
+   },
+   {
+    "bought": "2026-12-14",
+    "sold": "2026-12-15",
+    "close": 697.39,
+    "pre": 702.26,
+    "open": 701.15,
+    "pre_gross": 6.98,
+    "pre_net": 2.98,
+    "open_gross": 5.39,
+    "open_net": 2.39
+   },
+   {
+    "bought": "2026-12-15",
+    "sold": "2026-12-16",
+    "close": 688.53,
+    "pre": 693.54,
+    "open": 691.9,
+    "pre_gross": 7.28,
+    "pre_net": 3.28,
+    "open_gross": 4.89,
+    "open_net": 1.89
+   },
+   {
+    "bought": "2026-12-16",
+    "sold": "2026-12-17",
+    "close": 696.09,
+    "pre": 704.77,
+    "open": 704.91,
+    "pre_gross": 12.47,
+    "pre_net": 8.47,
+    "open_gross": 12.67,
+    "open_net": 9.67
+   }
+  ],
+  "QQQ": [
+   {
+    "bought": "2026-12-11",
+    "sold": "2026-12-14",
+    "close": 640.41,
+    "pre": 642.86,
+    "open": 641.58,
+    "pre_gross": 3.83,
+    "pre_net": -0.17,
+    "open_gross": 1.83,
+    "open_net": -1.17
+   },
+   {
+    "bought": "2026-12-14",
+    "sold": "2026-12-15",
+    "close": 631.76,
+    "pre": 636.45,
+    "open": 637.43,
+    "pre_gross": 7.42,
+    "pre_net": 3.42,
+    "open_gross": 8.97,
+    "open_net": 5.97
+   },
+   {
+    "bought": "2026-12-15",
+    "sold": "2026-12-16",
+    "close": 626.34,
+    "pre": 633.46,
+    "open": 635.41,
+    "pre_gross": 11.37,
+    "pre_net": 7.37,
+    "open_gross": 14.48,
+    "open_net": 11.48
+   },
+   {
+    "bought": "2026-12-16",
+    "sold": "2026-12-17",
+    "close": 638.85,
+    "pre": 650.98,
+    "open": 650.73,
+    "pre_gross": 18.99,
+    "pre_net": 14.99,
+    "open_gross": 18.6,
+    "open_net": 15.6
+   }
+  ]
+ }
+}
