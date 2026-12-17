@@ -1275,6 +1275,27 @@
    "r": -0.05
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-17",
+   "ticker": "RWEd_EQ",
+   "yahoo": "RWE.DE",
+   "opened": "2026-12-17 10:14",
+   "entry": 58.871772,
+   "stop": 58.46,
+   "target": 59.26,
+   "qty": 2.09,
+   "fx": 1.0702054500579834,
+   "replay": {
+    "target": 59.26,
+    "p_target": 0.505,
+    "p_stop": 0.447,
+    "sessions": 59,
+    "avg_eur": 0.045
+   },
+   "chg_pct": 1.66
+  }
+ },
  "backfilled_through": "2026-11-26"
 }

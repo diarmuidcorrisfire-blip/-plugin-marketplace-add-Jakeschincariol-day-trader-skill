@@ -15,12 +15,15 @@
   "CRWD",
   "CVX",
   "GE",
+  "GOOG",
+  "GOOGL",
   "MS",
   "MSTR",
   "MU",
   "NOW",
   "PFE",
   "SBUX",
+  "SPCX",
   "STX",
   "UNH"
  ],
@@ -156,6 +159,22 @@
     "title": "GE Aerospace (GE) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
+  "GOOG": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
+   }
+  ],
+  "GOOGL": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
+   }
+  ],
   "MS": [
    {
     "why": [
@@ -178,12 +197,6 @@
      "plunge"
     ],
     "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring."
    }
   ],
   "NOW": [
@@ -208,6 +221,14 @@
      "plunge"
     ],
     "title": "Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know"
+   }
+  ],
+  "SPCX": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
    }
   ],
   "STX": [

@@ -209,6 +209,27 @@
    "r": -1.0
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-17",
+   "ticker": "SHLd_EQ",
+   "yahoo": "SHL.DE",
+   "opened": "2026-12-17 09:58",
+   "entry": 43.91878199999999,
+   "stop": 43.76,
+   "target": 44.06,
+   "qty": 21.63,
+   "fx": 1.0703200101852417,
+   "replay": {
+    "target": 44.06,
+    "p_target": 0.533,
+    "p_stop": 0.467,
+    "sessions": 59,
+    "avg_eur": 0.216
+   },
+   "chg_pct": 0.57
+  }
+ },
  "backfilled_through": null
 }
