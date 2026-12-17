@@ -1,7 +1,6 @@
 {
  "date": "2026-12-17",
  "avoid": [
-  "AAPL",
   "ACN",
   "ADBE",
   "APP",
@@ -19,22 +18,20 @@
   "GOOGL",
   "MS",
   "MSTR",
+  "NFLX",
   "NKE",
   "NOW",
   "SBUX",
-  "SPCX",
   "STX"
  ],
  "news": {
-  "AAPL": [
+  "ACN": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?"
-   }
-  ],
-  "ACN": [
+    "title": "Accenture tops Q1 estimates, shares rise on strong results"
+   },
    {
     "why": [
      "earnings"
@@ -201,6 +198,14 @@
     "title": "Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a \u201cDouble Whammy\u201d"
    }
   ],
+  "NFLX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Netflix Stock\u2019s 55% Plunge Is a Buying Opportunity"
+   }
+  ],
   "NKE": [
    {
     "why": [
@@ -223,14 +228,6 @@
      "plunge"
     ],
     "title": "Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know"
-   }
-  ],
-  "SPCX": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
    }
   ],
   "STX": [
