@@ -18,10 +18,6 @@
   }
  },
  "favourites": {
-  "ZALd_EQ": {
-   "until": "2026-12-16",
-   "why": "3/4 wins, +14.40 EUR across Bot B, Bot C, Bot D"
-  },
   "BASd_EQ": {
    "until": "2026-12-22",
    "why": "3/3 wins, +4.28 EUR across Bot A, Bot B, Bot E"
@@ -49,7 +45,7 @@
    ]
   }
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "scoreboard_30d": [
   {
    "bot": "Bot C",
@@ -59,9 +55,9 @@
   },
   {
    "bot": "Bot B",
-   "trades": 15,
-   "wins": 10,
-   "net_eur": 6.19
+   "trades": 14,
+   "wins": 9,
+   "net_eur": 2.29
   },
   {
    "bot": "Bot E",
@@ -82,16 +78,16 @@
    "net_eur": -5.21
   },
   {
+   "bot": "Bot D",
+   "trades": 23,
+   "wins": 9,
+   "net_eur": -10.44
+  },
+  {
    "bot": "Bot A",
    "trades": 24,
    "wins": 11,
    "net_eur": -12.8
-  },
-  {
-   "bot": "Bot D",
-   "trades": 23,
-   "wins": 8,
-   "net_eur": -16.78
   }
  ]
 }
