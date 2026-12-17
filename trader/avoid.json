@@ -1,42 +1,36 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "avoid": [
-  "AAOI",
+  "AAPL",
   "ACN",
   "ADBE",
   "APP",
   "ARM",
-  "AVGO",
+  "BAC",
   "CAT",
   "COIN",
   "COST",
   "CRCL",
-  "CRDO",
   "CRM",
   "CRWD",
   "CVX",
   "GE",
-  "LITE",
   "MS",
   "MSTR",
   "MU",
-  "NKE",
   "NOW",
   "PFE",
-  "SPCX",
+  "SBUX",
   "STX",
-  "UBER",
-  "UNH",
-  "VZ",
-  "WDC"
+  "UNH"
  ],
  "news": {
-  "AAOI": [
+  "AAPL": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Applied Optoelectronics Sinks 8% Despite Piper Sandler\u2019s David O\u2019Connor Saying the Stock \u2018Discounts Too Much\u2019 at Current Levels"
+    "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?"
    }
   ],
   "ACN": [
@@ -83,12 +77,12 @@
     "title": "Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?"
    }
   ],
-  "AVGO": [
+  "BAC": [
    {
     "why": [
-     "earnings"
+     "legal"
     ],
-    "title": "Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally."
+    "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe."
    }
   ],
   "CAT": [
@@ -122,20 +116,6 @@
      "plunge"
     ],
     "title": "Circle Sinks 12% in a Week to a New 52-Week Low. Is the Selling Overdone?"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Circle Sinks 7%, Coinbase Down 6% as Bitcoin Slides on Rate-Rise Expectations"
-   }
-  ],
-  "CRDO": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Credo Technology Group Holding (CRDO) Issued Fresh Guidance, Is The Stock Still Undervalued?"
    }
   ],
   "CRM": [
@@ -173,15 +153,7 @@
     "why": [
      "plunge"
     ],
-    "title": "Boeing Sinks 12% in a Month as GE\u2019s 777X Engine Fix \u201cFailed to Validate.\u201d Time to Buy?"
-   }
-  ],
-  "LITE": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade"
+    "title": "GE Aerospace (GE) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
   "MS": [
@@ -198,40 +170,20 @@
      "plunge"
     ],
     "title": "Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a \u201cDouble Whammy\u201d"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "MSTR Stock Crashes To 52-Week Low, Strategy Reconsiders $6B STRC Issuance: \u2018We Did Over-Issue\u2019"
    }
   ],
   "MU": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Is Micron the Best High-Growth Memory Chip Stock as Q1 Earnings Approach?"
-   }
-  ],
-  "NKE": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike Q2 Earnings Preview: Options Traders Expect an 8.29% Move in NKE Stock"
+    "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?"
    },
    {
     "why": [
      "earnings"
     ],
-    "title": "Can General Mills or Nike Stock Rebound as Q2 Earnings Approach?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike Expected to Meet Lowered Q2 Earnings Projections"
+    "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring."
    }
   ],
   "NOW": [
@@ -239,7 +191,7 @@
     "why": [
      "plunge"
     ],
-    "title": "Salesforce Sinks 24% in a Month, ServiceNow 24%, as AI Fears Hit Software. Time to Sell, or Load Up?"
+    "title": "ServiceNow (NOW) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
   "PFE": [
@@ -248,32 +200,14 @@
      "earnings"
     ],
     "title": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Pfizer Stocks Fall 3.25% After 2027 Guidance Points to Lower Revenue and Earnings"
    }
   ],
-  "SPCX": [
+  "SBUX": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Rocket Lab Stock Sinks After FCC Approves Iridium Deal. Why SpaceX Stands Apart."
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Dem Lawmakers Want to Freeze Govt. Funding For SpaceX to Conduct a Ukraine Starlink Probe. Its Stock is Climbing Anyway."
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
+    "title": "Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
   "STX": [
@@ -284,36 +218,12 @@
     "title": "Seagate Stock Plunges 52% in 6 Months: How Should Investors Play Now?"
    }
   ],
-  "UBER": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "After Four Downgrades in a Week, Jefferies Still Sees 49% Upside in Uber"
-   }
-  ],
   "UNH": [
    {
     "why": [
      "earnings"
     ],
     "title": "UnitedHealth\u2019s 2027 Profit View Tops Estimates by a Hair"
-   }
-  ],
-  "VZ": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Verizon Stocks Move Lower After Wolfe Research Downgrades to Underperform"
-   }
-  ],
-  "WDC": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?"
    }
   ]
  },
