@@ -7,13 +7,11 @@
   "APP",
   "ARM",
   "BAC",
-  "CAT",
   "COIN",
   "COST",
   "CRCL",
   "CRM",
   "CRWD",
-  "CVX",
   "GE",
   "GEV",
   "MS",
@@ -25,7 +23,8 @@
   "PFE",
   "SBUX",
   "SPCX",
-  "STX"
+  "STX",
+  "TSLA"
  ],
  "news": {
   "AAPL": [
@@ -37,6 +36,24 @@
    }
   ],
   "ACN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "ACN Stock Slips Post Q1 Earnings: CEO Julie Sweet Sees Faster Growth For Security-Focused Business Amid Rising Cyberattacks"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Accenture PLC (ACN) (Q1 2027) Earnings Call Highlights: Solid 5% Local Currency Growth, $21. ..."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Accenture (ACN) Q1 Earnings and Revenues Surpass Estimates"
+   },
    {
     "why": [
      "earnings"
@@ -54,18 +71,6 @@
      "earnings"
     ],
     "title": "Accenture Reports First-Quarter Fiscal 2027 Results"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture Earnings Preview: Options Traders Brace for a 9% Swing in ACN Stock"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture Seen Posting Inline Q1 Results, Reaffirming Fiscal 2027 Guidance, RBC Says"
    }
   ],
   "ADBE": [
@@ -98,14 +103,6 @@
      "legal"
     ],
     "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe."
-   }
-  ],
-  "CAT": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Caterpillar Sinks 12% in a Month as Its Nscale Exposure \u201cCould Be Billions,\u201d per Barclays. Time to Load Up?"
    }
   ],
   "COIN": [
@@ -161,14 +158,6 @@
     "title": "Zscaler Sinks 10% in a Week as Michael Burry Warns CrowdStrike\u2019s Model Is \u201cVulnerable as AI Iterates\u201d"
    }
   ],
-  "CVX": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Chevron Is Up 28% in a Year. J.P. Morgan Just Cut Its Target But Still Sees Another 16%"
-   }
-  ],
   "GE": [
    {
     "why": [
@@ -208,13 +197,6 @@
    }
   ],
   "MU": [
-   {
-    "why": [
-     "downgrade",
-     "earnings"
-    ],
-    "title": "Wells Fargo downgrades Micron to Equal Weight ahead of earnings report"
-   },
    {
     "why": [
      "downgrade"
@@ -268,12 +250,6 @@
      "risk"
     ],
     "title": "Musk Tells ARK Bulls to Assume \u201cFailure Is the Default Outcome.\u201d ARK Sees SpaceX Winning AI Anyway"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "AST SpaceMobile Sinks 14% in a Week to a New 52-Week Low. Is the Selling Overdone?"
    }
   ],
   "STX": [
@@ -282,6 +258,14 @@
      "plunge"
     ],
     "title": "Seagate Stock Plunges 52% in 6 Months: How Should Investors Play Now?"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas"
    }
   ]
  },
