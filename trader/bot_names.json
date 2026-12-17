@@ -70,6 +70,11 @@
   "nvda_sell_if_no_10q": "CANCELLED. Thu 10 Dec 2026: the user says 'Do not touch Nvidia. I'm happy enough with leaving it.' Never sell or trade NVDA; the user decides.",
   "count_all_sold": "Mon 14 Dec: the user sold ASML (-4.38) because it was stuck too long: 'count them as losses, count every trade I've done that's sold, and keep going with the bots'. Weekly report counts every closed trade (user's and bots') at its real result.",
   "alert_wording": "User Tue 15 Dec: profit alerts in terms of what they bought, not the share price. Say e.g. 'Your EUR 1,000 of ASML is now worth EUR 1,000.42 (+EUR 0.42)'. Don't lead with the per-share price.",
-  "pies_untouched": "User Tue 15 Dec: 'Leave what's in my pies alone' - never sell, trade or place orders on shares held in pies; bots and sell orders only use shares outside pies."
+  "pies_untouched": "User Tue 15 Dec: 'Leave what's in my pies alone' - never sell, trade or place orders on shares held in pies; bots and sell orders only use shares outside pies.",
+  "all_pretend": {
+   "since": "2026-12-17",
+   "until_review": "about 2026-12-31",
+   "note": "User Thu 17 Dec: run every bot (A-F, swing, momentum) with PRETEND money only for a week or two, then review changes together. No real bot orders. Bot K (girlfriend's) is not built and stays out. The user's own orders (e.g. McDonald's sell) are untouched."
+  }
  }
 }
