@@ -19,13 +19,12 @@
   "GOOGL",
   "MS",
   "MSTR",
-  "MU",
+  "NKE",
   "NOW",
   "PFE",
   "SBUX",
   "SPCX",
-  "STX",
-  "UNH"
+  "STX"
  ],
  "news": {
   "AAPL": [
@@ -191,12 +190,12 @@
     "title": "Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a \u201cDouble Whammy\u201d"
    }
   ],
-  "MU": [
+  "NKE": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?"
+    "title": "Nike Investors Aren\u2019t Expecting a Merry Earnings Report"
    }
   ],
   "NOW": [
@@ -237,14 +236,6 @@
      "plunge"
     ],
     "title": "Seagate Stock Plunges 52% in 6 Months: How Should Investors Play Now?"
-   }
-  ],
-  "UNH": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "UnitedHealth\u2019s 2027 Profit View Tops Estimates by a Hair"
    }
   ]
  },
