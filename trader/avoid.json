@@ -14,14 +14,15 @@
   "CRWD",
   "CVX",
   "GE",
-  "GOOG",
-  "GOOGL",
+  "GEV",
   "MS",
   "MSTR",
   "NFLX",
   "NKE",
   "NOW",
+  "PFE",
   "SBUX",
+  "SPCX",
   "STX"
  ],
  "news": {
@@ -106,6 +107,12 @@
   "COIN": [
    {
     "why": [
+     "plunge"
+    ],
+    "title": "Coinbase Sinks 19% in a Week to a 52-Week Low as Bitcoin Slides. Dead Money, or Due for a Bounce?"
+   },
+   {
+    "why": [
      "plunge",
      "risk"
     ],
@@ -166,23 +173,21 @@
     "title": "GE Aerospace (GE) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
-  "GOOG": [
+  "GEV": [
    {
     "why": [
-     "legal"
+     "downgrade"
     ],
-    "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
-   }
-  ],
-  "GOOGL": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns"
+    "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
    }
   ],
   "MS": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
+   },
    {
     "why": [
      "downgrade"
@@ -222,12 +227,28 @@
     "title": "ServiceNow (NOW) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
+  "PFE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Pfizer Sinks 10% in a Week as Its CEO Sees Growth \u201cToward the End of the Decade.\u201d Time to Buy?"
+   }
+  ],
   "SBUX": [
    {
     "why": [
      "plunge"
     ],
     "title": "Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know"
+   }
+  ],
+  "SPCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "AST SpaceMobile Sinks 14% in a Week to a New 52-Week Low. Is the Selling Overdone?"
    }
   ],
   "STX": [
