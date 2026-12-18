@@ -13,7 +13,6 @@
   "GEV",
   "MPC",
   "MS",
-  "MU",
   "NFLX",
   "NKE",
   "PFE",
@@ -98,12 +97,6 @@
      "legal"
     ],
     "title": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?"
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe."
    }
   ],
   "BSX": [
@@ -168,26 +161,6 @@
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
    }
   ],
-  "MU": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wa"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what\u2019s moving markets"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "U.S. chip stocks fall after Micron\u2019s post-earnings slump"
-   }
-  ],
   "NFLX": [
    {
     "why": [
@@ -205,10 +178,15 @@
   "NKE": [
    {
     "why": [
-     "earnings",
-     "plunge"
+     "earnings"
     ],
-    "title": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further"
+    "title": "Nike\u2019s Q2 Results Don\u2019t Change The Thesis, Citi Says \u2014 China Reset, Shipping Delays, Tariffs Test The Turnaround"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Nike Shares Fall 2.7% as Second-Quarter Revenue and Earnings Miss Wall Street Estimates"
    },
    {
     "why": [
@@ -233,12 +211,6 @@
      "earnings"
     ],
     "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Compared to Estimates, Nike (NKE) Q2 Earnings: A Look at Key Metrics"
    },
    {
     "why": [
