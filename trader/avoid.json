@@ -9,16 +9,13 @@
   "COIN",
   "COST",
   "DIS",
-  "GE",
   "GEV",
   "MPC",
   "MS",
   "MU",
   "NFLX",
   "NKE",
-  "NOW",
   "PFE",
-  "SBUX",
   "SCHW",
   "SHOP",
   "SPCX",
@@ -144,14 +141,6 @@
     "title": "Disney (DIS) Up 3.2% Since Last Earnings Report: Can It Continue?"
    }
   ],
-  "GE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "GE Aerospace (GE) Stock Sinks As Market Gains: What You Should Know"
-   }
-  ],
   "GEV": [
    {
     "why": [
@@ -174,15 +163,21 @@
      "downgrade"
     ],
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views"
    }
   ],
   "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wa"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what\u2019s moving markets"
+   },
    {
     "why": [
      "earnings"
@@ -194,12 +189,6 @@
      "plunge"
     ],
     "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "What Micron Technology (MU) Said on Its Q1 Earnings Call"
    }
   ],
   "NFLX": [
@@ -270,21 +259,7 @@
     "why": [
      "earnings"
     ],
-    "title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
     "title": "Nike (NKE) Q2 2027 Earnings Call: Revenue Down 11%"
-   }
-  ],
-  "NOW": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "ServiceNow (NOW) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
   "PFE": [
@@ -293,14 +268,6 @@
      "plunge"
     ],
     "title": "Pfizer Sinks 10% in a Week as Its CEO Sees Growth \u201cToward the End of the Decade.\u201d Time to Buy?"
-   }
-  ],
-  "SBUX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
   "SCHW": [
