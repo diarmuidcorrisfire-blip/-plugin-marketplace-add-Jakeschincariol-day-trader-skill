@@ -3,6 +3,7 @@
  "avoid": [
   "AAL",
   "AAOI",
+  "AAPL",
   "ACN",
   "AMGN",
   "APP",
@@ -16,9 +17,8 @@
   "IBM",
   "MPC",
   "MS",
-  "MSFT",
-  "MU",
   "NFLX",
+  "NKE",
   "NOW",
   "PFE",
   "SCHW",
@@ -44,6 +44,14 @@
     "title": "Applied Optoelectronics Sinks 10% in a Week: \u201cHow You Finance Growth Matters Just as Much as Underlying Demand\u201d"
    }
   ],
+  "AAPL": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal"
+   }
+  ],
   "ACN": [
    {
     "why": [
@@ -56,12 +64,6 @@
      "earnings"
     ],
     "title": "Accenture (ACN) Stock Falls Despite Strong Q1 Earnings Results"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture (ACN) Q1 2027 Earnings Call Transcript"
    }
   ],
   "AMGN": [
@@ -172,22 +174,6 @@
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
    }
   ],
-  "MSFT": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "SanDisk Plunges 10% After Micron Says Export Curbs and Weak Consumer Demand Are Hitting NAND Harder Than DRAM. Micron Is Sinking 10% Too Des"
-   }
-  ],
   "NFLX": [
    {
     "why": [
@@ -200,6 +186,14 @@
      "plunge"
     ],
     "title": "Netflix Stock\u2019s 55% Plunge Is a Buying Opportunity"
+   }
+  ],
+  "NKE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "NIKE Q2 Earnings Call Highlights China Reset and Cost Cuts"
    }
   ],
   "NOW": [
@@ -273,7 +267,7 @@
     "why": [
      "earnings"
     ],
-    "title": "Darden Set To Extend Breakout On Q2 Results, Outlook, Uber Partnership"
+    "title": "Darden Extends Breakout On Q2 Results, Outlook, Uber Partnership"
    }
   ]
  },
