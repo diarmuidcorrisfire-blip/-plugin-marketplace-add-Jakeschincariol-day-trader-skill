@@ -235,6 +235,27 @@
    "r": 0.89
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-18",
+   "ticker": "DPWd_EQ",
+   "yahoo": "DHL.DE",
+   "opened": "2026-12-18 09:48",
+   "entry": 56.61132,
+   "stop": 56.34,
+   "target": 56.99,
+   "qty": 16.78,
+   "fx": 1.0722709894180298,
+   "replay": {
+    "target": 56.99,
+    "p_target": 0.413,
+    "p_stop": 0.534,
+    "sessions": 59,
+    "avg_eur": 0.41
+   },
+   "chg_pct": 0.89
+  }
+ },
  "backfilled_through": null
 }
