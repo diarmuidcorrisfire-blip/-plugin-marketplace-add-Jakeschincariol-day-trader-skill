@@ -1,18 +1,20 @@
 {
  "date": "2026-12-18",
  "avoid": [
+  "AAL",
   "AAOI",
   "ACN",
   "AMGN",
   "APP",
   "BAC",
   "BSX",
-  "COIN",
   "COST",
   "DIS",
   "GEV",
+  "HOOD",
   "MPC",
   "MS",
+  "MSFT",
   "MU",
   "NFLX",
   "NKE",
@@ -24,6 +26,14 @@
   "TSLA"
  ],
  "news": {
+  "AAL": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Raymond James lifts American Airlines, downgrades Alaska Air after FAA ground stop"
+   }
+  ],
   "AAOI": [
    {
     "why": [
@@ -56,18 +66,6 @@
      "earnings"
     ],
     "title": "Accenture's Q1 Earnings Beat Estimates, Revenues Increase 3.7% Y/Y"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "What Accenture (ACN) Said on Its Q1 Earnings Call"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "ACN Stock Slips Post Q1 Earnings: CEO Julie Sweet Sees Faster Growth For Security-Focused Business Amid Rising Cyberattacks"
    }
   ],
   "AMGN": [
@@ -108,14 +106,6 @@
     "title": "Health Canada issues notice on Boston Scientific PFA catheter recall"
    }
   ],
-  "COIN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Coinbase Sinks 19% in a Week to a 52-Week Low as Bitcoin Slides. Dead Money, or Due for a Bounce?"
-   }
-  ],
   "COST": [
    {
     "why": [
@@ -146,6 +136,14 @@
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
    }
   ],
+  "HOOD": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "CFTC Sued by 24 States Over Prediction Markets: Is Robinhood at Risk?"
+   }
+  ],
   "MPC": [
    {
     "why": [
@@ -162,12 +160,26 @@
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
    }
   ],
+  "MSFT": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety"
+   }
+  ],
   "MU": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Micron Tumbles Despite Record Earnings and Strong AI Demand as Long-Term Fears Remain"
+    "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Micron stock slides as weak sales outlook overshadows Q1 earnings beat"
    }
   ],
   "NFLX": [
@@ -185,6 +197,12 @@
    }
   ],
   "NKE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Nike Stock Sinks Near Yearly Low After Shocking Sales Miss"
+   },
    {
     "why": [
      "earnings"
@@ -208,18 +226,6 @@
      "earnings"
     ],
     "title": "What NIKE (NKE) Said on Its Q2 Earnings Call"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "NKE Stock Drops After-Hours: \u2018We Are Not Where We Want To Be,\u2019 Says CFO After Q2 Earnings Disappoint"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast"
    }
   ],
   "PFE": [
@@ -267,13 +273,13 @@
     "why": [
      "plunge"
     ],
-    "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue"
+    "title": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier"
    },
    {
     "why": [
      "plunge"
     ],
-    "title": "Musk: \u201cTesla Has Superhuman Vision.\u201d A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening"
+    "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue"
    }
   ]
  },
