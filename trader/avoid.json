@@ -20,6 +20,7 @@
   "INTC",
   "MPC",
   "MS",
+  "MU",
   "NFLX",
   "NKE",
   "NOW",
@@ -202,6 +203,14 @@
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 202"
+   }
+  ],
   "NFLX": [
    {
     "why": [
@@ -234,12 +243,6 @@
      "earnings"
     ],
     "title": "NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Nike Stock Tumbles After Earnings. Could It Get Booted From the Dow?"
    }
   ],
   "NOW": [
@@ -296,6 +299,12 @@
     "why": [
      "plunge"
     ],
+    "title": "Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash?"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Another Threat to Its Future, Tesla Robotaxi Crash"
    },
    {
@@ -309,12 +318,6 @@
      "plunge"
     ],
     "title": "Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier"
    }
   ],
   "UBER": [
