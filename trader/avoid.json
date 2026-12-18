@@ -17,6 +17,7 @@
   "IBM",
   "MPC",
   "MS",
+  "MU",
   "NFLX",
   "NKE",
   "NOW",
@@ -174,6 +175,39 @@
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Micron Stocks Slide 7.92% as a Record Quarter Meets a Thinner Guidance Beat"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Micron (MU) Q1 2027 Earnings Call Transcript"
+   },
+   {
+    "why": [
+     "earnings",
+     "plunge"
+    ],
+    "title": "Why Micron Stock\u2019s Post-Earnings Tumble Is a Good Sign for AI"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Top Midday Stories: Micron Q1 Earnings Top Estimates, Shares Fall; DOJ Sought to Question Commerce Official Over Alleged Nvidia Chip Smuggli"
+   }
+  ],
   "NFLX": [
    {
     "why": [
@@ -191,9 +225,21 @@
   "NKE": [
    {
     "why": [
+     "plunge"
+    ],
+    "title": "Nike Stocks Fall 4.73% as Greater China Sales Sink 29%"
+   },
+   {
+    "why": [
      "earnings"
     ],
-    "title": "NIKE Q2 Earnings Call Highlights China Reset and Cost Cuts"
+    "title": "NIKE (NKE) Q2 2027 Earnings Call Transcript"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs"
    }
   ],
   "NOW": [
