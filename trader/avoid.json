@@ -6,6 +6,7 @@
   "AMGN",
   "APP",
   "BAC",
+  "BSX",
   "COIN",
   "COST",
   "DIS",
@@ -67,12 +68,6 @@
      "earnings"
     ],
     "title": "ACN Stock Slips Post Q1 Earnings: CEO Julie Sweet Sees Faster Growth For Security-Focused Business Amid Rising Cyberattacks"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture PLC (ACN) (Q1 2027) Earnings Call Highlights: Solid 5% Local Currency Growth, $21. ..."
    }
   ],
   "AMGN": [
@@ -109,6 +104,14 @@
      "legal"
     ],
     "title": "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe."
+   }
+  ],
+  "BSX": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Health Canada issues notice on Boston Scientific PFA catheter recall"
    }
   ],
   "COIN": [
@@ -182,13 +185,7 @@
     "why": [
      "earnings"
     ],
-    "title": "German semiconductor stocks fall after Micron\u2019s post-earnings slump"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge"
+    "title": "U.S. chip stocks fall after Micron\u2019s post-earnings slump"
    }
   ],
   "NFLX": [
@@ -242,18 +239,6 @@
      "earnings"
     ],
     "title": "Compared to Estimates, Nike (NKE) Q2 Earnings: A Look at Key Metrics"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike (NKE) Beats Q2 Earnings Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike: Fiscal Q2 Earnings Snapshot"
    },
    {
     "why": [
