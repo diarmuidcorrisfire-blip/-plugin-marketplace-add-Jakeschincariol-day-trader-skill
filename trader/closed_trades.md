@@ -1,6 +1,6 @@
 # Closed trades since Mon 23 Nov 2026
 
-Only trades that were bought **and** sold. Open positions are not included. Updated Fri 11 Dec 2026.
+Only trades that were bought **and** sold. Open positions are not included. Updated Fri 18 Dec 2026.
 
 ## Week of Mon 23 Nov
 
@@ -100,14 +100,30 @@ Only trades that were bought **and** sold. Open positions are not included. Upda
 
 **Week: -21.93 €** (wins 15, losses 11)
 
+## Week of Mon 14 Dec
+
+| Date | Who | Stock | Size € | Result € |
+|---|---|---|---|---|
+| Mon 14 Dec | You | ASML | 750 | -4.38 |
+| Mon 14 Dec | Bot E | RANDa | 243 | -9.76 |
+| Tue 15 Dec | You | ASML | 1,000 | -0.17 |
+| Tue 15 Dec | You | ASML | 1,000 | +0.17 |
+| Tue 15 Dec | You | ASML | 1,000 | +1.00 |
+| Tue 15 Dec | You | E.ON | 1,000 | +0.27 |
+| Tue 15 Dec | You | E.ON | 1,000 | +0.00 |
+| Tue 15 Dec | You | ASML | 1,000 | +0.50 |
+| Tue 15 Dec | You | ASML | 1,000 | +0.17 |
+
+**Week: -12.20 €** (wins 5, losses 3)
+
 ## Totals
 
 | Who | Trades | Wins | Losses | Won € | Lost € | Net € |
 |---|---|---|---|---|---|---|
-| You | 35 | 28 | 6 | +92.53 | -50.65 | +41.88 |
+| You | 43 | 33 | 8 | +94.64 | -55.20 | +39.44 |
 | Bot A | 25 | 11 | 13 | +33.52 | -46.63 | -13.11 |
 | Bot B (old) | 8 | 4 | 4 | +17.88 | -23.09 | -5.21 |
 | Bot C | 3 | 3 | 0 | +2.68 | +0.00 | +2.68 |
 | Bot D (old) | 3 | 1 | 2 | +0.63 | -0.66 | -0.03 |
-| Bot E | 3 | 2 | 0 | +0.23 | +0.00 | +0.23 |
-| **All** | 77 | 49 | 25 | +147.47 | -121.03 | **+26.44** |
+| Bot E | 4 | 2 | 1 | +0.23 | -9.76 | -9.53 |
+| **All** | 86 | 54 | 28 | +149.58 | -135.34 | **+14.24** |
