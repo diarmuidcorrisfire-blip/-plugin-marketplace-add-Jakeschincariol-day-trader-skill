@@ -15,14 +15,6 @@
    "entry": 85.7,
    "rsi": 3.6,
    "eur": 43.333333333333336
-  },
-  {
-   "yahoo": "EOAN.DE",
-   "ticker": "EOANd_EQ",
-   "date": "2026-12-17",
-   "entry": 18.645,
-   "rsi": 10.2,
-   "eur": 43.333333333333336
   }
  ],
  "closed": [
@@ -90,6 +82,19 @@
    "days": 3,
    "ret_pct": -1.79,
    "pnl_eur": -0.77
+  },
+  {
+   "yahoo": "EOAN.DE",
+   "ticker": "EOANd_EQ",
+   "date": "2026-12-17",
+   "entry": 18.645,
+   "rsi": 10.2,
+   "eur": 43.333333333333336,
+   "exit": 18.83,
+   "exit_date": "2026-12-18",
+   "days": 1,
+   "ret_pct": 0.99,
+   "pnl_eur": 0.43
   }
  ],
  "started": "2026-11-26"
