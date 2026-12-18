@@ -12,6 +12,7 @@
   "DIS",
   "GEV",
   "HOOD",
+  "IBM",
   "MPC",
   "MS",
   "MSFT",
@@ -23,7 +24,8 @@
   "SHOP",
   "SPCX",
   "SPOT",
-  "TSLA"
+  "TSLA",
+  "UBER"
  ],
  "news": {
   "AAL": [
@@ -54,18 +56,6 @@
      "earnings"
     ],
     "title": "Accenture (ACN) Q1 2027 Earnings Call Transcript"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture plc Q1 2027 Earnings Call Summary"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture's Q1 Earnings Beat Estimates, Revenues Increase 3.7% Y/Y"
    }
   ],
   "AMGN": [
@@ -144,6 +134,14 @@
     "title": "CFTC Sued by 24 States Over Prediction Markets: Is Robinhood at Risk?"
    }
   ],
+  "IBM": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)"
+   }
+  ],
   "MPC": [
    {
     "why": [
@@ -177,9 +175,27 @@
    },
    {
     "why": [
+     "plunge"
+    ],
+    "title": "SK Hynix Sinks 6% as Micron CEO Cites \u201cFactors Impacting Our Demand Outlook\u201d"
+   },
+   {
+    "why": [
      "earnings"
     ],
-    "title": "Micron stock slides as weak sales outlook overshadows Q1 earnings beat"
+    "title": "Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Is Micron\u2019s post-earnings selloff justified or a buying opportunity?"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "MU Q1 Earnings Call Highlights AI Demand & Supply Expansion"
    }
   ],
   "NFLX": [
@@ -214,18 +230,6 @@
      "earnings"
     ],
     "title": "Nike Shares Fall 2.7% as Second-Quarter Revenue and Earnings Miss Wall Street Estimates"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "NKE Stock Heads For Worst Year Ever, But One Analyst Sees \u2018Sound Turnaround Plan\u2019 Post-Q2 Earnings"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "What NIKE (NKE) Said on Its Q2 Earnings Call"
    }
   ],
   "PFE": [
@@ -273,6 +277,12 @@
     "why": [
      "plunge"
     ],
+    "title": "Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier"
    },
    {
@@ -280,6 +290,14 @@
      "plunge"
     ],
     "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue"
+   }
+  ],
+  "UBER": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Darden Set To Extend Breakout On Q2 Results, Outlook, Uber Partnership"
    }
   ]
  },
