@@ -4,20 +4,22 @@
   "AAL",
   "AAOI",
   "AAPL",
+  "ABBV",
   "ACN",
   "AMGN",
   "APP",
   "BAC",
   "BSX",
+  "COIN",
   "COST",
   "DIS",
   "F",
   "GEV",
   "HOOD",
   "IBM",
+  "INTC",
   "MPC",
   "MS",
-  "MU",
   "NFLX",
   "NKE",
   "NOW",
@@ -25,6 +27,7 @@
   "SCHW",
   "SHOP",
   "SPOT",
+  "T",
   "TSLA",
   "UBER"
  ],
@@ -51,6 +54,14 @@
      "earnings"
     ],
     "title": "MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal"
+   }
+  ],
+  "ABBV": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "AbbVie (ABBV) Reports Positive Phase 3 Results In Hidradenitis Suppurativa"
    }
   ],
   "ACN": [
@@ -103,6 +114,14 @@
      "risk"
     ],
     "title": "Health Canada issues notice on Boston Scientific PFA catheter recall"
+   }
+  ],
+  "COIN": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach"
    }
   ],
   "COST": [
@@ -159,6 +178,14 @@
     "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)"
    }
   ],
+  "INTC": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness"
+   }
+  ],
   "MPC": [
    {
     "why": [
@@ -173,39 +200,6 @@
      "downgrade"
     ],
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Micron Stocks Slide 7.92% as a Record Quarter Meets a Thinner Guidance Beat"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Micron (MU) Q1 2027 Earnings Call Transcript"
-   },
-   {
-    "why": [
-     "earnings",
-     "plunge"
-    ],
-    "title": "Why Micron Stock\u2019s Post-Earnings Tumble Is a Good Sign for AI"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Top Midday Stories: Micron Q1 Earnings Top Estimates, Shares Fall; DOJ Sought to Question Commerce Official Over Alleged Nvidia Chip Smuggli"
    }
   ],
   "NFLX": [
@@ -240,6 +234,12 @@
      "earnings"
     ],
     "title": "NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Nike Stock Tumbles After Earnings. Could It Get Booted From the Dow?"
    }
   ],
   "NOW": [
@@ -280,6 +280,15 @@
      "plunge"
     ],
     "title": "Spotify (SPOT) Stock Sinks As Market Gains: Here's Why"
+   }
+  ],
+  "T": [
+   {
+    "why": [
+     "legal",
+     "risk"
+    ],
+    "title": "Update: AT&T to Pay $15 Million to Settle FCC Data Breach Probe"
    }
   ],
   "TSLA": [
