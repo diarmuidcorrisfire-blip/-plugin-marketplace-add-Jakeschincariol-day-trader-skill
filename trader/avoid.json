@@ -1,20 +1,17 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "avoid": [
   "AAOI",
   "ACN",
-  "ADBE",
   "AMGN",
   "APP",
-  "ARM",
   "BAC",
   "COIN",
   "COST",
-  "CRM",
-  "CRWD",
   "DIS",
   "GE",
   "GEV",
+  "MPC",
   "MS",
   "MU",
   "NFLX",
@@ -22,6 +19,10 @@
   "NOW",
   "PFE",
   "SBUX",
+  "SCHW",
+  "SHOP",
+  "SPCX",
+  "SPOT",
   "TSLA"
  ],
  "news": {
@@ -34,6 +35,12 @@
    }
   ],
   "ACN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Accenture (ACN) Stock Falls Despite Strong Q1 Earnings Results"
+   },
    {
     "why": [
      "earnings"
@@ -69,20 +76,6 @@
      "earnings"
     ],
     "title": "Accenture PLC (ACN) (Q1 2027) Earnings Call Highlights: Solid 5% Local Currency Growth, $21. ..."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Accenture (ACN) Q1 Earnings and Revenues Surpass Estimates"
-   }
-  ],
-  "ADBE": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls"
    }
   ],
   "AMGN": [
@@ -105,23 +98,15 @@
      "earnings"
     ],
     "title": "Gaming Softness and Guidance Miss Weighed on AppLovin Corp. (APP)"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "AppLovin (APP) Posts Strong Q3 2026 Results And Expands $3.6 Billion Buyback"
-   }
-  ],
-  "ARM": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?"
    }
   ],
   "BAC": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?"
+   },
    {
     "why": [
      "legal"
@@ -140,37 +125,15 @@
   "COST": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Costco Stock Cools as Jefferies Downgrades on Valuation. How to Play COST Here."
+   },
+   {
+    "why": [
      "earnings"
     ],
     "title": "Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report"
-   }
-  ],
-  "CRM": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Salesforce (CRM) Stock Fair Value Falls As Soft Guidance And M And A Risks Weigh"
-   }
-  ],
-  "CRWD": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Zscaler Sinks 10% in a Week as Michael Burry Warns CrowdStrike\u2019s Model Is \u201cVulnerable as AI Iterates\u201d"
    }
   ],
   "DIS": [
@@ -197,6 +160,14 @@
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
    }
   ],
+  "MPC": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marathon Petroleum Corp. to Report Fourth-Quarter and Full-Year Financial Results on February 2, 2027"
+   }
+  ],
   "MS": [
    {
     "why": [
@@ -214,10 +185,15 @@
   "MU": [
    {
     "why": [
-     "downgrade",
+     "plunge"
+    ],
+    "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge"
+   },
+   {
+    "why": [
      "earnings"
     ],
-    "title": "Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860"
+    "title": "What Micron Technology (MU) Said on Its Q1 Earnings Call"
    }
   ],
   "NFLX": [
@@ -237,9 +213,64 @@
   "NKE": [
    {
     "why": [
+     "earnings",
+     "plunge"
+    ],
+    "title": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further"
+   },
+   {
+    "why": [
      "earnings"
     ],
-    "title": "Nike Investors Aren\u2019t Expecting a Merry Earnings Report"
+    "title": "What NIKE (NKE) Said on Its Q2 Earnings Call"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "NKE Stock Drops After-Hours: \u2018We Are Not Where We Want To Be,\u2019 Says CFO After Q2 Earnings Disappoint"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Compared to Estimates, Nike (NKE) Q2 Earnings: A Look at Key Metrics"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Nike (NKE) Beats Q2 Earnings Estimates"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Nike: Fiscal Q2 Earnings Snapshot"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Nike fiscal Q2 earnings outlook: low bar, high stakes for recovery signals"
+   },
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Nike (NKE) Q2 2027 Earnings Call: Revenue Down 11%"
    }
   ],
   "NOW": [
@@ -266,12 +297,50 @@
     "title": "Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
+  "SCHW": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Charles Schwab Investigates Suspicious Activity As Thinkorswim Desktop Outage Enters Second Day: Retail Traders Report Mixed Results"
+   }
+  ],
+  "SHOP": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Shopify (SHOP) Stock Sinks As Market Gains: What You Should Know"
+   }
+  ],
+  "SPCX": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Space Exploration Technologies (SPCX) Faces Senate Probe Over $42.5 Billion Broadband Program"
+   },
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Senators Probe \u2018Favored\u2019 SpaceX Treatment in Broadband Program"
+   }
+  ],
+  "SPOT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Spotify (SPOT) Stock Sinks As Market Gains: Here's Why"
+   }
+  ],
   "TSLA": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas"
+    "title": "Musk: \u201cTesla Has Superhuman Vision.\u201d A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening"
    }
   ]
  },
