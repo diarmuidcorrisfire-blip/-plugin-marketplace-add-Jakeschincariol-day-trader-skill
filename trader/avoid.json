@@ -13,6 +13,7 @@
   "GEV",
   "MPC",
   "MS",
+  "MU",
   "NFLX",
   "NKE",
   "PFE",
@@ -161,6 +162,14 @@
     "title": "Morgan Stanley Sees \u2018Pockets Of Opportunity\u2019 In Clean Tech Selloff: Downgrades SEDG Stock, Cuts GEV Shares Price Target"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Micron Tumbles Despite Record Earnings and Strong AI Demand as Long-Term Fears Remain"
+   }
+  ],
   "NFLX": [
    {
     "why": [
@@ -211,12 +220,6 @@
      "earnings"
     ],
     "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike (NKE) Q2 2027 Earnings Call: Revenue Down 11%"
    }
   ],
   "PFE": [
@@ -249,12 +252,6 @@
      "legal"
     ],
     "title": "Space Exploration Technologies (SPCX) Faces Senate Probe Over $42.5 Billion Broadband Program"
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Senators Probe \u2018Favored\u2019 SpaceX Treatment in Broadband Program"
    }
   ],
   "SPOT": [
@@ -266,6 +263,12 @@
    }
   ],
   "TSLA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue"
+   },
    {
     "why": [
      "plunge"
