@@ -233,10 +233,8 @@
    "closed": "2026-12-17 11:11",
    "pnl_eur": 3.055,
    "r": 0.89
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-18",
    "ticker": "DPWd_EQ",
@@ -254,8 +252,15 @@
     "sessions": 59,
     "avg_eur": 0.41
    },
-   "chg_pct": 0.89
+   "chg_pct": 0.89,
+   "source": "live",
+   "exit": 56.99,
+   "why": "target",
+   "closed": "2026-12-18 12:30",
+   "pnl_eur": 6.354,
+   "r": 1.4
   }
- },
+ ],
+ "open": {},
  "backfilled_through": null
 }
