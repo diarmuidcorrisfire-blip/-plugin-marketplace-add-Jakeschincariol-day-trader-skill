@@ -10,6 +10,7 @@
   "BSX",
   "COST",
   "DIS",
+  "F",
   "GEV",
   "HOOD",
   "IBM",
@@ -18,11 +19,10 @@
   "MSFT",
   "MU",
   "NFLX",
-  "NKE",
+  "NOW",
   "PFE",
   "SCHW",
   "SHOP",
-  "SPCX",
   "SPOT",
   "TSLA",
   "UBER"
@@ -45,6 +45,12 @@
    }
   ],
   "ACN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Accenture Posts Solid Fiscal Q1 Results, Reiterates Fiscal 2027 Outlook Ex-FX, RBC Says"
+   },
    {
     "why": [
      "earnings"
@@ -118,6 +124,14 @@
     "title": "Disney (DIS) Up 3.2% Since Last Earnings Report: Can It Continue?"
    }
   ],
+  "F": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Ford Tumbled 6% on a Recall and a German Exit. Morgan Stanley Still Sees $15"
+   }
+  ],
   "GEV": [
    {
     "why": [
@@ -169,33 +183,9 @@
   "MU": [
    {
     "why": [
-     "earnings"
-    ],
-    "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks"
-   },
-   {
-    "why": [
      "plunge"
     ],
-    "title": "SK Hynix Sinks 6% as Micron CEO Cites \u201cFactors Impacting Our Demand Outlook\u201d"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Is Micron\u2019s post-earnings selloff justified or a buying opportunity?"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "MU Q1 Earnings Call Highlights AI Demand & Supply Expansion"
+    "title": "SanDisk Plunges 10% After Micron Says Export Curbs and Weak Consumer Demand Are Hitting NAND Harder Than DRAM. Micron Is Sinking 10% Too Des"
    }
   ],
   "NFLX": [
@@ -212,24 +202,12 @@
     "title": "Netflix Stock\u2019s 55% Plunge Is a Buying Opportunity"
    }
   ],
-  "NKE": [
+  "NOW": [
    {
     "why": [
      "plunge"
     ],
-    "title": "Nike Stock Sinks Near Yearly Low After Shocking Sales Miss"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike\u2019s Q2 Results Don\u2019t Change The Thesis, Citi Says \u2014 China Reset, Shipping Delays, Tariffs Test The Turnaround"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike Shares Fall 2.7% as Second-Quarter Revenue and Earnings Miss Wall Street Estimates"
+    "title": "ServiceNow Hit 52-Week Low This Week After a 15% Crash In a Month. Is the Re-Rating \u201cOverdone\u201d?"
    }
   ],
   "PFE": [
@@ -256,14 +234,6 @@
     "title": "Shopify (SHOP) Stock Sinks As Market Gains: What You Should Know"
    }
   ],
-  "SPCX": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Space Exploration Technologies (SPCX) Faces Senate Probe Over $42.5 Billion Broadband Program"
-   }
-  ],
   "SPOT": [
    {
     "why": [
@@ -277,6 +247,18 @@
     "why": [
      "plunge"
     ],
+    "title": "Another Threat to Its Future, Tesla Robotaxi Crash"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion"
    },
    {
@@ -284,12 +266,6 @@
      "plunge"
     ],
     "title": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue"
    }
   ],
   "UBER": [
