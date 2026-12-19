@@ -75,6 +75,12 @@
    "since": "2026-12-17",
    "until_review": "about 2026-12-31",
    "note": "User Thu 17 Dec: run every bot (A-F, swing, momentum) with PRETEND money only for a week or two, then review changes together. No real bot orders. Bot K (girlfriend's) is not built and stays out. The user's own orders (e.g. McDonald's sell) are untouched."
+  },
+  "nvda_sell_alert": {
+   "price_usd": 165,
+   "set": "2026-12-19",
+   "fired": null,
+   "note": "User Sat 19 Dec: 'If Nvidia hits 165 I'll potentially sell'. ONE push when NVDA trades at or above $165; the user sells themselves. Never sell NVDA. No other Nvidia updates."
   }
  }
 }
