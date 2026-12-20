@@ -77,3 +77,21 @@ The overnight fee on CFDs (about 6.5% a year) plus leverage is what turns a good
 3. **Combined: about €175–180 a year on average.** The past 10 years were unusually strong for Nasdaq and gold, so some years will lose money; the worst years were −10% to −17%. The −€250 stop rule still applies to the whole €1,000.
 
 Both bots run on pretend money first, until the review on about 31 Dec.
+
+## Add-on: trades in both directions (tested Sun 20 Dec)
+
+The rule: buy a 3% drop while the market is above its 200-day average; short a 3% rise while it is below. Each trade takes +2% profit, has a 6% stop and a 30-day limit. Results are on €1,000 exposure, after costs, over 10 years:
+
+| Market | Longs a year | Shorts a year | Total a year |
+|---|---|---|---|
+| **Nasdaq 100** | +€10 | +€30 | **+€40** (78% of trades won) |
+| Gold | +€11 | €0 | +€11 |
+| DAX (2% move) | +€7 | +€8 | +€15 |
+| S&P 500 | −€12 | €0 | −€12 |
+| Silver | −€24 | +€9 | −€14 |
+| Nikkei | +€2 | −€8 | −€7 |
+| Oil | +€42 | −€67 | −€25 |
+
+Only the Nasdaq version is worth adding, as **Bot G2: Nasdaq both ways**. It needs about €50 margin for €1,000 exposure.
+
+**Updated total:** Bot H about €140, Bot G about €35–40 and Bot G2 about €40, for **about €215 a year on average**. Some years will lose, and the −€250 stop still applies to the whole €1,000.
