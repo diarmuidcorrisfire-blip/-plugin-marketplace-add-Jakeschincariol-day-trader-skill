@@ -54,3 +54,26 @@ Without a stop, the totals look bigger (gold +€713, Nasdaq +€759, silver +�
 3. **Review on about 31 Dec**, together with the other bots.
 4. **Then:** move to real €1,000 at 1x leverage first, and 2x after it has worked live.
 5. **May (MacBook):** optionally add Pepperstone with MT5 for lower gold costs.
+
+---
+
+# Plan v2: aiming for €150–200 a year on €1,000 (Sun 20 Dec)
+
+## What the tests showed (10 years of prices, with costs)
+
+| Approach | Average a year | Worst drop | Fits the −€250 stop? |
+|---|---|---|---|
+| CFD bots only: gold dip, DAX dip, Nasdaq RSI(2), Nikkei RSI(2), up to 7x exposure | **+€167** | **−€1,069**; worst years −€345 (2018) and −€336 (2022) | **No.** It would wipe out the account. |
+| CFD bots sized to keep the drop under €250 | about +€40 | about −€250 | Yes, but the target is missed |
+| **50/50 Nasdaq-100 fund + gold fund**, no leverage, rebalanced monthly | **+€161** (16.1%) | **−24%** (about −€240); worst year −17% | **Yes** |
+| The same, but each fund is held only while above its 200-day average | +€115 (11.5%) | −20%; worst year −10% | Yes (safer) |
+
+The overnight fee on CFDs (about 6.5% a year) plus leverage is what turns a good average into an account-killing drop. Funds have no overnight fee and no leverage.
+
+## The plan
+
+1. **Bot H, about €850: a Nasdaq-100 and gold fund mix.** It runs in Trading 212 Invest through the API you already have. It holds half in a Nasdaq-100 fund (for example EQQQ or CNDX) and half in a physical gold fund (for example SGLN or IGLN), and rebalances back to 50/50 once a month. Historical average: about €140 a year on €850.
+2. **Bot G, about €150 margin account: CFD dips on gold and the DAX.** It uses your rule with an 8% stop and €1,000 exposure per trade. Historical average: about €35–40 a year.
+3. **Combined: about €175–180 a year on average.** The past 10 years were unusually strong for Nasdaq and gold, so some years will lose money; the worst years were −10% to −17%. The −€250 stop rule still applies to the whole €1,000.
+
+Both bots run on pretend money first, until the review on about 31 Dec.
