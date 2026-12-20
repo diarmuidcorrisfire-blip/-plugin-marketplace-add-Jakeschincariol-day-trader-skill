@@ -1,0 +1,85 @@
+{
+ "since": "2026-11-01",
+ "updated": "2026-12-20",
+ "solo": {
+  "trades": 14,
+  "won": 8,
+  "total_eur": 13.37
+ },
+ "team": {
+  "trades": 8,
+  "won": 3,
+  "total_eur": -11.37
+ },
+ "team_minus_solo_eur": -24.74,
+ "skipped": {
+  "doubled": 1,
+  "not trending": 5,
+  "team loss limit": 0
+ },
+ "next_week_sizes": {
+  "Bot A": 1.0,
+  "Bot B": 1.0,
+  "Bot C": 1.0,
+  "Bot D": 0.97,
+  "Bot E": 1.0
+ },
+ "last_team_trades": [
+  {
+   "bot": "Bot B",
+   "ticker": "PHIAa_EQ",
+   "date": "2026-12-07",
+   "size": 1.5,
+   "pnl_eur": 5.82
+  },
+  {
+   "bot": "Bot C",
+   "ticker": "ZALd_EQ",
+   "date": "2026-12-08",
+   "size": 1.0,
+   "pnl_eur": 3.19
+  },
+  {
+   "bot": "Bot D",
+   "ticker": "BAYNd_EQ",
+   "date": "2026-12-09",
+   "size": 1.0,
+   "pnl_eur": -7.68
+  },
+  {
+   "bot": "Bot D",
+   "ticker": "ZALd_EQ",
+   "date": "2026-12-10",
+   "size": 1.0,
+   "pnl_eur": -4.46
+  },
+  {
+   "bot": "Bot D",
+   "ticker": "SHLd_EQ",
+   "date": "2026-12-14",
+   "size": 1.03,
+   "pnl_eur": -3.56
+  },
+  {
+   "bot": "Bot D",
+   "ticker": "MUV2d_EQ",
+   "date": "2026-12-15",
+   "size": 1.03,
+   "pnl_eur": -4.62
+  },
+  {
+   "bot": "Bot D",
+   "ticker": "PHIAa_EQ",
+   "date": "2026-12-16",
+   "size": 1.03,
+   "pnl_eur": -3.21
+  },
+  {
+   "bot": "Bot D",
+   "ticker": "SHLd_EQ",
+   "date": "2026-12-17",
+   "size": 1.03,
+   "pnl_eur": 3.15
+  }
+ ]
+}

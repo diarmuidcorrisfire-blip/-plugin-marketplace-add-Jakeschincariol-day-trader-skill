@@ -94,6 +94,9 @@
    "broker": "IG (demo-api.ig.com / api.ig.com allowed); IG login password handling still to solve safely",
    "alt": "same rule on a physical gold fund in Trading 212 Invest (no overnight fee)",
    "backtest": "2016-26 gold 20/20 wins +214 EUR on 300 at 2x; 2012 entry stuck ~7y, -47% without stop"
+  },
+  "new_bots_2026_12_20": {
+   "note": "User Sun 20 Dec: 'build the teamwork upgrades and start bots H, G, G2' (pretend money). Code: autopilot/cfd_paper.py (G, G2, H; book trader/cfd_paper_state.json, counts from Mon 21 Dec), autopilot/team.py (5 team rules replayed on Bots A-E; trader/team_state.json). Bots I and J: to be designed with the user."
   }
  }
 }
