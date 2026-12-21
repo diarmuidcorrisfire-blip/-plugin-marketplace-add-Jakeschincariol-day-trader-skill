@@ -261,6 +261,27 @@
    "r": 1.4
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-21",
+   "ticker": "VOW3d_EQ",
+   "yahoo": "VOW3.DE",
+   "opened": "2026-12-21 10:15",
+   "entry": 66.453288,
+   "stop": 66.09,
+   "target": 66.79,
+   "qty": 14.29,
+   "fx": 1.06963312625885,
+   "replay": {
+    "target": 66.79,
+    "p_target": 0.533,
+    "p_stop": 0.466,
+    "sessions": 59,
+    "avg_eur": 0.341
+   },
+   "chg_pct": 1.93
+  }
+ },
  "backfilled_through": null
 }
