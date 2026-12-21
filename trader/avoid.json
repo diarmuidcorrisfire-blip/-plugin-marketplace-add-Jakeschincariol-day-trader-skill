@@ -4,8 +4,8 @@
   "AAPL",
   "ABBV",
   "COST",
+  "CRM",
   "GS",
-  "MU",
   "NFLX",
   "NKE",
   "UNP"
@@ -35,20 +35,20 @@
     "title": "Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?"
    }
   ],
+  "CRM": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Salesforce Downgraded at KeyBanc on AI Concerns"
+   }
+  ],
   "GS": [
    {
     "why": [
      "plunge"
     ],
     "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Bet on These ETFs as Micron Shares Drop 6% Despite Q1 Earnings Beat"
    }
   ],
   "NFLX": [
@@ -60,6 +60,12 @@
    }
   ],
   "NKE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Nike Tightens Spending as Shares Sink to Their Lowest Level Since 2013 As China Sales Plunge by a Third"
+   },
    {
     "why": [
      "downgrade"
@@ -77,12 +83,6 @@
      "downgrade"
     ],
     "title": "NKE Stock Downgraded On North America Outlook Being \u2018Shakier\u2019 Than \u2018Previously Anticipated\u2019 By Williams Trading"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Nike\u2019s CFO Tells Staff It Will \u201cDrain $4 Billion\u201d Over 12 Months. Its Dividend Already Tops Its Earnings Guide"
    }
   ],
   "UNP": [

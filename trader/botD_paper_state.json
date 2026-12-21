@@ -259,10 +259,8 @@
    "closed": "2026-12-18 12:30",
    "pnl_eur": 6.354,
    "r": 1.4
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-21",
    "ticker": "VOW3d_EQ",
@@ -280,8 +278,15 @@
     "sessions": 59,
     "avg_eur": 0.341
    },
-   "chg_pct": 1.93
+   "chg_pct": 1.93,
+   "source": "live",
+   "exit": 66.79,
+   "why": "target",
+   "closed": "2026-12-21 16:10",
+   "pnl_eur": 4.812,
+   "r": 0.93
   }
- },
+ ],
+ "open": {},
  "backfilled_through": null
 }
