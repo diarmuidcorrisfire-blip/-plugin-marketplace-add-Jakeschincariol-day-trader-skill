@@ -2,7 +2,10 @@
  "date": "2026-12-21",
  "avoid": [
   "AAPL",
+  "COST",
   "GS",
+  "MU",
+  "NFLX",
   "NKE"
  ],
  "news": {
@@ -14,6 +17,14 @@
     "title": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement"
    }
   ],
+  "COST": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?"
+   }
+  ],
   "GS": [
    {
     "why": [
@@ -22,7 +33,29 @@
     "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Bet on These ETFs as Micron Shares Drop 6% Despite Q1 Earnings Beat"
+   }
+  ],
+  "NFLX": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21."
+   }
+  ],
   "NKE": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Nike downgraded to Sell as analysts warn headwinds are intensifying"
+   },
    {
     "why": [
      "downgrade"
