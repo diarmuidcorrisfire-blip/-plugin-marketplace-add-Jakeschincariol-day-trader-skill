@@ -1,9 +1,18 @@
 {
  "date": "2026-12-21",
  "avoid": [
+  "GS",
   "NKE"
  ],
  "news": {
+  "GS": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
+   }
+  ],
   "NKE": [
    {
     "why": [
