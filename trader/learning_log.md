@@ -2,6 +2,13 @@
 
 One entry per trading day, newest first.
 
+## Mon 21 Dec 2026
+
+🎯 **Bot A**'s lower-odds trades lost (8/16 wins, -2.72 €) - it now needs better odds: EU 0.64→0.66.
+
+Active shared rules: 4 avoid, 1 favourites, 1 bad hours (6 total).
+Scoreboard (last 30 days, real + pretend): Bot C +12.15 € (6/6); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B -1.21 € (6/10); Bot B (old) -5.21 € (4/8); Bot A -12.80 € (11/24); Bot D -12.89 € (9/21)
+
 ## Fri 18 Dec 2026
 
 🚫 **ZALd_EQ** keeps losing (1/3 wins, -8.93 €, Bot C, Bot D) - every bot skips it for 5 days.
@@ -93,3 +100,5 @@ _Reviewed Wed 16 Dec: the Bot A odds raise (0.64→0.66) was undone again. Same 
 _Reviewed Thu 17 Dec: the Bot A odds raise (0.64→0.66) was undone a third time — same old evidence (8/16, −2.72 €), and Bot A made no trades today. Zalando favourite expired as scheduled._
 
 > Review (Fri 18 Dec): Bot A's odds raise reverted again - same old 8/16, -2.72 EUR trades as earlier days, no new evidence. Zalando skip and Bot B's 0.68->0.70 kept.
+
+> Review (Mon 21 Dec): Bot A odds raise reverted again - same old 8/16, -2.72 EUR trades, Bot A made no trades today. Bot A stays at 0.64.

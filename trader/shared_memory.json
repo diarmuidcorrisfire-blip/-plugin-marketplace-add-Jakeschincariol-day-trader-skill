@@ -35,17 +35,17 @@
   "Bot A": {
    "date": "2026-12-11",
    "change": [
-    "EU 0.62\u21920.64"
+    "EU 0.62→0.64"
    ]
   },
   "Bot B": {
    "date": "2026-12-18",
    "change": [
-    "EU 0.68\u21920.70"
+    "EU 0.68→0.70"
    ]
   }
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "scoreboard_30d": [
   {
    "bot": "Bot C",
@@ -67,9 +67,9 @@
   },
   {
    "bot": "Bot B",
-   "trades": 13,
-   "wins": 8,
-   "net_eur": -1.74
+   "trades": 10,
+   "wins": 6,
+   "net_eur": -1.21
   },
   {
    "bot": "Bot B (old)",
@@ -85,9 +85,9 @@
   },
   {
    "bot": "Bot D",
-   "trades": 23,
+   "trades": 21,
    "wins": 9,
-   "net_eur": -18.93
+   "net_eur": -12.89
   }
  ]
 }
