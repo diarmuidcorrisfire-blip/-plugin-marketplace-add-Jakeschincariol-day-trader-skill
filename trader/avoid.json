@@ -7,6 +7,7 @@
   "COST",
   "CRM",
   "GS",
+  "INTC",
   "KLAC",
   "MSTR",
   "NFLX",
@@ -72,6 +73,14 @@
      "plunge"
     ],
     "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
+   }
+  ],
+  "INTC": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?"
    }
   ],
   "KLAC": [
