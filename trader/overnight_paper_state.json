@@ -3,11 +3,7 @@
  "size_eur": 1000.0,
  "tracks": {
   "etf": {
-   "open": {
-    "ticker": "EXS1.DE",
-    "date": "2026-12-18",
-    "price": 209.7
-   },
+   "open": null,
    "nights": [
     {
      "ticker": "EXS1.DE",
@@ -41,16 +37,22 @@
      "no_cost": 2.17,
      "cost_0.05pct": 1.67,
      "cost_0.10pct": 1.17
+    },
+    {
+     "ticker": "EXS1.DE",
+     "bought": "2026-12-18",
+     "sold": "2026-12-21",
+     "entry": 209.7,
+     "exit": 211.4,
+     "move_pct": 0.811,
+     "no_cost": 8.11,
+     "cost_0.05pct": 7.61,
+     "cost_0.10pct": 7.11
     }
    ]
   },
   "pick": {
-   "open": {
-    "ticker": "CON.DE",
-    "date": "2026-12-18",
-    "price": 75.7,
-    "avg60_overnight_pct": 0.265
-   },
+   "open": null,
    "nights": [
     {
      "ticker": "HEI.DE",
@@ -81,6 +83,16 @@
      "move_pct": -0.305,
      "no_cost": -3.05,
      "net": -4.05
+    },
+    {
+     "ticker": "CON.DE",
+     "bought": "2026-12-18",
+     "sold": "2026-12-21",
+     "entry": 75.7,
+     "exit": 75.76,
+     "move_pct": 0.079,
+     "no_cost": 0.79,
+     "net": -0.21
     }
    ]
   }
