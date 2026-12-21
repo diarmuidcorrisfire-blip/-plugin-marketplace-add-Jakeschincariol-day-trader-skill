@@ -1,10 +1,19 @@
 {
  "date": "2026-12-21",
  "avoid": [
+  "AAPL",
   "GS",
   "NKE"
  ],
  "news": {
+  "AAPL": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement"
+   }
+  ],
   "GS": [
    {
     "why": [
@@ -14,6 +23,12 @@
    }
   ],
   "NKE": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "NKE Stock Downgraded On North America Outlook Being \u2018Shakier\u2019 Than \u2018Previously Anticipated\u2019 By Williams Trading"
+   },
    {
     "why": [
      "earnings"
