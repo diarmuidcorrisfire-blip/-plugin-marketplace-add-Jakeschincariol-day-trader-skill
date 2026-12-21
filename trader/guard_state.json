@@ -189,6 +189,15 @@
    "cost_eur": 8280.86,
    "profit_alert": false,
    "loss_alert": true
+  },
+  "PYPL_US_EQ": {
+   "name": "PayPal",
+   "since": "2026-12-21T16:30:05.937+02:00",
+   "qty": 0.38528271,
+   "avg": 55.31003455,
+   "cost_eur": 19.9,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
