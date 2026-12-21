@@ -99,6 +99,10 @@
   },
   "new_bots_2026_12_20": {
    "note": "User Sun 20 Dec: 'build the teamwork upgrades and start bots H, G, G2' (pretend money). Code: autopilot/cfd_paper.py (G, G2, H; book trader/cfd_paper_state.json, counts from Mon 21 Dec), autopilot/team.py (5 team rules replayed on Bots A-E; trader/team_state.json). Bots I and J: to be designed with the user."
+  },
+  "dbk_funds_bots": {
+   "set": "2026-12-21",
+   "note": "User Mon 21 Dec 2026 ~21:50 CET: 'when Deutsche Bank hits positive real money will be given' - when the 0 (break-even) alert fires, the push should also remind the user of this plan: they sell DBK themselves, and the money funds real-money bots (first EUR 1,000 to the best proven bot, Momentum by current results, after the user approves). Still place NO sell order on DBK - the user sells."
   }
  }
 }
