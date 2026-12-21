@@ -2,11 +2,13 @@
  "date": "2026-12-21",
  "avoid": [
   "AAPL",
+  "ABBV",
   "COST",
   "GS",
   "MU",
   "NFLX",
-  "NKE"
+  "NKE",
+  "UNP"
  ],
  "news": {
   "AAPL": [
@@ -15,6 +17,14 @@
      "legal"
     ],
     "title": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement"
+   }
+  ],
+  "ABBV": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes"
    }
   ],
   "COST": [
@@ -54,6 +64,12 @@
     "why": [
      "downgrade"
     ],
+    "title": "Nike downgraded, Dollar General upgraded: Wall Street's top analyst calls"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
     "title": "Nike downgraded to Sell as analysts warn headwinds are intensifying"
    },
    {
@@ -67,6 +83,14 @@
      "earnings"
     ],
     "title": "Nike\u2019s CFO Tells Staff It Will \u201cDrain $4 Billion\u201d Over 12 Months. Its Dividend Already Tops Its Earnings Guide"
+   }
+  ],
+  "UNP": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "STB orders Union Pacific to complete probe into CEO\u2019s retaliation threats"
    }
   ]
  },
