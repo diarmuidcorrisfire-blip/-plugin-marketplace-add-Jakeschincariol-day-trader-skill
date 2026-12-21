@@ -1,0 +1,113 @@
+{
+ "started": "2026-12-21",
+ "equity_eur": 998.0,
+ "holdings": [
+  {
+   "sym": "SOI.PA",
+   "t212": "SOIp_EQ",
+   "entry": 115.0999984741211,
+   "weight": 0.1,
+   "last": 115.0999984741211
+  },
+  {
+   "sym": "REP.MC",
+   "t212": "REPe_EQ",
+   "entry": 27.899999618530273,
+   "weight": 0.1,
+   "last": 27.899999618530273
+  },
+  {
+   "sym": "AIXA.DE",
+   "t212": "AIXAd_EQ",
+   "entry": 31.520000457763672,
+   "weight": 0.1,
+   "last": 31.520000457763672
+  },
+  {
+   "sym": "BAYN.DE",
+   "t212": "BAYNd_EQ",
+   "entry": 54.599998474121094,
+   "weight": 0.1,
+   "last": 54.599998474121094
+  },
+  {
+   "sym": "VPK.AS",
+   "t212": "VPKa_EQ",
+   "entry": 59.900001525878906,
+   "weight": 0.1,
+   "last": 59.900001525878906
+  },
+  {
+   "sym": "EVK.DE",
+   "t212": "EVKd_EQ",
+   "entry": 18.469999313354492,
+   "weight": 0.1,
+   "last": 18.469999313354492
+  },
+  {
+   "sym": "TTE.PA",
+   "t212": "FPp_EQ",
+   "entry": 77.94999694824219,
+   "weight": 0.1,
+   "last": 77.94999694824219
+  },
+  {
+   "sym": "ELE.MC",
+   "t212": "ELEe_EQ",
+   "entry": 43.41999816894531,
+   "weight": 0.1,
+   "last": 43.41999816894531
+  },
+  {
+   "sym": "DB1.DE",
+   "t212": "DB1d_EQ",
+   "entry": 313.79998779296875,
+   "weight": 0.1,
+   "last": 313.79998779296875
+  },
+  {
+   "sym": "AALB.AS",
+   "t212": "AALBa_EQ",
+   "entry": 40.68000030517578,
+   "weight": 0.1,
+   "last": 40.68000030517578
+  }
+ ],
+ "month": "2026-12",
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "rebalance",
+   "picks": [
+    "SOI.PA",
+    "REP.MC",
+    "AIXA.DE",
+    "BAYN.DE",
+    "VPK.AS",
+    "EVK.DE",
+    "TTE.PA",
+    "ELE.MC",
+    "DB1.DE",
+    "AALB.AS"
+   ],
+   "checked": 809,
+   "momentum_pct": {
+    "SOI.PA": 320.0,
+    "REP.MC": 91.0,
+    "AIXA.DE": 73.0,
+    "BAYN.DE": 51.0,
+    "VPK.AS": 49.0,
+    "EVK.DE": 48.0,
+    "TTE.PA": 48.0,
+    "ELE.MC": 47.0,
+    "DB1.DE": 44.0,
+    "AALB.AS": 44.0
+   },
+   "equity_eur": 998.0
+  }
+ ],
+ "last_mark": {
+  "date": "2026-12-21",
+  "equity_eur": 998.0
+ }
+}
