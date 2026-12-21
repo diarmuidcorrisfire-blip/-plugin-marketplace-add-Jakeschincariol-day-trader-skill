@@ -1,9 +1,9 @@
 {
  "date": "2026-12-21",
  "avoid": [
-  "AAPL",
   "ABBV",
   "ABNB",
+  "AMAT",
   "COST",
   "CRM",
   "GS",
@@ -14,14 +14,6 @@
   "UNP"
  ],
  "news": {
-  "AAPL": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement"
-   }
-  ],
   "ABBV": [
    {
     "why": [
@@ -48,6 +40,14 @@
      "earnings"
     ],
     "title": "Airbnb (ABNB) Surged on Accelerated Booking Growth and Guidance Hike"
+   }
+  ],
+  "AMAT": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Applied Materials Sinks 5%, Sandisk Down 1% as House Readies Vote on China Chip-Equipment Curbs"
    }
   ],
   "COST": [
