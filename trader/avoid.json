@@ -3,9 +3,12 @@
  "avoid": [
   "AAPL",
   "ABBV",
+  "ABNB",
   "COST",
   "CRM",
   "GS",
+  "KLAC",
+  "MSTR",
   "NFLX",
   "NKE",
   "UNP"
@@ -24,7 +27,27 @@
     "why": [
      "plunge"
     ],
+    "title": "Viking Therapeutics Sinks 26% as AbbVie\u2019s $2.2 Billion Obesity Deal Dents Takeover Hopes"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Viking Therapeutics plunges as AbbVie strikes obesity drug deal with Raynovent"
+   }
+  ],
+  "ABNB": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Airbnb (ABNB) Surged on Accelerated Booking Growth and Guidance Hike"
    }
   ],
   "COST": [
@@ -49,6 +72,22 @@
      "plunge"
     ],
     "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
+   }
+  ],
+  "KLAC": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It \u201cA Giant Stop Sign\u201d"
+   }
+  ],
+  "MSTR": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "\u2018The Real Risk Lies in Rushing,\u2019 Says Michael Saylor on Bitcoin\u2019s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Targ"
    }
   ],
   "NFLX": [
