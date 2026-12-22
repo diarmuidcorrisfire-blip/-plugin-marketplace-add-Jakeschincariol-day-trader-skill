@@ -1,22 +1,5 @@
 {
- "open": [
-  {
-   "yahoo": "ZAL.DE",
-   "ticker": "ZALd_EQ",
-   "date": "2026-12-17",
-   "entry": 26.09,
-   "rsi": 3.1,
-   "eur": 43.333333333333336
-  },
-  {
-   "yahoo": "HEN3.DE",
-   "ticker": "HEN3d_EQ",
-   "date": "2026-12-17",
-   "entry": 85.7,
-   "rsi": 3.6,
-   "eur": 43.333333333333336
-  }
- ],
+ "open": [],
  "closed": [
   {
    "yahoo": "SAN.PA",
@@ -95,6 +78,32 @@
    "days": 1,
    "ret_pct": 0.99,
    "pnl_eur": 0.43
+  },
+  {
+   "yahoo": "ZAL.DE",
+   "ticker": "ZALd_EQ",
+   "date": "2026-12-17",
+   "entry": 26.09,
+   "rsi": 3.1,
+   "eur": 43.333333333333336,
+   "exit": 26.53,
+   "exit_date": "2026-12-22",
+   "days": 3,
+   "ret_pct": 1.69,
+   "pnl_eur": 0.73
+  },
+  {
+   "yahoo": "HEN3.DE",
+   "ticker": "HEN3d_EQ",
+   "date": "2026-12-17",
+   "entry": 85.7,
+   "rsi": 3.6,
+   "eur": 43.333333333333336,
+   "exit": 85.98,
+   "exit_date": "2026-12-22",
+   "days": 3,
+   "ret_pct": 0.33,
+   "pnl_eur": 0.14
   }
  ],
  "started": "2026-11-26"
