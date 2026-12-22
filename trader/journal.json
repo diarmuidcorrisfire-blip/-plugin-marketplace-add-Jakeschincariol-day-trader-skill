@@ -428,6 +428,15 @@
    "proceeds_eur": 1000.32,
    "profit_after_fees_eur": 0.32,
    "note": "User bought EUR 1,000 at 1247.80 and sold at 1248.20 a minute later (T212 realised +0.32). Guard's -993.98 was wrong."
+  },
+  {
+   "ticker": "ASMLa_EQ",
+   "name": "ASML",
+   "opened": "2026-12-22T16:58:07.858+02:00",
+   "closed": "2026-12-22T15:06:03.000Z",
+   "cost_eur": 1000.0,
+   "proceeds_eur": 1000.32,
+   "profit_after_fees_eur": 0.32
   }
  ]
 }

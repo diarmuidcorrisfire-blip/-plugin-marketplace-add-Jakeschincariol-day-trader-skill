@@ -104,17 +104,6 @@
    "set": "2026-12-21",
    "note": "User Mon 21 Dec 2026 ~21:50 CET: 'when Deutsche Bank hits positive real money will be given' - when the 0 (break-even) alert fires, the push should also remind the user of this plan: they sell DBK themselves, and the money funds real-money bots (first EUR 1,000 to the best proven bot, Momentum by current results, after the user approves). Still place NO sell order on DBK - the user sells."
   },
-  "user_open_orders": [
-   {
-    "ticker": "ASMLa_EQ",
-    "order_id": 62305718455,
-    "type": "GTC limit sell",
-    "qty": 0.80076873,
-    "limit": 1249.0,
-    "profit_eur": 0.16,
-    "set": "2026-12-22 17:04 CET",
-    "note": "User Tue 22 Dec: 'The second asml hits profit sell it for me will ya'. When it fills, push the result in money terms and record it in trader/journal.json."
-   }
-  ]
+  "user_open_orders": []
  }
 }
