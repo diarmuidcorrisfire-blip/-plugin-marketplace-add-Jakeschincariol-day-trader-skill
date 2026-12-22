@@ -6,6 +6,7 @@
   "AMAT",
   "COIN",
   "CRM",
+  "GILD",
   "GS",
   "KLAC",
   "MSTR",
@@ -17,6 +18,12 @@
  ],
  "news": {
   "ABBV": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Viking Therapeutics Crashes on AbbVie\u2019s Raynovent Deal -- Time to Buy"
+   },
    {
     "why": [
      "plunge"
@@ -61,6 +68,12 @@
   "COIN": [
    {
     "why": [
+     "downgrade"
+    ],
+    "title": "Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls"
+   },
+   {
+    "why": [
      "risk"
     ],
     "title": "Coinbase swaps ID verification vendor after another data breach"
@@ -72,6 +85,14 @@
      "downgrade"
     ],
     "title": "Salesforce Downgraded at KeyBanc on AI Concerns"
+   }
+  ],
+  "GILD": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Legend Biotech plunges after FDA approves rival Gilead\u2019s Arcellx-developed therapy"
    }
   ],
   "GS": [
@@ -118,12 +139,6 @@
      "downgrade"
     ],
     "title": "Nike downgraded, Dollar General upgraded: Wall Street's top analyst calls"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Nike downgraded to Sell as analysts warn headwinds are intensifying"
    }
   ],
   "SPOT": [
