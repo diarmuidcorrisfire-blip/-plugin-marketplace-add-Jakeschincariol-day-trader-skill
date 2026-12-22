@@ -1,17 +1,20 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "avoid": [
   "ABBV",
   "ABNB",
   "AMAT",
+  "COIN",
   "COST",
   "CRM",
   "GS",
   "INTC",
   "KLAC",
   "MSTR",
+  "MU",
   "NFLX",
   "NKE",
+  "TSLA",
   "UNP"
  ],
  "news": {
@@ -55,6 +58,14 @@
      "plunge"
     ],
     "title": "Applied Materials Sinks 5%, Sandisk Down 1% as House Readies Vote on China Chip-Equipment Curbs"
+   }
+  ],
+  "COIN": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Coinbase swaps ID verification vendor after another data breach"
    }
   ],
   "COST": [
@@ -105,6 +116,14 @@
     "title": "\u2018The Real Risk Lies in Rushing,\u2019 Says Michael Saylor on Bitcoin\u2019s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Targ"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Micron\u2019s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices"
+   }
+  ],
   "NFLX": [
    {
     "why": [
@@ -137,6 +156,14 @@
      "downgrade"
     ],
     "title": "NKE Stock Downgraded On North America Outlook Being \u2018Shakier\u2019 Than \u2018Previously Anticipated\u2019 By Williams Trading"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla (TSLA) Is Under Texas Safety Review After Cybercab Crash"
    }
   ],
   "UNP": [
