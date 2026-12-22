@@ -287,6 +287,27 @@
    "r": 0.93
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-22",
+   "ticker": "DAId_EQ",
+   "yahoo": "MBG.DE",
+   "opened": "2026-12-22 09:47",
+   "entry": 38.997798,
+   "stop": 38.81,
+   "target": 39.26,
+   "qty": 24.36,
+   "fx": 1.070778489112854,
+   "replay": {
+    "target": 39.26,
+    "p_target": 0.426,
+    "p_stop": 0.569,
+    "sessions": 59,
+    "avg_eur": 0.315
+   },
+   "chg_pct": 2.5
+  }
+ },
  "backfilled_through": null
 }
