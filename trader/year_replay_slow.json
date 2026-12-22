@@ -248,5 +248,1108 @@
  "Benchmarks (just buy and hold EUR 1,000)": {
   "S&P 500 fund (in EUR)": 180.46,
   "DAX fund": 20.16
+ },
+ "Bot J (earnings)": {
+  "trades": 124,
+  "won": 52,
+  "total_eur": -173.28,
+  "skipped_full": 145,
+  "still_open_unrealised_eur": -1.88,
+  "worst_eur": -45.68,
+  "best_eur": 35.39,
+  "trades_list": [
+   {
+    "sym": "MCHP",
+    "bought": "2026-01-06",
+    "sold": "2026-01-21",
+    "jump_pct": 11.6,
+    "pnl_eur": 1.48
+   },
+   {
+    "sym": "APLD",
+    "bought": "2026-01-08",
+    "sold": "2026-01-23",
+    "jump_pct": 8.1,
+    "pnl_eur": 17.7
+   },
+   {
+    "sym": "BLK",
+    "bought": "2026-01-15",
+    "sold": "2026-01-30",
+    "jump_pct": 5.9,
+    "pnl_eur": -3.56
+   },
+   {
+    "sym": "MS",
+    "bought": "2026-01-15",
+    "sold": "2026-01-30",
+    "jump_pct": 5.8,
+    "pnl_eur": -4.18
+   },
+   {
+    "sym": "GM",
+    "bought": "2026-01-27",
+    "sold": "2026-02-10",
+    "jump_pct": 8.7,
+    "pnl_eur": -7.37
+   },
+   {
+    "sym": "HCA",
+    "bought": "2026-01-27",
+    "sold": "2026-02-10",
+    "jump_pct": 7.1,
+    "pnl_eur": -1.05
+   },
+   {
+    "sym": "STX",
+    "bought": "2026-01-28",
+    "sold": "2026-02-11",
+    "jump_pct": 19.1,
+    "pnl_eur": -8.36
+   },
+   {
+    "sym": "TXN",
+    "bought": "2026-01-28",
+    "sold": "2026-02-11",
+    "jump_pct": 9.9,
+    "pnl_eur": 5.19
+   },
+   {
+    "sym": "ELV",
+    "bought": "2026-01-28",
+    "sold": "2026-02-11",
+    "jump_pct": 5.9,
+    "pnl_eur": -3.69
+   },
+   {
+    "sym": "RCL",
+    "bought": "2026-01-29",
+    "sold": "2026-02-12",
+    "jump_pct": 18.6,
+    "pnl_eur": -4.11
+   },
+   {
+    "sym": "META",
+    "bought": "2026-01-29",
+    "sold": "2026-02-12",
+    "jump_pct": 10.4,
+    "pnl_eur": -12.29
+   },
+   {
+    "sym": "TT",
+    "bought": "2026-01-29",
+    "sold": "2026-02-12",
+    "jump_pct": 8.1,
+    "pnl_eur": 7.77
+   },
+   {
+    "sym": "VZ",
+    "bought": "2026-01-30",
+    "sold": "2026-02-13",
+    "jump_pct": 11.8,
+    "pnl_eur": 9.79
+   },
+   {
+    "sym": "SNDK",
+    "bought": "2026-01-30",
+    "sold": "2026-02-13",
+    "jump_pct": 6.9,
+    "pnl_eur": 8.43
+   },
+   {
+    "sym": "DDOG",
+    "bought": "2026-02-10",
+    "sold": "2026-02-25",
+    "jump_pct": 13.7,
+    "pnl_eur": -15.21
+   },
+   {
+    "sym": "CRDO",
+    "bought": "2026-02-10",
+    "sold": "2026-02-25",
+    "jump_pct": 9.2,
+    "pnl_eur": -8.66
+   },
+   {
+    "sym": "VRT",
+    "bought": "2026-02-11",
+    "sold": "2026-02-26",
+    "jump_pct": 24.5,
+    "pnl_eur": 4.01
+   },
+   {
+    "sym": "GILD",
+    "bought": "2026-02-11",
+    "sold": "2026-02-26",
+    "jump_pct": 5.8,
+    "pnl_eur": -8.02
+   },
+   {
+    "sym": "NET",
+    "bought": "2026-02-11",
+    "sold": "2026-02-26",
+    "jump_pct": 5.2,
+    "pnl_eur": -8.09
+   },
+   {
+    "sym": "EQIX",
+    "bought": "2026-02-12",
+    "sold": "2026-02-27",
+    "jump_pct": 10.4,
+    "pnl_eur": 1.97
+   },
+   {
+    "sym": "MSI",
+    "bought": "2026-02-12",
+    "sold": "2026-02-27",
+    "jump_pct": 7.7,
+    "pnl_eur": 6.06
+   },
+   {
+    "sym": "HWM",
+    "bought": "2026-02-12",
+    "sold": "2026-02-27",
+    "jump_pct": 6.0,
+    "pnl_eur": 6.95
+   },
+   {
+    "sym": "COIN",
+    "bought": "2026-02-13",
+    "sold": "2026-03-02",
+    "jump_pct": 16.5,
+    "pnl_eur": 12.43
+   },
+   {
+    "sym": "AMAT",
+    "bought": "2026-02-13",
+    "sold": "2026-03-02",
+    "jump_pct": 8.1,
+    "pnl_eur": 4.7
+   },
+   {
+    "sym": "CRCL",
+    "bought": "2026-02-25",
+    "sold": "2026-03-11",
+    "jump_pct": 35.5,
+    "pnl_eur": 35.39
+   },
+   {
+    "sym": "AXON",
+    "bought": "2026-02-25",
+    "sold": "2026-03-11",
+    "jump_pct": 17.6,
+    "pnl_eur": -0.8
+   },
+   {
+    "sym": "IONQ",
+    "bought": "2026-02-26",
+    "sold": "2026-03-12",
+    "jump_pct": 21.7,
+    "pnl_eur": -19.5
+   },
+   {
+    "sym": "LNG",
+    "bought": "2026-02-26",
+    "sold": "2026-03-12",
+    "jump_pct": 5.4,
+    "pnl_eur": 8.87
+   },
+   {
+    "sym": "AAOI",
+    "bought": "2026-02-27",
+    "sold": "2026-03-13",
+    "jump_pct": 56.9,
+    "pnl_eur": 14.64
+   },
+   {
+    "sym": "DELL",
+    "bought": "2026-02-27",
+    "sold": "2026-03-13",
+    "jump_pct": 21.9,
+    "pnl_eur": 2.09
+   },
+   {
+    "sym": "ADSK",
+    "bought": "2026-02-27",
+    "sold": "2026-03-13",
+    "jump_pct": 5.3,
+    "pnl_eur": 1.86
+   },
+   {
+    "sym": "TGT",
+    "bought": "2026-03-03",
+    "sold": "2026-03-17",
+    "jump_pct": 6.7,
+    "pnl_eur": -3.64
+   },
+   {
+    "sym": "ASTS",
+    "bought": "2026-03-03",
+    "sold": "2026-03-17",
+    "jump_pct": 6.6,
+    "pnl_eur": 2.96
+   },
+   {
+    "sym": "ROST",
+    "bought": "2026-03-04",
+    "sold": "2026-03-18",
+    "jump_pct": 8.0,
+    "pnl_eur": -3.04
+   },
+   {
+    "sym": "ORCL",
+    "bought": "2026-03-11",
+    "sold": "2026-03-25",
+    "jump_pct": 9.2,
+    "pnl_eur": -10.78
+   },
+   {
+    "sym": "TDG",
+    "bought": "2026-04-14",
+    "sold": "2026-04-28",
+    "jump_pct": 5.1,
+    "pnl_eur": -11.29
+   },
+   {
+    "sym": "UNH",
+    "bought": "2026-04-21",
+    "sold": "2026-05-05",
+    "jump_pct": 7.0,
+    "pnl_eur": 4.86
+   },
+   {
+    "sym": "DHI",
+    "bought": "2026-04-21",
+    "sold": "2026-05-05",
+    "jump_pct": 5.8,
+    "pnl_eur": -10.0
+   },
+   {
+    "sym": "GEV",
+    "bought": "2026-04-22",
+    "sold": "2026-05-06",
+    "jump_pct": 13.7,
+    "pnl_eur": -1.06
+   },
+   {
+    "sym": "BSX",
+    "bought": "2026-04-22",
+    "sold": "2026-05-06",
+    "jump_pct": 9.0,
+    "pnl_eur": -13.97
+   },
+   {
+    "sym": "ISRG",
+    "bought": "2026-04-22",
+    "sold": "2026-05-06",
+    "jump_pct": 7.2,
+    "pnl_eur": -6.89
+   },
+   {
+    "sym": "PM",
+    "bought": "2026-04-22",
+    "sold": "2026-05-06",
+    "jump_pct": 7.0,
+    "pnl_eur": 3.71
+   },
+   {
+    "sym": "BA",
+    "bought": "2026-04-22",
+    "sold": "2026-05-06",
+    "jump_pct": 5.5,
+    "pnl_eur": -0.88
+   },
+   {
+    "sym": "URI",
+    "bought": "2026-04-23",
+    "sold": "2026-05-07",
+    "jump_pct": 22.9,
+    "pnl_eur": -4.62
+   },
+   {
+    "sym": "TXN",
+    "bought": "2026-04-23",
+    "sold": "2026-05-07",
+    "jump_pct": 19.4,
+    "pnl_eur": 1.28
+   },
+   {
+    "sym": "BE",
+    "bought": "2026-04-29",
+    "sold": "2026-05-13",
+    "jump_pct": 27.2,
+    "pnl_eur": 0.32
+   },
+   {
+    "sym": "CIFR",
+    "bought": "2026-05-05",
+    "sold": "2026-05-19",
+    "jump_pct": 23.5,
+    "pnl_eur": -15.23
+   },
+   {
+    "sym": "FLEX",
+    "bought": "2026-05-06",
+    "sold": "2026-05-20",
+    "jump_pct": 39.7,
+    "pnl_eur": -2.68
+   },
+   {
+    "sym": "HUT",
+    "bought": "2026-05-06",
+    "sold": "2026-05-20",
+    "jump_pct": 35.3,
+    "pnl_eur": -11.71
+   },
+   {
+    "sym": "SMCI",
+    "bought": "2026-05-06",
+    "sold": "2026-05-20",
+    "jump_pct": 24.5,
+    "pnl_eur": -3.76
+   },
+   {
+    "sym": "AMD",
+    "bought": "2026-05-06",
+    "sold": "2026-05-20",
+    "jump_pct": 18.6,
+    "pnl_eur": 5.92
+   },
+   {
+    "sym": "UBER",
+    "bought": "2026-05-06",
+    "sold": "2026-05-20",
+    "jump_pct": 8.5,
+    "pnl_eur": -6.07
+   },
+   {
+    "sym": "CVS",
+    "bought": "2026-05-06",
+    "sold": "2026-05-20",
+    "jump_pct": 7.6,
+    "pnl_eur": 7.09
+   },
+   {
+    "sym": "DDOG",
+    "bought": "2026-05-07",
+    "sold": "2026-05-21",
+    "jump_pct": 31.3,
+    "pnl_eur": 15.23
+   },
+   {
+    "sym": "FTNT",
+    "bought": "2026-05-07",
+    "sold": "2026-05-21",
+    "jump_pct": 20.0,
+    "pnl_eur": 19.6
+   },
+   {
+    "sym": "CSCO",
+    "bought": "2026-05-14",
+    "sold": "2026-05-29",
+    "jump_pct": 13.4,
+    "pnl_eur": 3.93
+   },
+   {
+    "sym": "TJX",
+    "bought": "2026-05-20",
+    "sold": "2026-06-04",
+    "jump_pct": 5.7,
+    "pnl_eur": -0.66
+   },
+   {
+    "sym": "ROST",
+    "bought": "2026-05-22",
+    "sold": "2026-06-08",
+    "jump_pct": 8.1,
+    "pnl_eur": -3.45
+   },
+   {
+    "sym": "WDAY",
+    "bought": "2026-05-22",
+    "sold": "2026-06-08",
+    "jump_pct": 5.2,
+    "pnl_eur": 11.89
+   },
+   {
+    "sym": "SNOW",
+    "bought": "2026-05-28",
+    "sold": "2026-06-11",
+    "jump_pct": 36.5,
+    "pnl_eur": 0.2
+   },
+   {
+    "sym": "DELL",
+    "bought": "2026-05-29",
+    "sold": "2026-06-12",
+    "jump_pct": 32.8,
+    "pnl_eur": -6.32
+   },
+   {
+    "sym": "OKTA",
+    "bought": "2026-05-29",
+    "sold": "2026-06-12",
+    "jump_pct": 30.1,
+    "pnl_eur": -5.96
+   },
+   {
+    "sym": "NTAP",
+    "bought": "2026-05-29",
+    "sold": "2026-06-12",
+    "jump_pct": 22.4,
+    "pnl_eur": -7.58
+   },
+   {
+    "sym": "HPE",
+    "bought": "2026-06-02",
+    "sold": "2026-06-16",
+    "jump_pct": 19.5,
+    "pnl_eur": -13.89
+   },
+   {
+    "sym": "MDT",
+    "bought": "2026-06-03",
+    "sold": "2026-06-17",
+    "jump_pct": 5.7,
+    "pnl_eur": -0.06
+   },
+   {
+    "sym": "MU",
+    "bought": "2026-06-25",
+    "sold": "2026-07-10",
+    "jump_pct": 15.7,
+    "pnl_eur": -19.59
+   },
+   {
+    "sym": "GS",
+    "bought": "2026-07-14",
+    "sold": "2026-07-28",
+    "jump_pct": 9.0,
+    "pnl_eur": -9.66
+   },
+   {
+    "sym": "BLK",
+    "bought": "2026-07-15",
+    "sold": "2026-07-29",
+    "jump_pct": 6.6,
+    "pnl_eur": -1.6
+   },
+   {
+    "sym": "BNY",
+    "bought": "2026-07-15",
+    "sold": "2026-07-29",
+    "jump_pct": 5.1,
+    "pnl_eur": -5.99
+   },
+   {
+    "sym": "ABT",
+    "bought": "2026-07-16",
+    "sold": "2026-07-30",
+    "jump_pct": 10.7,
+    "pnl_eur": 6.56
+   },
+   {
+    "sym": "TRV",
+    "bought": "2026-07-17",
+    "sold": "2026-07-31",
+    "jump_pct": 9.2,
+    "pnl_eur": 1.16
+   },
+   {
+    "sym": "IREN",
+    "bought": "2026-07-20",
+    "sold": "2026-08-03",
+    "jump_pct": 19.6,
+    "pnl_eur": -1.42
+   },
+   {
+    "sym": "MMM",
+    "bought": "2026-07-21",
+    "sold": "2026-08-04",
+    "jump_pct": 7.3,
+    "pnl_eur": 5.96
+   },
+   {
+    "sym": "SMCI",
+    "bought": "2026-07-22",
+    "sold": "2026-08-05",
+    "jump_pct": 19.8,
+    "pnl_eur": -1.09
+   },
+   {
+    "sym": "EQT",
+    "bought": "2026-07-22",
+    "sold": "2026-08-05",
+    "jump_pct": 8.5,
+    "pnl_eur": -5.15
+   },
+   {
+    "sym": "LMT",
+    "bought": "2026-07-23",
+    "sold": "2026-08-06",
+    "jump_pct": 10.5,
+    "pnl_eur": 2.21
+   },
+   {
+    "sym": "CLS",
+    "bought": "2026-07-28",
+    "sold": "2026-08-11",
+    "jump_pct": 10.0,
+    "pnl_eur": -11.67
+   },
+   {
+    "sym": "LRCX",
+    "bought": "2026-07-30",
+    "sold": "2026-08-13",
+    "jump_pct": 18.0,
+    "pnl_eur": 12.9
+   },
+   {
+    "sym": "PWR",
+    "bought": "2026-07-30",
+    "sold": "2026-08-13",
+    "jump_pct": 17.3,
+    "pnl_eur": 1.95
+   },
+   {
+    "sym": "MSFT",
+    "bought": "2026-07-30",
+    "sold": "2026-08-13",
+    "jump_pct": 15.5,
+    "pnl_eur": 9.85
+   },
+   {
+    "sym": "AXTI",
+    "bought": "2026-07-31",
+    "sold": "2026-08-14",
+    "jump_pct": 28.7,
+    "pnl_eur": 34.8
+   },
+   {
+    "sym": "PLTR",
+    "bought": "2026-08-04",
+    "sold": "2026-08-18",
+    "jump_pct": 29.5,
+    "pnl_eur": 5.16
+   },
+   {
+    "sym": "CAT",
+    "bought": "2026-08-04",
+    "sold": "2026-08-18",
+    "jump_pct": 5.6,
+    "pnl_eur": -4.37
+   },
+   {
+    "sym": "SHOP",
+    "bought": "2026-08-05",
+    "sold": "2026-08-19",
+    "jump_pct": 17.0,
+    "pnl_eur": 1.32
+   },
+   {
+    "sym": "HL",
+    "bought": "2026-08-05",
+    "sold": "2026-08-19",
+    "jump_pct": 7.5,
+    "pnl_eur": 23.88
+   },
+   {
+    "sym": "INSM",
+    "bought": "2026-08-06",
+    "sold": "2026-08-20",
+    "jump_pct": 33.9,
+    "pnl_eur": -5.94
+   },
+   {
+    "sym": "CRWV",
+    "bought": "2026-08-12",
+    "sold": "2026-08-26",
+    "jump_pct": 19.3,
+    "pnl_eur": -18.61
+   },
+   {
+    "sym": "DE",
+    "bought": "2026-08-20",
+    "sold": "2026-09-03",
+    "jump_pct": 6.9,
+    "pnl_eur": 11.53
+   },
+   {
+    "sym": "SMTC",
+    "bought": "2026-08-26",
+    "sold": "2026-09-10",
+    "jump_pct": 10.4,
+    "pnl_eur": 12.72
+   },
+   {
+    "sym": "OKTA",
+    "bought": "2026-08-27",
+    "sold": "2026-09-11",
+    "jump_pct": 28.6,
+    "pnl_eur": -4.01
+   },
+   {
+    "sym": "CRM",
+    "bought": "2026-08-27",
+    "sold": "2026-09-11",
+    "jump_pct": 22.6,
+    "pnl_eur": -2.02
+   },
+   {
+    "sym": "CRWD",
+    "bought": "2026-08-27",
+    "sold": "2026-09-11",
+    "jump_pct": 20.5,
+    "pnl_eur": -9.61
+   },
+   {
+    "sym": "VEEV",
+    "bought": "2026-08-27",
+    "sold": "2026-09-11",
+    "jump_pct": 15.2,
+    "pnl_eur": -7.29
+   },
+   {
+    "sym": "SNPS",
+    "bought": "2026-08-27",
+    "sold": "2026-09-11",
+    "jump_pct": 13.4,
+    "pnl_eur": -14.82
+   },
+   {
+    "sym": "WDAY",
+    "bought": "2026-08-28",
+    "sold": "2026-09-14",
+    "jump_pct": 5.8,
+    "pnl_eur": -5.43
+   },
+   {
+    "sym": "DELL",
+    "bought": "2026-09-02",
+    "sold": "2026-09-17",
+    "jump_pct": 15.8,
+    "pnl_eur": 19.24
+   },
+   {
+    "sym": "SNOW",
+    "bought": "2026-09-03",
+    "sold": "2026-09-18",
+    "jump_pct": 16.6,
+    "pnl_eur": -7.04
+   },
+   {
+    "sym": "HPE",
+    "bought": "2026-09-03",
+    "sold": "2026-09-18",
+    "jump_pct": 5.0,
+    "pnl_eur": 11.59
+   },
+   {
+    "sym": "CCL",
+    "bought": "2026-09-29",
+    "sold": "2026-10-13",
+    "jump_pct": 13.4,
+    "pnl_eur": 6.15
+   },
+   {
+    "sym": "ACN",
+    "bought": "2026-10-01",
+    "sold": "2026-10-15",
+    "jump_pct": 15.8,
+    "pnl_eur": 6.49
+   },
+   {
+    "sym": "MMM",
+    "bought": "2026-10-20",
+    "sold": "2026-11-03",
+    "jump_pct": 5.8,
+    "pnl_eur": 3.01
+   },
+   {
+    "sym": "SMCI",
+    "bought": "2026-10-21",
+    "sold": "2026-11-04",
+    "jump_pct": 9.5,
+    "pnl_eur": -17.08
+   },
+   {
+    "sym": "BX",
+    "bought": "2026-10-22",
+    "sold": "2026-11-05",
+    "jump_pct": 8.4,
+    "pnl_eur": 1.56
+   },
+   {
+    "sym": "LMT",
+    "bought": "2026-10-22",
+    "sold": "2026-11-05",
+    "jump_pct": 7.0,
+    "pnl_eur": -2.63
+   },
+   {
+    "sym": "CSX",
+    "bought": "2026-10-22",
+    "sold": "2026-11-05",
+    "jump_pct": 6.8,
+    "pnl_eur": -1.93
+   },
+   {
+    "sym": "PG",
+    "bought": "2026-10-22",
+    "sold": "2026-11-05",
+    "jump_pct": 5.6,
+    "pnl_eur": 1.28
+   },
+   {
+    "sym": "SLB",
+    "bought": "2026-10-23",
+    "sold": "2026-11-06",
+    "jump_pct": 7.1,
+    "pnl_eur": -6.22
+   },
+   {
+    "sym": "SOFI",
+    "bought": "2026-10-27",
+    "sold": "2026-11-10",
+    "jump_pct": 13.4,
+    "pnl_eur": -0.48
+   },
+   {
+    "sym": "CLS",
+    "bought": "2026-10-27",
+    "sold": "2026-11-10",
+    "jump_pct": 12.1,
+    "pnl_eur": -19.34
+   },
+   {
+    "sym": "CDNS",
+    "bought": "2026-10-27",
+    "sold": "2026-11-10",
+    "jump_pct": 6.5,
+    "pnl_eur": -3.63
+   },
+   {
+    "sym": "ETN",
+    "bought": "2026-11-03",
+    "sold": "2026-11-17",
+    "jump_pct": 7.0,
+    "pnl_eur": -13.97
+   },
+   {
+    "sym": "HL",
+    "bought": "2026-11-04",
+    "sold": "2026-11-18",
+    "jump_pct": 13.2,
+    "pnl_eur": -22.24
+   },
+   {
+    "sym": "APP",
+    "bought": "2026-11-05",
+    "sold": "2026-11-19",
+    "jump_pct": 31.0,
+    "pnl_eur": 6.14
+   },
+   {
+    "sym": "U",
+    "bought": "2026-11-05",
+    "sold": "2026-11-19",
+    "jump_pct": 14.9,
+    "pnl_eur": -4.6
+   },
+   {
+    "sym": "IONQ",
+    "bought": "2026-11-06",
+    "sold": "2026-11-20",
+    "jump_pct": 23.4,
+    "pnl_eur": -36.78
+   },
+   {
+    "sym": "IREN",
+    "bought": "2026-11-06",
+    "sold": "2026-11-20",
+    "jump_pct": 20.0,
+    "pnl_eur": -45.68
+   },
+   {
+    "sym": "WULF",
+    "bought": "2026-11-06",
+    "sold": "2026-11-20",
+    "jump_pct": 12.8,
+    "pnl_eur": -13.67
+   },
+   {
+    "sym": "TTWO",
+    "bought": "2026-11-10",
+    "sold": "2026-11-24",
+    "jump_pct": 8.3,
+    "pnl_eur": -2.18
+   },
+   {
+    "sym": "RKLB",
+    "bought": "2026-11-10",
+    "sold": "2026-11-24",
+    "jump_pct": 6.5,
+    "pnl_eur": -26.98
+   },
+   {
+    "sym": "CRWV",
+    "bought": "2026-11-11",
+    "sold": "2026-11-25",
+    "jump_pct": 24.7,
+    "pnl_eur": -30.25
+   },
+   {
+    "sym": "TJX",
+    "bought": "2026-11-18",
+    "sold": "2026-12-03",
+    "jump_pct": 8.0,
+    "pnl_eur": -2.27
+   },
+   {
+    "sym": "PANW",
+    "bought": "2026-11-19",
+    "sold": "2026-12-04",
+    "jump_pct": 6.4,
+    "pnl_eur": 28.69
+   },
+   {
+    "sym": "ZS",
+    "bought": "2026-11-23",
+    "sold": "2026-12-08",
+    "jump_pct": 17.7,
+    "pnl_eur": 25.05
+   },
+   {
+    "sym": "HPQ",
+    "bought": "2026-11-25",
+    "sold": "2026-12-10",
+    "jump_pct": 11.5,
+    "pnl_eur": -5.13
+   }
+  ]
+ },
+ "Momentum US": {
+  "months": [
+   {
+    "from": "2026-01-02",
+    "to": "2026-02-02",
+    "picks": [
+     "BE",
+     "IREN",
+     "CIFR",
+     "LITE",
+     "NBIS",
+     "WDC",
+     "APLD",
+     "HOOD",
+     "CLS",
+     "STX"
+    ],
+    "ret_pct": 17.54,
+    "pnl_eur": 175.44
+   },
+   {
+    "from": "2026-02-02",
+    "to": "2026-03-02",
+    "picks": [
+     "ONDS",
+     "LITE",
+     "ASTS",
+     "ECHO",
+     "BE",
+     "IREN",
+     "WDC",
+     "APLD",
+     "CIFR",
+     "MU"
+    ],
+    "ret_pct": 2.75,
+    "pnl_eur": 27.47
+   },
+   {
+    "from": "2026-03-02",
+    "to": "2026-04-01",
+    "picks": [
+     "SNDK",
+     "ONDS",
+     "IREN",
+     "BE",
+     "WDC",
+     "LITE",
+     "HL",
+     "APLD",
+     "MU",
+     "ASTS"
+    ],
+    "ret_pct": -8.47,
+    "pnl_eur": -84.69
+   },
+   {
+    "from": "2026-04-01",
+    "to": "2026-05-01",
+    "picks": [
+     "SNDK",
+     "LITE",
+     "ONDS",
+     "BE",
+     "IREN",
+     "WDC",
+     "AAOI",
+     "CIEN",
+     "APLD",
+     "ECHO"
+    ],
+    "ret_pct": 49.06,
+    "pnl_eur": 490.56
+   },
+   {
+    "from": "2026-05-01",
+    "to": "2026-06-01",
+    "picks": [
+     "AXTI",
+     "SNDK",
+     "LITE",
+     "ONDS",
+     "BE",
+     "WDC",
+     "AAOI",
+     "CIEN",
+     "IREN",
+     "APLD"
+    ],
+    "ret_pct": 20.22,
+    "pnl_eur": 202.18
+   },
+   {
+    "from": "2026-06-01",
+    "to": "2026-07-01",
+    "picks": [
+     "AXTI",
+     "SNDK",
+     "BE",
+     "LITE",
+     "AAOI",
+     "ONDS",
+     "WDC",
+     "CIEN",
+     "ECHO",
+     "WULF"
+    ],
+    "ret_pct": -13.6,
+    "pnl_eur": -135.96
+   },
+   {
+    "from": "2026-07-01",
+    "to": "2026-08-03",
+    "picks": [
+     "AXTI",
+     "SNDK",
+     "BE",
+     "LITE",
+     "WDC",
+     "MU",
+     "AAOI",
+     "ONDS",
+     "CIEN",
+     "STX"
+    ],
+    "ret_pct": -13.01,
+    "pnl_eur": -130.11
+   },
+   {
+    "from": "2026-08-03",
+    "to": "2026-09-01",
+    "picks": [
+     "SNDK",
+     "AXTI",
+     "MU",
+     "BE",
+     "WDC",
+     "LITE",
+     "INTC",
+     "AAOI",
+     "STX",
+     "CIEN"
+    ],
+    "ret_pct": -1.0,
+    "pnl_eur": -9.97
+   },
+   {
+    "from": "2026-09-01",
+    "to": "2026-10-01",
+    "picks": [
+     "SNDK",
+     "AXTI",
+     "MU",
+     "WDC",
+     "LITE",
+     "STX",
+     "AAOI",
+     "CIEN",
+     "BE",
+     "INTC"
+    ],
+    "ret_pct": 19.25,
+    "pnl_eur": 192.47
+   },
+   {
+    "from": "2026-10-01",
+    "to": "2026-11-02",
+    "picks": [
+     "SNDK",
+     "AXTI",
+     "MRNA",
+     "MU",
+     "LITE",
+     "AAOI",
+     "WDC",
+     "STX",
+     "DELL",
+     "AMD"
+    ],
+    "ret_pct": -28.09,
+    "pnl_eur": -280.9
+   },
+   {
+    "from": "2026-11-02",
+    "to": "2026-12-01",
+    "picks": [
+     "AXTI",
+     "SNDK",
+     "MRNA",
+     "LITE",
+     "MU",
+     "DELL",
+     "AAOI",
+     "STX",
+     "MRVL",
+     "WDC"
+    ],
+    "ret_pct": -11.76,
+    "pnl_eur": -117.64
+   },
+   {
+    "from": "2026-12-01",
+    "to": "2026-12-22",
+    "picks": [
+     "MRNA",
+     "SNDK",
+     "MU",
+     "DELL",
+     "OKTA",
+     "LITE",
+     "AAOI",
+     "HPE",
+     "STX",
+     "MPC"
+    ],
+    "ret_pct": -0.87,
+    "pnl_eur": -8.74
+   }
+  ],
+  "total_eur": 320.11,
+  "losing_months": 7,
+  "worst_month_eur": -280.9,
+  "best_month_eur": 490.56
  }
 }
