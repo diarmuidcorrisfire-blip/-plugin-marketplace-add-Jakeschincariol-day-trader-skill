@@ -399,6 +399,16 @@
    "profit_after_fees_eur": 0.17,
    "note": "user-requested limit sell filled at 1205.0 (+0.17), from order history",
    "proceeds_eur": 1000.17
+  },
+  {
+   "ticker": "MCD_US_EQ",
+   "name": "McDonald's",
+   "opened": "2026-02-09T16:30:03.000+02:00",
+   "closed": "2026-12-22T14:54:36.000Z",
+   "cost_eur": 1003.74,
+   "proceeds_eur": 1005.38,
+   "profit_after_fees_eur": 1.64,
+   "note": "User sold by hand (iOS market order) at $284.27; T212: realised +3.15, currency fee -1.51, net cash 1005.38 vs cost 1003.74. Guard's cost figure (1007.82) was wrong - corrected from order history."
   }
  ]
 }

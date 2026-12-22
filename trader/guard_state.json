@@ -172,15 +172,6 @@
    "profit_alert": false,
    "loss_alert": false
   },
-  "MCD_US_EQ": {
-   "name": "McDonald's",
-   "since": "2026-02-09T16:30:03.000+02:00",
-   "qty": 3.7922242,
-   "avg": 284.86184968,
-   "cost_eur": 1003.74,
-   "profit_alert": true,
-   "loss_alert": true
-  },
   "NVDA_US_EQ": {
    "name": "Nvidia",
    "since": "2026-09-01T16:30:03.000+03:00",
