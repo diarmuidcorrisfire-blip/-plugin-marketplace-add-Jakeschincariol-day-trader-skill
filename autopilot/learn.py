@@ -132,7 +132,9 @@ def main():
         if r["cfg"] and r["p"] is not None:
             by_bot.setdefault((r["bot"], r["cfg"]), []).append(r)
     for (bot, cfgp), rs in by_bot.items():
-        low = [r for r in rs if r["p"] < 0.65]
+        # only trades AFTER this bot's last odds change count as new evidence (stops re-raising on the same old trades)
+        last = mem["odds"].get(bot, {}).get("date")
+        low = [r for r in rs if r["p"] < 0.65 and (not last or r["date"].isoformat() > last)]
         n, w, wr, net = stats(low)
         cfg = load(cfgp, None)
         if not cfg or n < 6 or net >= 0 or new >= MAX_NEW or mem["odds"].get(bot, {}).get("date") == ts:   # once a day

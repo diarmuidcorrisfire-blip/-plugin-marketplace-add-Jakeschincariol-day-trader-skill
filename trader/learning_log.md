@@ -2,6 +2,13 @@
 
 One entry per trading day, newest first.
 
+## Tue 22 Dec 2026
+
+No new lessons today - not enough evidence yet (rules need at least 3-6 trades).
+
+Active shared rules: 4 avoid, 1 favourites, 1 bad hours (6 total).
+Scoreboard (last 30 days, real + pretend): You +37.00 € (37/51); Bot C +12.15 € (6/6); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B -1.21 € (6/10); Bot B (old) -5.21 € (4/8); Bot A -12.80 € (11/24); Bot D -17.46 € (9/22)
+
 ## Mon 21 Dec 2026
 
 🎯 **Bot A**'s lower-odds trades lost (8/16 wins, -2.72 €) - it now needs better odds: EU 0.64→0.66.
