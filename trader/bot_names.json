@@ -104,17 +104,6 @@
    "set": "2026-12-21",
    "note": "User Mon 21 Dec 2026 ~21:50 CET: 'when Deutsche Bank hits positive real money will be given' - when the 0 (break-even) alert fires, the push should also remind the user of this plan: they sell DBK themselves, and the money funds real-money bots (first EUR 1,000 to the best proven bot, Momentum by current results, after the user approves). Still place NO sell order on DBK - the user sells."
   },
-  "user_open_orders": [
-   {
-    "ticker": "PYPL_US_EQ",
-    "order_id": 62305723209,
-    "type": "GTC limit sell",
-    "qty": 19.65394033,
-    "limit": 55.62,
-    "profit_eur_est": 0.41,
-    "set": "2026-12-22",
-    "note": "User Tue 22 Dec: 'Make a sell PayPal price at whatever is a little bit over break even like a few cent'. When it fills, push the result in money terms and record it in trader/journal.json."
-   }
-  ]
+  "user_open_orders": []
  }
 }
