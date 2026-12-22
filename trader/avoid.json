@@ -7,10 +7,8 @@
   "COIN",
   "CRM",
   "GS",
-  "INTC",
   "KLAC",
   "MSTR",
-  "MU",
   "NFLX",
   "NKE",
   "SPOT",
@@ -84,14 +82,6 @@
     "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
    }
   ],
-  "INTC": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?"
-   }
-  ],
   "KLAC": [
    {
     "why": [
@@ -106,14 +96,6 @@
      "downgrade"
     ],
     "title": "\u2018The Real Risk Lies in Rushing,\u2019 Says Michael Saylor on Bitcoin\u2019s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Targ"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Micron\u2019s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices"
    }
   ],
   "NFLX": [
