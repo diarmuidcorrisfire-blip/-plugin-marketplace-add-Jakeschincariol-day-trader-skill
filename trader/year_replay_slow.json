@@ -1,0 +1,252 @@
+{
+ "Bot H": {
+  "months": [
+   {
+    "from": "2026-01-02",
+    "to": "2026-02-02",
+    "pnl_eur": 45.35
+   },
+   {
+    "from": "2026-02-02",
+    "to": "2026-03-02",
+    "pnl_eur": 58.98
+   },
+   {
+    "from": "2026-03-02",
+    "to": "2026-04-01",
+    "pnl_eur": -58.55
+   },
+   {
+    "from": "2026-04-01",
+    "to": "2026-05-04",
+    "pnl_eur": 37.91
+   },
+   {
+    "from": "2026-05-04",
+    "to": "2026-06-01",
+    "pnl_eur": 51.83
+   },
+   {
+    "from": "2026-06-01",
+    "to": "2026-07-01",
+    "pnl_eur": -33.0
+   },
+   {
+    "from": "2026-07-01",
+    "to": "2026-08-03",
+    "pnl_eur": -39.41
+   },
+   {
+    "from": "2026-08-03",
+    "to": "2026-09-01",
+    "pnl_eur": 40.99
+   },
+   {
+    "from": "2026-09-01",
+    "to": "2026-10-01",
+    "pnl_eur": 26.77
+   },
+   {
+    "from": "2026-10-01",
+    "to": "2026-11-02",
+    "pnl_eur": -50.2
+   },
+   {
+    "from": "2026-11-02",
+    "to": "2026-12-01",
+    "pnl_eur": -37.71
+   },
+   {
+    "from": "2026-12-01",
+    "to": "2026-12-17",
+    "pnl_eur": 19.14
+   }
+  ],
+  "total_eur": 62.1,
+  "losing_months": 5
+ },
+ "CFD": {
+  "Bot G": [
+   {
+    "market": "Gold",
+    "opened": "2026-01-30",
+    "closed": "2026-02-02",
+    "why": "target",
+    "pnl_eur": 19.07
+   },
+   {
+    "market": "Gold",
+    "opened": "2026-03-03",
+    "closed": "2026-03-10",
+    "why": "target",
+    "pnl_eur": 18.35
+   },
+   {
+    "market": "Gold",
+    "opened": "2026-03-19",
+    "closed": "2026-03-20",
+    "why": "target",
+    "pnl_eur": 19.42
+   },
+   {
+    "market": "Gold",
+    "opened": "2026-03-23",
+    "closed": "2026-03-25",
+    "why": "target",
+    "pnl_eur": 19.24
+   },
+   {
+    "market": "Gold",
+    "opened": "2026-03-26",
+    "closed": "2026-03-27",
+    "why": "target",
+    "pnl_eur": 19.42
+   },
+   {
+    "market": "Gold",
+    "opened": "2026-06-05",
+    "closed": "2026-06-24",
+    "why": "stop",
+    "pnl_eur": -83.78
+   },
+   {
+    "market": "Gold",
+    "opened": "2026-09-28",
+    "closed": "2026-10-02",
+    "why": "target",
+    "pnl_eur": 18.89
+   },
+   {
+    "market": "Gold",
+    "opened": "2026-10-30",
+    "closed": "2026-11-02",
+    "why": "target",
+    "pnl_eur": 19.07
+   },
+   {
+    "market": "Gold",
+    "opened": "2026-11-18",
+    "closed": "2026-11-25",
+    "why": "stop",
+    "pnl_eur": -81.65
+   },
+   {
+    "market": "DAX",
+    "opened": "2026-03-03",
+    "closed": "2026-03-05",
+    "why": "target",
+    "pnl_eur": 19.34
+   }
+  ],
+  "Bot G2": [
+   {
+    "side": "short",
+    "opened": "2026-03-31",
+    "closed": "2026-04-10",
+    "why": "stop",
+    "pnl_eur": -57.19
+   },
+   {
+    "side": "long",
+    "opened": "2026-06-05",
+    "closed": "2026-06-08",
+    "why": "target",
+    "pnl_eur": 19.17
+   },
+   {
+    "side": "long",
+    "opened": "2026-06-23",
+    "closed": "2026-06-30",
+    "why": "target",
+    "pnl_eur": 18.45
+   },
+   {
+    "side": "long",
+    "opened": "2026-10-30",
+    "closed": "2026-11-05",
+    "why": "stop",
+    "pnl_eur": -61.37
+   },
+   {
+    "side": "short",
+    "opened": "2026-11-09",
+    "closed": "2026-11-16",
+    "why": "target",
+    "pnl_eur": 19.92
+   },
+   {
+    "side": "short",
+    "opened": "2026-11-23",
+    "closed": "2026-11-24",
+    "why": "target",
+    "pnl_eur": 20.08
+   },
+   {
+    "side": "short",
+    "opened": "2026-12-17",
+    "closed": null,
+    "why": "still open",
+    "pnl_eur": -4.87
+   }
+  ]
+ },
+ "Bot F (overnight)": {
+  "EXS1.DE": {
+   "nights": 246,
+   "won": 105,
+   "total_eur": -178.31,
+   "worst_night_eur": -27.02
+  },
+  "SPY": {
+   "nights": 244,
+   "won": 75,
+   "total_eur": -603.14,
+   "worst_night_eur": -24.68
+  },
+  "QQQ": {
+   "nights": 244,
+   "won": 92,
+   "total_eur": -603.89,
+   "worst_night_eur": -35.91
+  },
+  "pick": {
+   "nights": 248,
+   "won": 127,
+   "total_eur": -163.76,
+   "worst_night_eur": -88.48,
+   "most_picked": [
+    [
+     "ENR.DE",
+     93
+    ],
+    [
+     "BESI.AS",
+     45
+    ],
+    [
+     "UMG.AS",
+     18
+    ],
+    [
+     "RWE.DE",
+     18
+    ],
+    [
+     "ASM.AS",
+     15
+    ]
+   ]
+  }
+ },
+ "Swing": {
+  "trades": 127,
+  "won": "82",
+  "total_eur": 171.19,
+  "worst_eur": -25.28,
+  "best_eur": 16.5
+ },
+ "Benchmarks (just buy and hold EUR 1,000)": {
+  "S&P 500 fund (in EUR)": 180.46,
+  "DAX fund": 20.16
+ }
+}
