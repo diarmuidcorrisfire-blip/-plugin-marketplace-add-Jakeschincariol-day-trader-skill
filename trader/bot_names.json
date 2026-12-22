@@ -104,17 +104,6 @@
    "set": "2026-12-21",
    "note": "User Mon 21 Dec 2026 ~21:50 CET: 'when Deutsche Bank hits positive real money will be given' - when the 0 (break-even) alert fires, the push should also remind the user of this plan: they sell DBK themselves, and the money funds real-money bots (first EUR 1,000 to the best proven bot, Momentum by current results, after the user approves). Still place NO sell order on DBK - the user sells."
   },
-  "user_open_orders": [
-   {
-    "ticker": "SAPd_EQ",
-    "order_id": 62305735939,
-    "type": "GTC limit sell",
-    "qty": 5.28820729,
-    "limit": 189.2,
-    "profit_eur_est": 0.53,
-    "set": "2026-12-22",
-    "note": "User Tue 22 Dec: 'Sell sap for me when it hits green'. EUR stock, no FX fee. When it fills, push the result in money terms and record it in trader/journal.json."
-   }
-  ]
+  "user_open_orders": []
  }
 }

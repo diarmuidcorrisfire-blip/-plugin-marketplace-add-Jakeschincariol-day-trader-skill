@@ -180,15 +180,6 @@
    "cost_eur": 8280.86,
    "profit_alert": false,
    "loss_alert": true
-  },
-  "SAPd_EQ": {
-   "name": "SAP",
-   "since": "2026-12-22T17:25:24.215+02:00",
-   "qty": 5.28820729,
-   "avg": 189.10000028,
-   "cost_eur": 1000.0,
-   "profit_alert": false,
-   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
