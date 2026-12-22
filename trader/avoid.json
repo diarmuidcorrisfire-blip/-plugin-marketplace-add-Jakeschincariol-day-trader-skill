@@ -5,7 +5,6 @@
   "ABNB",
   "AMAT",
   "COIN",
-  "COST",
   "CRM",
   "GS",
   "INTC",
@@ -66,14 +65,6 @@
      "risk"
     ],
     "title": "Coinbase swaps ID verification vendor after another data breach"
-   }
-  ],
-  "COST": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?"
    }
   ],
   "CRM": [
