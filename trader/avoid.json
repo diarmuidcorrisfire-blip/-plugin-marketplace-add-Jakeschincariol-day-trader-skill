@@ -4,6 +4,7 @@
   "AAOI",
   "ABBV",
   "ABNB",
+  "ALAB",
   "AMAT",
   "AMD",
   "COIN",
@@ -65,6 +66,14 @@
      "earnings"
     ],
     "title": "Airbnb (ABNB) Surged on Accelerated Booking Growth and Guidance Hike"
+   }
+  ],
+  "ALAB": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs"
    }
   ],
   "AMAT": [
@@ -160,6 +169,12 @@
     "why": [
      "plunge"
     ],
+    "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
     "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall"
    }
   ],
@@ -172,6 +187,12 @@
    }
   ],
   "MRVL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump"
+   },
    {
     "why": [
      "plunge"
