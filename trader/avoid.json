@@ -11,7 +11,6 @@
   "KLAC",
   "MSTR",
   "NFLX",
-  "NKE",
   "SPOT",
   "UBER",
   "UNP"
@@ -35,12 +34,6 @@
      "plunge"
     ],
     "title": "Viking Therapeutics Sinks 26% as AbbVie\u2019s $2.2 Billion Obesity Deal Dents Takeover Hopes"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes"
    },
    {
     "why": [
@@ -127,20 +120,6 @@
     "title": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21."
    }
   ],
-  "NKE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Nike Tightens Spending as Shares Sink to Their Lowest Level Since 2013 As China Sales Plunge by a Third"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Nike downgraded, Dollar General upgraded: Wall Street's top analyst calls"
-   }
-  ],
   "SPOT": [
    {
     "why": [
@@ -150,6 +129,12 @@
    }
   ],
   "UBER": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst"
+   },
    {
     "why": [
      "earnings"
