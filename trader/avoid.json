@@ -14,7 +14,7 @@
   "NFLX",
   "NKE",
   "SPOT",
-  "TSLA",
+  "UBER",
   "UNP"
  ],
  "news": {
@@ -152,12 +152,12 @@
     "title": "Market Chatter: Spotify, Google, TikTok Under Investigation in Italy Over Unpaid VAT"
    }
   ],
-  "TSLA": [
+  "UBER": [
    {
     "why": [
-     "plunge"
+     "earnings"
     ],
-    "title": "Tesla (TSLA) Is Under Texas Safety Review After Cybercab Crash"
+    "title": "DRI Q2 Earnings Call Highlights Uber Deal and Sales Momentum"
    }
   ],
   "UNP": [
