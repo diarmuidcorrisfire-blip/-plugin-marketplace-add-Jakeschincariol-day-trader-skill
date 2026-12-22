@@ -155,6 +155,14 @@ def main():
     for bot in sorted({r["bot"] for r in rows}):
         n, w, wr, net = stats([r for r in rows if r["bot"] == bot])
         board.append((net, bot, n, w))
+    # the user's own trades (trader/journal.json) join the leaderboard only - never the bots' lessons
+    # (user Tue 22 Dec 2026: "On the leader board can you have my trades?")
+    cutoff = (today - dt.timedelta(days=30)).isoformat()
+    mine = [t for t in load("trader/journal.json", {"trades": []}).get("trades", [])
+            if str(t.get("closed", ""))[:10] >= cutoff and t.get("profit_after_fees_eur") is not None]
+    if mine:
+        net = round(sum(t["profit_after_fees_eur"] for t in mine), 2)
+        board.append((net, "You", len(mine), sum(1 for t in mine if t["profit_after_fees_eur"] > 0)))
     board.sort(reverse=True)
     mem["updated"] = ts
     mem["scoreboard_30d"] = [{"bot": b, "trades": n, "wins": w, "net_eur": net} for net, b, n, w in board]
