@@ -1,14 +1,19 @@
 {
  "date": "2026-12-22",
  "avoid": [
+  "AAOI",
   "ABBV",
   "ABNB",
   "AMAT",
+  "AMD",
   "COIN",
   "CRM",
+  "CRWV",
   "GILD",
   "GS",
+  "IREN",
   "KLAC",
+  "LITE",
   "MSTR",
   "NFLX",
   "SPOT",
@@ -16,6 +21,14 @@
   "UNP"
  ],
  "news": {
+  "AAOI": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall"
+   }
+  ],
   "ABBV": [
    {
     "why": [
@@ -58,6 +71,14 @@
     "title": "Applied Materials Sinks 5%, Sandisk Down 1% as House Readies Vote on China Chip-Equipment Curbs"
    }
   ],
+  "AMD": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: \u201cMost Sweeping Export Control Legislation in History\u201d"
+   }
+  ],
   "COIN": [
    {
     "why": [
@@ -72,6 +93,14 @@
      "downgrade"
     ],
     "title": "Salesforce Downgraded at KeyBanc on AI Concerns"
+   }
+  ],
+  "CRWV": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "CoreWeave Sinks 7% as 331-0 House Vote on Chip Export Bill Drags AI Stocks Lower"
    }
   ],
   "GILD": [
@@ -90,12 +119,28 @@
     "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
    }
   ],
+  "IREN": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is \u201cHurting Itself\u201d"
+   }
+  ],
   "KLAC": [
    {
     "why": [
      "plunge"
     ],
     "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It \u201cA Giant Stop Sign\u201d"
+   }
+  ],
+  "LITE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall"
    }
   ],
   "MSTR": [
