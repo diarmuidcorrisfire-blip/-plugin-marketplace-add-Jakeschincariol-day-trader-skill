@@ -7,13 +7,17 @@
   "AMAT",
   "AMD",
   "COIN",
+  "CRDO",
   "CRM",
   "CRWV",
+  "F",
   "GILD",
   "GS",
   "IREN",
   "KLAC",
   "LITE",
+  "LRCX",
+  "MRVL",
   "MSTR",
   "NFLX",
   "SPOT",
@@ -68,7 +72,7 @@
     "why": [
      "plunge"
     ],
-    "title": "Applied Materials Sinks 5%, Sandisk Down 1% as House Readies Vote on China Chip-Equipment Curbs"
+    "title": "Applied Materials Sinks 7% on Unanimous China Chip Curbs: Cramer Says Investors May Read \u201cVery Negative Rules\u201d"
    }
   ],
   "AMD": [
@@ -87,6 +91,14 @@
     "title": "Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls"
    }
   ],
+  "CRDO": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Credo Sinks 8% as House Sends Chip Export Curbs to Trump"
+   }
+  ],
   "CRM": [
    {
     "why": [
@@ -101,6 +113,14 @@
      "plunge"
     ],
     "title": "CoreWeave Sinks 7% as 331-0 House Vote on Chip Export Bill Drags AI Stocks Lower"
+   }
+  ],
+  "F": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Ford (F) Recalls 340,000 Mustangs As Exhaust Leak Lawsuit Adds Pressure"
    }
   ],
   "GILD": [
@@ -141,6 +161,28 @@
      "plunge"
     ],
     "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall"
+   }
+  ],
+  "LRCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Lam Research Sinks 8% as House Sends China Chip Export Bill to Trump: \u201cA Giant Stop Sign\u201d"
+   }
+  ],
+  "MRVL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Marvell Sinks 9% as Congress Sends Trump the \u201cStrongest Package of Export Controls\u201d"
+   },
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street"
    }
   ],
   "MSTR": [
