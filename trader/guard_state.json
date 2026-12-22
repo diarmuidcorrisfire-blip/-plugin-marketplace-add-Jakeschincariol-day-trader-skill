@@ -180,15 +180,6 @@
    "cost_eur": 8280.86,
    "profit_alert": false,
    "loss_alert": true
-  },
-  "ADYENa_EQ": {
-   "name": "Adyen",
-   "since": "2026-12-22T17:17:02.346+02:00",
-   "qty": 1.17096018,
-   "avg": 854.00000536,
-   "cost_eur": 1000.0,
-   "profit_alert": false,
-   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
