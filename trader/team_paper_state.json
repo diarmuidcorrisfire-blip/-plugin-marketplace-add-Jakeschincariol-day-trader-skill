@@ -1,9 +1,9 @@
 {
  "start": "2026-12-01",
  "updated": "2026-12-23",
- "team_total_eur": -207.71,
+ "team_total_eur": -297.97,
  "bots": {
-  "Day breakout": {
+  "Bot A (day breakout)": {
    "trades": 9,
    "won": 1,
    "closed_eur": -59.97,
@@ -12,6 +12,39 @@
    "total_eur": -59.97,
    "months": {
     "2026-12": -59.98
+   }
+  },
+  "Bot C (hold for a bigger win)": {
+   "trades": 4,
+   "won": 0,
+   "closed_eur": -110.11,
+   "open_eur": 0.0,
+   "open_positions": 0,
+   "total_eur": -110.11,
+   "months": {
+    "2026-12": -110.09
+   }
+  },
+  "Bot B (pullback, watch)": {
+   "trades": 3,
+   "won": 1,
+   "closed_eur": -44.37,
+   "open_eur": 0.0,
+   "open_positions": 0,
+   "total_eur": -44.37,
+   "months": {
+    "2026-12": -44.37
+   }
+  },
+  "Bot E (dip, watch)": {
+   "trades": 3,
+   "won": 3,
+   "closed_eur": 77.63,
+   "open_eur": 0.0,
+   "open_positions": 0,
+   "total_eur": 77.63,
+   "months": {
+    "2026-12": 77.63
    }
   },
   "Bot D": {
@@ -77,11 +110,11 @@
    }
   },
   "Momentum US": {
-   "total_eur": -0.65,
+   "total_eur": -9.54,
    "from": "momentum_paper_state.json"
   },
   "Bot I": {
-   "total_eur": 0.0,
+   "total_eur": -4.52,
    "from": "eu_momentum_paper_state.json"
   },
   "Bot J": {

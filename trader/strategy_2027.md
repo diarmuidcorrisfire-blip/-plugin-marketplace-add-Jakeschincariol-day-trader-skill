@@ -8,7 +8,9 @@ down 2018 (-135) and 2022 (-430), both falling-market years. 2026 (never used to
 
 The team (each EUR 1,000, winnings reinvested):
 1. Momentum US - top 5 US stocks by 12-month strength, monthly
-2. Day breakout - German/Dutch breakout, buy 11-12h, 3x target, hold up to 3 days
+2. Bot A (day breakout) - German/Dutch breakout, buy 11-12h, 3x target, hold up to 3 days
+2b. Bot C (day, hold for a bigger win) - breakout in a rising stock, -3% stop, 4x target, up to 10 days (2026 test +563)
+2c. Bots B and E - round-4 day styles (pullback / dip in an uptrend), PRETEND watch only until they prove themselves
 3. Swing - EU dip-buy, -8% loss limit
 4. Bot H - 50/50 Nasdaq-100 fund + gold fund
 5. Bot D - wider-EU breakout with trend check
@@ -24,3 +26,5 @@ reviewed with the user; weekly Friday update; real money only after January's pr
 (Momentum US, Day breakout), funded when the user sells Deutsche Bank / Nvidia.
 Running: from Mon 4 Jan 2027 on pretend money (autopilot/team_paper.py nightly, momentum/earnings scripts daily).
 Weekly improvement research every Sunday (same no-hindsight rule).
+
+Update Wed 23 Dec (user: 'I need day trading bots ... making me money'): day bots A and C lead; B, D, E stay on pretend and must earn their place.

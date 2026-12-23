@@ -6,7 +6,9 @@ START to today, so the pretend results use the same code as the tests - nothing 
 EUR 1,000 per bot. Pretend money only: never places an order. Never NVDA.
 
 Bots here (fix chosen on older years, tested on 2026):
-  Day breakout   German/Dutch breakout, buy 11-12h, 3x-risk target, stop mid-range, hold up to 3 days
+  Bot A          German/Dutch breakout, buy 11-12h, 3x-risk target, stop mid-range, hold up to 3 days
+  Bot C          German/Dutch breakout, trend check, -3% stop, 4x target, hold up to 10 days
+  Bot B, Bot E   round-4 day styles (pullback / dip in an uptrend), pretend watch only
   Bot D          wider-EU breakout, trend check, -2% stop, 3x target, hold up to 3 days
   Swing          EU dip-buy RSI(3)<15 above 200d, -8% stop, exit above 5-day avg or 10 days, 3 slots
   Bot G          gold held around the turn of each month (CFD costs)
@@ -40,6 +42,9 @@ SWING_FIX = {"rsi": 15, "exit": "ma5", "hold": 10, "stop": 0.08}
 G_FIX = {"rule": "turn_of_month", "before": 2, "after": 2}
 G2_FIX = {"drop": 0.02, "tgt": 0.05, "stop": 0.04, "maxd": 30}
 F_FIX = {"rule": "donchian", "n_in": 20, "n_out": 10}
+C_FIX = {"tr": 4.0, "hold": 10, "trend": True, "max_trades": 1, "stop": 0.03, "early": False}   # round 3: 2026 test +563
+B_FIX = {"sig": "pullback", "tr": 3.0, "stop": 0.03, "hold": 10, "early": False}               # round 4 (2026 test -206): pretend watch
+E_FIX = {"sig": "dip", "dip": 0.02, "tr": 3.0, "stop": 0.05, "hold": 5, "early": False}         # round 4 (2026 test -266): pretend watch
 
 
 def hourly_syms(universe, tzname):
@@ -121,7 +126,10 @@ def run(start=START):
     fxs = Y.fx_series()
     res = {}
     eu = hourly_syms("autopilot/zerotax_universe.json", "Europe/Berlin")
-    res["Day breakout"] = summarise(T.day_sim(eu, "EU", DAY_FIX, start, z, fxs))
+    res["Bot A (day breakout)"] = summarise(T.day_sim(eu, "EU", DAY_FIX, start, z, fxs))
+    res["Bot C (hold for a bigger win)"] = summarise(T.day_sim(eu, "EU", C_FIX, start, z, fxs))
+    res["Bot B (pullback, watch)"] = summarise(T2.day_sim2(eu, B_FIX, start, z))
+    res["Bot E (dip, watch)"] = summarise(T2.day_sim2(eu, E_FIX, start, z))
     wide = hourly_syms("autopilot/eu_universe.json", "Europe/Berlin")
     res["Bot D"] = summarise(T.day_sim(wide, "EU", D_FIX, start, z, fxs))
     pn, ov, on = swing(start, z)
