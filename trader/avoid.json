@@ -159,12 +159,6 @@
     "why": [
      "plunge"
     ],
-    "title": "Marvell Sinks 9% as Congress Sends Trump the \u201cStrongest Package of Export Controls\u201d"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
     "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street"
    }
   ],
@@ -206,12 +200,6 @@
      "plunge"
     ],
     "title": "Tesla Halts Cybercab Service Following Texas Crash"
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn\u2019t stop for a semi truck, family\u2019s lawsuit alleges"
    }
   ],
   "UBER": [
@@ -230,7 +218,5 @@
   ]
  },
  "manual": [],
- "errors": [
-  "headlines for SAN.PA: could not reach https://feeds.finance.yahoo.com/rss/2.0/headline?s=SAN-PA&region=US&lang=en-US: [Errno 104] Connection reset by peer"
- ]
+ "errors": []
 }
