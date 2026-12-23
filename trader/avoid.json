@@ -16,7 +16,6 @@
   "LITE",
   "LRCX",
   "MRVL",
-  "MSFT",
   "SNPS",
   "SPCX",
   "SPGI",
@@ -157,14 +156,6 @@
     "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump"
    }
   ],
-  "MSFT": [
-   {
-    "why": [
-     "halt"
-    ],
-    "title": "Microsoft\u2019s Copilot Seat Growth Slowed to About 15% Last Quarter. It \u201cHas Halted,\u201d per Dan Nathan. Can AI Payback Survive?"
-   }
-  ],
   "SNPS": [
    {
     "why": [
@@ -200,6 +191,13 @@
   "TSLA": [
    {
     "why": [
+     "halt",
+     "plunge"
+    ],
+    "title": "Musk Calls Cybercab \u201cSomething Special.\u201d Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date"
+   },
+   {
+    "why": [
      "plunge"
     ],
     "title": "Tesla Halts Cybercab Service Following Texas Crash"
@@ -211,12 +209,6 @@
      "earnings"
     ],
     "title": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst"
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "DRI Q2 Earnings Call Highlights Uber Deal and Sales Momentum"
    }
   ]
  },

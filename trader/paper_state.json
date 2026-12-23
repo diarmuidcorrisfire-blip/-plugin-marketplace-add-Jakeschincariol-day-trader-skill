@@ -1377,10 +1377,8 @@
    "closed": "2026-12-22 11:10",
    "pnl_eur": -0.31,
    "r": -1.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-23",
    "ticker": "DAId_EQ",
@@ -1398,8 +1396,15 @@
     "sessions": 59,
     "avg_eur": 0.027
    },
-   "chg_pct": 1.31
+   "chg_pct": 1.31,
+   "source": "live",
+   "exit": 39.71,
+   "why": "target",
+   "closed": "2026-12-23 16:00",
+   "pnl_eur": 0.553,
+   "r": 0.92
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
