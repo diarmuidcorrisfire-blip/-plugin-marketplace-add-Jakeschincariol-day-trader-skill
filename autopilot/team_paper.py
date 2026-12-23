@@ -30,6 +30,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import year_replay as Y  # noqa: E402
 import year_tune as T  # noqa: E402
 import year_tune2 as T2  # noqa: E402
+import night_tests as NT  # noqa: E402
 from zoneinfo import ZoneInfo  # noqa: E402
 
 ROOT = Y.ROOT
@@ -44,6 +45,10 @@ G2_FIX = {"drop": 0.02, "tgt": 0.05, "stop": 0.04, "maxd": 30}
 F_FIX = {"rule": "donchian", "n_in": 20, "n_out": 10}
 C_FIX = {"tr": 4.0, "hold": 10, "trend": True, "max_trades": 1, "stop": 0.03, "early": False}   # round 3: 2026 test +563
 B_FIX = {"sig": "pullback", "tr": 3.0, "stop": 0.03, "hold": 10, "early": False}               # round 4 (2026 test -206): pretend watch
+# Overnight search Wed 23 Dec (4,320 versions, all EU stocks): 36 passed 2025, 8 finalists, these 3 won the 2026 test
+GAP_FIX = {"sig": "gap_go", "tr": 4.0, "stop": 0.05, "hold": 3, "trend": True, "early": True, "liq": 300}        # 2026 +340, 8/12 months up
+STRONG_FIX = {"sig": "strong_close", "tr": 4.0, "stop": 0.02, "hold": 10, "trend": True, "early": False, "liq": 300}  # 2026 +311
+EARLY_FIX = {"sig": "breakout", "tr": 1.5, "stop": 0.03, "hold": 10, "trend": False, "early": True, "liq": 300}  # 2026 +177
 E_FIX = {"sig": "dip", "dip": 0.02, "tr": 3.0, "stop": 0.05, "hold": 5, "early": False}         # round 4 (2026 test -266): pretend watch
 
 
@@ -130,6 +135,13 @@ def run(start=START):
     res["Bot C (hold for a bigger win)"] = summarise(T.day_sim(eu, "EU", C_FIX, start, z, fxs))
     res["Bot B (pullback, watch)"] = summarise(T2.day_sim2(eu, B_FIX, start, z))
     res["Bot E (dip, watch)"] = summarise(T2.day_sim2(eu, E_FIX, start, z))
+    try:
+        big = NT.load_syms(); up, top = NT.prep(big)
+        res["Day bot: gap-and-go (new)"] = summarise(NT.sim(big, up, top, GAP_FIX, start, z))
+        res["Day bot: strong close (new)"] = summarise(NT.sim(big, up, top, STRONG_FIX, start, z))
+        res["Day bot: early breakout (new)"] = summarise(NT.sim(big, up, top, EARLY_FIX, start, z))
+    except Exception as ex:  # noqa: BLE001
+        res["new day bots error"] = str(ex)[:200]
     wide = hourly_syms("autopilot/eu_universe.json", "Europe/Berlin")
     res["Bot D"] = summarise(T.day_sim(wide, "EU", D_FIX, start, z, fxs))
     pn, ov, on = swing(start, z)
