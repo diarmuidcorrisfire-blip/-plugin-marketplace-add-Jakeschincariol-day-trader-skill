@@ -17,6 +17,7 @@
   "LITE",
   "LRCX",
   "MRVL",
+  "MSFT",
   "SNPS",
   "SPOT",
   "TSLA",
@@ -64,6 +65,12 @@
    }
   ],
   "AXP": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "American Express Faces a Major Test Amid CEO Lawsuit"
+   },
    {
     "why": [
      "legal"
@@ -167,6 +174,14 @@
      "plunge"
     ],
     "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street"
+   }
+  ],
+  "MSFT": [
+   {
+    "why": [
+     "halt"
+    ],
+    "title": "Microsoft\u2019s Copilot Seat Growth Slowed to About 15% Last Quarter. It \u201cHas Halted,\u201d per Dan Nathan. Can AI Payback Survive?"
    }
   ],
   "SNPS": [
