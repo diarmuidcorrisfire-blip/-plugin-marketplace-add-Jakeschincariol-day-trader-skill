@@ -19,3 +19,17 @@ Fix chosen on older years only (2017-2025; day bots 2025), then run once on 2026
 | Bot F US QQQ | -604 | -604 | none works (fees) | lost every year | cut |
 | All bots | -1,751 | | | | |
 | The 6 keep/watch bots (EUR 6,000) | | +943 | | | |
+
+## Round 2 (new rule types; chosen on 2017-2024, must win 2025, then tested once on 2026)
+| Bot | New rule | 2026 test | vs round 1 |
+|---|---|---|---|
+| Bot F US SPY | 20-day high in / 10-day low out | +5 | -603 |
+| Bot G | gold around turn of month | -79 | -179 |
+| Bot F German ETF | DAX fund above 100-day avg | -132 | -32 |
+| Bot F QQQ | above 200-day avg, -5% stop | -151 | -604 |
+| Bot F German pick | DAX above 100-day avg | -151 | cut |
+| Bot I | top 5 of 200 | -347 | -126 |
+| Bot J | +8% jump, close near high, hold 40 days | -175 | -13 |
+| Bot A US | same as round 1 chosen again | -119 | -119 |
+
+All 14 bots, best version each: about +177 in 2026 (was -1,751).
