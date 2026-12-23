@@ -1096,5 +1096,105 @@
   "tried": 24,
   "best_jan_jun": -5.21016085103188,
   "its_jul_dec": -80.04838125378838
+ },
+ "Bot B (later-day breakout) (round 3)": {
+  "chosen_fix": {
+   "tr": 2.0,
+   "hold": 2,
+   "trend": true,
+   "max_trades": 1,
+   "stop": 0.015,
+   "early": false
+  },
+  "tried": 48,
+  "jan_jun_2025_eur": 319.55,
+  "check_jul_dec_2025_eur": 281.89,
+  "test_2026_eur": -43.57,
+  "test_2026_trades": 151,
+  "test_2026_won": 56,
+  "test_2026_months": {
+   "2026-01": -7.8,
+   "2026-02": 105.0,
+   "2026-03": -16.87,
+   "2026-04": -155.79,
+   "2026-05": 52.64,
+   "2026-06": 96.58,
+   "2026-07": 2.13,
+   "2026-08": 43.57,
+   "2026-09": -105.18,
+   "2026-10": -32.77,
+   "2026-11": 33.67,
+   "2026-12": -58.68
+  },
+  "test_losing_months": 6
+ },
+ "Bot C (hold for a bigger win, with a stop) (round 3)": {
+  "chosen_fix": {
+   "tr": 4.0,
+   "hold": 10,
+   "trend": true,
+   "max_trades": 1,
+   "stop": 0.03,
+   "early": false
+  },
+  "tried": 48,
+  "jan_jun_2025_eur": 555.58,
+  "check_jul_dec_2025_eur": 240.97,
+  "test_2026_eur": 563.32,
+  "test_2026_trades": 32,
+  "test_2026_won": 18,
+  "test_2026_months": {
+   "2026-01": 80.24,
+   "2026-02": 277.19,
+   "2026-03": 93.24,
+   "2026-04": 48.1,
+   "2026-05": -19.38,
+   "2026-06": 49.76,
+   "2026-07": -2.85,
+   "2026-08": 7.64,
+   "2026-09": 16.93,
+   "2026-10": 59.35,
+   "2026-11": -17.91,
+   "2026-12": -28.95
+  },
+  "test_losing_months": 4
+ },
+ "Bot D (wider-EU breakout) (round 3)": {
+  "chosen_fix": {
+   "tr": 3.0,
+   "hold": 5,
+   "trend": true,
+   "max_trades": 1,
+   "stop": 0.02,
+   "early": true
+  },
+  "tried": 48,
+  "jan_jun_2025_eur": 349.26,
+  "check_jul_dec_2025_eur": 32.76,
+  "test_2026_eur": -296.22,
+  "test_2026_trades": 78,
+  "test_2026_won": 26,
+  "test_2026_months": {
+   "2026-01": -48.77,
+   "2026-02": 2.11,
+   "2026-03": -58.75,
+   "2026-04": -17.16,
+   "2026-05": -24.19,
+   "2026-06": -55.68,
+   "2026-07": 36.77,
+   "2026-08": -122.97,
+   "2026-09": -24.02,
+   "2026-10": -61.9,
+   "2026-11": 150.44,
+   "2026-12": -72.11
+  },
+  "test_losing_months": 9
+ },
+ "Bot E (tiny quick wins, tight stop) (round 3)": {
+  "chosen_fix": null,
+  "note": "no fix made money in both halves of 2025",
+  "tried": 24,
+  "best_jan_jun": -140.97754468979335,
+  "its_jul_dec": -174.77640148236668
  }
 }
