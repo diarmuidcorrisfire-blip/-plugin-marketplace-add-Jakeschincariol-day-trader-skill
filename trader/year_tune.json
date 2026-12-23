@@ -1,0 +1,316 @@
+{
+ "Bot G (gold/DAX dips)": {
+  "chosen_fix": {
+   "drop": 0.02,
+   "tgt": 0.05,
+   "stop": 0.04,
+   "maxd": 60,
+   "trend": "off"
+  },
+  "train_years_eur": {
+   "2018": -136.36,
+   "2019": 86.5,
+   "2020": 252.39,
+   "2021": 83.92,
+   "2022": 0.05,
+   "2023": 226.22,
+   "2024": 33.98,
+   "2025": 238.57
+  },
+  "train_trades": 81,
+  "train_total_eur": 785.27,
+  "test_2026_eur": -178.96,
+  "test_2026_trades": 24,
+  "test_2026_won": 9,
+  "test_2026_months": {
+   "2026-02": 6.71,
+   "2026-03": -137.64,
+   "2026-04": 5.11,
+   "2026-05": 55.65,
+   "2026-06": -82.76,
+   "2026-08": 92.29,
+   "2026-09": -41.29,
+   "2026-10": -44.85,
+   "2026-11": -73.82,
+   "2026-12": 41.64
+  },
+  "test_losing_months": 5,
+  "runner_ups": [
+   {
+    "fix": {
+     "drop": 0.02,
+     "tgt": 0.03,
+     "stop": 0.12,
+     "maxd": 60,
+     "trend": "off"
+    },
+    "train_total_eur": 888.41
+   },
+   {
+    "fix": {
+     "drop": 0.02,
+     "tgt": 0.05,
+     "stop": 0.12,
+     "maxd": 60,
+     "trend": "off"
+    },
+    "train_total_eur": 790.92
+   },
+   {
+    "fix": {
+     "drop": 0.02,
+     "tgt": 0.05,
+     "stop": 0.04,
+     "maxd": 20,
+     "trend": "off"
+    },
+    "train_total_eur": 762.71
+   }
+  ]
+ },
+ "Bot G2 (Nasdaq CFD)": {
+  "chosen_fix": {
+   "drop": 0.02,
+   "tgt": 0.05,
+   "stop": 0.04,
+   "maxd": 30,
+   "both": true
+  },
+  "train_years_eur": {
+   "2018": 82.29,
+   "2019": -40.31,
+   "2020": 403.85,
+   "2021": 166.96,
+   "2022": 266.9,
+   "2023": 18.62,
+   "2024": 69.23,
+   "2025": 58.11
+  },
+  "train_trades": 85,
+  "train_total_eur": 1025.65,
+  "test_2026_eur": 16.36,
+  "test_2026_trades": 9,
+  "test_2026_won": 4,
+  "test_2026_months": {
+   "2026-02": -13.26,
+   "2026-04": -52.63,
+   "2026-06": 47.92,
+   "2026-07": 13.29,
+   "2026-10": -48.09,
+   "2026-11": 108.46,
+   "2026-12": -39.34
+  },
+  "test_losing_months": 4,
+  "runner_ups": [
+   {
+    "fix": {
+     "drop": 0.02,
+     "tgt": 0.05,
+     "stop": 0.1,
+     "maxd": 30,
+     "both": true
+    },
+    "train_total_eur": 814.42
+   },
+   {
+    "fix": {
+     "drop": 0.02,
+     "tgt": 0.05,
+     "stop": 0.04,
+     "maxd": 10,
+     "both": true
+    },
+    "train_total_eur": 900.35
+   },
+   {
+    "fix": {
+     "drop": 0.02,
+     "tgt": 0.05,
+     "stop": 0.04,
+     "maxd": 30,
+     "both": false
+    },
+    "train_total_eur": 715.91
+   }
+  ]
+ },
+ "Bot F German ETF overnight": {
+  "chosen_fix": {
+   "filt": "after_drop_1pct",
+   "skip_fri": true
+  },
+  "train_years_eur": {
+   "2017": -9.02,
+   "2018": -12.08,
+   "2019": 27.85,
+   "2020": 79.95,
+   "2021": 60.1,
+   "2022": -51.61,
+   "2023": -19.68,
+   "2024": -5.59,
+   "2025": 106.98
+  },
+  "train_trades": 217,
+  "train_total_eur": 176.9,
+  "test_2026_eur": -32.29,
+  "test_2026_trades": 32,
+  "test_2026_won": 16,
+  "test_2026_months": {
+   "2026-01": -6.99,
+   "2026-02": -2.69,
+   "2026-03": -8.63,
+   "2026-04": 1.47,
+   "2026-05": -3.25,
+   "2026-06": 1.69,
+   "2026-07": -2.53,
+   "2026-09": -11.84,
+   "2026-10": -11.12,
+   "2026-11": 23.73,
+   "2026-12": -12.12
+  },
+  "test_losing_months": 8,
+  "runner_ups": [
+   {
+    "fix": {
+     "filt": "after_drop_1pct",
+     "skip_fri": false
+    },
+    "train_total_eur": 18.07
+   },
+   {
+    "fix": {
+     "filt": "above200",
+     "skip_fri": false
+    },
+    "train_total_eur": -1041.72
+   },
+   {
+    "fix": {
+     "filt": "above200",
+     "skip_fri": true
+    },
+    "train_total_eur": -881.81
+   }
+  ]
+ },
+ "Bot F US SPY overnight": {
+  "chosen_fix": {
+   "filt": "always",
+   "skip_fri": false
+  },
+  "train_years_eur": {
+   "2017": -115.98,
+   "2018": -631.35,
+   "2019": -632.08,
+   "2020": -611.06,
+   "2021": -604.54,
+   "2022": -902.84,
+   "2023": -705.1,
+   "2024": -551.39,
+   "2025": -674.73
+  },
+  "train_trades": 2065,
+  "train_total_eur": -5429.07,
+  "test_2026_eur": -603.14,
+  "test_2026_trades": 244,
+  "test_2026_won": 75,
+  "test_2026_months": {
+   "2026-01": -52.98,
+   "2026-02": -65.43,
+   "2026-03": -94.21,
+   "2026-04": -33.69,
+   "2026-05": -43.57,
+   "2026-06": -35.89,
+   "2026-07": -58.98,
+   "2026-08": -34.77,
+   "2026-09": -58.12,
+   "2026-10": -76.13,
+   "2026-11": 1.81,
+   "2026-12": -51.16
+  },
+  "test_losing_months": 11,
+  "runner_ups": [
+   {
+    "fix": {
+     "filt": "always",
+     "skip_fri": true
+    },
+    "train_total_eur": -4139.18
+   },
+   {
+    "fix": {
+     "filt": "after_down_day",
+     "skip_fri": false
+    },
+    "train_total_eur": -2274.72
+   },
+   {
+    "fix": {
+     "filt": "after_down_day",
+     "skip_fri": true
+    },
+    "train_total_eur": -1625.37
+   }
+  ]
+ },
+ "Bot F US QQQ overnight": {
+  "chosen_fix": {
+   "filt": "always",
+   "skip_fri": false
+  },
+  "train_years_eur": {
+   "2017": -118.1,
+   "2018": -611.7,
+   "2019": -615.33,
+   "2020": -502.99,
+   "2021": -604.78,
+   "2022": -979.28,
+   "2023": -642.81,
+   "2024": -476.5,
+   "2025": -594.92
+  },
+  "train_trades": 2065,
+  "train_total_eur": -5146.41,
+  "test_2026_eur": -603.89,
+  "test_2026_trades": 244,
+  "test_2026_won": 92,
+  "test_2026_months": {
+   "2026-01": -41.77,
+   "2026-02": -80.25,
+   "2026-03": -102.72,
+   "2026-04": -10.64,
+   "2026-05": -31.78,
+   "2026-06": -19.84,
+   "2026-07": -63.88,
+   "2026-08": -34.32,
+   "2026-09": -63.31,
+   "2026-10": -115.76,
+   "2026-11": 23.02,
+   "2026-12": -62.71
+  },
+  "test_losing_months": 11,
+  "runner_ups": [
+   {
+    "fix": {
+     "filt": "always",
+     "skip_fri": true
+    },
+    "train_total_eur": -3782.75
+   },
+   {
+    "fix": {
+     "filt": "after_down_day",
+     "skip_fri": false
+    },
+    "train_total_eur": -2144.4
+   },
+   {
+    "fix": {
+     "filt": "after_down_day",
+     "skip_fri": true
+    },
+    "train_total_eur": -1307.5
+   }
+  ]
+ }
+}
