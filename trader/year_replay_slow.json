@@ -1351,5 +1351,229 @@
   "losing_months": 7,
   "worst_month_eur": -280.9,
   "best_month_eur": 490.56
+ },
+ "Bot I (Momentum Europe)": {
+  "months": [
+   {
+    "from": "2026-01-02",
+    "to": "2026-02-02",
+    "picks": [
+     "ABVX.PA",
+     "NANO.PA",
+     "TKA.DE",
+     "R3NK.DE",
+     "IDR.MC",
+     "RHM.DE",
+     "HOT.DE",
+     "GLE.PA",
+     "NDX1.DE",
+     "ENR.DE"
+    ],
+    "ret_pct": 4.96,
+    "pnl_eur": 49.58
+   },
+   {
+    "from": "2026-02-02",
+    "to": "2026-03-02",
+    "picks": [
+     "ABVX.PA",
+     "EXA.PA",
+     "TKA.DE",
+     "NDX1.DE",
+     "IDR.MC",
+     "SZG.DE",
+     "HOT.DE",
+     "SLR.MC",
+     "BAMNB.AS",
+     "GLE.PA"
+    ],
+    "ret_pct": 8.99,
+    "pnl_eur": 89.93
+   },
+   {
+    "from": "2026-03-02",
+    "to": "2026-04-01",
+    "picks": [
+     "ABVX.PA",
+     "EXA.PA",
+     "ENR.DE",
+     "IDR.MC",
+     "NDX1.DE",
+     "HOT.DE",
+     "SLR.MC",
+     "SZG.DE",
+     "AMG.AS",
+     "SHA0.DE"
+    ],
+    "ret_pct": -5.65,
+    "pnl_eur": -56.49
+   },
+   {
+    "from": "2026-04-01",
+    "to": "2026-05-04",
+    "picks": [
+     "ABVX.PA",
+     "AL2SI.PA",
+     "EXA.PA",
+     "AIXA.DE",
+     "NDX1.DE",
+     "ENR.DE",
+     "SLR.MC",
+     "HOT.DE",
+     "AMG.AS",
+     "IDR.MC"
+    ],
+    "ret_pct": 10.4,
+    "pnl_eur": 104.03
+   },
+   {
+    "from": "2026-05-04",
+    "to": "2026-06-01",
+    "picks": [
+     "ABVX.PA",
+     "AL2SI.PA",
+     "VBK.DE",
+     "SLR.MC",
+     "NDX1.DE",
+     "AIXA.DE",
+     "REP.MC",
+     "EXA.PA",
+     "HOT.DE",
+     "AMG.AS"
+    ],
+    "ret_pct": 9.8,
+    "pnl_eur": 98.03
+   },
+   {
+    "from": "2026-06-01",
+    "to": "2026-07-01",
+    "picks": [
+     "ABVX.PA",
+     "NANO.PA",
+     "AL2SI.PA",
+     "VBK.DE",
+     "AIXA.DE",
+     "SLR.MC",
+     "SOI.PA",
+     "HOT.DE",
+     "NDX1.DE",
+     "NDA.DE"
+    ],
+    "ret_pct": -10.4,
+    "pnl_eur": -104.01
+   },
+   {
+    "from": "2026-07-01",
+    "to": "2026-08-03",
+    "picks": [
+     "ABVX.PA",
+     "AL2SI.PA",
+     "AIXA.DE",
+     "SOI.PA",
+     "SZG.DE",
+     "S92.DE",
+     "HOT.DE",
+     "LPK.DE",
+     "WAF.DE",
+     "NDA.DE"
+    ],
+    "ret_pct": -12.95,
+    "pnl_eur": -129.54
+   },
+   {
+    "from": "2026-08-03",
+    "to": "2026-09-01",
+    "picks": [
+     "OHB.DE",
+     "AL2SI.PA",
+     "AIXA.DE",
+     "SOI.PA",
+     "S92.DE",
+     "ASML.AS",
+     "SMHN.DE",
+     "HOT.DE",
+     "WAF.DE",
+     "JEN.DE"
+    ],
+    "ret_pct": -2.59,
+    "pnl_eur": -25.92
+   },
+   {
+    "from": "2026-09-01",
+    "to": "2026-10-01",
+    "picks": [
+     "OHB.DE",
+     "AL2SI.PA",
+     "SOI.PA",
+     "AIXA.DE",
+     "SMHN.DE",
+     "SZG.DE",
+     "S92.DE",
+     "ASML.AS",
+     "JEN.DE",
+     "WAF.DE"
+    ],
+    "ret_pct": 6.04,
+    "pnl_eur": 60.39
+   },
+   {
+    "from": "2026-10-01",
+    "to": "2026-11-02",
+    "picks": [
+     "SOI.PA",
+     "S92.DE",
+     "AIXA.DE",
+     "AL2SI.PA",
+     "SMHN.DE",
+     "SZG.DE",
+     "REP.MC",
+     "HOT.DE",
+     "ASML.AS",
+     "OHB.DE"
+    ],
+    "ret_pct": -11.04,
+    "pnl_eur": -110.44
+   },
+   {
+    "from": "2026-11-02",
+    "to": "2026-12-01",
+    "picks": [
+     "SOI.PA",
+     "SMHN.DE",
+     "AL2SI.PA",
+     "AIXA.DE",
+     "S92.DE",
+     "REP.MC",
+     "IFX.DE",
+     "ASML.AS",
+     "SZG.DE",
+     "BAYN.DE"
+    ],
+    "ret_pct": -0.9,
+    "pnl_eur": -8.99
+   },
+   {
+    "from": "2026-12-01",
+    "to": "2026-12-17",
+    "picks": [
+     "SOI.PA",
+     "OHB.DE",
+     "AIXA.DE",
+     "REP.MC",
+     "EVK.DE",
+     "AALB.AS",
+     "TTE.PA",
+     "TEP.PA",
+     "SOP.PA",
+     "SMHN.DE"
+    ],
+    "ret_pct": -1.03,
+    "pnl_eur": -10.29
+   }
+  ],
+  "total_eur": -43.72,
+  "losing_months": 7,
+  "worst_month_eur": -129.54,
+  "best_month_eur": 104.03
  }
 }
