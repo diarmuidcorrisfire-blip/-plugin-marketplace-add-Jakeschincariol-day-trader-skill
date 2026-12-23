@@ -1,29 +1,26 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "avoid": [
   "AAOI",
   "ABBV",
-  "ABNB",
   "ALAB",
   "AMAT",
   "AMD",
+  "AXP",
+  "CDNS",
   "COIN",
   "CRDO",
-  "CRM",
   "CRWV",
   "F",
   "GILD",
-  "GS",
   "IREN",
-  "KLAC",
   "LITE",
   "LRCX",
   "MRVL",
-  "MSTR",
-  "NFLX",
+  "SNPS",
   "SPOT",
-  "UBER",
-  "UNP"
+  "TSLA",
+  "UBER"
  ],
  "news": {
   "AAOI": [
@@ -40,32 +37,6 @@
      "plunge"
     ],
     "title": "Viking Therapeutics Crashes on AbbVie\u2019s Raynovent Deal -- Time to Buy"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Viking Therapeutics stock plummets as AbbVie signs deal for Chinese obesity drug"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Viking Therapeutics Sinks 26% as AbbVie\u2019s $2.2 Billion Obesity Deal Dents Takeover Hopes"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Viking Therapeutics plunges as AbbVie strikes obesity drug deal with Raynovent"
-   }
-  ],
-  "ABNB": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Airbnb (ABNB) Surged on Accelerated Booking Growth and Guidance Hike"
    }
   ],
   "ALAB": [
@@ -92,6 +63,22 @@
     "title": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: \u201cMost Sweeping Export Control Legislation in History\u201d"
    }
   ],
+  "AXP": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks"
+   }
+  ],
+  "CDNS": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure"
+   }
+  ],
   "COIN": [
    {
     "why": [
@@ -106,14 +93,6 @@
      "plunge"
     ],
     "title": "Credo Sinks 8% as House Sends Chip Export Curbs to Trump"
-   }
-  ],
-  "CRM": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Salesforce Downgraded at KeyBanc on AI Concerns"
    }
   ],
   "CRWV": [
@@ -140,28 +119,12 @@
     "title": "Legend Biotech plunges after FDA approves rival Gilead\u2019s Arcellx-developed therapy"
    }
   ],
-  "GS": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash"
-   }
-  ],
   "IREN": [
    {
     "why": [
      "plunge"
     ],
     "title": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is \u201cHurting Itself\u201d"
-   }
-  ],
-  "KLAC": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "KLA Sinks 6% as Senate Passes China Chip Export Bill: Schumer Calls It \u201cA Giant Stop Sign\u201d"
    }
   ],
   "LITE": [
@@ -206,20 +169,12 @@
     "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street"
    }
   ],
-  "MSTR": [
+  "SNPS": [
    {
     "why": [
-     "downgrade"
+     "plunge"
     ],
-    "title": "\u2018The Real Risk Lies in Rushing,\u2019 Says Michael Saylor on Bitcoin\u2019s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Targ"
-   }
-  ],
-  "NFLX": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21."
+    "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure"
    }
   ],
   "SPOT": [
@@ -228,6 +183,14 @@
      "legal"
     ],
     "title": "Market Chatter: Spotify, Google, TikTok Under Investigation in Italy Over Unpaid VAT"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn\u2019t stop for a semi truck, family\u2019s lawsuit alleges"
    }
   ],
   "UBER": [
@@ -242,14 +205,6 @@
      "earnings"
     ],
     "title": "DRI Q2 Earnings Call Highlights Uber Deal and Sales Momentum"
-   }
-  ],
-  "UNP": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "STB orders Union Pacific to complete probe into CEO\u2019s retaliation threats"
    }
   ]
  },
