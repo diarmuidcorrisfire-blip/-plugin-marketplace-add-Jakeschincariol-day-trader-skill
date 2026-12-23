@@ -12,7 +12,7 @@ Made Tue 22 Dec 2026 with autopilot/year_replay.py. After fees; open trades coun
 | Bot I (Momentum Europe) | 12 months (5 up) | -43.72 |
 | Bot G2 (Nasdaq both ways, CFD) | 7 (4) | -45.81 |
 | Bot D | 238 (112) | -57.81 |
-| Bot E | 238 (196) +9 wins, then stuck in SAP | -74.29 (+67.57 sold, -141.86 stuck) |
+| Bot E | 238 (196), then stuck in SAP since 5 Nov | -74.29 (+67.57 sold, -141.86 stuck) |
 | Bot F pick overnight | 248 nights (127) | -163.76 |
 | Bot J (earnings) | 124 (52) | -175.16 |
 | Bot F German ETF overnight | 246 nights (105) | -178.31 |
