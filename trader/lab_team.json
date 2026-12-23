@@ -1,0 +1,218 @@
+{
+ "start": "2026-12-09",
+ "updated": "2026-12-23T16:10Z",
+ "bots": {
+  "Lab 1 Gap-down recover (EU)": {
+   "rules": {
+    "filt": "above200",
+    "hold": 20,
+    "ma5": false,
+    "sig": "gapdown_fill",
+    "slots": 3,
+    "stop": 0.12,
+    "tr": 3
+   },
+   "closed": [],
+   "open": [
+    {
+     "stock": "AFX.DE",
+     "bought": "2026-12-10",
+     "buy_price": 31.82,
+     "open": true,
+     "last_close": 33.12,
+     "stop": 28.01,
+     "target": 43.29,
+     "eur": 13.41
+    },
+    {
+     "stock": "MEDCL.PA",
+     "bought": "2026-12-10",
+     "buy_price": 28.46,
+     "open": true,
+     "last_close": 30.36,
+     "stop": 25.05,
+     "target": 38.72,
+     "eur": 20.71
+    },
+    {
+     "stock": "MRN.PA",
+     "bought": "2026-12-11",
+     "buy_price": 38.08,
+     "open": true,
+     "last_close": 40.36,
+     "stop": 33.52,
+     "target": 51.8,
+     "eur": 18.41
+    }
+   ],
+   "closed_eur": 0,
+   "open_eur": 52.53,
+   "total_eur": 52.53,
+   "equity_eur": 1052.53
+  },
+  "Lab 2 52-week high (EU)": {
+   "rules": {
+    "filt": "none",
+    "hold": 20,
+    "ma5": false,
+    "sig": "high52",
+    "slots": 1,
+    "stop": "atr1.5",
+    "tr": 1
+   },
+   "closed": [],
+   "open": [
+    {
+     "stock": "SAX.DE",
+     "bought": "2026-12-09",
+     "buy_price": 43.9,
+     "open": true,
+     "last_close": 43.94,
+     "stop": 41.72,
+     "target": 46.11,
+     "eur": 0.31
+    }
+   ],
+   "closed_eur": 0,
+   "open_eur": 0.31,
+   "total_eur": 0.31,
+   "equity_eur": 1000.31
+  },
+  "Lab 3 55-day breakout (EU)": {
+   "rules": {
+    "filt": "rising",
+    "hold": 5,
+    "ma5": false,
+    "sig": "brk55",
+    "slots": 1,
+    "stop": "atr1.5",
+    "tr": 4
+   },
+   "closed": [
+    {
+     "stock": "SAX.DE",
+     "bought": "2026-12-09",
+     "buy_price": 43.9,
+     "sold": "2026-12-16",
+     "sell_price": 43.92,
+     "eur": -0.14
+    },
+    {
+     "stock": "GXI.DE",
+     "bought": "2026-12-16",
+     "buy_price": 38.24,
+     "sold": "2026-12-23",
+     "sell_price": 38.18,
+     "eur": -2.17
+    }
+   ],
+   "open": [
+    {
+     "stock": "TRE.MC",
+     "bought": "2026-12-23",
+     "buy_price": 35.92,
+     "open": true,
+     "last_close": 35.92,
+     "stop": 34.35,
+     "target": 42.27,
+     "eur": -2.6
+    }
+   ],
+   "closed_eur": -2.31,
+   "open_eur": -2.6,
+   "total_eur": -4.91,
+   "equity_eur": 995.09
+  },
+  "Lab 4 Big drop after 3 down days (US)": {
+   "rules": {
+    "filt": "above200",
+    "hold": 5,
+    "ma5": false,
+    "sig": "down3+dip7",
+    "slots": 1,
+    "stop": 0.08,
+    "tr": 2
+   },
+   "closed": [],
+   "open": [
+    {
+     "stock": "ENTG",
+     "bought": "2026-12-23",
+     "buy_price": 145.42,
+     "open": true,
+     "last_close": 145.42,
+     "stop": 133.99,
+     "target": 168.94,
+     "eur": -3.0
+    }
+   ],
+   "closed_eur": 0,
+   "open_eur": -3.0,
+   "total_eur": -3.0,
+   "equity_eur": 997.0
+  },
+  "Lab 5 7% one-day drop (US)": {
+   "rules": {
+    "filt": "rising",
+    "hold": 20,
+    "ma5": false,
+    "sig": "dip7",
+    "slots": 1,
+    "stop": 0,
+    "tr": 3
+   },
+   "closed": [],
+   "open": [
+    {
+     "stock": "CDNS",
+     "bought": "2026-12-23",
+     "buy_price": 275.89,
+     "open": true,
+     "last_close": 275.89,
+     "stop": null,
+     "target": 317.75,
+     "eur": -3.0
+    }
+   ],
+   "closed_eur": 0,
+   "open_eur": -3.0,
+   "total_eur": -3.0,
+   "equity_eur": 997.0
+  },
+  "Lab 6 4 down days in a row (US)": {
+   "rules": {
+    "filt": "market_ok",
+    "hold": 20,
+    "ma5": false,
+    "sig": "down4",
+    "slots": 3,
+    "stop": 0.08,
+    "tr": 2
+   },
+   "closed": [
+    {
+     "stock": "UBER",
+     "bought": "2026-12-09",
+     "buy_price": 61.57,
+     "sold": "2026-12-16",
+     "sell_price": 56.73,
+     "eur": -27.13
+    },
+    {
+     "stock": "TSLA",
+     "bought": "2026-12-09",
+     "buy_price": 349.02,
+     "sold": "2026-12-21",
+     "sell_price": 405.47,
+     "eur": 52.75
+    }
+   ],
+   "open": [],
+   "closed_eur": 25.62,
+   "open_eur": 0,
+   "total_eur": 25.62,
+   "equity_eur": 1025.62
+  }
+ },
+ "team_total_eur": 67.55
+}
