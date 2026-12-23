@@ -5,7 +5,6 @@
   "ABBV",
   "ALAB",
   "AMAT",
-  "AMD",
   "AXP",
   "CDNS",
   "COIN",
@@ -54,14 +53,6 @@
      "plunge"
     ],
     "title": "Applied Materials Sinks 7% on Unanimous China Chip Curbs: Cramer Says Investors May Read \u201cVery Negative Rules\u201d"
-   }
-  ],
-  "AMD": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: \u201cMost Sweeping Export Control Legislation in History\u201d"
    }
   ],
   "AXP": [
@@ -201,6 +192,12 @@
    }
   ],
   "TSLA": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Tesla Halts Cybercab Service Following Texas Crash"
+   },
    {
     "why": [
      "legal"
