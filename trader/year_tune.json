@@ -312,5 +312,277 @@
     "train_total_eur": -1307.5
    }
   ]
+ },
+ "Swing": {
+  "chosen_fix": {
+   "rsi": 15,
+   "exit": "ma5",
+   "hold": 10,
+   "stop": 0.08
+  },
+  "train_years_eur": {
+   "2017": 5.97,
+   "2018": -63.42,
+   "2019": 112.35,
+   "2020": -190.67,
+   "2021": 66.86,
+   "2022": 51.82,
+   "2023": 80.88,
+   "2024": 3.93,
+   "2025": -25.43
+  },
+  "train_trades": 729,
+  "train_total_eur": 42.29,
+  "test_2026_eur": 181.59,
+  "test_2026_trades": 101,
+  "test_2026_won": 65,
+  "test_2026_months": {
+   "2026-01": 15.34,
+   "2026-02": 47.04,
+   "2026-03": -23.89,
+   "2026-04": 34.39,
+   "2026-05": 34.55,
+   "2026-06": -11.74,
+   "2026-07": 82.56,
+   "2026-08": 11.56,
+   "2026-09": 7.07,
+   "2026-10": 4.02,
+   "2026-11": -21.26,
+   "2026-12": 1.97
+  },
+  "test_losing_months": 3,
+  "runner_ups": [
+   {
+    "fix": {
+     "rsi": 25,
+     "exit": "ma5",
+     "hold": 10,
+     "stop": 0
+    },
+    "train_total_eur": 23.48
+   },
+   {
+    "fix": {
+     "rsi": 25,
+     "exit": "ma5",
+     "hold": 10,
+     "stop": 0.05
+    },
+    "train_total_eur": 16.92
+   },
+   {
+    "fix": {
+     "rsi": 15,
+     "exit": "ma3",
+     "hold": 5,
+     "stop": 0
+    },
+    "train_total_eur": -58.74
+   }
+  ]
+ },
+ "Day bots A/B/C/E (German-Dutch breakout)": {
+  "chosen_fix": {
+   "tr": 3.0,
+   "hold": 3,
+   "trend": false,
+   "max_trades": 1,
+   "stop": "mid",
+   "early": true
+  },
+  "train_years_eur": {
+   "2025": 717.81
+  },
+  "train_trades": 131,
+  "train_total_eur": 717.81,
+  "test_2026_eur": 282.08,
+  "test_2026_trades": 139,
+  "test_2026_won": 44,
+  "test_2026_months": {
+   "2026-01": 126.04,
+   "2026-02": 6.6,
+   "2026-03": 88.53,
+   "2026-04": 38.81,
+   "2026-05": 97.61,
+   "2026-06": 19.65,
+   "2026-07": -0.25,
+   "2026-08": 88.92,
+   "2026-09": -158.22,
+   "2026-10": -57.47,
+   "2026-11": 91.84,
+   "2026-12": -59.98
+  },
+  "test_losing_months": 4,
+  "runner_ups": [
+   {
+    "fix": {
+     "tr": 3.0,
+     "hold": 3,
+     "trend": false,
+     "max_trades": 3,
+     "stop": "mid",
+     "early": true
+    },
+    "train_total_eur": 717.81
+   },
+   {
+    "fix": {
+     "tr": 3.0,
+     "hold": 3,
+     "trend": true,
+     "max_trades": 1,
+     "stop": 0.02,
+     "early": true
+    },
+    "train_total_eur": 465.05
+   },
+   {
+    "fix": {
+     "tr": 3.0,
+     "hold": 3,
+     "trend": true,
+     "max_trades": 3,
+     "stop": 0.02,
+     "early": true
+    },
+    "train_total_eur": 465.05
+   }
+  ]
+ },
+ "Bot D (wider-EU breakout)": {
+  "chosen_fix": {
+   "tr": 3.0,
+   "hold": 3,
+   "trend": true,
+   "max_trades": 1,
+   "stop": 0.02,
+   "early": true
+  },
+  "train_years_eur": {
+   "2025": 509.59
+  },
+  "train_trades": 77,
+  "train_total_eur": 509.59,
+  "test_2026_eur": 38.65,
+  "test_2026_trades": 85,
+  "test_2026_won": 34,
+  "test_2026_months": {
+   "2026-01": 67.18,
+   "2026-02": 71.69,
+   "2026-03": -23.42,
+   "2026-04": -50.41,
+   "2026-05": 56.1,
+   "2026-06": 60.4,
+   "2026-07": -24.66,
+   "2026-08": -131.68,
+   "2026-09": -29.76,
+   "2026-10": -18.95,
+   "2026-11": 149.26,
+   "2026-12": -87.11
+  },
+  "test_losing_months": 7,
+  "runner_ups": [
+   {
+    "fix": {
+     "tr": 3.0,
+     "hold": 3,
+     "trend": true,
+     "max_trades": 3,
+     "stop": 0.02,
+     "early": true
+    },
+    "train_total_eur": 509.59
+   },
+   {
+    "fix": {
+     "tr": 2.0,
+     "hold": 3,
+     "trend": true,
+     "max_trades": 1,
+     "stop": 0.02,
+     "early": true
+    },
+    "train_total_eur": 233.34
+   },
+   {
+    "fix": {
+     "tr": 2.0,
+     "hold": 3,
+     "trend": true,
+     "max_trades": 3,
+     "stop": 0.02,
+     "early": true
+    },
+    "train_total_eur": 233.34
+   }
+  ]
+ },
+ "Bot A US part (US breakout)": {
+  "chosen_fix": {
+   "tr": 3.0,
+   "hold": 3,
+   "trend": false,
+   "max_trades": 1,
+   "stop": 0.02,
+   "early": true
+  },
+  "train_years_eur": {
+   "2025": 382.3
+  },
+  "train_trades": 100,
+  "train_total_eur": 382.3,
+  "test_2026_eur": -118.57,
+  "test_2026_trades": 109,
+  "test_2026_won": 42,
+  "test_2026_months": {
+   "2026-01": 27.37,
+   "2026-02": 188.67,
+   "2026-03": -74.65,
+   "2026-04": 92.87,
+   "2026-05": 41.53,
+   "2026-06": 6.18,
+   "2026-07": -205.62,
+   "2026-08": -17.48,
+   "2026-09": -51.85,
+   "2026-10": -76.57,
+   "2026-11": 15.86,
+   "2026-12": -65.01
+  },
+  "test_losing_months": 6,
+  "runner_ups": [
+   {
+    "fix": {
+     "tr": 3.0,
+     "hold": 3,
+     "trend": false,
+     "max_trades": 3,
+     "stop": 0.02,
+     "early": true
+    },
+    "train_total_eur": 382.3
+   },
+   {
+    "fix": {
+     "tr": 3.0,
+     "hold": 3,
+     "trend": true,
+     "max_trades": 1,
+     "stop": 0.02,
+     "early": true
+    },
+    "train_total_eur": 352.61
+   },
+   {
+    "fix": {
+     "tr": 3.0,
+     "hold": 3,
+     "trend": true,
+     "max_trades": 3,
+     "stop": 0.02,
+     "early": true
+    },
+    "train_total_eur": 352.61
+   }
+  ]
  }
 }
