@@ -9,15 +9,16 @@
   "CDNS",
   "COIN",
   "CRDO",
+  "CRWD",
   "CRWV",
   "F",
   "GILD",
+  "HPE",
   "IREN",
   "LITE",
   "LRCX",
-  "MRVL",
+  "RIVN",
   "SNPS",
-  "SPCX",
   "SPGI",
   "SPOT",
   "TSLA",
@@ -94,6 +95,14 @@
     "title": "Credo Sinks 8% as House Sends Chip Export Curbs to Trump"
    }
   ],
+  "CRWD": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "CrowdStrike (CRWD) Up 20.2% Since Last Earnings Report: Can It Continue?"
+   }
+  ],
   "CRWV": [
    {
     "why": [
@@ -116,6 +125,14 @@
      "plunge"
     ],
     "title": "Legend Biotech plunges after FDA approves rival Gilead\u2019s Arcellx-developed therapy"
+   }
+  ],
+  "HPE": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Hewlett Packard Enterprise (HPE) Up 20.8% Since Last Earnings Report: Can It Continue?"
    }
   ],
   "IREN": [
@@ -145,15 +162,21 @@
     "why": [
      "plunge"
     ],
-    "title": "Lam Research Sinks 8% as House Sends China Chip Export Bill to Trump: \u201cA Giant Stop Sign\u201d"
-   }
-  ],
-  "MRVL": [
+    "title": "Lam Research Stock Sinks as $2.9 Billion China Risk Looms"
+   },
    {
     "why": [
      "plunge"
     ],
-    "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump"
+    "title": "Lam Research Sinks 8% as House Sends China Chip Export Bill to Trump: \u201cA Giant Stop Sign\u201d"
+   }
+  ],
+  "RIVN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Rivian Needs About 25,200 Deliveries This Quarter to Hit Guidance. Should You Buy the Stock Before the Report?"
    }
   ],
   "SNPS": [
@@ -162,14 +185,6 @@
      "plunge"
     ],
     "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure"
-   }
-  ],
-  "SPCX": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls"
    }
   ],
   "SPGI": [
@@ -195,12 +210,6 @@
      "plunge"
     ],
     "title": "Musk Calls Cybercab \u201cSomething Special.\u201d Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Tesla Halts Cybercab Service Following Texas Crash"
    }
   ],
   "UBER": [
