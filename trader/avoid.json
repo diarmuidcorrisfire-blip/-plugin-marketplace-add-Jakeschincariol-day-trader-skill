@@ -18,6 +18,7 @@
   "MRVL",
   "MSFT",
   "SNPS",
+  "SPGI",
   "SPOT",
   "TSLA",
   "UBER"
@@ -183,6 +184,14 @@
     "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure"
    }
   ],
+  "SPGI": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "S&P Downgrades Nvidia Credit Rating as Jensen Huang Reveals Emergency Succession Plan"
+   }
+  ],
   "SPOT": [
    {
     "why": [
@@ -221,5 +230,7 @@
   ]
  },
  "manual": [],
- "errors": []
+ "errors": [
+  "headlines for SAN.PA: could not reach https://feeds.finance.yahoo.com/rss/2.0/headline?s=SAN-PA&region=US&lang=en-US: [Errno 104] Connection reset by peer"
+ ]
 }
