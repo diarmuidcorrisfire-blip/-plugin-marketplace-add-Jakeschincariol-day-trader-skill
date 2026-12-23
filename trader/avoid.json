@@ -17,6 +17,7 @@
   "IREN",
   "LITE",
   "LRCX",
+  "PLTR",
   "RIVN",
   "SNPS",
   "SPGI",
@@ -170,6 +171,14 @@
     "title": "Lam Research Sinks 8% as House Sends China Chip Export Bill to Trump: \u201cA Giant Stop Sign\u201d"
    }
   ],
+  "PLTR": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial"
+   }
+  ],
   "RIVN": [
    {
     "why": [
@@ -203,6 +212,12 @@
    }
   ],
   "TSLA": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Elon Musk\u2019s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe"
+   },
    {
     "why": [
      "halt",
