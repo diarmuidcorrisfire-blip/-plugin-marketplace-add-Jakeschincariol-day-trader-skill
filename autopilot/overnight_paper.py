@@ -39,6 +39,17 @@ def quote(t):
     return float(m["regularMarketPrice"]), dt.datetime.fromtimestamp(m["regularMarketTime"], CET)
 
 
+def today_open(t, today):
+    """Today's official opening price (daily bar), or None if today's bar isn't out yet.
+    Fix Wed 23 Dec 2026: the 09:05 sell saw a 15-min-delayed quote still dated yesterday and skipped the sale."""
+    r = chart(t, "5d", "1d")
+    q = r["indicators"]["quote"][0]
+    for ts, o in zip(r.get("timestamp") or [], q.get("open") or []):
+        if o and dt.datetime.fromtimestamp(ts, CET).date() == today:
+            return float(o)
+    return None
+
+
 def best_pick():
     """The stock with the best average overnight move over the last 60 sessions (must beat the cost)."""
     try:
@@ -118,9 +129,9 @@ def main():
             op = tr["open"]
             if not op:
                 continue
-            px, t = quote(op["ticker"])
-            if t.date() != now.date() or now.weekday() >= 5:
-                print(f"BOT F {name}: market closed - keep holding"); continue
+            px = today_open(op["ticker"], now.date()) if now.weekday() < 5 else None
+            if px is None or op["date"] == now.date().isoformat():
+                print(f"BOT F {name}: no opening price yet today - keep holding"); continue
             g = px / op["price"] - 1
             night = {"ticker": op["ticker"], "bought": op["date"], "sold": now.date().isoformat(),
                      "entry": op["price"], "exit": px, "move_pct": round(100 * g, 3), "no_cost": round(SIZE * g, 2)}
