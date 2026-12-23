@@ -203,7 +203,7 @@ def cand_lists(F, tops):
     return out
 
 
-def sim(v):
+def sim(v, record=False):
     """One version over all 10 years -> list of (exit_date, eur)."""
     data, F, breadth, cands, dates, mk = G["data"], G["F"], G["breadth"], G["cands"], G["dates"], G["mk"]
     sigs = v["sig"].split("+")
@@ -235,7 +235,12 @@ def sim(v):
             if ex is None:
                 keep.append(p)
             else:
-                out.append((d, p["qty"] * ex * (1 - fee) - size - size * p["tax"]))
+                pnl = p["qty"] * ex * (1 - fee) - size - size * p["tax"]
+                if record:
+                    out.append({"stock": p["ys"], "bought": str(D[p["i0"]]), "buy_price": round(C[p["i0"]], 2),
+                                "sold": str(d), "sell_price": round(ex, 2), "eur": round(pnl, 2)})
+                else:
+                    out.append((d, pnl))
         pos = keep
         if len(pos) >= slots:
             continue
@@ -262,6 +267,14 @@ def sim(v):
             pos.append({"ys": ys, "i": i, "i0": i, "stop": st, "tgt": tg, "qty": size / e,
                         "tax": Y.code_tax(tk) if mk == "eu" else 0.0})
             held.add(ys)
+    if record:                                                  # still open: marked at the last close, sell costs included
+        for p in pos:
+            tk, D, O, H, L_, C, V = data[p["ys"]]
+            j = min(p["i"], len(C) - 1)
+            out.append({"stock": p["ys"], "bought": str(D[p["i0"]]), "buy_price": round(C[p["i0"]], 2), "open": True,
+                        "last_close": round(C[j], 2), "stop": round(p["stop"], 2) if p["stop"] else None,
+                        "target": round(p["tgt"], 2) if p["tgt"] else None,
+                        "eur": round(p["qty"] * C[j] * (1 - fee) - size - size * p["tax"], 2)})
     return out
 
 

@@ -311,10 +311,8 @@
    "closed": "2026-12-22 11:10",
    "pnl_eur": -4.575,
    "r": -1.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-23",
    "ticker": "SHLd_EQ",
@@ -332,8 +330,15 @@
     "sessions": 59,
     "avg_eur": 0.294
    },
-   "chg_pct": 1.44
+   "chg_pct": 1.44,
+   "source": "live",
+   "exit": 46.14,
+   "why": "close",
+   "closed": "2026-12-23 16:53",
+   "pnl_eur": 4.153,
+   "r": 1.12
   }
- },
+ ],
+ "open": {},
  "backfilled_through": null
 }
