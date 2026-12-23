@@ -3,11 +3,11 @@
  "avoid": [
   "AAOI",
   "ABBV",
+  "ABT",
   "ALAB",
   "AMAT",
   "AXP",
   "CDNS",
-  "COIN",
   "CRDO",
   "CRWD",
   "CRWV",
@@ -21,8 +21,7 @@
   "SNPS",
   "SPGI",
   "SPOT",
-  "TSLA",
-  "UBER"
+  "TSLA"
  ],
  "news": {
   "AAOI": [
@@ -39,6 +38,14 @@
      "plunge"
     ],
     "title": "Viking Therapeutics Crashes on AbbVie\u2019s Raynovent Deal -- Time to Buy"
+   }
+  ],
+  "ABT": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "What Does Abbott Laboratories (ABT) Recall Mean After Its Centrifuge Fire Risk?"
    }
   ],
   "ALAB": [
@@ -77,14 +84,6 @@
      "plunge"
     ],
     "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure"
-   }
-  ],
-  "COIN": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Bullish upgraded, Coinbase downgraded: Wall Street's top analyst calls"
    }
   ],
   "CRDO": [
@@ -210,14 +209,6 @@
      "plunge"
     ],
     "title": "Musk Calls Cybercab \u201cSomething Special.\u201d Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date"
-   }
-  ],
-  "UBER": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst"
    }
   ]
  },
