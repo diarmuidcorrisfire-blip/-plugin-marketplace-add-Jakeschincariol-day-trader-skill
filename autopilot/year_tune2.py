@@ -1,0 +1,290 @@
+#!/usr/bin/env python3
+"""Round 2 of fixes for the bots that still lost in 2026 (user, Wed 23 Dec 2026: "instead of cutting bots,
+fix all of them ... we need every bot to be profitable after 1 year").
+
+Stricter no-hindsight rule (because this is a second try): a fix is CHOSEN on 2017-2024, must also make
+money in 2025 (a check year it was not chosen on), and only then is run once on 2026. New rule families,
+not just new numbers. EUR 1,000 per bot, costs as before. Pretend money only. Never NVDA.
+
+  python3 autopilot/year_tune2.py [g i j f fus day]
+Results are merged into trader/year_tune.json under "<bot> (round 2)".
+"""
+import datetime as dt
+import itertools
+import json
+import os
+import sys
+import time
+
+import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import year_replay as Y  # noqa: E402
+import year_tune as T  # noqa: E402
+
+TEST0, TEST1 = T.TEST0, T.TEST1
+
+
+def pick2(name, variants, run, tr=(2017, 2024), val=2025):
+    rows = []
+    for v in variants:
+        pn = run(v, dt.date(tr[0], 1, 1), dt.date(val, 12, 31))
+        yrs = T.by_year(pn)
+        rows.append((T.score(yrs, *tr), v, yrs, len(pn)))
+    rows.sort(key=lambda r: -r[0])
+    chosen = next((r for r in rows[:25] if r[2].get(val, 0) > 0 and r[0] > 0), None)
+    if not chosen:
+        res = {"chosen_fix": None, "note": f"no fix made money on {tr[0]}-{tr[1]} AND {val}", "tried": len(variants),
+               "best_train": {"fix": rows[0][1], "years": rows[0][2]}}
+        print(name, json.dumps(res, default=str), flush=True)
+        T.save(name + " (round 2)", res)
+        return res
+    test = run(chosen[1], TEST0, TEST1)
+    tm = {}
+    for d, p in test:
+        tm[d.strftime("%Y-%m")] = round(tm.get(d.strftime("%Y-%m"), 0) + p, 2)
+    res = {"chosen_fix": chosen[1], "tried": len(variants), "years_eur": chosen[2],
+           "train_total_eur": round(sum(v for y, v in chosen[2].items() if tr[0] <= y <= tr[1]), 2),
+           "check_2025_eur": chosen[2].get(val, 0),
+           "test_2026_eur": round(sum(p for _, p in test), 2), "test_2026_trades": len(test),
+           "test_2026_won": sum(p > 0 for _, p in test), "test_2026_months": tm,
+           "test_losing_months": sum(v < 0 for v in tm.values())}
+    print(name, json.dumps({k: v for k, v in res.items() if k != "test_2026_months"}, default=str), flush=True)
+    T.save(name + " (round 2)", res)
+    return res
+
+
+# ------------------------------------------------------------------ trend / seasonal rules on one market
+def trend_trades(b, a, z, v, cost_side, fin_long=0.0):
+    """Long-only rules on daily bars. v["rule"]: ma_cross / donchian / above_ma / turn_of_month.
+    cost_side = cost per buy or sell (fraction). fin_long = yearly financing (CFD)."""
+    c = [r[4] for r in b]
+    d = [r[0] for r in b]
+    fast = T.sma(c, v.get("f", 50)); slow = T.sma(c, v.get("s", 200))
+    out, op = [], None
+    for i in range(260, len(b)):
+        if d[i] > z:
+            break
+        sig_in = sig_out = False
+        r = v["rule"]
+        if r == "ma_cross":
+            sig_in = fast[i] > slow[i]; sig_out = fast[i] < slow[i]
+        elif r == "above_ma":
+            sig_in = c[i] > slow[i]; sig_out = c[i] < slow[i] * (1 - v.get("band", 0))
+        elif r == "donchian":
+            n_in, n_out = v["n_in"], v["n_out"]
+            sig_in = c[i] >= max(c[i - n_in:i]); sig_out = c[i] <= min(c[i - n_out:i])
+        elif r == "turn_of_month":
+            nxt = d[i + 1] if i + 1 < len(d) else d[i] + dt.timedelta(1)
+            last_days = sum(1 for k in range(i, min(i + 6, len(d))) if d[k].month == d[i].month)
+            sig_in = last_days <= v["before"] and nxt.month == d[i].month or last_days == 1
+            first = sum(1 for k in range(max(0, i - 6), i + 1) if d[k].month == d[i].month)
+            sig_out = first >= v["after"] and d[i].day < 15
+        if op:
+            stop_hit = v.get("stop") and c[i] <= op["peak"] * (1 - v["stop"])
+            op["peak"] = max(op["peak"], c[i])
+            if sig_out or stop_hit or (d[i] >= z and z >= TEST1):
+                days = (d[i] - op["d"]).days
+                out.append((d[i], 1000 * (c[i] / op["e"] - 1 - 2 * cost_side - fin_long * days / 365)))
+                op = None
+            continue
+        if d[i] >= a and sig_in and d[i] < z:
+            op = {"e": c[i], "d": d[i], "peak": c[i]}
+    return out
+
+
+def trend_grid():
+    g = [dict(rule="ma_cross", f=f, s=s) for f, s in ((20, 100), (50, 200), (10, 50))]
+    g += [dict(rule="above_ma", s=s, band=bd) for s in (100, 200) for bd in (0, 0.02)]
+    g += [dict(rule="donchian", n_in=a, n_out=b) for a, b in ((20, 10), (55, 20), (100, 50))]
+    g += [dict(rule="turn_of_month", before=bf, after=af) for bf in (2, 4) for af in (2, 3)]
+    return g + [dict(x, stop=s) for x in list(g) for s in (0.05, 0.10) if x["rule"] != "turn_of_month"]
+
+
+def tune_g():
+    gold, dax, silver = T.d10("GC=F"), T.d10("^GDAXI"), T.d10("SI=F")
+    grid = [dict(x, mk=m) for x in trend_grid() for m in ("gold+dax", "gold", "gold+silver")]
+
+    def run(v, a, z):
+        mk = {"gold+dax": ((gold, 0.0002), (dax, 0.00015)), "gold": ((gold, 0.0002),),
+              "gold+silver": ((gold, 0.0002), (silver, 0.0004))}[v["mk"]]
+        out = []
+        for b, cs in mk:
+            out += [(d, p / len(mk)) for d, p in trend_trades(b, a, z, v, cs, T.FIN_L)]
+        return sorted(out)
+    pick2("Bot G (gold/DAX dips)", grid, run)
+
+
+def tune_f_trend():
+    """Bot F family: overnight loses to costs, so test holding the same fund on trend / turn-of-month instead."""
+    for name, sym, cost in (("Bot F German ETF overnight", "EXS1.DE", 0.0005), ("Bot F US SPY overnight", "SPY", 0.0015),
+                            ("Bot F US QQQ overnight", "QQQ", 0.0015), ("Bot F German pick", "^GDAXI", 0.0005)):
+        b = T.d10(sym)
+        pick2(name, trend_grid(), lambda v, a, z, b=b, cost=cost: trend_trades(b, a, z, v, cost))
+
+
+def tune_i():
+    data, ix, fee = T.mom_data("EU")
+    dates = sorted({r[0] for r in ix})
+    pos = {d: i for i, d in enumerate(dates)}
+    syms = list(data)
+    N, Tn = len(syms), len(dates)
+    C = np.full((N, Tn), np.nan); DV = np.zeros((N, Tn))
+    for k, s in enumerate(syms):
+        dv, rows = [], {r[0]: r for r in data[s]}
+        acc = 0.0
+        q = []
+        for d in dates:
+            r = rows.get(d)
+            if r:
+                C[k, pos[d]] = r[1]
+            q.append(r[2] if r else 0.0)
+            acc += q[-1]
+            if len(q) > 60:
+                acc -= q[-61]
+            DV[k, pos[d]] = acc / 60
+    ixc = np.array([r[4] for r in ix]); ma200 = np.array(T.sma(list(ixc), 200), dtype=float)
+    months = [i for i in range(1, Tn) if dates[i].month != dates[i - 1].month]
+    grid = [dict(hold_n=h, top_n=t, look=lk, regime=rg, absmom=am, rank=rk, every=ev)
+            for h, t, lk, rg, am, rk, ev in itertools.product([5, 10, 20], [100, 200], [(253, 22), (127, 22)],
+                                                             [False, True], [False, True], ["ret", "ret/vol"], [1, 3])]
+
+    def run(v, a, z):
+        out, prev, held, k = [], set(), None, 0
+        for m0, m1 in zip(months, months[1:] + [Tn - 1]):
+            if dates[m0] < a or dates[m1] > z + dt.timedelta(days=5) or m0 < 260:
+                continue
+            i = m0
+            k += 1
+            if v["regime"] and not (ixc[i] > ma200[i]):
+                prev, held = set(), None; out.append((dates[m1], 0.0)); continue
+            if held is None or (k - 1) % v["every"] == 0:
+                col = DV[:, i]
+                liquid = np.nonzero(col >= np.partition(col, -v["top_n"])[-v["top_n"]])[0] if np.count_nonzero(col) >= v["top_n"] else np.nonzero(col)[0]
+                lb, sk = v["look"]
+                mom = C[liquid, i - sk] / C[liquid, i - lb] - 1
+                if v["rank"] == "ret/vol":
+                    seg = C[liquid, i - 64:i]
+                    vol = np.nanstd(np.diff(np.log(seg), axis=1), axis=1)
+                    mom = mom / np.where(vol > 0, vol, np.nan)
+                ok = ~np.isnan(mom) & ~np.isnan(C[liquid, i]) & ~np.isnan(C[liquid, m1])
+                if v["absmom"]:
+                    ok &= (C[liquid, i - sk] / C[liquid, i - lb] - 1) > 0
+                held = liquid[ok][np.argsort(-mom[ok])][:v["hold_n"]]
+            if held is None or not len(held):
+                out.append((dates[m1], 0.0)); continue
+            okh = ~np.isnan(C[held, i]) & ~np.isnan(C[held, m1])
+            ret = float(np.nanmean((C[held, m1] / C[held, i] - 1)[okh])) if okh.any() else 0.0
+            turnover = len(set(held.tolist()) - prev) / max(1, len(held))
+            prev = set(held.tolist())
+            out.append((dates[m1], 1000 * (ret - 2 * fee * turnover * (len(held) / v["hold_n"]))))
+        return out
+    pick2("Bot I (Momentum Europe)", grid, run)
+
+
+def tune_j():
+    """Same signals as round 1 plus filters: market trend, jump size cap, hold."""
+    univ = Y.load("autopilot/universe_earnings_us.json", {})
+    spyb = T.d10("SPY")
+    spy = [r[0] for r in spyb]
+    spos = {d: i for i, d in enumerate(spy)}
+    sc = [r[4] for r in spyb]; sma200 = T.sma(sc, 200)
+    px, sigs = {}, []
+    for s, info in univ.items():
+        p = os.path.join(Y.CACHE, f"sec_{info['cik']}.json")
+        if s in Y.NEVER or not os.path.exists(p):
+            continue
+        rec = json.load(open(p))
+        rows = T.d10(s)
+        px[s] = {r[0]: r[6] for r in rows}
+        hi = {r[0]: (r[3], r[4], r[2]) for r in rows}            # low, close, high
+        for f, it, acc in zip(rec["form"], rec["items"], rec["acceptanceDateTime"]):
+            if f != "8-K" or "2.02" not in it:
+                continue
+            t = dt.datetime.fromisoformat(acc.replace("Z", "+00:00")).astimezone(Y.NY)
+            rd = t.date() + (dt.timedelta(1) if t.hour >= 16 else dt.timedelta(0))
+            if rd < spy[0]:
+                continue
+            rd = next((x for x in spy[spos.get(rd, 0):] if x >= rd), None)
+            if not rd or rd not in px[s] or spos[rd] == 0 or spy[spos[rd] - 1] not in px[s]:
+                continue
+            l, c, h = hi[rd]
+            near_high = (c - l) / (h - l) if h > l else 1
+            sigs.append((rd, px[s][rd] / px[s][spy[spos[rd] - 1]] - 1, s, near_high))
+    sigs = sorted(set(sigs))
+    grid = [dict(jump=j, cap=cp, hold=h, mkt=m, nh=nh, stop=st) for j, cp, h, m, nh, st in
+            itertools.product([0.03, 0.05, 0.08], [0.15, 1.0], [10, 20, 40], [False, True], [0, 0.7], [0, 0.10])]
+
+    def run(v, a, z):
+        openp, out = [], []
+        for d in spy:
+            if d < a or d > z:
+                continue
+            i = spos[d]
+            still = []
+            for p in openp:
+                pr = px[p["s"]]
+                e = pr.get(d) or pr[max(x for x in pr if x <= d)]
+                if i - p["i"] >= v["hold"] or (v["stop"] and e <= p["px"] * (1 - v["stop"])):
+                    out.append((d, 100 * (e / p["px"] - 1) - 0.3))
+                else:
+                    still.append(p)
+            openp = still
+            if v["mkt"] and not (sma200[i] and sc[i] > sma200[i]):
+                continue
+            want = [x for x in sigs if x[0] == d and v["jump"] <= x[1] <= v["cap"] and x[3] >= v["nh"]]
+            for _, j, s, _ in sorted(want, key=lambda x: -x[1]):
+                if len(openp) >= 10 or any(p["s"] == s for p in openp):
+                    continue
+                openp.append({"s": s, "i": i, "px": px[s][d]})
+        return out
+    pick2("Bot J (earnings)", grid, run)
+
+
+def tune_day_us():
+    """US breakout: costs 0.30% a round trip, so try bigger targets, longer holds, trend checks.
+    Hourly data only covers 2025-2026: choose on Jan-Jun 2025, check on Jul-Dec 2025, test on 2026."""
+    from zoneinfo import ZoneInfo
+    fxs = Y.fx_series()
+    tz = ZoneInfo("America/New_York")
+    syms = {}
+    for ys, tk in Y.load("autopilot/us_universe.json", {}).items():
+        if ys in Y.NEVER or tk in Y.NEVER:
+            continue
+        s = Y.Sym(ys, tz)
+        if s.dates:
+            syms[ys] = (tk, s)
+    grid = [dict(tr=tr, hold=h, trend=t, max_trades=1, stop=s, early=e) for tr, h, t, s, e in
+            itertools.product([2.0, 3.0, 4.0, 6.0], [3, 5, 10], [False, True], ["mid", 0.02, 0.04], [False, True])]
+    rows = []
+    for v in grid:
+        pn = T.day_sim(syms, "US", v, dt.date(2025, 1, 1), dt.date(2025, 12, 31), fxs)
+        h1 = sum(p for d, p in pn if d.month <= 6); h2 = sum(p for d, p in pn if d.month > 6)
+        rows.append((h1, h2, v))
+    rows.sort(key=lambda r: -r[0])
+    chosen = next((r for r in rows[:25] if r[0] > 0 and r[1] > 0), None)
+    name = "Bot A US part (US breakout) (round 2)"
+    if not chosen:
+        res = {"chosen_fix": None, "note": "no fix made money in both halves of 2025", "tried": len(grid)}
+    else:
+        test = T.day_sim(syms, "US", chosen[2], T.TEST0, T.TEST1, fxs)
+        tm = {}
+        for d, p in test:
+            tm[d.strftime("%Y-%m")] = round(tm.get(d.strftime("%Y-%m"), 0) + p, 2)
+        res = {"chosen_fix": chosen[2], "tried": len(grid), "jan_jun_2025_eur": round(chosen[0], 2),
+               "check_jul_dec_2025_eur": round(chosen[1], 2), "test_2026_eur": round(sum(p for _, p in test), 2),
+               "test_2026_trades": len(test), "test_2026_won": sum(p > 0 for _, p in test), "test_2026_months": tm,
+               "test_losing_months": sum(v < 0 for v in tm.values())}
+    print(name, json.dumps({k: v for k, v in res.items() if k != "test_2026_months"}, default=str), flush=True)
+    T.save(name, res)
+
+
+if __name__ == "__main__":
+    jobs = {"g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us}
+    for k in (sys.argv[1:] or list(jobs)):
+        t0 = time.time()
+        try:
+            jobs[k]()
+        except Exception:
+            import traceback; traceback.print_exc()
+        print(f"[{k} done in {time.time() - t0:.0f}s]", flush=True)
