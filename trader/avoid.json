@@ -18,6 +18,7 @@
   "MRVL",
   "MSFT",
   "SNPS",
+  "SPCX",
   "SPGI",
   "SPOT",
   "TSLA",
@@ -154,12 +155,6 @@
      "plunge"
     ],
     "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street"
    }
   ],
   "MSFT": [
@@ -176,6 +171,14 @@
      "plunge"
     ],
     "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure"
+   }
+  ],
+  "SPCX": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls"
    }
   ],
   "SPGI": [
