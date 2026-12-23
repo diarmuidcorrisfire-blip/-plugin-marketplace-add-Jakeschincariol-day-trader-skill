@@ -2,6 +2,15 @@
 
 One entry per trading day, newest first.
 
+## Wed 23 Dec 2026
+
+🚫 **ENRd_EQ** keeps losing (1/3 wins, -9.59 €, Bot A, Bot B (old), Bot D) - every bot skips it for 5 days.
+🚫 **EOANd_EQ** keeps losing (1/3 wins, -8.71 €, Bot A, Bot B (old), Bot D) - every bot skips it for 5 days.
+⭐ **BASd_EQ** keeps winning (3/3 wins, +4.28 €, Bot A, Bot B, Bot E) - every bot looks at it first for 5 days.
+
+Active shared rules: 4 avoid, 1 favourites, 1 bad hours (6 total).
+Scoreboard (last 30 days, real + pretend): You +37.00 € (37/51); Bot C +12.15 € (6/6); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B -1.21 € (6/10); Bot B (old) -5.21 € (4/8); Bot A -12.80 € (11/24); Bot D -13.31 € (10/23)
+
 ## Tue 22 Dec 2026
 
 No new lessons today - not enough evidence yet (rules need at least 3-6 trades).
