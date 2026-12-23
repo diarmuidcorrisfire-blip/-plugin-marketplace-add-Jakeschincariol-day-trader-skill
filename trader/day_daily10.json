@@ -1,0 +1,428 @@
+{
+ "stocks": 829,
+ "fixed": {
+  "strong_close": {
+   "rules": {
+    "sig": "strong_close",
+    "rising": true,
+    "stop": 0.08,
+    "tr": 4.0,
+    "hold": 10
+   },
+   "years": {
+    "2017": 468.96,
+    "2018": 902.12,
+    "2019": 202.12,
+    "2020": -120.64,
+    "2021": 41.96,
+    "2022": 886.84,
+    "2023": 148.03,
+    "2024": -235.1,
+    "2025": -500.55,
+    "2026": 238.81
+   },
+   "train_2017_19": 1573.2,
+   "test_2020_26": 459.35,
+   "test_up_years": 4,
+   "trades": 269
+  },
+  "gap_go": {
+   "rules": {
+    "sig": "gap_go",
+    "rising": true,
+    "stop": 0.08,
+    "tr": 4.0,
+    "hold": 20
+   },
+   "years": {
+    "2017": -3.66,
+    "2018": 1132.78,
+    "2019": 491.51,
+    "2020": 1312.04,
+    "2021": 304.44,
+    "2022": 56.56,
+    "2023": 185.54,
+    "2024": 717.86,
+    "2025": -586.91,
+    "2026": 370.78
+   },
+   "train_2017_19": 1620.63,
+   "test_2020_26": 2360.31,
+   "test_up_years": 6,
+   "trades": 167
+  },
+  "breakout20": {
+   "rules": {
+    "sig": "breakout20",
+    "rising": false,
+    "stop": 0.05,
+    "tr": 4.0,
+    "hold": 3
+   },
+   "years": {
+    "2017": 154.85,
+    "2018": 820.05,
+    "2019": 233.6,
+    "2020": -722.08,
+    "2021": 860.28,
+    "2022": -8.67,
+    "2023": 35.35,
+    "2024": -562.2,
+    "2025": 1073.04,
+    "2026": 0.02
+   },
+   "train_2017_19": 1208.5,
+   "test_2020_26": 675.74,
+   "test_up_years": 4,
+   "trades": 716
+  },
+  "dip": {
+   "rules": {
+    "sig": "dip",
+    "rising": false,
+    "stop": 0.08,
+    "tr": 4.0,
+    "hold": 10
+   },
+   "years": {
+    "2017": 463.03,
+    "2018": 92.5,
+    "2019": 804.15,
+    "2020": 1311.07,
+    "2021": -127.34,
+    "2022": -740.36,
+    "2023": 655.77,
+    "2024": 140.94,
+    "2025": 641.47,
+    "2026": 651.41
+   },
+   "train_2017_19": 1359.68,
+   "test_2020_26": 2532.96,
+   "test_up_years": 5,
+   "trades": 291
+  }
+ },
+ "rolling": {
+  "years": {
+   "2020": -380.56,
+   "2021": 300.23,
+   "2022": -621.4,
+   "2023": 226.99,
+   "2024": -306.7,
+   "2025": 151.19,
+   "2026": 312.36
+  },
+  "total_2020_26": -317.89,
+  "up_years": 4,
+  "picks": [
+   {
+    "quarter": "2020-01-01",
+    "rules": {
+     "sig": "breakout20",
+     "rising": false,
+     "stop": 0.03,
+     "tr": 4.0,
+     "hold": 5
+    },
+    "eur": -421.01
+   },
+   {
+    "quarter": "2020-04-01",
+    "rules": {
+     "sig": "gap_go",
+     "rising": false,
+     "stop": 0.08,
+     "tr": 1.5,
+     "hold": 5
+    },
+    "eur": 200.58
+   },
+   {
+    "quarter": "2020-07-01",
+    "rules": {
+     "sig": "strong_close",
+     "rising": true,
+     "stop": 0.08,
+     "tr": 1.5,
+     "hold": 10
+    },
+    "eur": -418.8
+   },
+   {
+    "quarter": "2020-10-01",
+    "rules": {
+     "sig": "breakout20",
+     "rising": true,
+     "stop": 0.08,
+     "tr": 4.0,
+     "hold": 10
+    },
+    "eur": 258.71
+   },
+   {
+    "quarter": "2021-01-01",
+    "rules": {
+     "sig": "breakout20",
+     "rising": true,
+     "stop": 0.02,
+     "tr": 4.0,
+     "hold": 5
+    },
+    "eur": 169.21
+   },
+   {
+    "quarter": "2021-04-01",
+    "rules": {
+     "sig": "dip",
+     "rising": false,
+     "stop": 0.08,
+     "tr": 3.0,
+     "hold": 10
+    },
+    "eur": -59.73
+   },
+   {
+    "quarter": "2021-07-01",
+    "rules": {
+     "sig": "strong_close",
+     "rising": false,
+     "stop": 0.02,
+     "tr": 3.0,
+     "hold": 20
+    },
+    "eur": 66.56
+   },
+   {
+    "quarter": "2021-10-01",
+    "rules": {
+     "sig": "strong_close",
+     "rising": false,
+     "stop": 0.03,
+     "tr": 3.0,
+     "hold": 20
+    },
+    "eur": 124.08
+   },
+   {
+    "quarter": "2022-01-01",
+    "rules": {
+     "sig": "breakout20",
+     "rising": false,
+     "stop": 0.05,
+     "tr": 4.0,
+     "hold": 5
+    },
+    "eur": -110.94
+   },
+   {
+    "quarter": "2022-04-01",
+    "rules": {
+     "sig": "strong_close",
+     "rising": false,
+     "stop": 0.03,
+     "tr": 4.0,
+     "hold": 10
+    },
+    "eur": -381.95
+   },
+   {
+    "quarter": "2022-07-01",
+    "rules": {
+     "sig": "strong_close",
+     "rising": false,
+     "stop": 0.03,
+     "tr": 1.5,
+     "hold": 20
+    },
+    "eur": -86.36
+   },
+   {
+    "quarter": "2022-10-01",
+    "rules": {
+     "sig": "breakout20",
+     "rising": false,
+     "stop": 0.08,
+     "tr": 3.0,
+     "hold": 10
+    },
+    "eur": -42.16
+   },
+   {
+    "quarter": "2023-01-01",
+    "rules": {
+     "sig": "breakout20",
+     "rising": false,
+     "stop": 0.08,
+     "tr": 3.0,
+     "hold": 10
+    },
+    "eur": 1.88
+   },
+   {
+    "quarter": "2023-04-01",
+    "rules": {
+     "sig": "dip",
+     "rising": true,
+     "stop": 0.08,
+     "tr": 1.5,
+     "hold": 20
+    },
+    "eur": 144.71
+   },
+   {
+    "quarter": "2023-07-01",
+    "rules": {
+     "sig": "gap_go",
+     "rising": false,
+     "stop": 0.08,
+     "tr": 3.0,
+     "hold": 20
+    },
+    "eur": 148.95
+   },
+   {
+    "quarter": "2023-10-01",
+    "rules": {
+     "sig": "strong_close",
+     "rising": true,
+     "stop": 0.05,
+     "tr": 1.5,
+     "hold": 10
+    },
+    "eur": -68.54
+   },
+   {
+    "quarter": "2024-01-01",
+    "rules": {
+     "sig": "gap_go",
+     "rising": false,
+     "stop": 0.05,
+     "tr": 4.0,
+     "hold": 20
+    },
+    "eur": -464.57
+   },
+   {
+    "quarter": "2024-04-01",
+    "rules": {
+     "sig": "strong_close",
+     "rising": true,
+     "stop": 0.05,
+     "tr": 1.5,
+     "hold": 10
+    },
+    "eur": -39.94
+   },
+   {
+    "quarter": "2024-07-01",
+    "rules": {
+     "sig": "gap_go",
+     "rising": true,
+     "stop": 0.05,
+     "tr": 1.5,
+     "hold": 20
+    },
+    "eur": 33.31
+   },
+   {
+    "quarter": "2024-10-01",
+    "rules": {
+     "sig": "strong_close",
+     "rising": true,
+     "stop": 0.03,
+     "tr": 1.5,
+     "hold": 5
+    },
+    "eur": 164.43
+   },
+   {
+    "quarter": "2025-01-01",
+    "rules": {
+     "sig": "strong_close",
+     "rising": false,
+     "stop": 0.08,
+     "tr": 1.5,
+     "hold": 5
+    },
+    "eur": -48.63
+   },
+   {
+    "quarter": "2025-04-01",
+    "rules": {
+     "sig": "dip",
+     "rising": true,
+     "stop": 0.05,
+     "tr": 2.0,
+     "hold": 20
+    },
+    "eur": -8.2
+   },
+   {
+    "quarter": "2025-07-01",
+    "rules": {
+     "sig": "dip",
+     "rising": true,
+     "stop": 0.05,
+     "tr": 2.0,
+     "hold": 20
+    },
+    "eur": 209.16
+   },
+   {
+    "quarter": "2025-10-01",
+    "rules": {
+     "sig": "dip",
+     "rising": false,
+     "stop": 0.05,
+     "tr": 2.0,
+     "hold": 3
+    },
+    "eur": -1.15
+   },
+   {
+    "quarter": "2026-01-01",
+    "rules": {
+     "sig": "dip",
+     "rising": true,
+     "stop": 0.08,
+     "tr": 1.5,
+     "hold": 3
+    },
+    "eur": 37.23
+   },
+   {
+    "quarter": "2026-04-01",
+    "rules": {
+     "sig": "gap_go",
+     "rising": true,
+     "stop": 0.05,
+     "tr": 3.0,
+     "hold": 3
+    },
+    "eur": 129.44
+   },
+   {
+    "quarter": "2026-07-01",
+    "rules": {
+     "sig": "dip",
+     "rising": true,
+     "stop": 0.08,
+     "tr": 1.5,
+     "hold": 3
+    },
+    "eur": 353.83
+   },
+   {
+    "quarter": "2026-10-01",
+    "rules": {
+     "sig": "gap_go",
+     "rising": false,
+     "stop": 0.05,
+     "tr": 2.0,
+     "hold": 3
+    },
+    "eur": -208.1
+   }
+  ]
+ }
+}
