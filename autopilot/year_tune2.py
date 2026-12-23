@@ -279,8 +279,54 @@ def tune_day_us():
     T.save(name, res)
 
 
+def tune_ae():
+    """User, Wed 23 Dec 2026: keep Bots A-E (don't merge them), rework each in its own style.
+    Hourly data: choose on Jan-Jun 2025, must make money Jul-Dec 2025, then tested once on 2026."""
+    from zoneinfo import ZoneInfo
+    fxs = Y.fx_series()
+    tz = ZoneInfo("Europe/Berlin")
+    unis = {}
+    for u in ("autopilot/zerotax_universe.json", "autopilot/eu_universe.json"):
+        unis[u] = {ys: (tk, Y.Sym(ys, tz)) for ys, tk in Y.load(u, {}).items() if ys not in Y.NEVER and tk not in Y.NEVER}
+    P = itertools.product
+    styles = {
+        "Bot A (quick wins, several a day)": ("autopilot/zerotax_universe.json",
+            [dict(tr=tr, hold=1, trend=t, max_trades=m, stop=s, early=True) for tr, t, m, s in P([0.5, 1.0, 1.5], [False, True], [3, 8], ["mid", 0.01])]),
+        "Bot B (later-day breakout)": ("autopilot/zerotax_universe.json",
+            [dict(tr=tr, hold=h, trend=t, max_trades=m, stop=s, early=False) for tr, h, t, m, s in P([1.0, 2.0, 3.0], [1, 2], [False, True], [1, 3], ["mid", 0.015])]),
+        "Bot C (hold for a bigger win, with a stop)": ("autopilot/zerotax_universe.json",
+            [dict(tr=tr, hold=h, trend=t, max_trades=1, stop=s, early=e) for tr, h, t, s, e in P([2.0, 3.0, 4.0], [5, 10], [False, True], [0.03, 0.05], [False, True])]),
+        "Bot D (wider-EU breakout)": ("autopilot/eu_universe.json",
+            [dict(tr=tr, hold=h, trend=t, max_trades=1, stop=s, early=e) for tr, h, t, s, e in P([2.0, 3.0], [1, 3, 5], [False, True], ["mid", 0.02], [False, True])]),
+        "Bot E (tiny quick wins, tight stop)": ("autopilot/zerotax_universe.json",
+            [dict(tr=tr, hold=1, trend=t, max_trades=m, stop=s, early=False) for tr, t, m, s in P([0.3, 0.5, 1.0], [False, True], [5, 10], [0.005, 0.01])]),
+    }
+    for name, (u, grid) in styles.items():
+        syms = unis[u]
+        rows = []
+        for v in grid:
+            pn = T.day_sim(syms, "EU", v, dt.date(2025, 1, 1), dt.date(2025, 12, 31), fxs)
+            rows.append((sum(p for d, p in pn if d.month <= 6), sum(p for d, p in pn if d.month > 6), v))
+        rows.sort(key=lambda r: -r[0])
+        chosen = next((r for r in rows[:25] if r[0] > 0 and r[1] > 0), None)
+        if not chosen:
+            res = {"chosen_fix": None, "note": "no fix made money in both halves of 2025", "tried": len(grid),
+                   "best_jan_jun": rows[0][0], "its_jul_dec": rows[0][1]}
+        else:
+            test = T.day_sim(syms, "EU", chosen[2], T.TEST0, T.TEST1, fxs)
+            tm = {}
+            for d, p in test:
+                tm[d.strftime("%Y-%m")] = round(tm.get(d.strftime("%Y-%m"), 0) + p, 2)
+            res = {"chosen_fix": chosen[2], "tried": len(grid), "jan_jun_2025_eur": round(chosen[0], 2),
+                   "check_jul_dec_2025_eur": round(chosen[1], 2), "test_2026_eur": round(sum(p for _, p in test), 2),
+                   "test_2026_trades": len(test), "test_2026_won": sum(p > 0 for _, p in test), "test_2026_months": tm,
+                   "test_losing_months": sum(v < 0 for v in tm.values())}
+        print(name, json.dumps({k: v for k, v in res.items() if k != "test_2026_months"}, default=str), flush=True)
+        T.save(name + " (round 3)", res)
+
+
 if __name__ == "__main__":
-    jobs = {"g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us}
+    jobs = {"g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us, "ae": tune_ae}
     for k in (sys.argv[1:] or list(jobs)):
         t0 = time.time()
         try:

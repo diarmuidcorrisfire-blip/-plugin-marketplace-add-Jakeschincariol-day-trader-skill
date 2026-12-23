@@ -1089,5 +1089,12 @@
    "2026-12": -65.01
   },
   "test_losing_months": 6
+ },
+ "Bot A (quick wins, several a day) (round 3)": {
+  "chosen_fix": null,
+  "note": "no fix made money in both halves of 2025",
+  "tried": 24,
+  "best_jan_jun": -5.21016085103188,
+  "its_jul_dec": -80.04838125378838
  }
 }

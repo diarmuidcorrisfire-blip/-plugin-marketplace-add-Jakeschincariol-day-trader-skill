@@ -320,6 +320,8 @@ class DayBot:
                             break
                     else:
                         res = self.walk(mk, tr, after)
+                    if not res:                           # signal on the day's last bar: out at the same price
+                        res = (st["close"], "close", s.days[d][-1][0])
                     done = self.finish(mk, tr, *res)
                     t_free = (res[2] + dt.timedelta(hours=1)).time()
                     if self.cfg.get("stop_after_loss") and not self.nostop and done["pnl_eur"] < 0:
