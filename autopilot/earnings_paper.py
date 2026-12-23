@@ -29,7 +29,7 @@ BOOK = os.path.join(ROOT, "trader", "earnings_paper_state.json")
 UNIV = os.path.join(ROOT, "autopilot", "universe_earnings_us.json")
 NY = ZoneInfo("America/New_York")
 SEC_UA = {"User-Agent": "PaperBot research-bot@example.org"}
-FEE, JUMP, HOLD_DAYS, SLOT, SLOTS = 0.0015, 0.05, 10, 100.0, 10
+FEE, JUMP, HOLD_DAYS, SLOT, SLOTS = 0.0015, 0.05, 20, 100.0, 10   # 2027 fix (year_tune.py, user Dec 23): hold 20 days
 NEVER = {"NVDA"}
 
 

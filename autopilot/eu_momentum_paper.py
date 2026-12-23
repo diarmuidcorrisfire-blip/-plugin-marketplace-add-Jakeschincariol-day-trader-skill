@@ -25,7 +25,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOK = os.path.join(ROOT, "trader", "eu_momentum_paper_state.json")
 CET = ZoneInfo("Europe/Berlin")
-FEE, TOP_LIQ, HOLD_N, CAPITAL = 0.001, 200, 10, 1000.0
+FEE, TOP_LIQ, HOLD_N, CAPITAL = 0.001, 100, 10, 1000.0   # 2027 fix (year_tune.py, user Dec 23): top 10 of the 100 most traded
 NEVER = {"NVDA", "NVD.DE"}
 
 

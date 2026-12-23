@@ -26,7 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOK = os.path.join(ROOT, "trader", "momentum_paper_state.json")
 CACHE = os.environ.get("BIG_CACHE", "/tmp/bigcache")
 NY = ZoneInfo("America/New_York")
-FEE, TOP_LIQ, HOLD_N, CAPITAL = 0.0015, 200, 10, 1000.0
+FEE, TOP_LIQ, HOLD_N, CAPITAL = 0.0015, 200, 5, 1000.0   # 2027 fix (year_tune.py, user Dec 23): top 5 instead of 10
 NEVER = {"NVDA"}
 
 
