@@ -325,8 +325,120 @@ def tune_ae():
         T.save(name + " (round 3)", res)
 
 
+def day_sim2(syms, v, a, z):
+    """EU hourly, EUR 1,000 per trade, one at a time. Entry styles (v["sig"]):
+      breakout - close above the first hour's high (<=1% chase), up on the day
+      pullback - stock in an uptrend (yesterday above its 20-day avg) dips below the first hour's low, then an
+                 hourly close back above it
+      dip      - stock in an uptrend is down >= v["dip"] from yesterday's close at an hourly close
+    Exit: stop v["stop"] below entry, target v["tr"] x the stop distance, else after v["hold"] days at the close."""
+    fee = Y.EU_SPREAD
+    dclose = {ys: {d: s.days[d][-1][4] for d in s.dates} for ys, (_, s) in syms.items()}
+    ma20 = {}
+    for ys, m in dclose.items():
+        ds = sorted(m)
+        for i in range(20, len(ds)):
+            ma20[(ys, ds[i])] = sum(m[x] for x in ds[i - 20:i]) / 20
+    days = sorted({d for _, s in syms.values() for d in s.dates if a <= d <= z})
+    out, op = [], None
+    w0, w1 = dt.time(11, 0), dt.time(16, 0) if not v.get("early") else dt.time(13, 0)
+    for d in days:
+        if d.weekday() >= 5:
+            continue
+        free = dt.time(0, 0)
+        if op:
+            s = syms[op["ys"]][1]
+            res = T.walk(op, s.days.get(d, []), v, final=(op["held"] + 1 >= v["hold"]))
+            op["held"] += 1
+            if res:
+                out.append((d, T.pnl(op, res, fee))); free = (res[1] + dt.timedelta(hours=1)).time(); op = None
+            else:
+                continue
+        times = sorted({(b[0] + dt.timedelta(hours=1)).time() for _, s in syms.values() for b in s.days.get(d, [])})
+        for t in times:
+            if op or not (w0 <= t <= w1) or t <= free:
+                continue
+            cands = []
+            for ys, (tk, s) in syms.items():
+                if d not in s.days or d not in s.prev:
+                    continue
+                up = ma20.get((ys, d)) and s.prev[d] > ma20[(ys, d)]
+                if v.get("trend", True) and not up:
+                    continue
+                bars = s.days[d]
+                done = [b for b in bars if (b[0] + dt.timedelta(hours=1)).time() <= t]
+                if len(done) < 2:
+                    continue
+                hi, lo, c, pc = bars[0][2], bars[0][3], done[-1][4], s.prev[d]
+                if c < 5:
+                    continue
+                if v["sig"] == "breakout":
+                    ok, rank = (c > pc and hi < c <= hi * 1.01), -(c / pc - 1)
+                elif v["sig"] == "pullback":
+                    dipped = min(b[3] for b in done[1:]) < lo
+                    ok, rank = (dipped and done[-1][4] > lo and done[-2][4] <= lo), (c / pc - 1)
+                else:
+                    ok, rank = (c <= pc * (1 - v["dip"])), (c / pc - 1)
+                if ok:
+                    cands.append((rank, ys, tk, c))
+            if not cands:
+                continue
+            _, ys, tk, c = sorted(cands)[0]
+            e = c * 1.0002
+            stop = e * (1 - v["stop"])
+            op = {"ys": ys, "tk": tk, "e": e, "stop": stop, "tgt": e + v["tr"] * (e - stop), "qty": 1000 / e,
+                  "fx": 1.0, "held": 0, "tax": Y.code_tax(tk)}
+            s = syms[ys][1]
+            res = T.walk(op, [b for b in s.days[d] if (b[0] + dt.timedelta(hours=1)).time() > t], v, final=(v["hold"] <= 1))
+            if res:
+                out.append((d, T.pnl(op, res, fee))); free = (res[1] + dt.timedelta(hours=1)).time(); op = None
+    if op:
+        s = syms[op["ys"]][1]
+        last = s.days[s.dates[-1]][-1]
+        out.append((min(z, s.dates[-1]), T.pnl(op, (last[4], last[0]), fee)))
+    return out
+
+
+def tune_bde():
+    """Round 4 for Bots B, D, E (user, Wed 23 Dec 2026: "do whatever you gotta do to bots B D and E to make them
+    profitable and then re test"). Choose on Jan-Jun 2025, must win Jul-Dec 2025, then tested once on 2026."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/Berlin")
+    zt = {ys: (tk, Y.Sym(ys, tz)) for ys, tk in Y.load("autopilot/zerotax_universe.json", {}).items() if ys not in Y.NEVER}
+    eu = {ys: (tk, Y.Sym(ys, tz)) for ys, tk in Y.load("autopilot/eu_universe.json", {}).items() if ys not in Y.NEVER}
+    P = itertools.product
+    styles = {
+        "Bot B (pullback in an uptrend)": (zt, [dict(sig="pullback", tr=tr, stop=s, hold=h, early=e)
+                                               for tr, s, h, e in P([1.5, 2.0, 3.0, 4.0], [0.015, 0.02, 0.03], [3, 5, 10], [False, True])]),
+        "Bot D (wider-EU, hold for a bigger win)": (eu, [dict(sig=sg, tr=tr, stop=s, hold=h, early=e)
+                                                        for sg, tr, s, h, e in P(["breakout", "pullback"], [2.0, 3.0, 4.0], [0.02, 0.03], [5, 10], [False, True])]),
+        "Bot E (buy a dip in an uptrend)": (zt, [dict(sig="dip", dip=dp, tr=tr, stop=s, hold=h, early=e)
+                                                for dp, tr, s, h, e in P([0.02, 0.03], [1.0, 2.0, 3.0], [0.02, 0.03, 0.05], [3, 5, 10], [False, True])]),
+    }
+    for name, (syms, grid) in styles.items():
+        rows = []
+        for v in grid:
+            pn = day_sim2(syms, v, dt.date(2025, 1, 1), dt.date(2025, 12, 31))
+            rows.append((sum(p for d, p in pn if d.month <= 6), sum(p for d, p in pn if d.month > 6), v))
+        rows.sort(key=lambda r: -r[0])
+        chosen = next((r for r in rows[:25] if r[0] > 0 and r[1] > 0), None)
+        if not chosen:
+            res = {"chosen_fix": None, "note": "no version made money in both halves of 2025", "tried": len(grid)}
+        else:
+            test = day_sim2(syms, chosen[2], T.TEST0, T.TEST1)
+            tm = {}
+            for d, p in test:
+                tm[d.strftime("%Y-%m")] = round(tm.get(d.strftime("%Y-%m"), 0) + p, 2)
+            res = {"chosen_fix": chosen[2], "tried": len(grid), "jan_jun_2025_eur": round(chosen[0], 2),
+                   "check_jul_dec_2025_eur": round(chosen[1], 2), "test_2026_eur": round(sum(p for _, p in test), 2),
+                   "test_2026_trades": len(test), "test_2026_won": sum(p > 0 for _, p in test), "test_2026_months": tm,
+                   "test_losing_months": sum(v < 0 for v in tm.values())}
+        print(name, json.dumps({k: v for k, v in res.items() if k != "test_2026_months"}, default=str), flush=True)
+        T.save(name + " (round 4)", res)
+
+
 if __name__ == "__main__":
-    jobs = {"g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us, "ae": tune_ae}
+    jobs = {"g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us, "ae": tune_ae, "bde": tune_bde}
     for k in (sys.argv[1:] or list(jobs)):
         t0 = time.time()
         try:

@@ -45,3 +45,11 @@ Fixed rows for A/B/C/E use the merged "Day breakout" fix (round 1).
 | Bot C | hold for a bigger win: 4x target, -3% stop, up to 10 days, trend | +556 | +241 | +563 | keep |
 | Bot D | wider-EU, 3x target, -2% stop, up to 5 days | +349 | +33 | -296 | flag |
 | Bot E | tiny quick wins, tight stop | no version passed | | | flag (hourly data too coarse) |
+
+## Round 4 for Bots B, D, E (new entry styles; chosen Jan-Jun 2025, checked Jul-Dec 2025, tested 2026)
+| Bot | New style | Jan-Jun 2025 | Jul-Dec 2025 | 2026 test |
+|---|---|---|---|---|
+| Bot B | pullback in an uptrend, 3x target, -3% stop, up to 10 days | +360 | +408 | -206 |
+| Bot D | wider-EU breakout, 2x target, -3% stop, up to 10 days | +490 | +303 | -280 |
+| Bot E | buy a -2% dip in an uptrend, 3x target, -5% stop, up to 5 days | +849 | +321 | -266 |
+Ideas tried for B/D/E so far: 4 rounds, about 350 versions. Every version that won both halves of 2025 lost in 2026.
