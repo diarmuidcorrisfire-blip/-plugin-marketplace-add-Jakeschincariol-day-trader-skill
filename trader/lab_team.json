@@ -1,6 +1,6 @@
 {
  "start": "2026-12-09",
- "updated": "2026-12-23T22:39Z",
+ "updated": "2026-12-24T22:39Z",
  "bots": {
   "Lab 1 Gap-down recover (EU)": {
    "rules": {
@@ -15,40 +15,30 @@
    "closed": [],
    "open": [
     {
-     "stock": "AFX.DE",
-     "bought": "2026-12-10",
-     "buy_price": 31.82,
-     "open": true,
-     "last_close": 33.22,
-     "stop": 28.01,
-     "target": 43.29,
-     "eur": 14.46
-    },
-    {
      "stock": "MEDCL.PA",
      "bought": "2026-12-10",
      "buy_price": 28.46,
      "open": true,
-     "last_close": 30.32,
+     "last_close": 30.7,
      "stop": 25.05,
      "target": 38.72,
-     "eur": 20.24
+     "eur": 24.69
     },
     {
      "stock": "MRN.PA",
      "bought": "2026-12-11",
      "buy_price": 38.08,
      "open": true,
-     "last_close": 40.32,
+     "last_close": 40.76,
      "stop": 33.52,
      "target": 51.8,
-     "eur": 18.06
+     "eur": 21.91
     }
    ],
    "closed_eur": 0,
-   "open_eur": 52.76,
-   "total_eur": 52.76,
-   "equity_eur": 1052.76
+   "open_eur": 46.6,
+   "total_eur": 46.6,
+   "equity_eur": 1046.6
   },
   "Lab 2 52-week high (EU)": {
    "rules": {
@@ -63,20 +53,20 @@
    "closed": [],
    "open": [
     {
-     "stock": "SAX.DE",
-     "bought": "2026-12-09",
-     "buy_price": 43.9,
+     "stock": "AMP.MC",
+     "bought": "2026-12-24",
+     "buy_price": 5.8,
      "open": true,
-     "last_close": 43.96,
-     "stop": 41.72,
-     "target": 46.11,
-     "eur": 0.77
+     "last_close": 5.8,
+     "stop": 5.57,
+     "target": 6.04,
+     "eur": -2.6
     }
    ],
    "closed_eur": 0,
-   "open_eur": 0.77,
-   "total_eur": 0.77,
-   "equity_eur": 1000.77
+   "open_eur": -2.6,
+   "total_eur": -2.6,
+   "equity_eur": 997.4
   },
   "Lab 3 55-day breakout (EU)": {
    "rules": {
@@ -112,16 +102,16 @@
      "bought": "2026-12-23",
      "buy_price": 115.0,
      "open": true,
-     "last_close": 115.0,
+     "last_close": 115.1,
      "stop": 107.91,
      "target": 143.54,
-     "eur": -4.6
+     "eur": -3.73
     }
    ],
    "closed_eur": -11.72,
-   "open_eur": -4.6,
-   "total_eur": -16.32,
-   "equity_eur": 983.68
+   "open_eur": -3.73,
+   "total_eur": -15.45,
+   "equity_eur": 984.55
   },
   "Lab 4 Big drop after 3 down days (US)": {
    "rules": {
@@ -134,11 +124,22 @@
     "tr": 2
    },
    "closed": [],
-   "open": [],
+   "open": [
+    {
+     "stock": "ENTG",
+     "bought": "2026-12-22",
+     "buy_price": 144.72,
+     "open": true,
+     "last_close": 143.93,
+     "stop": 133.34,
+     "target": 168.13,
+     "eur": -8.44
+    }
+   ],
    "closed_eur": 0,
-   "open_eur": 0,
-   "total_eur": 0,
-   "equity_eur": 1000
+   "open_eur": -8.44,
+   "total_eur": -8.44,
+   "equity_eur": 991.56
   },
   "Lab 5 7% one-day drop (US)": {
    "rules": {
@@ -153,20 +154,20 @@
    "closed": [],
    "open": [
     {
-     "stock": "CDNS",
-     "bought": "2026-12-23",
-     "buy_price": 278.68,
+     "stock": "NET",
+     "bought": "2026-12-09",
+     "buy_price": 349.6,
      "open": true,
-     "last_close": 278.68,
+     "last_close": 396.92,
      "stop": null,
-     "target": 320.96,
-     "eur": -3.0
+     "target": 402.64,
+     "eur": 131.95
     }
    ],
    "closed_eur": 0,
-   "open_eur": -3.0,
-   "total_eur": -3.0,
-   "equity_eur": 997.0
+   "open_eur": 131.95,
+   "total_eur": 131.95,
+   "equity_eur": 1131.95
   },
   "Lab 6 4 down days in a row (US)": {
    "rules": {
@@ -196,12 +197,23 @@
      "eur": 52.75
     }
    ],
-   "open": [],
+   "open": [
+    {
+     "stock": "CSX",
+     "bought": "2026-12-09",
+     "buy_price": 49.7,
+     "open": true,
+     "last_close": 49.51,
+     "stop": 45.79,
+     "target": 57.74,
+     "eur": -2.27
+    }
+   ],
    "closed_eur": 25.62,
-   "open_eur": 0,
-   "total_eur": 25.62,
-   "equity_eur": 1025.62
+   "open_eur": -2.27,
+   "total_eur": 23.35,
+   "equity_eur": 1023.35
   }
  },
- "team_total_eur": 59.83
+ "team_total_eur": 175.41
 }
