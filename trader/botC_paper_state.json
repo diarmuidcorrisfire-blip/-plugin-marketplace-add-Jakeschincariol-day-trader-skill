@@ -103,10 +103,8 @@
    "closed": "2026-12-23 17:30",
    "pnl_eur": 3.006,
    "r": 0.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-24",
    "ticker": "BESIa_EQ",
@@ -124,7 +122,35 @@
     "sessions": 59,
     "avg_eur": 0.509
    },
-   "chg_pct": 1.41
+   "chg_pct": 1.41,
+   "source": "live",
+   "exit": 140.62,
+   "why": "target",
+   "closed": "2026-12-24 11:25",
+   "pnl_eur": 3.054,
+   "r": 0.0
+  }
+ ],
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-24",
+   "ticker": "PHIAa_EQ",
+   "yahoo": "PHIA.AS",
+   "opened": "2026-12-24 11:48",
+   "entry": 27.075414,
+   "stop": 0.0,
+   "target": 27.16,
+   "qty": 35.82,
+   "fx": 1.0690613985061646,
+   "replay": {
+    "target": 27.16,
+    "p_target": 0.614,
+    "p_stop": 0.384,
+    "sessions": 59,
+    "avg_eur": 0.457
+   },
+   "chg_pct": 0.33
   }
  },
  "backfilled_through": null
