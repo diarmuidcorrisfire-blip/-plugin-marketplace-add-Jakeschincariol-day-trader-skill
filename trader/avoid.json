@@ -5,7 +5,6 @@
   "AMAT",
   "AXP",
   "BSX",
-  "CDNS",
   "CRWD",
   "HPE",
   "IREN",
@@ -13,7 +12,6 @@
   "PLTR",
   "RIVN",
   "SMCI",
-  "SNPS",
   "SPGI"
  ],
  "news": {
@@ -47,14 +45,6 @@
      "risk"
     ],
     "title": "Can Boston Scientific (BSX) Trade At A Discount After Recall News?"
-   }
-  ],
-  "CDNS": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure"
    }
   ],
   "CRWD": [
@@ -123,14 +113,6 @@
      "plunge"
     ],
     "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks"
-   }
-  ],
-  "SNPS": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure"
    }
   ],
   "SPGI": [
