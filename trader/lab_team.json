@@ -1,6 +1,6 @@
 {
  "start": "2026-12-09",
- "updated": "2026-12-24T22:39Z",
+ "updated": "2026-12-24T22:42Z",
  "bots": {
   "Lab 1 Gap-down recover (EU)": {
    "rules": {
@@ -14,6 +14,16 @@
    },
    "closed": [],
    "open": [
+    {
+     "stock": "AFX.DE",
+     "bought": "2026-12-10",
+     "buy_price": 31.82,
+     "open": true,
+     "last_close": 33.22,
+     "stop": 28.01,
+     "target": 43.29,
+     "eur": 14.46
+    },
     {
      "stock": "MEDCL.PA",
      "bought": "2026-12-10",
@@ -36,9 +46,9 @@
     }
    ],
    "closed_eur": 0,
-   "open_eur": 46.6,
-   "total_eur": 46.6,
-   "equity_eur": 1046.6
+   "open_eur": 61.06,
+   "total_eur": 61.06,
+   "equity_eur": 1061.06
   },
   "Lab 2 52-week high (EU)": {
    "rules": {
@@ -53,20 +63,20 @@
    "closed": [],
    "open": [
     {
-     "stock": "AMP.MC",
-     "bought": "2026-12-24",
-     "buy_price": 5.8,
+     "stock": "SAX.DE",
+     "bought": "2026-12-09",
+     "buy_price": 43.9,
      "open": true,
-     "last_close": 5.8,
-     "stop": 5.57,
-     "target": 6.04,
-     "eur": -2.6
+     "last_close": 43.96,
+     "stop": 41.72,
+     "target": 46.11,
+     "eur": 0.77
     }
    ],
    "closed_eur": 0,
-   "open_eur": -2.6,
-   "total_eur": -2.6,
-   "equity_eur": 997.4
+   "open_eur": 0.77,
+   "total_eur": 0.77,
+   "equity_eur": 1000.77
   },
   "Lab 3 55-day breakout (EU)": {
    "rules": {
@@ -215,5 +225,5 @@
    "equity_eur": 1023.35
   }
  },
- "team_total_eur": 175.41
+ "team_total_eur": 193.24
 }

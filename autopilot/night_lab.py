@@ -203,6 +203,16 @@ def cand_lists(F, tops):
     return out
 
 
+def didx(ys):
+    """date -> row index for one stock (cached per loaded data set)."""
+    c = G.setdefault("_didx", {})
+    if c.get("_data") is not G["data"]:
+        c.clear(); c["_data"] = G["data"]
+    if ys not in c:
+        c[ys] = {x: k for k, x in enumerate(G["data"][ys][1])}
+    return c[ys]
+
+
 def sim(v, record=False):
     """One version over all 10 years -> list of (exit_date, eur)."""
     data, F, breadth, cands, dates, mk = G["data"], G["F"], G["breadth"], G["cands"], G["dates"], G["mk"]
@@ -215,10 +225,11 @@ def sim(v, record=False):
         keep = []
         for p in pos:                                          # exits
             tk, D, O, H, L, C, V = data[p["ys"]]
-            p["i"] += 1
-            i = p["i"]
-            if i >= len(C):
+            i = didx(p["ys"]).get(d)                           # step by calendar date, not by row: a stock with no
+            if i is None or i <= p["i"]:                       # bar that day (holiday, empty Yahoo bar) just waits
+                keep.append(p)
                 continue
+            p["i"] = i
             ex = None
             if p["stop"] and O[i] <= p["stop"]:
                 ex = O[i]
