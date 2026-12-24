@@ -79,7 +79,7 @@
   "UNH_US_EQ": 0.20638921,
   "NVDA_US_EQ": 55.5846512,
   "PEP_US_EQ": 0.08718051,
-  "JNJ_US_EQ": 0.0197948
+  "JNJ_US_EQ": 0.02453573
  },
  "watched": {
   "DBKd_EQ": {
@@ -180,6 +180,195 @@
    "cost_eur": 8280.86,
    "profit_alert": false,
    "loss_alert": true
+  },
+  "GWW_US_EQ": {
+   "name": "WW Grainger",
+   "since": "2026-03-13T15:30:02.000+02:00",
+   "qty": 0.0067844,
+   "avg": 1269.08790755,
+   "cost_eur": 7.81,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "WMT_US_EQ": {
+   "name": "Walmart",
+   "since": "2026-02-09T16:30:00.000+02:00",
+   "qty": 0.07807145,
+   "avg": 125.91030396,
+   "cost_eur": 8.83,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "EMR_US_EQ": {
+   "name": "Emerson Electric",
+   "since": "2026-03-13T15:30:01.000+02:00",
+   "qty": 0.03806236,
+   "avg": 142.13516976,
+   "cost_eur": 4.82,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "TD_US_EQ": {
+   "name": "Toronto-Dominion Bank",
+   "since": "2026-03-13T15:30:01.000+02:00",
+   "qty": 0.08793565,
+   "avg": 102.12012989,
+   "cost_eur": 8.16,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "PPG_US_EQ": {
+   "name": "PPG Industries",
+   "since": "2026-03-13T15:30:02.000+02:00",
+   "qty": 0.08313507,
+   "avg": 110.66328566,
+   "cost_eur": 8.36,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "O_US_EQ": {
+   "name": "Realty Income",
+   "since": "2026-03-13T15:30:02.000+02:00",
+   "qty": 0.16313874,
+   "avg": 61.29751891,
+   "cost_eur": 9.06,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "SHW_US_EQ": {
+   "name": "Sherwin-Williams",
+   "since": "2026-03-13T15:30:02.000+02:00",
+   "qty": 0.02810507,
+   "avg": 335.52665053,
+   "cost_eur": 8.54,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "PNR_US_EQ": {
+   "name": "Pentair",
+   "since": "2026-03-13T15:30:02.000+02:00",
+   "qty": 0.14571945,
+   "avg": 74.18364535,
+   "cost_eur": 9.8,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "NUE_US_EQ": {
+   "name": "Nucor",
+   "since": "2026-03-13T15:30:01.000+02:00",
+   "qty": 0.03513589,
+   "avg": 203.49562797,
+   "cost_eur": 6.44,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "LOW_US_EQ": {
+   "name": "Lowe's",
+   "since": "2026-03-13T15:31:23.000+02:00",
+   "qty": 0.02868366,
+   "avg": 233.58246472,
+   "cost_eur": 5.98,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "CB_US_EQ": {
+   "name": "Chubb",
+   "since": "2026-03-13T15:30:01.000+02:00",
+   "qty": 0.01745487,
+   "avg": 343.74360852,
+   "cost_eur": 5.34,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "PG_US_EQ": {
+   "name": "Procter & Gamble",
+   "since": "2026-03-13T15:30:02.000+02:00",
+   "qty": 0.48031353,
+   "avg": 148.92355833,
+   "cost_eur": 62.94,
+   "profit_alert": true,
+   "loss_alert": false
+  },
+  "KMB_US_EQ": {
+   "name": "Kimberly-Clark",
+   "since": "2026-03-13T15:30:00.000+02:00",
+   "qty": 0.0620711,
+   "avg": 101.65761522,
+   "cost_eur": 5.62,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "TROW_US_EQ": {
+   "name": "T Rowe Price",
+   "since": "2026-03-13T15:30:02.000+02:00",
+   "qty": 0.10439218,
+   "avg": 92.2482891,
+   "cost_eur": 8.77,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "GOOD_US_EQ": {
+   "name": "Gladstone Commercial",
+   "since": "2026-03-13T15:30:04.000+02:00",
+   "qty": 0.70567404,
+   "avg": 10.57145307,
+   "cost_eur": 6.68,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "GD_US_EQ": {
+   "name": "General Dynamics",
+   "since": "2026-03-13T15:30:01.000+02:00",
+   "qty": 0.17583942,
+   "avg": 357.71273586,
+   "cost_eur": 55.75,
+   "profit_alert": true,
+   "loss_alert": false
+  },
+  "RGLD_US_EQ": {
+   "name": "Royal Gold",
+   "since": "2026-03-13T15:30:00.000+02:00",
+   "qty": 0.03689806,
+   "avg": 257.46611068,
+   "cost_eur": 8.59,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "ROP_US_EQ": {
+   "name": "Roper Technologies",
+   "since": "2026-03-13T15:30:01.000+02:00",
+   "qty": 0.02159432,
+   "avg": 406.12531443,
+   "cost_eur": 7.96,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "RY_US_EQ": {
+   "name": "Royal Bank of Canada",
+   "since": "2026-03-13T15:30:02.000+02:00",
+   "qty": 0.05291851,
+   "avg": 173.28530225,
+   "cost_eur": 8.33,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "MA_US_EQ": {
+   "name": "Mastercard",
+   "since": "2026-03-13T15:30:01.000+02:00",
+   "qty": 0.00926749,
+   "avg": 534.12520542,
+   "cost_eur": 4.39,
+   "profit_alert": false,
+   "loss_alert": false
+  },
+  "SLB_US_EQ": {
+   "name": "SLB",
+   "since": "2026-03-13T15:30:01.000+02:00",
+   "qty": 0.20993526,
+   "avg": 44.9662434,
+   "cost_eur": 8.55,
+   "profit_alert": false,
+   "loss_alert": false
   }
  },
  "created": "2026-11-27T16:38:53+01:00"
