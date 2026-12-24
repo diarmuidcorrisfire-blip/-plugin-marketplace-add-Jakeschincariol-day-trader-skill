@@ -1,46 +1,21 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "avoid": [
-  "AAOI",
-  "ABBV",
   "ABT",
-  "ALAB",
   "AMAT",
   "AXP",
   "CDNS",
-  "CRDO",
   "CRWD",
-  "CRWV",
-  "F",
-  "GILD",
   "HPE",
   "IREN",
-  "LITE",
   "LRCX",
   "PLTR",
   "RIVN",
+  "SMCI",
   "SNPS",
-  "SPGI",
-  "SPOT",
-  "TSLA"
+  "SPGI"
  ],
  "news": {
-  "AAOI": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall"
-   }
-  ],
-  "ABBV": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Viking Therapeutics Crashes on AbbVie\u2019s Raynovent Deal -- Time to Buy"
-   }
-  ],
   "ABT": [
    {
     "why": [
@@ -49,20 +24,12 @@
     "title": "What Does Abbott Laboratories (ABT) Recall Mean After Its Centrifuge Fire Risk?"
    }
   ],
-  "ALAB": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs"
-   }
-  ],
   "AMAT": [
    {
     "why": [
-     "plunge"
+     "downgrade"
     ],
-    "title": "Applied Materials Sinks 7% on Unanimous China Chip Curbs: Cramer Says Investors May Read \u201cVery Negative Rules\u201d"
+    "title": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales"
    }
   ],
   "AXP": [
@@ -87,44 +54,12 @@
     "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure"
    }
   ],
-  "CRDO": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Credo Sinks 8% as House Sends Chip Export Curbs to Trump"
-   }
-  ],
   "CRWD": [
    {
     "why": [
      "earnings"
     ],
     "title": "CrowdStrike (CRWD) Up 20.2% Since Last Earnings Report: Can It Continue?"
-   }
-  ],
-  "CRWV": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "CoreWeave Sinks 7% as 331-0 House Vote on Chip Export Bill Drags AI Stocks Lower"
-   }
-  ],
-  "F": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Ford (F) Recalls 340,000 Mustangs As Exhaust Leak Lawsuit Adds Pressure"
-   }
-  ],
-  "GILD": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Legend Biotech plunges after FDA approves rival Gilead\u2019s Arcellx-developed therapy"
    }
   ],
   "HPE": [
@@ -140,24 +75,16 @@
     "why": [
      "plunge"
     ],
-    "title": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is \u201cHurting Itself\u201d"
-   }
-  ],
-  "LITE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump"
-   },
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall"
+    "title": "An IREN Stock Plunge Is Taking Shares Near 52-Week Lows: How to Play IREN Here"
    }
   ],
   "LRCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "How Far Can Lam Research Stock Crash In The Next 12 Months?"
+   },
    {
     "why": [
      "plunge"
@@ -178,7 +105,21 @@
     "why": [
      "earnings"
     ],
+    "title": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock."
+   },
+   {
+    "why": [
+     "earnings"
+    ],
     "title": "Rivian Needs About 25,200 Deliveries This Quarter to Hit Guidance. Should You Buy the Stock Before the Report?"
+   }
+  ],
+  "SMCI": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks"
    }
   ],
   "SNPS": [
@@ -194,30 +135,13 @@
     "why": [
      "downgrade"
     ],
-    "title": "S&P Downgrades Nvidia Credit Rating as Jensen Huang Reveals Emergency Succession Plan"
-   }
-  ],
-  "SPOT": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Market Chatter: Spotify, Google, TikTok Under Investigation in Italy Over Unpaid VAT"
-   }
-  ],
-  "TSLA": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Elon Musk\u2019s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe"
+    "title": "S&P Warns Nvidia Could Face Another Painful Downgrade"
    },
    {
     "why": [
-     "halt",
-     "plunge"
+     "downgrade"
     ],
-    "title": "Musk Calls Cybercab \u201cSomething Special.\u201d Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date"
+    "title": "S&P Downgrades Nvidia Credit Rating as Jensen Huang Reveals Emergency Succession Plan"
    }
   ]
  },
