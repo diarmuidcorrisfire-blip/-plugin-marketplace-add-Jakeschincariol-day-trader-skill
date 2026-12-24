@@ -2,16 +2,21 @@
  "date": "2026-12-24",
  "avoid": [
   "ABT",
+  "ADI",
   "AMAT",
   "AXP",
   "BSX",
   "CRWD",
+  "DELL",
   "HPE",
   "IREN",
   "LRCX",
+  "MDT",
+  "NKE",
   "PLTR",
   "RIVN",
   "SMCI",
+  "SPCX",
   "SPGI"
  ],
  "news": {
@@ -21,6 +26,14 @@
      "risk"
     ],
     "title": "What Does Abbott Laboratories (ABT) Recall Mean After Its Centrifuge Fire Risk?"
+   }
+  ],
+  "ADI": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Analog Devices (ADI) Up 8.9% Since Last Earnings Report: Can It Continue?"
    }
   ],
   "AMAT": [
@@ -55,6 +68,14 @@
     "title": "CrowdStrike (CRWD) Up 20.2% Since Last Earnings Report: Can It Continue?"
    }
   ],
+  "DELL": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is Dell Technologies (DELL) Up 21.5% Since Last Earnings Report?"
+   }
+  ],
   "HPE": [
    {
     "why": [
@@ -85,6 +106,22 @@
     "title": "Lam Research Stock Sinks as $2.9 Billion China Risk Looms"
    }
   ],
+  "MDT": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is Medtronic (MDT) Down 2.8% Since Last Earnings Report?"
+   }
+  ],
+  "NKE": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "How Does Nike Stock Do In A Market Crash?"
+   }
+  ],
   "PLTR": [
    {
     "why": [
@@ -113,6 +150,14 @@
      "plunge"
     ],
     "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks"
+   }
+  ],
+  "SPCX": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Top Midday Stories: Singapore to Charge Firm in Nvidia Chip Probe; SpaceX Lifts Starlink Speed Cap in Ukraine"
    }
   ],
   "SPGI": [
