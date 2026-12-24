@@ -105,6 +105,27 @@
    "r": 0.0
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-24",
+   "ticker": "BESIa_EQ",
+   "yahoo": "BESI.AS",
+   "opened": "2026-12-24 10:00",
+   "entry": 140.17803,
+   "stop": 0.0,
+   "target": 140.62,
+   "qty": 6.91,
+   "fx": 1.0679197311401367,
+   "replay": {
+    "target": 140.6,
+    "p_target": 0.659,
+    "p_stop": 0.341,
+    "sessions": 59,
+    "avg_eur": 0.509
+   },
+   "chg_pct": 1.41
+  }
+ },
  "backfilled_through": null
 }
