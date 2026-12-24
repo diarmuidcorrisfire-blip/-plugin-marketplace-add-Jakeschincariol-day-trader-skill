@@ -90,6 +90,17 @@
     "pre_net": -3.37,
     "open_gross": -0.23,
     "open_net": -3.23
+   },
+   {
+    "bought": "2026-12-23",
+    "sold": "2026-12-24",
+    "close": 734.46,
+    "pre": 736.23,
+    "open": 736.62,
+    "pre_gross": 2.41,
+    "pre_net": -1.59,
+    "open_gross": 2.94,
+    "open_net": -0.06
    }
   ],
   "QQQ": [
@@ -180,6 +191,17 @@
     "pre_net": -3.69,
     "open_gross": -1.79,
     "open_net": -4.79
+   },
+   {
+    "bought": "2026-12-23",
+    "sold": "2026-12-24",
+    "close": 677.23,
+    "pre": 679.25,
+    "open": 679.04,
+    "pre_gross": 2.98,
+    "pre_net": -1.02,
+    "open_gross": 2.67,
+    "open_net": -0.33
    }
   ]
  }
