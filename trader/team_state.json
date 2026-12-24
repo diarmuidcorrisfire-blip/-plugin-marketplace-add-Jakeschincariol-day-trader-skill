@@ -1,27 +1,27 @@
 {
  "since": "2026-12-21",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "solo": {
-  "trades": 3,
-  "won": 2,
-  "total_eur": 4.39
+  "trades": 5,
+  "won": 4,
+  "total_eur": 8.66
  },
  "team": {
-  "trades": 1,
-  "won": 1,
-  "total_eur": 4.15
+  "trades": 2,
+  "won": 2,
+  "total_eur": 5.36
  },
- "team_minus_solo_eur": -0.24,
+ "team_minus_solo_eur": -3.3,
  "skipped": {
   "doubled": 0,
-  "not trending": 2,
+  "not trending": 3,
   "team loss limit": 0
  },
  "next_week_sizes": {
   "Bot A": 1.0,
   "Bot B": 1.0,
-  "Bot C": 1.0,
-  "Bot D": 1.09,
+  "Bot C": 1.06,
+  "Bot D": 1.11,
   "Bot E": 1.0
  },
  "last_team_trades": [
@@ -31,6 +31,13 @@
    "date": "2026-12-23",
    "size": 1.0,
    "pnl_eur": 4.15
+  },
+  {
+   "bot": "Bot D",
+   "ticker": "PHIAa_EQ",
+   "date": "2026-12-24",
+   "size": 1.0,
+   "pnl_eur": 1.21
   }
  ]
 }
