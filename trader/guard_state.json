@@ -53,7 +53,7 @@
   "CF_US_EQ": 0.04587389,
   "AMZN_US_EQ": 0.57080839,
   "GOOD_US_EQ": 0.56489675,
-  "C_US_EQ": 0.04665558,
+  "C_US_EQ": 0.05640632,
   "ITW_US_EQ": 0.01892523,
   "CVX_US_EQ": 0.02579495,
   "MRNA_US_EQ": 0.09467277,
@@ -367,15 +367,6 @@
    "qty": 0.20993526,
    "avg": 44.9662434,
    "cost_eur": 8.55,
-   "profit_alert": false,
-   "loss_alert": false
-  },
-  "C_US_EQ": {
-   "name": "Citigroup",
-   "since": "2026-03-13T15:32:31.000+02:00",
-   "qty": 0.05640632,
-   "avg": 109.03033561,
-   "cost_eur": 5.48,
    "profit_alert": false,
    "loss_alert": false
   }
