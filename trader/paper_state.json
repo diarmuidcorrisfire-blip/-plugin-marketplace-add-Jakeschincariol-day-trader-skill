@@ -1405,6 +1405,27 @@
    "r": 0.92
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-24",
+   "ticker": "PHIAa_EQ",
+   "yahoo": "PHIA.AS",
+   "opened": "2026-12-24 11:14",
+   "entry": 27.095418,
+   "stop": 26.98,
+   "target": 27.31,
+   "qty": 4.55,
+   "fx": 1.0684902667999268,
+   "replay": {
+    "target": 27.31,
+    "p_target": 0.362,
+    "p_stop": 0.559,
+    "sessions": 59,
+    "avg_eur": 0.105
+   },
+   "chg_pct": 0.41
+  }
+ },
  "backfilled_through": "2026-11-26"
 }
