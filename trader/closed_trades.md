@@ -1,6 +1,6 @@
 # Closed trades since Mon 23 Nov 2026
 
-Only trades that were bought **and** sold. Open positions are not included. Updated Fri 18 Dec 2026.
+Only trades that were bought **and** sold. Open positions are not included. Updated Fri 25 Dec 2026.
 
 ## Week of Mon 23 Nov
 
@@ -116,14 +116,29 @@ Only trades that were bought **and** sold. Open positions are not included. Upda
 
 **Week: -12.20 €** (wins 5, losses 3)
 
+## Week of Mon 21 Dec
+
+| Date | Who | Stock | Size € | Result € |
+|---|---|---|---|---|
+| Tue 22 Dec | You | McDonald's | 1,004 | +1.64 |
+| Tue 22 Dec | You | ASML | 994 | +1.10 |
+| Tue 22 Dec | You | ASML | 1,000 | +0.32 |
+| Tue 22 Dec | You | ASML | 1,000 | +0.32 |
+| Tue 22 Dec | You | PayPal | 1,020 | -0.74 |
+| Tue 22 Dec | You | Adyen | 1,000 | +0.00 |
+| Tue 22 Dec | You | Mercedes-Benz | 1,000 | +0.00 |
+| Tue 22 Dec | You | SAP | 1,000 | -5.08 |
+
+**Week: -2.44 €** (wins 4, losses 2)
+
 ## Totals
 
 | Who | Trades | Wins | Losses | Won € | Lost € | Net € |
 |---|---|---|---|---|---|---|
-| You | 43 | 33 | 8 | +94.64 | -55.20 | +39.44 |
+| You | 51 | 37 | 10 | +98.02 | -61.02 | +37.00 |
 | Bot A | 25 | 11 | 13 | +33.52 | -46.63 | -13.11 |
 | Bot B (old) | 8 | 4 | 4 | +17.88 | -23.09 | -5.21 |
 | Bot C | 3 | 3 | 0 | +2.68 | +0.00 | +2.68 |
 | Bot D (old) | 3 | 1 | 2 | +0.63 | -0.66 | -0.03 |
 | Bot E | 4 | 2 | 1 | +0.23 | -9.76 | -9.53 |
-| **All** | 86 | 54 | 28 | +149.58 | -135.34 | **+14.24** |
+| **All** | 94 | 58 | 30 | +152.96 | -141.16 | **+11.80** |

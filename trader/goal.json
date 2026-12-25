@@ -31,6 +31,26 @@
     "date": "2026-12-18",
     "eur": 80.0,
     "type": "TRANSFER"
+   },
+   {
+    "date": "2026-12-22",
+    "eur": 154.16,
+    "type": "TRANSFER"
+   },
+   {
+    "date": "2026-12-22",
+    "eur": -1.83,
+    "type": "WITHDRAW"
+   },
+   {
+    "date": "2026-12-24",
+    "eur": -220.0,
+    "type": "TRANSFER"
+   },
+   {
+    "date": "2026-12-24",
+    "eur": 400.0,
+    "type": "TRANSFER"
    }
   ],
   "week_ending_2026-12-11": {
@@ -41,6 +61,11 @@
    "account_eur": 16431.79,
    "net_deposits_since_start_eur": -219.49,
    "deposits_this_week_eur": 123.76
+  },
+  "week_ending_2026-12-25": {
+   "account_eur": 17223.07,
+   "net_deposits_since_start_eur": 112.84,
+   "deposits_this_week_eur": 332.33
   }
  },
  "also": {
