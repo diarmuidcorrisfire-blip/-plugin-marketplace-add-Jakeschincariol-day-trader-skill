@@ -2,6 +2,13 @@
 
 One entry per trading day, newest first.
 
+## Fri 25 Dec 2026
+
+No new lessons today - not enough evidence yet (rules need at least 3-6 trades).
+
+Active shared rules: 4 avoid, 1 favourites, 1 bad hours (6 total).
+Scoreboard (last 30 days, real + pretend): You +37.00 € (37/51); Bot C +18.21 € (8/8); Bot B +3.80 € (5/8); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B (old) -5.21 € (4/8); Bot A -12.80 € (11/24); Bot D -23.42 € (9/22)
+
 ## Thu 24 Dec 2026
 
 🚫 **SAPd_EQ** keeps losing (1/3 wins, -6.44 €, Bot A, Bot C, Bot D (old)) - every bot skips it for 5 days.
