@@ -1,0 +1,46 @@
+{
+ "start": "2026-12-28",
+ "updated": "2026-12-27",
+ "bots": {
+  "Bot Asia (rotation)": {
+   "rules": {
+    "fam": "rot",
+    "lb": 252,
+    "k": 1,
+    "filt": "none"
+   },
+   "total_eur": 0,
+   "closed_trades": 0,
+   "won": 0,
+   "tax_if_sold_eur": 0.0,
+   "equity_eur": 1000
+  },
+  "Bot Asia (Nikkei dip)": {
+   "rules": {
+    "fam": "dip",
+    "d": 0.01,
+    "hold": 20,
+    "filt": "none",
+    "ins": "XDJP.DE"
+   },
+   "total_eur": 0,
+   "closed_trades": 0,
+   "won": 0,
+   "tax_if_sold_eur": 0.0,
+   "equity_eur": 1000
+  },
+  "Bot Gold (watch - failed 2026 test)": {
+   "rules": {
+    "fam": "absmom",
+    "lb": 252,
+    "filt": "none",
+    "ins": "4GLD.DE"
+   },
+   "total_eur": 0,
+   "closed_trades": 0,
+   "won": 0,
+   "tax_if_sold_eur": 0.0,
+   "equity_eur": 1000
+  }
+ }
+}
