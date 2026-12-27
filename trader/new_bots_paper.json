@@ -1,0 +1,42 @@
+{
+ "start": "2026-12-28",
+ "updated": "2026-12-27",
+ "bots": {
+  "Bot S (US sector rotation)": {
+   "rules": {
+    "lb": 252,
+    "k": 2,
+    "filt": "ma200"
+   },
+   "total_eur": 0,
+   "equity_eur": 1000,
+   "days": 0,
+   "buys_all_history": 65
+  },
+  "Bot M (market rotation)": {
+   "rules": {
+    "lb": 252,
+    "k": 3,
+    "filt": "none"
+   },
+   "total_eur": 0,
+   "equity_eur": 1000,
+   "days": 0,
+   "buys_all_history": 64
+  },
+  "Bot R (US weekly reversal)": {
+   "rules": {
+    "fam": "reversal",
+    "n": 3,
+    "lb": 10,
+    "trend": "ma200",
+    "mkt": "none",
+    "liq": 100
+   },
+   "total_eur": 0,
+   "equity_eur": 1000,
+   "days": 0,
+   "buys_all_history": 1035
+  }
+ }
+}

@@ -51,7 +51,8 @@ Caution: 5 losing months out of 12 is not yet "most months up"; and this is one 
 - Rounds 1-4 (year_tune.json): 18 searches, 1,298 versions.
 - Round 5: 2 new rule families, 160 versions.
 - Gold/Asia lab (27 Dec): 3 searches, 1,284 versions (trader/gold_asia_lab.md).
-- **Total so far: 23 searches, 2,742 versions** (plus the separate night lab's 173,568 and night_tests' 4,320).
+- New bots lab (27 Dec): 6 searches, 140 versions (trader/new_lab.md).
+- **Total so far: 29 searches, 2,882 versions** (plus the separate night lab's 173,568 and night_tests' 4,320).
 
 **Switched Sun 27 Dec 2026 (user: "Fix it")**: Bot D's pretend book now runs the round-5 rule. Old breakout Bot D
 removed from autopilot/bots_paper.sh (its book trader/botD_paper_state.json is kept as history: 14 trades, +5.62).
