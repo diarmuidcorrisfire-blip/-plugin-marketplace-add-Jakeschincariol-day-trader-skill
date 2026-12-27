@@ -9,7 +9,8 @@ Bots here (fix chosen on older years, tested on 2026):
   Bot A          German/Dutch breakout, buy 11-12h, 3x-risk target, stop mid-range, hold up to 3 days
   Bot C          German/Dutch breakout, trend check, -3% stop, 4x target, hold up to 10 days
   Bot B, Bot E   round-4 day styles (pullback / dip in an uptrend), pretend watch only
-  Bot D          wider-EU breakout, trend check, -2% stop, 3x target, hold up to 3 days
+  Bot D          round 5 'leader on a red day' (since 27 Dec 2026): when 70%+ of the market is red, buy the
+                 uptrend stock up 1%+; -3% stop, 3x target, up to 10 days
   Swing          EU dip-buy RSI(3)<15 above 200d, -8% stop, exit above 5-day avg or 10 days, 3 slots
   Bot G          gold held around the turn of each month (CFD costs)
   Bot G2         Nasdaq CFD: -2%/+2% day trigger, +5% target, -4% stop, both ways, 30-day limit
@@ -49,6 +50,7 @@ B_FIX = {"sig": "pullback", "tr": 3.0, "stop": 0.03, "hold": 10, "early": False}
 GAP_FIX = {"sig": "gap_go", "tr": 4.0, "stop": 0.05, "hold": 3, "trend": True, "early": True, "liq": 300}        # 2026 +340, 8/12 months up
 STRONG_FIX = {"sig": "strong_close", "tr": 4.0, "stop": 0.02, "hold": 10, "trend": True, "early": False, "liq": 300}  # 2026 +311
 EARLY_FIX = {"sig": "breakout", "tr": 1.5, "stop": 0.03, "hold": 10, "trend": False, "early": True, "liq": 300}  # 2026 +177
+D5_FIX = {"sig": "leader_red", "breadth": 0.3, "lead": 0.01, "tr": 3.0, "stop": 0.03, "hold": 10, "early": True}  # round 5 (27 Dec): 2026 test +340; user "Fix it" 27 Dec
 E_FIX = {"sig": "dip", "dip": 0.02, "tr": 3.0, "stop": 0.05, "hold": 5, "early": False}         # round 4 (2026 test -266): pretend watch
 
 
@@ -143,7 +145,7 @@ def run(start=START):
     except Exception as ex:  # noqa: BLE001
         res["new day bots error"] = str(ex)[:200]
     wide = hourly_syms("autopilot/eu_universe.json", "Europe/Berlin")
-    res["Bot D"] = summarise(T.day_sim(wide, "EU", D_FIX, start, z, fxs))
+    res["Bot D (leader on a red day)"] = summarise(T2.day_sim2(wide, D5_FIX, start, z))   # switched 27 Dec 2026 (user: "Fix it")
     pn, ov, on = swing(start, z)
     res["Swing"] = summarise(pn, ov, on)
     gold = T.d10("GC=F")

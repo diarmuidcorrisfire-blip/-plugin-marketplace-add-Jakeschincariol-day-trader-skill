@@ -1,0 +1,23 @@
+{
+ "bot": "Bot D (leader on a red day)",
+ "rules": {
+  "sig": "leader_red",
+  "breadth": 0.3,
+  "lead": 0.01,
+  "tr": 3.0,
+  "stop": 0.03,
+  "hold": 10,
+  "early": true
+ },
+ "start": "2026-12-28",
+ "updated": "2026-12-27",
+ "trades": 0,
+ "won": 0,
+ "closed_eur": 0,
+ "open_eur": 0.0,
+ "open_positions": 0,
+ "total_eur": 0.0,
+ "months": {},
+ "note": "the last trade may still be open; it is marked at the latest hourly close",
+ "equity_eur": 1000.0
+}

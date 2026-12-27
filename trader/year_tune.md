@@ -51,3 +51,8 @@ Caution: 5 losing months out of 12 is not yet "most months up"; and this is one 
 - Rounds 1-4 (year_tune.json): 18 searches, 1,298 versions.
 - Round 5: 2 new rule families, 160 versions.
 - **Total so far: 20 searches, 1,458 versions** (plus the separate night lab's 173,568 and night_tests' 4,320).
+
+**Switched Sun 27 Dec 2026 (user: "Fix it")**: Bot D's pretend book now runs the round-5 rule. Old breakout Bot D
+removed from autopilot/bots_paper.sh (its book trader/botD_paper_state.json is kept as history: 14 trades, +5.62).
+New book: autopilot/botD_red.py -> trader/botD_red_state.json, replayed nightly from Mon 28 Dec 2026; the 2027 team
+(team_paper.py) uses the same rule from 4 Jan. Still pretend money only.
