@@ -33,3 +33,21 @@ Fix chosen on older years only (2017-2025; day bots 2025), then run once on 2026
 | Bot A US | same as round 1 chosen again | -119 | -119 |
 
 All 14 bots, best version each: about +177 in 2026 (was -1,751).
+
+## Round 5 - weekly improvement, Sun 27 Dec 2026 (one NEW kind of rule for the two worst day bots)
+
+Same no-hindsight rule as round 4: chosen on Jan-Jun 2025, must make money Jul-Dec 2025, then run ONCE on 2026.
+EUR 1,000 per trade, EU spread and buy taxes included. Pretend research only - the live team is NOT switched.
+
+| Bot | New idea | Versions | Jan-Jun 2025 (choose) | Jul-Dec 2025 (check) | 2026 (test) | Verdict |
+|---|---|---|---|---|---|---|
+| Bot D | **Leader on a red day**: when 70%+ of the market is below yesterday's close, buy the uptrend stock that is up 1%+ (strongest); stop 3%, target 3x, up to 10 days, entries before 13:00 | 64 | +342 | +110 | **+340** (22 trades, 12 won, 5 of 12 months down) | **CANDIDATE - passed all three** (was -280 in round 4) |
+| Bot E | **Market-wide dip**: buy an uptrend stock only when 70%+ of the market is red and the stock is down 0-4% with it (no own bad news) | 96 | +509 | +198 | -48 (32 trades, 11 won, 8 months down) | failed the 2026 test - stays on pretend watch |
+
+Candidate rules for Bot D: `{"sig": "leader_red", "breadth": 0.3, "lead": 0.01, "tr": 3.0, "stop": 0.03, "hold": 10, "early": true}`.
+Caution: 5 losing months out of 12 is not yet "most months up"; and this is one lucky-fit risk among many (count below). The user decides whether Bot D switches.
+
+### Honest count of ideas tried (many tries raise the chance of a lucky fit)
+- Rounds 1-4 (year_tune.json): 18 searches, 1,298 versions.
+- Round 5: 2 new rule families, 160 versions.
+- **Total so far: 20 searches, 1,458 versions** (plus the separate night lab's 173,568 and night_tests' 4,320).
