@@ -377,10 +377,29 @@ def day_sim2(syms, v, a, z):
                 elif v["sig"] == "pullback":
                     dipped = min(b[3] for b in done[1:]) < lo
                     ok, rank = (dipped and done[-1][4] > lo and done[-2][4] <= lo), (c / pc - 1)
+                elif v["sig"] in ("leader_red", "market_dip"):
+                    ok, rank = True, (-(c / pc - 1) if v["sig"] == "leader_red" else (c / pc - 1))
+                    if v["sig"] == "leader_red":
+                        ok = c > pc * (1 + v.get("lead", 0.01))
                 else:
                     ok, rank = (c <= pc * (1 - v["dip"])), (c / pc - 1)
                 if ok:
                     cands.append((rank, ys, tk, c))
+            if v["sig"] in ("leader_red", "market_dip"):
+                # market breadth at this hour: share of the universe above yesterday's close
+                upn = tot = 0
+                for ys2, (_, s2) in syms.items():
+                    if d not in s2.days or d not in s2.prev:
+                        continue
+                    dn = [b for b in s2.days[d] if (b[0] + dt.timedelta(hours=1)).time() <= t]
+                    if not dn:
+                        continue
+                    tot += 1; upn += dn[-1][4] > s2.prev[d]
+                br = upn / tot if tot >= 20 else 0.5
+                if br > v["breadth"]:
+                    continue
+                if v["sig"] == "market_dip":   # only a stock that is down with the market, not far more (no own bad news)
+                    cands = [x for x in cands if -v.get("maxdrop", 0.04) <= x[0] <= 0]
             if not cands:
                 continue
             _, ys, tk, c = sorted(cands)[0]
@@ -437,8 +456,49 @@ def tune_bde():
         T.save(name + " (round 4)", res)
 
 
+def tune_de5():
+    """Round 5 (weekly improvement, Sun 27 Dec 2026): ONE new kind of rule each for the two worst day bots.
+      Bot D -> "leader on a red day": when most of the market is below yesterday's close, buy the uptrend stock
+               that is UP the most (relative strength); exits as before.
+      Bot E -> "market-wide dip": buy an uptrend stock only when the whole market is selling off (breadth low)
+               and the stock is down WITH it (0..-maxdrop), so not a stock-specific bad-news drop.
+    Same rule as round 4: choose on Jan-Jun 2025, must make money Jul-Dec 2025, then one run on 2026."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/Berlin")
+    zt = {ys: (tk, Y.Sym(ys, tz)) for ys, tk in Y.load("autopilot/zerotax_universe.json", {}).items() if ys not in Y.NEVER}
+    eu = {ys: (tk, Y.Sym(ys, tz)) for ys, tk in Y.load("autopilot/eu_universe.json", {}).items() if ys not in Y.NEVER}
+    P = itertools.product
+    styles = {
+        "Bot D (leader on a red day)": (eu, [dict(sig="leader_red", breadth=b, lead=l, tr=tr, stop=s, hold=h, early=e)
+                                            for b, l, tr, s, h, e in P([0.3, 0.4], [0.0, 0.01], [2.0, 3.0], [0.02, 0.03], [3, 10], [False, True])]),
+        "Bot E (market-wide dip)": (zt, [dict(sig="market_dip", breadth=b, maxdrop=m, tr=tr, stop=s, hold=h, early=e)
+                                        for b, m, tr, s, h, e in P([0.2, 0.3], [0.02, 0.04], [1.0, 2.0, 3.0], [0.03, 0.05], [3, 10], [False, True])]),
+    }
+    for name, (syms, grid) in styles.items():
+        rows = []
+        for v in grid:
+            pn = day_sim2(syms, v, dt.date(2025, 1, 1), dt.date(2025, 12, 31))
+            rows.append((sum(p for d, p in pn if d.month <= 6), sum(p for d, p in pn if d.month > 6), v, len(pn)))
+        rows.sort(key=lambda r: -r[0])
+        chosen = next((r for r in rows[:25] if r[0] > 0 and r[1] > 0), None)
+        if not chosen:
+            res = {"chosen_fix": None, "note": "no version made money in both halves of 2025", "tried": len(grid),
+                   "best_jan_jun": {"fix": rows[0][2], "jan_jun": round(rows[0][0], 2), "jul_dec": round(rows[0][1], 2)}}
+        else:
+            test = day_sim2(syms, chosen[2], T.TEST0, T.TEST1)
+            tm = {}
+            for d, p in test:
+                tm[d.strftime("%Y-%m")] = round(tm.get(d.strftime("%Y-%m"), 0) + p, 2)
+            res = {"chosen_fix": chosen[2], "tried": len(grid), "jan_jun_2025_eur": round(chosen[0], 2),
+                   "check_jul_dec_2025_eur": round(chosen[1], 2), "test_2026_eur": round(sum(p for _, p in test), 2),
+                   "test_2026_trades": len(test), "test_2026_won": sum(p > 0 for _, p in test), "test_2026_months": tm,
+                   "test_losing_months": sum(v < 0 for v in tm.values())}
+        print(name, json.dumps({k: v for k, v in res.items() if k != "test_2026_months"}, default=str), flush=True)
+        T.save(name + " (round 5)", res)
+
+
 if __name__ == "__main__":
-    jobs = {"g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us, "ae": tune_ae, "bde": tune_bde}
+    jobs = {"de5": tune_de5, "g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us, "ae": tune_ae, "bde": tune_bde}
     for k in (sys.argv[1:] or list(jobs)):
         t0 = time.time()
         try:
