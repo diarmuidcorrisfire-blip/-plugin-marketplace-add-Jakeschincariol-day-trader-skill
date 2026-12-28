@@ -104,7 +104,12 @@
    "set": "2026-12-21",
    "note": "User Mon 21 Dec 2026 ~21:50 CET: 'when Deutsche Bank hits positive real money will be given' - when the 0 (break-even) alert fires, the push should also remind the user of this plan: they sell DBK themselves, and the money funds real-money bots (first EUR 1,000 to the best proven bot, Momentum by current results, after the user approves). Still place NO sell order on DBK - the user sells."
   },
-  "user_open_orders": []
+  "user_open_orders": [],
+  "real_money_decision": {
+   "said": "2026-12-28 ~09:50 CET",
+   "text": "Keep them on pretend until the 31 Dec review",
+   "note": "No real money to any bot before the 31 Dec review. At the review, discuss the user's choice: EUR 100 each vs EUR 500 to two bots (Claude suggested K world fund + Bot A only after a good January in pretend)."
+  }
  },
  "alphabet_2026_12_28": {
   "note": "User Mon 28 Dec 2026: 'a bot for every letter', proper titles, learn off each other. Line-up in autopilot/alphabet.py (TITLES); Bot G2 is now N, Swing is W, Momentum US is U, Lab team is L, the DAX overnight test is O, Asia bots P/Q, gold watch V, day bots T/X/Y, new Z Team Captain. K stays reserved for the girlfriend's bot. Old experiments retired: old paper.py, team-vs-solo.",
