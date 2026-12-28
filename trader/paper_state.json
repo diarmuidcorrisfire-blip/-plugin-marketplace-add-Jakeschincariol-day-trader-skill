@@ -1431,6 +1431,27 @@
    "r": 0.13
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-28",
+   "ticker": "HEN3d_EQ",
+   "yahoo": "HEN3.DE",
+   "opened": "2026-12-28 14:14",
+   "entry": 87.41748,
+   "stop": 87.02,
+   "target": 88.16,
+   "qty": 1.41,
+   "fx": 1.0681477785110474,
+   "replay": {
+    "target": 88.16,
+    "p_target": 0.171,
+    "p_stop": 0.406,
+    "sessions": 59,
+    "avg_eur": 0.072
+   },
+   "chg_pct": 0.97
+  }
+ },
  "backfilled_through": "2026-11-26"
 }
