@@ -22,9 +22,9 @@ import year_replay as Y  # noqa: E402
 import new_lab as N  # noqa: E402
 
 START = dt.date(2026, 12, 28)
-R_FIX = {"fam": "reversal", "n": 3, "lb": 10, "trend": "ma200", "mkt": "none", "liq": 100}
-S_FIX = {"lb": 252, "k": 2, "filt": "ma200"}
-M_FIX = {"lb": 252, "k": 3, "filt": "none"}
+R_FIX = {"fam": "reversal", "n": 3, "lb": 10, "trend": "ma200", "mkt": "none", "liq": 100, "regime": True}   # + user rule 2
+S_FIX = {"lb": 252, "k": 2, "filt": "ma200", "regime": True}
+M_FIX = {"lb": 252, "k": 3, "filt": "none", "regime": True}
 
 
 def book(pnl, n):
@@ -57,7 +57,9 @@ def main():
     # Bot K "Long-term Builder" (user 28 Dec: "a guaranteed money making strat long term"): nothing is guaranteed;
     # the closest is the whole world stock market held for years. EUR 1,000 bought at START's open, never sold.
     w = N.S("XDWD.DE")
-    i0 = next((i for i, d in enumerate(w.D) if d >= START), None)
+    # user rule 2: buy only after a day that passes the regime filter (then hold)
+    sig = next((i for i, d in enumerate(w.D) if d >= START and w.regime(i)), None)
+    i0 = sig + 1 if sig is not None and sig + 1 < len(w.D) else None
     k = round(1000 * (w.C[-1] / (w.O[i0] * (1 + N.COST["eu_etf"])) - 1), 2) if i0 is not None else 0.0
     out["bots"]["Bot K (world fund, held)"] = {"rules": "hold Xtrackers MSCI World (XDWD) from START", "total_eur": k,
                                                "equity_eur": round(1000 + k, 2)}

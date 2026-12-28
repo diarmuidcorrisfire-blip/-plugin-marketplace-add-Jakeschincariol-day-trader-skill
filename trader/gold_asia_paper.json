@@ -1,13 +1,14 @@
 {
  "start": "2026-12-28",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "bots": {
   "Bot Asia (rotation)": {
    "rules": {
     "fam": "rot",
     "lb": 252,
     "k": 1,
-    "filt": "none"
+    "filt": "none",
+    "regime": true
    },
    "total_eur": 0,
    "closed_trades": 0,
@@ -21,7 +22,8 @@
     "d": 0.01,
     "hold": 20,
     "filt": "none",
-    "ins": "XDJP.DE"
+    "ins": "XDJP.DE",
+    "regime": true
    },
    "total_eur": 0,
    "closed_trades": 0,
@@ -34,7 +36,8 @@
     "fam": "absmom",
     "lb": 252,
     "filt": "none",
-    "ins": "4GLD.DE"
+    "ins": "4GLD.DE",
+    "regime": true
    },
    "total_eur": 0,
    "closed_trades": 0,

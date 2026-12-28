@@ -1,0 +1,131 @@
+{
+ "limits": {
+  "A": {
+   "worst_tested_drop_eur": 223.18,
+   "limit_eur": 334.77,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "C": {
+   "worst_tested_drop_eur": 597.28,
+   "limit_eur": 895.92,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "B": {
+   "worst_tested_drop_eur": 70.36,
+   "limit_eur": 105.54,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "D": {
+   "worst_tested_drop_eur": 119.3,
+   "limit_eur": 178.95,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "S": {
+   "worst_tested_drop_eur": 372.27,
+   "limit_eur": 558.4,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "M": {
+   "worst_tested_drop_eur": 358.72,
+   "limit_eur": 538.08,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "P": {
+   "worst_tested_drop_eur": 250.52,
+   "limit_eur": 375.78,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "R": {
+   "worst_tested_drop_eur": 601.66,
+   "limit_eur": 902.49,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "Q": {
+   "worst_tested_drop_eur": 363.29,
+   "limit_eur": 544.94,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "V": {
+   "worst_tested_drop_eur": 748.82,
+   "limit_eur": 1123.23,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "K": {
+   "worst_tested_drop_eur": 534.31,
+   "limit_eur": 801.46,
+   "source": "rules6_all.py (6-rules version)"
+  },
+  "F": {
+   "worst_tested_drop_eur": 100.0,
+   "limit_eur": 150.0,
+   "source": "monthly replay since 2017 (current rules)"
+  },
+  "G": {
+   "worst_tested_drop_eur": 100.0,
+   "limit_eur": 150.0,
+   "source": "monthly replay since 2017 (current rules)"
+  },
+  "H": {
+   "worst_tested_drop_eur": 130.16,
+   "limit_eur": 195.24,
+   "source": "monthly replay since 2017 (current rules)"
+  },
+  "N": {
+   "worst_tested_drop_eur": 120.18,
+   "limit_eur": 180.27,
+   "source": "monthly replay since 2017 (current rules)"
+  },
+  "W": {
+   "worst_tested_drop_eur": 349.57,
+   "limit_eur": 524.36,
+   "source": "monthly replay since 2017 (current rules)"
+  },
+  "L": {
+   "worst_tested_drop_eur": 253.1,
+   "limit_eur": 379.65,
+   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+  },
+  "O": {
+   "worst_tested_drop_eur": 131.9,
+   "limit_eur": 197.85,
+   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+  },
+  "U": {
+   "worst_tested_drop_eur": 371.0,
+   "limit_eur": 556.5,
+   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+  },
+  "I": {
+   "worst_tested_drop_eur": 233.0,
+   "limit_eur": 349.5,
+   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+  },
+  "J": {
+   "worst_tested_drop_eur": 127.0,
+   "limit_eur": 190.5,
+   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+  },
+  "T": {
+   "worst_tested_drop_eur": 100.0,
+   "limit_eur": 150.0,
+   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+  },
+  "X": {
+   "worst_tested_drop_eur": 100.0,
+   "limit_eur": 150.0,
+   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+  },
+  "Y": {
+   "worst_tested_drop_eur": 100.0,
+   "limit_eur": 150.0,
+   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+  },
+  "Z": {
+   "worst_tested_drop_eur": 207.9,
+   "limit_eur": 311.85,
+   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+  }
+ },
+ "resume": [],
+ "note": "User rule 6 (Mon 28 Dec 2026): if a bot falls 1.5x its worst tested drop from its best value, close everything and stop until the user says. To restart a stopped bot, put its letter in 'resume'."
+}

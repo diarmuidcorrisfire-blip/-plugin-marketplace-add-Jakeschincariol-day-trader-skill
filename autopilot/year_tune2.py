@@ -340,6 +340,7 @@ def day_sim2(syms, v, a, z):
         for i in range(20, len(ds)):
             ma20[(ys, ds[i])] = sum(m[x] for x in ds[i - 20:i]) / 20
     days = sorted({d for _, s in syms.values() for d in s.dates if a <= d <= z})
+    flat, pos, avg14, ma50 = T.regime_prep(syms, dclose) if v.get("regime") else ({}, {}, {}, {})
     out, op = [], None
     w0, w1 = dt.time(11, 0), dt.time(16, 0) if not v.get("early") else dt.time(13, 0)
     for d in days:
@@ -383,6 +384,10 @@ def day_sim2(syms, v, a, z):
                         ok = c > pc * (1 + v.get("lead", 0.01))
                 else:
                     ok, rank = (c <= pc * (1 - v["dip"])), (c / pc - 1)
+                if ok and v.get("costcap") and not T.cost_ok(c, c * 1.0002 * (1 - v["stop"]), tk, "EU", v["costcap"]):
+                    ok = False
+                if ok and v.get("regime") and not T.regime_ok(ys, s, d, bars, done, flat, pos, avg14, ma20, ma50):
+                    ok = False
                 if ok:
                     cands.append((rank, ys, tk, c))
             if v["sig"] in ("leader_red", "market_dip"):
@@ -407,6 +412,8 @@ def day_sim2(syms, v, a, z):
             stop = e * (1 - v["stop"])
             op = {"ys": ys, "tk": tk, "e": e, "stop": stop, "tgt": e + v["tr"] * (e - stop), "qty": 1000 / e,
                   "fx": 1.0, "held": 0, "tax": Y.code_tax(tk)}
+            if isinstance(v.get("_log"), list):
+                v["_log"].append({"d": d, "t": t, "stop_frac": v["stop"]})
             s = syms[ys][1]
             res = T.walk(op, [b for b in s.days[d] if (b[0] + dt.timedelta(hours=1)).time() > t], v, final=(v["hold"] <= 1))
             if res:

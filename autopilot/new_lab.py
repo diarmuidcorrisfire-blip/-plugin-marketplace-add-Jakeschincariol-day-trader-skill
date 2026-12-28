@@ -68,6 +68,17 @@ class S:
         m = (self.pr[i + 1] - self.pr[i + 1 - n]) / n
         return max((self.pr2[i + 1] - self.pr2[i + 1 - n]) / n - m * m, 0) ** 0.5
 
+    def regime(self, i):
+        """User rule 2 on daily candles (28 Dec 2026): averages point up (20-day > 50-day, close above the 20-day),
+        today's close is above the last 8 closes, and today's move from the open beats its normal move (14-day avg)."""
+        if i < 50:
+            return False
+        m20, m50 = self.ma(i, 20), self.ma(i, 50)
+        if not (m20 > m50 and self.C[i] > m20 and self.C[i] > max(self.C[i - 8:i])):
+            return False
+        norm = sum(abs(self.C[k] / self.O[k] - 1) for k in range(i - 14, i)) / 14
+        return self.C[i] / self.O[i] - 1 > norm
+
     def ret(self, i, n, skip=0):
         return self.C[i - skip] / self.C[i - n] - 1 if i >= n else None
 
@@ -96,6 +107,7 @@ def sim(U, cal, rebal, pick, cost, slots):
             if i is not None:
                 pnl[d] = pnl.get(d, 0) + hold[k] * (U[k].C[i] - last[k]); last[k] = U[k].C[i]
         if j in rebal:
+            pick.held = set(hold)          # rule 2 is an ENTRY filter: funds/stocks already held may stay
             tgt = set(pick(d)[:slots])
             pend = (set(hold) - tgt, tgt - set(hold))
     return pnl, trades
@@ -134,6 +146,8 @@ def rotation_picks(U, v, bench):
                 continue
             if v["filt"] == "ma200" and s.C[i] <= s.ma(i, 200):
                 continue
+            if v.get("regime") and k not in getattr(pick, "held", set()) and not s.regime(i):
+                continue
             sc.append((r, k))
         return [k for _, k in sorted(sc, reverse=True)]
     return pick
@@ -156,6 +170,8 @@ def stock_picks(U, v, spy):
         f, out = v["fam"], []
         for k in liquid(d, v.get("liq", 200)):
             s = U[k]; i = s.ix[d]
+            if v.get("regime") and k not in getattr(pick, "held", set()) and not s.regime(i):
+                continue
             up = s.C[i] > s.ma(i, 200)
             if f == "hi52":
                 out.append((-(s.C[i] / max(s.C[i - 251:i + 1])), k))

@@ -1,0 +1,480 @@
+{
+ "A": {
+  "period": "Dec 2024 - Dec 2026 (hourly)",
+  "current": {
+   "years": {
+    "2025": 379.0,
+    "2026": 283.8
+   },
+   "total": 662.93,
+   "trades": 268
+  },
+  "six_rules": {
+   "years": {
+    "2025": 176.0,
+    "2026": 389.1
+   },
+   "total": 565.73,
+   "trades": 72,
+   "build_2025": 176.17,
+   "unseen_2026": 389.56,
+   "max_drop": 223.18,
+   "coin_flip": {
+    "coins_as_good": 2,
+    "runs": 1000,
+    "coin_median": -10.18
+   },
+   "sensitivity_worst_total": 286.93,
+   "sensitivity_worst_2026": 198.81,
+   "sensitivity_share_profitable": 1.0
+  },
+  "rule1": "applied",
+  "rule2": "applied (hourly candles)"
+ },
+ "C": {
+  "period": "Dec 2024 - Dec 2026 (hourly)",
+  "current": {
+   "years": {
+    "2025": 668.0,
+    "2026": 384.3
+   },
+   "total": 1052.42,
+   "trades": 67
+  },
+  "six_rules": {
+   "years": {
+    "2025": -191.4,
+    "2026": -70.6
+   },
+   "total": -261.37,
+   "trades": 72,
+   "build_2025": -191.04,
+   "unseen_2026": -70.33,
+   "max_drop": 597.28,
+   "coin_flip": {
+    "coins_as_good": 827,
+    "runs": 1000,
+    "coin_median": 57.43
+   },
+   "sensitivity_worst_total": -765.76,
+   "sensitivity_worst_2026": -515.47,
+   "sensitivity_share_profitable": 0.29
+  },
+  "rule1": "applied",
+  "rule2": "applied (hourly candles)"
+ },
+ "B": {
+  "period": "Dec 2024 - Dec 2026 (hourly)",
+  "current": {
+   "years": {
+    "2025": 579.3,
+    "2026": -199.6
+   },
+   "total": 379.7,
+   "trades": 83
+  },
+  "six_rules": {
+   "years": {
+    "2025": 4.9,
+    "2026": 37.2
+   },
+   "total": 42.12,
+   "trades": 9,
+   "build_2025": 4.88,
+   "unseen_2026": 37.23,
+   "max_drop": 70.36,
+   "coin_flip": {
+    "coins_as_good": 425,
+    "runs": 1000,
+    "coin_median": 18.98
+   },
+   "sensitivity_worst_total": -28.36,
+   "sensitivity_worst_2026": -40.2,
+   "sensitivity_share_profitable": 0.89
+  },
+  "rule1": "applied",
+  "rule2": "applied (hourly candles)"
+ },
+ "E": {
+  "period": "Dec 2024 - Dec 2026 (hourly)",
+  "current": {
+   "years": {
+    "2025": 1170.2,
+    "2026": -266.3
+   },
+   "total": 903.94,
+   "trades": 102
+  },
+  "six_rules": {
+   "years": {},
+   "total": 0,
+   "trades": 0,
+   "build_2025": 0,
+   "unseen_2026": 0,
+   "max_drop": -0.0,
+   "coin_flip": {
+    "coins_as_good": 0,
+    "runs": 0,
+    "coin_median": null
+   },
+   "sensitivity_worst_total": 0,
+   "sensitivity_worst_2026": 0,
+   "sensitivity_share_profitable": 0.0
+  },
+  "rule1": "applied",
+  "rule2": "applied (hourly candles)"
+ },
+ "D": {
+  "period": "Dec 2024 - Dec 2026 (hourly)",
+  "current": {
+   "years": {
+    "2025": 452.5,
+    "2026": 340.1
+   },
+   "total": 792.32,
+   "trades": 43
+  },
+  "six_rules": {
+   "years": {
+    "2025": 429.6,
+    "2026": 26.4
+   },
+   "total": 455.95,
+   "trades": 25,
+   "build_2025": 429.5,
+   "unseen_2026": 26.45,
+   "max_drop": 119.3,
+   "coin_flip": {
+    "coins_as_good": 41,
+    "runs": 1000,
+    "coin_median": 99.89
+   },
+   "sensitivity_worst_total": 128.26,
+   "sensitivity_worst_2026": -65.96,
+   "sensitivity_share_profitable": 1.0
+  },
+  "rule1": "applied",
+  "rule2": "applied (hourly candles)"
+ },
+ "S": {
+  "period": "2017 - Dec 2026 (daily)",
+  "current": {
+   "years": {
+    "2018": -11.8,
+    "2019": 238.4,
+    "2020": 42.6,
+    "2021": 234.9,
+    "2022": 354.8,
+    "2023": 161.9,
+    "2024": 282.6,
+    "2025": 43.9,
+    "2026": 118.0
+   },
+   "total": 1467.59
+  },
+  "six_rules": {
+   "years": {
+    "2018": -51.6,
+    "2019": 186.1,
+    "2020": 2.0,
+    "2021": 458.5,
+    "2022": -142.8,
+    "2023": 127.3,
+    "2024": 368.3,
+    "2025": -155.5,
+    "2026": -134.6
+   },
+   "total": 655.25,
+   "build_2018_2025": 790.26,
+   "unseen_2026": -135.01,
+   "max_drop": 372.27,
+   "coin_flip": {
+    "runs": 1000,
+    "coins_as_good": 1000,
+    "share": 1.0,
+    "coin_median": 1001.51
+   },
+   "sensitivity_worst_total": 124.14,
+   "sensitivity_worst_2026": 10.51,
+   "sensitivity_share_profitable": 1.0
+  },
+  "rule1": "n/a (no stop)",
+  "rule2": "applied as an entry rule (daily candles)"
+ },
+ "M": {
+  "period": "2017 - Dec 2026 (daily)",
+  "current": {
+   "years": {
+    "2018": -66.2,
+    "2019": 216.4,
+    "2020": 138.3,
+    "2021": 359.9,
+    "2022": -103.7,
+    "2023": 30.1,
+    "2024": 291.4,
+    "2025": 252.8,
+    "2026": 66.8
+   },
+   "total": 1186.45
+  },
+  "six_rules": {
+   "years": {
+    "2018": -96.8,
+    "2019": 274.8,
+    "2020": 214.5,
+    "2021": 395.1,
+    "2022": -263.8,
+    "2023": 171.0,
+    "2024": 339.4,
+    "2025": 191.3,
+    "2026": 20.4
+   },
+   "total": 1246.82,
+   "build_2018_2025": 1226.72,
+   "unseen_2026": 20.11,
+   "max_drop": 358.72,
+   "coin_flip": {
+    "runs": 1000,
+    "coins_as_good": 999,
+    "share": 0.999,
+    "coin_median": 647.87
+   },
+   "sensitivity_worst_total": 49.85,
+   "sensitivity_worst_2026": -51.75,
+   "sensitivity_share_profitable": 1.0
+  },
+  "rule1": "n/a (no stop)",
+  "rule2": "applied as an entry rule (daily candles)"
+ },
+ "P": {
+  "period": "2017 - Dec 2026 (daily)",
+  "current": {
+   "years": {
+    "2018": -133.8,
+    "2019": 167.1,
+    "2020": 278.0,
+    "2021": 241.9,
+    "2022": -36.5,
+    "2023": 78.1,
+    "2024": 157.2,
+    "2025": 125.4,
+    "2026": 146.1
+   },
+   "total": 1023.48
+  },
+  "six_rules": {
+   "years": {
+    "2018": -66.7,
+    "2019": 125.4,
+    "2020": 113.3,
+    "2021": 79.0,
+    "2022": -47.9,
+    "2023": 12.2,
+    "2024": 34.1,
+    "2025": 42.8,
+    "2026": 84.4
+   },
+   "total": 376.8,
+   "build_2018_2025": 293.26,
+   "unseen_2026": 83.53,
+   "max_drop": 250.52,
+   "coin_flip": {
+    "runs": 1000,
+    "coins_as_good": 685,
+    "share": 0.685,
+    "coin_median": 378.28
+   },
+   "sensitivity_worst_total": 221.75,
+   "sensitivity_worst_2026": 109.55,
+   "sensitivity_share_profitable": 1.0
+  },
+  "rule1": "n/a (no stop)",
+  "rule2": "applied as an entry rule (daily candles)"
+ },
+ "R": {
+  "period": "2017 - Dec 2026 (daily)",
+  "current": {
+   "years": {
+    "2018": -248.4,
+    "2019": 330.9,
+    "2020": 596.7,
+    "2021": 395.0,
+    "2022": -344.3,
+    "2023": 104.8,
+    "2024": 457.4,
+    "2025": 472.4,
+    "2026": 520.2
+   },
+   "total": 2284.94
+  },
+  "six_rules": {
+   "years": {
+    "2018": -193.4,
+    "2019": -178.1,
+    "2020": 137.2,
+    "2021": 150.3,
+    "2022": -181.7,
+    "2023": 230.0,
+    "2024": 103.7,
+    "2025": -303.2,
+    "2026": 115.9
+   },
+   "total": -117.65,
+   "build_2018_2025": -233.88,
+   "unseen_2026": 116.22,
+   "max_drop": 601.66,
+   "coin_flip": {
+    "runs": 1000,
+    "coins_as_good": 932,
+    "share": 0.932,
+    "coin_median": -412.18
+   },
+   "sensitivity_worst_total": -1540.04,
+   "sensitivity_worst_2026": -198.38,
+   "sensitivity_share_profitable": 0.0
+  },
+  "rule1": "n/a (no stop)",
+  "rule2": "applied as an entry rule (daily candles)"
+ },
+ "Q": {
+  "period": "2017 - Dec 2026 (daily)",
+  "current": {
+   "years": {
+    "2016": -0.7,
+    "2017": 14.6,
+    "2018": 76.0,
+    "2019": 147.0,
+    "2020": 58.0,
+    "2021": 119.0,
+    "2022": -108.9,
+    "2023": 76.8,
+    "2024": 152.9,
+    "2025": 81.6,
+    "2026": 278.6
+   },
+   "total": 894.34
+  },
+  "six_rules": {
+   "years": {
+    "2017": -3.2,
+    "2018": 42.5,
+    "2019": -27.3,
+    "2020": 19.9,
+    "2021": -3.4,
+    "2022": -113.8,
+    "2023": -10.9,
+    "2024": -76.8,
+    "2025": -20.1,
+    "2026": 33.8
+   },
+   "total": -158.69,
+   "trades": 39,
+   "build_2017_2025": -192.52,
+   "unseen_2026": 33.84,
+   "max_drop": 363.29,
+   "coin_flip": {
+    "coins_as_good": 0,
+    "runs": 1000,
+    "coin_median": -1060.52
+   },
+   "sensitivity_worst_total": -322.66,
+   "sensitivity_worst_2026": -175.58,
+   "sensitivity_share_profitable": 0.21
+  },
+  "rule1": "n/a (no stop)",
+  "rule2": "applied as an entry rule (daily candles)"
+ },
+ "V": {
+  "period": "2017 - Dec 2026 (daily)",
+  "current": {
+   "years": {
+    "2018": 29.5,
+    "2019": 218.5,
+    "2020": 163.1,
+    "2021": -104.8,
+    "2022": 72.2,
+    "2023": 41.6,
+    "2024": 355.3,
+    "2025": 682.6,
+    "2026": -222.6
+   },
+   "total": 1237.72
+  },
+  "six_rules": {
+   "years": {
+    "2018": 25.8,
+    "2019": 218.4,
+    "2020": 163.0,
+    "2021": -78.3,
+    "2022": 70.8,
+    "2023": 29.8,
+    "2024": 352.4,
+    "2025": 675.5,
+    "2026": -219.1
+   },
+   "total": 1236.94,
+   "trades": 3,
+   "build_2017_2025": 1456.41,
+   "unseen_2026": -219.47,
+   "max_drop": 748.82,
+   "coin_flip": {
+    "coins_as_good": 0,
+    "runs": 1000,
+    "coin_median": 113.11
+   },
+   "sensitivity_worst_total": 1161.78,
+   "sensitivity_worst_2026": -249.9,
+   "sensitivity_share_profitable": 1.0
+  },
+  "rule1": "n/a (no stop)",
+  "rule2": "applied as an entry rule (daily candles)"
+ },
+ "K": {
+  "period": "2017 - Dec 2026 (daily)",
+  "current": {
+   "years": {
+    "2016": -12.4,
+    "2017": 77.7,
+    "2018": -51.8,
+    "2019": 317.1,
+    "2020": 72.6,
+    "2021": 458.1,
+    "2022": -254.1,
+    "2023": 324.7,
+    "2024": 501.8,
+    "2025": 192.2,
+    "2026": 459.1
+   },
+   "total": 2081.77
+  },
+  "six_rules": {
+   "years": {
+    "2017": 29.7,
+    "2018": -51.6,
+    "2019": 306.6,
+    "2020": 69.9,
+    "2021": 443.1,
+    "2022": -245.3,
+    "2023": 314.1,
+    "2024": 484.5,
+    "2025": 184.4,
+    "2026": 443.4
+   },
+   "total": 1980.61,
+   "trades": 1,
+   "build_2017_2025": 1537.04,
+   "unseen_2026": 443.56,
+   "max_drop": 534.31,
+   "coin_flip": {
+    "coins_as_good": 0,
+    "runs": 1000,
+    "coin_median": 1045.69
+   },
+   "sensitivity_worst_total": 1980.61,
+   "sensitivity_worst_2026": 443.56,
+   "sensitivity_share_profitable": 1.0
+  },
+  "rule1": "n/a (no stop)",
+  "rule2": "applied as an entry rule (daily candles)"
+ }
+}

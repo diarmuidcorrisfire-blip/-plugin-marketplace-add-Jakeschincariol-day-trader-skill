@@ -100,12 +100,35 @@ def snapshot():
     return {k: round(float(v or 0) - BASE.get(k, 0), 2) for k, v in out.items()}
 
 
+def kill_switch(h, snap, today):
+    """User rule 6 (Mon 28 Dec 2026): if a bot falls 1.5x its worst tested drop from its best value, close everything
+    and stop it until the user says. Pretend bots: its value is frozen and Bot Z won't back it.
+    Limits: trader/kill_switch.json (from autopilot/robust.py). To restart a bot the user names, add its letter to
+    "resume" in trader/kill_switch.json (its peak then restarts from the frozen value)."""
+    ks = _j("kill_switch.json", {})
+    lim = ks.get("limits", {})
+    st = h.setdefault("kill", {"peak": {}, "killed": {}})
+    for L in ks.get("resume", []):
+        if L in st["killed"]:
+            st["killed"].pop(L)
+            st["peak"][L] = snap.get(L, 0)
+    for L, v in list(snap.items()):
+        if L in st["killed"]:
+            snap[L] = st["killed"][L]["frozen_eur"]
+            continue
+        st["peak"][L] = max(st["peak"].get(L, 0.0), v)
+        if L in lim and st["peak"][L] - v >= lim[L]["limit_eur"]:
+            st["killed"][L] = {"date": today, "frozen_eur": v, "drop_eur": round(st["peak"][L] - v, 2),
+                               "limit_eur": lim[L]["limit_eur"]}
+
+
 def run(today=None):
     today = (today or dt.date.today()).isoformat()
     h = _j("alphabet_history.json", {"snapshots": {}, "z": {"picks": [], "since": None, "total_eur": 0.0, "log": []}})
     snaps = h["snapshots"]
     prev_day = max((d for d in snaps if d < today), default=None)
     snaps[today] = snapshot()
+    kill_switch(h, snaps[today], today)
     z = h["z"]
     if today < Z_START:        # the 2027 team books restart on 4 Jan; Z only scores from then (no reset jumps)
         snaps[today]["Z"] = 0.0
@@ -123,7 +146,7 @@ def run(today=None):
     if dt.date.fromisoformat(today).weekday() == 4 and len(days) >= 5:
         base = days[max(0, len(days) - 21)]
         form = sorted(((snaps[today][k] - snaps[base].get(k, 0), k) for k in snaps[today]
-                       if k not in ("Z", "V", "B", "E")), reverse=True)
+                       if k not in ("Z", "V", "B", "E") and k not in h.get("kill", {}).get("killed", {})), reverse=True)
         z["picks"] = [k for f, k in form[:3] if f > 0]
         z["since"] = z["since"] or today
         z["last_pick"] = {"date": today, "form_eur": {k: round(f, 2) for f, k in form[:6]}}
@@ -137,7 +160,8 @@ def listing():
     last = h["snapshots"][max(h["snapshots"])] if h.get("snapshots") else snapshot()
     for k, t in TITLES.items():
         v = last.get(k)
-        print(f"{k}  {t}  ->  {'n/a' if v is None else f'{v:+.2f} EUR'}")
+        dead = " [KILL SWITCH - stopped until you say]" if k in h.get("kill", {}).get("killed", {}) else ""
+        print(f"{k}  {t}  ->  {'n/a' if v is None else f'{v:+.2f} EUR'}{dead}")
 
 
 if __name__ == "__main__":

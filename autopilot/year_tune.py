@@ -392,6 +392,55 @@ def tune_j():
 
 
 # ------------------------------------------------------------------ day bots on hourly bars
+SLIP = 0.0005   # assumed slippage per side (user rule 1, 28 Dec 2026)
+
+
+def regime_prep(syms, dclose):
+    """User rule 2 (28 Dec 2026) data: every hourly candle in one line per stock, the normal move from the open at
+    each time of day (average of the last 14 days), and the 50-day average of daily closes."""
+    flat, pos, avg14, ma50 = {}, {}, {}, {}
+    for ys, (_, s) in syms.items():
+        fl, hist = [], {}
+        for d0 in s.dates:
+            pos[(ys, d0)] = len(fl)
+            bars0 = s.days[d0]
+            fl.extend(bars0)
+            o0 = bars0[0][1]
+            for b in bars0:
+                tm = (b[0] + dt.timedelta(hours=1)).time()
+                h = hist.setdefault(tm, [])
+                if len(h) >= 14:
+                    avg14[(ys, d0, tm)] = sum(h[-14:]) / 14
+                h.append(abs(b[4] / o0 - 1) if o0 else 0)
+        flat[ys] = fl
+        m = dclose[ys]
+        ds = sorted(m)
+        for i in range(50, len(ds)):
+            ma50[(ys, ds[i])] = sum(m[x] for x in ds[i - 50:i]) / 50
+    return flat, pos, avg14, ma50
+
+
+def regime_ok(ys, s, d, bars, done, flat, pos, avg14, ma20, ma50):
+    """Averages point up (20-day > 50-day, yesterday above the 20-day), the candle closes above the last 8 candles,
+    and the move from today's open is bigger than normal for that time of day. Otherwise do nothing."""
+    c = done[-1][4]
+    m20, m50 = ma20.get((ys, d)), ma50.get((ys, d))
+    if not (m20 and m50 and m20 > m50 and s.prev[d] > m20):
+        return False
+    i_last = pos[(ys, d)] + len(done) - 1
+    prev8 = flat[ys][max(0, i_last - 8):i_last]
+    if len(prev8) < 8 or c <= max(b[4] for b in prev8):
+        return False
+    a14 = avg14.get((ys, d, (done[-1][0] + dt.timedelta(hours=1)).time()))
+    return a14 is not None and (c / bars[0][1] - 1) > a14
+
+
+def cost_ok(c, stop, tk, market="EU", cap=0.10):
+    """User rule 1: round-trip spread + commission (EUR 0) + slippage + buy tax must be <= cap x the stop distance."""
+    side = (0.0015 if market == "US" else Y.EU_SPREAD) + SLIP
+    return (2 * side + Y.code_tax(tk)) * c <= cap * (c - stop)
+
+
 def day_sim(syms, market, v, a, z, fxs):
     """Breakout above the first hour's high (1% chase limit, up on the day). EUR 1,000 per trade, one at a time."""
     fee = 0.0015 if market == "US" else Y.EU_SPREAD
@@ -416,6 +465,11 @@ def day_sim(syms, market, v, a, z, fxs):
                     m = sum(hist[-20:]) / 20
                     fv[(ys, d0)] = b0 / m if m else 0
                 hist.append(b0)
+    # user rule 2 (Mon 28 Dec 2026) REGIME FILTER: averages pointing up (daily 20 > 50 and yesterday above 20),
+    # the hourly candle closes above the last 8 candles, and the move from today's open is bigger than the normal
+    # move at that time of day (average over the last 14 days)
+    flat, pos, avg14, ma50 = regime_prep(syms, dclose) if v.get("regime") else ({}, {}, {}, {})
+    cost_side = (0.0015 if market == "US" else Y.EU_SPREAD) + SLIP
     out, op = [], None
     for d in days:
         if d.weekday() >= 5:
@@ -466,6 +520,12 @@ def day_sim(syms, market, v, a, z, fxs):
                 stop = (hi + lo) / 2 if v["stop"] == "mid" else c * (1 - v["stop"])
                 if not (0.003 * c <= c - stop <= 0.03 * c):
                     continue
+                # user rule 1 COST FILTER: spread + commission (EUR 0 at T212) + slippage + buy tax, round trip,
+                # must be no more than 10% of the stop distance
+                if v.get("costcap") and (2 * cost_side + Y.code_tax(tk)) * c > v["costcap"] * (c - stop):
+                    continue
+                if v.get("regime") and not regime_ok(ys, s, d, bars, done, flat, pos, avg14, ma20, ma50):
+                    continue
                 rank = (c / hi - 1) if v.get("rank") == "fresh" else -(c / s.prev[d] - 1)
                 cands.append((rank, ys, tk, c, stop))
             if not cands:
@@ -474,6 +534,8 @@ def day_sim(syms, market, v, a, z, fxs):
             e = c * 1.0002
             op = {"ys": ys, "tk": tk, "e": e, "stop": stop, "tgt": e + v["tr"] * (e - stop), "qty": 1000 * fx / e,
                   "fx": fx, "held": 0, "tax": Y.code_tax(tk)}
+            if isinstance(v.get("_log"), list):          # for the coin-flip test: same times, same stop distance
+                v["_log"].append({"d": d, "t": t, "stop_frac": (c - stop) / c})
             n += 1
             s = syms[ys][1]
             after = [b for b in s.days[d] if (b[0] + dt.timedelta(hours=1)).time() > t]

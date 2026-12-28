@@ -62,8 +62,34 @@ def rsi2(C):
     return out
 
 
+def regime_ok(s, i):
+    """User rule 2 on daily candles (28 Dec 2026) - see new_lab.S.regime."""
+    C, O = s["C"], s["O"]
+    if i < 50:
+        return False
+    m20, m50 = sma(C, 20, i), sma(C, 50, i)
+    if not (m20 > m50 and C[i] > m20 and C[i] > max(C[i - 8:i])):
+        return False
+    return C[i] / O[i] - 1 > sum(abs(C[k] / O[k] - 1) for k in range(i - 14, i)) / 14
+
+
 def want_long(s, v, R):
-    """Per day i: True = hold long into tomorrow, False = be flat (signal at the close of day i)."""
+    """Per day i: True = hold long into tomorrow, False = be flat (signal at the close of day i).
+    With v["regime"], a NEW position may only start on a day that passes the user's regime filter."""
+    w = _want_long(s, v, R)
+    if not v.get("regime"):
+        return w
+    out, held = [False] * len(w), False
+    for i, x in enumerate(w):
+        if x and not held:
+            held = regime_ok(s, i)
+        elif not x:
+            held = False
+        out[i] = held
+    return out
+
+
+def _want_long(s, v, R):
     D, C, n = s["D"], s["C"], len(s["C"])
     w, pos, held, ent_i = [False] * n, False, 0, None
     f = v["fam"]
@@ -154,6 +180,8 @@ def run_rotation(S, v, cost):
                     continue
                 r = s["C"][i] / s["C"][i - v["lb"]] - 1
                 if r <= 0 or (v["filt"] == "ma200" and s["C"][i] <= sma(s["C"], 200, i)):
+                    continue
+                if v.get("regime") and k not in hold and not regime_ok(s, i):
                     continue
                 sc.append((r, k))
             pick = [k for _, k in sorted(sc, reverse=True)[:v["k"]]]
