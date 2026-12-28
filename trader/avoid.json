@@ -6,7 +6,8 @@
   "COIN",
   "CRCL",
   "CRWV",
-  "INTC"
+  "INTC",
+  "ORCL"
  ],
  "news": {
   "CBRS": [
@@ -61,6 +62,14 @@
      "earnings"
     ],
     "title": "Is It Better to Buy Intel Stock Before or After Its Next Earnings Report?"
+   }
+  ],
+  "ORCL": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target"
    }
   ]
  },
