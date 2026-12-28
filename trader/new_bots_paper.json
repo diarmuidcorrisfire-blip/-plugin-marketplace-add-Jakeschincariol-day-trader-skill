@@ -1,6 +1,6 @@
 {
  "start": "2026-12-28",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "bots": {
   "Bot S (US sector rotation)": {
    "rules": {
@@ -37,6 +37,11 @@
    "equity_eur": 1000,
    "days": 0,
    "buys_all_history": 1035
+  },
+  "Bot K (world fund, held)": {
+   "rules": "hold Xtrackers MSCI World (XDWD) from START",
+   "total_eur": 0.0,
+   "equity_eur": 1000.0
   }
  }
 }

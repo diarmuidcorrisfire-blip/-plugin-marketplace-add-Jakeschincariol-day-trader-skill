@@ -7,8 +7,7 @@
     "fam": "rot",
     "lb": 252,
     "k": 1,
-    "filt": "none",
-    "regime": true
+    "filt": "none"
    },
    "total_eur": 0,
    "closed_trades": 0,
@@ -22,8 +21,7 @@
     "d": 0.01,
     "hold": 20,
     "filt": "none",
-    "ins": "XDJP.DE",
-    "regime": true
+    "ins": "XDJP.DE"
    },
    "total_eur": 0,
    "closed_trades": 0,
@@ -36,8 +34,7 @@
     "fam": "absmom",
     "lb": 252,
     "filt": "none",
-    "ins": "4GLD.DE",
-    "regime": true
+    "ins": "4GLD.DE"
    },
    "total_eur": 0,
    "closed_trades": 0,
