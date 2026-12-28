@@ -405,6 +405,17 @@ def day_sim(syms, market, v, a, z, fxs):
         for i in range(20, len(ds)):
             ma20[(ys, ds[i])] = sum(m[x] for x in ds[i - 20:i]) / 20
     days = sorted({d for _, s in syms.values() for d in s.dates if a <= d <= z})
+    # optional round-6 filters (default off = original Bot A): first-hour volume vs its 20-day average
+    fv = {}
+    if v.get("vol"):
+        for ys, (_, s) in syms.items():
+            hist = []
+            for d0 in s.dates:
+                b0 = s.days[d0][0][5] or 0
+                if len(hist) >= 20:
+                    m = sum(hist[-20:]) / 20
+                    fv[(ys, d0)] = b0 / m if m else 0
+                hist.append(b0)
     out, op = [], None
     for d in days:
         if d.weekday() >= 5:
@@ -428,9 +439,20 @@ def day_sim(syms, market, v, a, z, fxs):
                 break
             if not (win[0] <= t <= win[1]) or t <= free:
                 continue
+            if v.get("breadth"):          # market tailwind: share of stocks above yesterday's close at this hour
+                upn = tot = 0
+                for _, (_, s2) in syms.items():
+                    if d in s2.days and d in s2.prev:
+                        dn = [b for b in s2.days[d] if (b[0] + dt.timedelta(hours=1)).time() <= t]
+                        if dn:
+                            tot += 1; upn += dn[-1][4] > s2.prev[d]
+                if tot and upn / tot < v["breadth"]:
+                    continue
             cands = []
             for ys, (tk, s) in syms.items():
                 if d not in s.days or d not in s.prev:
+                    continue
+                if v.get("vol") and fv.get((ys, d), 0) < v["vol"]:
                     continue
                 bars = s.days[d]
                 done = [b for b in bars if (b[0] + dt.timedelta(hours=1)).time() <= t]
@@ -444,7 +466,8 @@ def day_sim(syms, market, v, a, z, fxs):
                 stop = (hi + lo) / 2 if v["stop"] == "mid" else c * (1 - v["stop"])
                 if not (0.003 * c <= c - stop <= 0.03 * c):
                     continue
-                cands.append((-(c / s.prev[d] - 1), ys, tk, c, stop))
+                rank = (c / hi - 1) if v.get("rank") == "fresh" else -(c / s.prev[d] - 1)
+                cands.append((rank, ys, tk, c, stop))
             if not cands:
                 continue
             _, ys, tk, c, stop = sorted(cands)[0]

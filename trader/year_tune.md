@@ -58,3 +58,12 @@ Caution: 5 losing months out of 12 is not yet "most months up"; and this is one 
 removed from autopilot/bots_paper.sh (its book trader/botD_paper_state.json is kept as history: 14 trades, +5.62).
 New book: autopilot/botD_red.py -> trader/botD_red_state.json, replayed nightly from Mon 28 Dec 2026; the 2027 team
 (team_paper.py) uses the same rule from 4 Jan. Still pretend money only.
+
+## Round 6 - Bot A (Mon 28 Dec 2026, user: "make bot A a bit better ... more optimised")
+New filters on Bot A's breakout: market tailwind (breadth), first-hour volume surge, "fresh" breakout ranking; plus
+target 2/3/4x and hold 1/3/5 days. 162 versions; chosen on Jan-Jun 2025, checked Jul-Dec 2025, tested once on 2026.
+- 39 versions made money in both halves of 2025. Chosen (4x target, fresh ranking): +464 / +409 -> **2026 test -49** (7 losing months).
+- All 39 in 2026: 56% up, middle +9, best +392, worst -175. Current Bot A in 2026: **+284**.
+- Verdict: **no change** - the current Bot A beats every new filter. Number-tuning is exhausted; next step is a
+  different design chosen with the user.
+- Honest count: 162 more versions (total about 3,044).

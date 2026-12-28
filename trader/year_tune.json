@@ -1350,5 +1350,51 @@
    "2026-12": 129.37
   },
   "test_losing_months": 8
+ },
+ "Bot A (round 6: tailwind / volume / fresh)": {
+  "tried": 162,
+  "passed_both_halves": 39,
+  "current_bot_a_2025": {
+   "jan_jun": 414.68,
+   "jul_dec": 315.61
+  },
+  "chosen_fix": {
+   "trend": false,
+   "max_trades": 1,
+   "stop": "mid",
+   "early": true,
+   "tr": 4.0,
+   "hold": 3,
+   "breadth": null,
+   "vol": null,
+   "rank": "fresh"
+  },
+  "jan_jun_2025_eur": 464.22,
+  "check_jul_dec_2025_eur": 408.9,
+  "test_2026_eur": -48.8,
+  "test_2026_trades": 173,
+  "test_2026_won": 40,
+  "test_2026_months": {
+   "2026-01": 27.65,
+   "2026-02": -31.85,
+   "2026-03": 15.73,
+   "2026-04": -24.06,
+   "2026-05": 112.27,
+   "2026-06": -1.65,
+   "2026-07": -66.29,
+   "2026-08": 34.17,
+   "2026-09": -85.03,
+   "2026-10": -29.88,
+   "2026-11": 129.65,
+   "2026-12": -129.53
+  },
+  "test_losing_months": 7,
+  "all_passed_2026": {
+   "n": 39,
+   "share_up": 0.56,
+   "median": 9.21,
+   "best": 391.78,
+   "worst": -174.95
+  }
  }
 }

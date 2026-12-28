@@ -497,8 +497,50 @@ def tune_de5():
         T.save(name + " (round 5)", res)
 
 
+def tune_a6():
+    """Round 6 for Bot A (user, Mon 28 Dec 2026: "make bot A a bit better ... more optimised"). Three NEW filters on
+    top of Bot A's breakout: market tailwind (breadth), first-hour volume surge, and 'fresh' breakout ranking; plus
+    target / hold. Chosen on Jan-Jun 2025, must make money Jul-Dec 2025, then run ONCE on 2026."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/Berlin")
+    eu = {ys: (tk, Y.Sym(ys, tz)) for ys, tk in Y.load("autopilot/zerotax_universe.json", {}).items() if ys not in Y.NEVER}
+    fxs = Y.fx_series()
+    base = {"trend": False, "max_trades": 1, "stop": "mid", "early": True}
+    P = itertools.product
+    grid = [dict(base, tr=tr, hold=h, breadth=b, vol=vl, rank=r)
+            for tr, h, b, vl, r in P([2.0, 3.0, 4.0], [1, 3, 5], [None, 0.5, 0.6], [None, 1.5, 2.0], ["top", "fresh"])]
+    rows = []
+    for v in grid:
+        pn = T.day_sim(eu, "EU", v, dt.date(2025, 1, 1), dt.date(2025, 12, 31), fxs)
+        rows.append((sum(p for d, p in pn if d.month <= 6), sum(p for d, p in pn if d.month > 6), v,
+                     sum(p > 0 for d, p in pn), len(pn)))
+    rows.sort(key=lambda r: -r[0])
+    cur = next(r for r in rows if r[2]["tr"] == 3.0 and r[2]["hold"] == 3 and not r[2]["breadth"] and not r[2]["vol"] and r[2]["rank"] == "top")
+    passed = [r for r in rows if r[0] > 0 and r[1] > 0]
+    chosen = next((r for r in rows[:25] if r[0] > 0 and r[1] > 0), None)
+    res = {"tried": len(grid), "passed_both_halves": len(passed),
+           "current_bot_a_2025": {"jan_jun": round(cur[0], 2), "jul_dec": round(cur[1], 2)}}
+    tests = {}
+    for r in passed:           # 2026 for every version that passed both halves of 2025 (honesty, not for picking)
+        tests[json.dumps(r[2], sort_keys=True)] = round(sum(p for _, p in T.day_sim(eu, "EU", r[2], T.TEST0, T.TEST1, fxs)), 2)
+    if chosen:
+        test = T.day_sim(eu, "EU", chosen[2], T.TEST0, T.TEST1, fxs)
+        tm = {}
+        for d, p in test:
+            tm[d.strftime("%Y-%m")] = round(tm.get(d.strftime("%Y-%m"), 0) + p, 2)
+        t26 = list(tests.values())
+        res.update({"chosen_fix": chosen[2], "jan_jun_2025_eur": round(chosen[0], 2), "check_jul_dec_2025_eur": round(chosen[1], 2),
+                    "test_2026_eur": round(sum(p for _, p in test), 2), "test_2026_trades": len(test),
+                    "test_2026_won": sum(p > 0 for _, p in test), "test_2026_months": tm,
+                    "test_losing_months": sum(v < 0 for v in tm.values()),
+                    "all_passed_2026": {"n": len(t26), "share_up": round(sum(x > 0 for x in t26) / len(t26), 2),
+                                        "median": sorted(t26)[len(t26) // 2], "best": max(t26), "worst": min(t26)}})
+    print("Bot A round 6", json.dumps({k: v for k, v in res.items() if k != "test_2026_months"}, default=str), flush=True)
+    T.save("Bot A (round 6: tailwind / volume / fresh)", res)
+
+
 if __name__ == "__main__":
-    jobs = {"de5": tune_de5, "g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us, "ae": tune_ae, "bde": tune_bde}
+    jobs = {"a6": tune_a6, "de5": tune_de5, "g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us, "ae": tune_ae, "bde": tune_bde}
     for k in (sys.argv[1:] or list(jobs)):
         t0 = time.time()
         try:
