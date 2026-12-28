@@ -129,10 +129,8 @@
    "closed": "2026-12-24 11:25",
    "pnl_eur": 3.054,
    "r": 0.0
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-24",
    "ticker": "PHIAa_EQ",
@@ -150,8 +148,15 @@
     "sessions": 59,
     "avg_eur": 0.457
    },
-   "chg_pct": 0.33
+   "chg_pct": 0.33,
+   "source": "live",
+   "exit": 27.16,
+   "why": "target",
+   "closed": "2026-12-28 09:00",
+   "pnl_eur": 3.03,
+   "r": 0.0
   }
- },
+ ],
+ "open": {},
  "backfilled_through": null
 }
