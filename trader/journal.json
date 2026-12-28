@@ -474,6 +474,25 @@
    "cost_eur": 1000.0,
    "proceeds_eur": 994.92,
    "profit_after_fees_eur": -5.08
+  },
+  {
+   "date": "2026-12-28",
+   "time": "13:40 Dublin",
+   "account": "T212 CFD",
+   "instrument": "Hensoldt (HAG) CFD",
+   "side": "BUY",
+   "qty": 47.06,
+   "entry": 97.77,
+   "position_value_eur": 4596.35,
+   "margin_eur": 920.21,
+   "leverage": "~5x",
+   "plan": {
+    "stop": 95.4,
+    "target": 101.5,
+    "flat_by": "16:20 Dublin"
+   },
+   "source": "user's own trade from Claude's rule 1+2 screen (Hensoldt pick)",
+   "status": "open"
   }
  ]
 }
