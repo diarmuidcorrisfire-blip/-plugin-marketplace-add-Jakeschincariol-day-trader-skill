@@ -67,3 +67,17 @@ target 2/3/4x and hold 1/3/5 days. 162 versions; chosen on Jan-Jun 2025, checked
 - Verdict: **no change** - the current Bot A beats every new filter. Number-tuning is exhausted; next step is a
   different design chosen with the user.
 - Honest count: 162 more versions (total about 3,044).
+
+## Round 7 - Bot A for "most months up" (Mon 28 Dec 2026, user's answers)
+User's answers: goal most months up; German/Dutch stocks; hold up to 3 days; EUR 50/week loss limit; buy 11:00-12:00;
+trades/day - let the tests decide; fixed EUR 1,000 per trade; stop for the day after a loss.
+Chosen by MOST WINNING MONTHS in Jan-Jun 2025 (needs 4+/6 up), must make money Jul-Dec 2025, one run on 2026. EUR 50/week cap applied.
+
+| Version | Jan-Jun 2025 | Jul-Dec 2025 | 2026 test | 2026 months up |
+|---|---|---|---|---|
+| Current Bot A (3x target), with the EUR 50/week cap | +415 (4/6 up) | +330 (3/6) | +329 | 8/12 |
+| **Candidate: market tailwind + 2x target** (buy only when half the stocks are up that hour) | +304 (6/6 up) | +211 (3/6) | **+336** | **9/12** |
+
+- 11 of 162 versions passed; in 2026 only 45% of them made money (middle -26) - the evidence for a change is weak.
+- 1 vs 2 trades a day: no difference (the 11:00-12:00 window and up-to-3-day holds leave no room for a 2nd trade) -> keep 1.
+- Candidate only; the user decides whether Bot A switches.

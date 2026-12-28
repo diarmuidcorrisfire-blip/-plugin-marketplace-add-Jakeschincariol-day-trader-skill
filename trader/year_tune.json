@@ -1396,5 +1396,55 @@
    "best": 391.78,
    "worst": -174.95
   }
+ },
+ "Bot A (round 7: most months up, EUR 50/week cap)": {
+  "tried": 162,
+  "passed": 11,
+  "current_bot_a": {
+   "jan_jun_months_up": 4,
+   "jan_jun": 414.68,
+   "jul_dec_months_up": 3,
+   "jul_dec": 329.92,
+   "test_2026_eur": 329.24,
+   "test_2026_months_up": 8
+  },
+  "chosen_fix": {
+   "trend": false,
+   "max_trades": 1,
+   "stop": "mid",
+   "early": true,
+   "tr": 2.0,
+   "hold": 3,
+   "breadth": 0.5,
+   "vol": null,
+   "rank": "top"
+  },
+  "jan_jun_months_up": 6,
+  "jan_jun_2025_eur": 303.65,
+  "jul_dec_months_up": 3,
+  "check_jul_dec_2025_eur": 210.67,
+  "test_2026_eur": 335.7,
+  "test_2026_months_up": 9,
+  "test_2026_trades": 109,
+  "test_2026_months": {
+   "2026-01": 12.35,
+   "2026-02": 20.16,
+   "2026-03": 76.64,
+   "2026-04": -0.65,
+   "2026-05": 79.07,
+   "2026-06": 87.28,
+   "2026-07": 79.15,
+   "2026-08": 32.77,
+   "2026-09": -49.12,
+   "2026-10": -80.91,
+   "2026-11": 48.23,
+   "2026-12": 30.73
+  },
+  "all_passed_2026": {
+   "n": 11,
+   "share_up": 0.45,
+   "median_eur": -26.18,
+   "median_months_up": 5
+  }
  }
 }

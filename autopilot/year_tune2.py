@@ -539,8 +539,70 @@ def tune_a6():
     T.save("Bot A (round 6: tailwind / volume / fresh)", res)
 
 
+def tune_a7():
+    """Round 7 for Bot A (user, Mon 28 Dec 2026 answers: goal "most months up", German/Dutch stocks, hold up to 3 days,
+    EUR 50/week loss limit). Same 162 versions as round 6 (hold capped at 3 days), but CHOSEN by the most winning
+    months in Jan-Jun 2025 (ties: profit), must have 4+ of 6 months up AND make money in Jul-Dec 2025; one run on 2026.
+    The sim also applies the EUR 50/week loss limit (no new trades that week once closed losses reach EUR 50)."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/Berlin")
+    eu = {ys: (tk, Y.Sym(ys, tz)) for ys, tk in Y.load("autopilot/zerotax_universe.json", {}).items() if ys not in Y.NEVER}
+    fxs = Y.fx_series()
+    base = {"trend": False, "max_trades": 1, "stop": "mid", "early": True}
+    P = itertools.product
+    grid = [dict(base, tr=tr, hold=h, breadth=b, vol=vl, rank=r)
+            for tr, h, b, vl, r in P([2.0, 3.0, 4.0], [1, 2, 3], [None, 0.5, 0.6], [None, 1.5, 2.0], ["top", "fresh"])]
+
+    def capped(pn):            # EUR 50/week loss limit: after closed losses hit 50 in an ISO week, skip that week's later trades
+        out, wk = [], {}
+        for d, p in sorted(pn, key=lambda x: x[0]):
+            k = d.isocalendar()[:2]
+            if wk.get(k, 0) <= -50:
+                continue
+            out.append((d, p)); wk[k] = wk.get(k, 0) + p
+        return out
+
+    def months(pn, lo, hi):
+        m = {}
+        for d, p in pn:
+            if lo <= d.month <= hi:
+                m[d.month] = m.get(d.month, 0) + p
+        return sum(v > 0 for v in m.values()), sum(m.values())
+    rows = []
+    for v in grid:
+        pn = capped(T.day_sim(eu, "EU", v, dt.date(2025, 1, 1), dt.date(2025, 12, 31), fxs))
+        u1, e1 = months(pn, 1, 6)
+        u2, e2 = months(pn, 7, 12)
+        rows.append((u1, e1, u2, e2, v))
+    rows.sort(key=lambda r: (-r[0], -r[1]))
+    ok = [r for r in rows if r[0] >= 4 and r[1] > 0 and r[3] > 0]
+    cur = next(r for r in rows if r[4]["tr"] == 3.0 and r[4]["hold"] == 3 and not r[4]["breadth"] and not r[4]["vol"] and r[4]["rank"] == "top")
+
+    def test(v):
+        pn = capped(T.day_sim(eu, "EU", v, T.TEST0, T.TEST1, fxs))
+        tm = {}
+        for d, p in pn:
+            tm[d.strftime("%Y-%m")] = round(tm.get(d.strftime("%Y-%m"), 0) + p, 2)
+        return round(sum(tm.values()), 2), sum(x > 0 for x in tm.values()), tm, len(pn)
+    res = {"tried": len(grid), "passed": len(ok),
+           "current_bot_a": {"jan_jun_months_up": cur[0], "jan_jun": round(cur[1], 2), "jul_dec_months_up": cur[2],
+                             "jul_dec": round(cur[3], 2)}}
+    ct = test(cur[4]); res["current_bot_a"].update({"test_2026_eur": ct[0], "test_2026_months_up": ct[1]})
+    if ok:
+        c = ok[0]; t = test(c[4])
+        allt = [test(r[4])[:2] for r in ok]
+        res.update({"chosen_fix": c[4], "jan_jun_months_up": c[0], "jan_jun_2025_eur": round(c[1], 2),
+                    "jul_dec_months_up": c[2], "check_jul_dec_2025_eur": round(c[3], 2),
+                    "test_2026_eur": t[0], "test_2026_months_up": t[1], "test_2026_trades": t[3], "test_2026_months": t[2],
+                    "all_passed_2026": {"n": len(allt), "share_up": round(sum(x[0] > 0 for x in allt) / len(allt), 2),
+                                        "median_eur": sorted(x[0] for x in allt)[len(allt) // 2],
+                                        "median_months_up": sorted(x[1] for x in allt)[len(allt) // 2]}})
+    print("Bot A round 7", json.dumps({k: v for k, v in res.items() if k != "test_2026_months"}, default=str), flush=True)
+    T.save("Bot A (round 7: most months up, EUR 50/week cap)", res)
+
+
 if __name__ == "__main__":
-    jobs = {"a6": tune_a6, "de5": tune_de5, "g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us, "ae": tune_ae, "bde": tune_bde}
+    jobs = {"a7": tune_a7, "a6": tune_a6, "de5": tune_de5, "g": tune_g, "f": tune_f_trend, "i": tune_i, "j": tune_j, "day": tune_day_us, "ae": tune_ae, "bde": tune_bde}
     for k in (sys.argv[1:] or list(jobs)):
         t0 = time.time()
         try:
