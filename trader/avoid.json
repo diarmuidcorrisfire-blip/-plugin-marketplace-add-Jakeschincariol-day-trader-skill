@@ -5,6 +5,7 @@
   "CDNS",
   "COIN",
   "CRCL",
+  "CRWV",
   "INTC"
  ],
  "news": {
@@ -35,7 +36,7 @@
     "why": [
      "risk"
     ],
-    "title": "Coinbase hit by Christmas Day hack via deposit bug"
+    "title": "Coinbase hit by Christmas Day hack via deposit bug, shares fall overnight"
    }
   ],
   "CRCL": [
@@ -44,6 +45,14 @@
      "risk"
     ],
     "title": "Coinbase\u2019s Christmas Hack \u201cCould Be Costly.\u201d Circle Has 31% of USDC Riding on Coinbase"
+   }
+  ],
+  "CRWV": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target"
    }
   ],
   "INTC": [
