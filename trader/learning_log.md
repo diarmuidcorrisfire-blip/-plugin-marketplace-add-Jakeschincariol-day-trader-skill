@@ -2,6 +2,13 @@
 
 One entry per trading day, newest first.
 
+## Mon 28 Dec 2026
+
+🚫 **ZALd_EQ** keeps losing (1/3 wins, -8.93 €, Bot C, Bot D) - every bot skips it for 5 days.
+
+Active shared rules: 4 avoid, 1 favourites, 1 bad hours (6 total).
+Scoreboard (last 30 days, real + pretend): You +29.73 € (36/50); Bot C +24.29 € (10/10); Bot E +0.23 € (2/3); Bot D (old) -0.03 € (1/3); Bot B (old) -5.21 € (4/8); Bot B -6.07 € (3/6); Bot A -12.80 € (11/24); Bot D -18.00 € (8/19)
+
 ## Fri 25 Dec 2026
 
 No new lessons today - not enough evidence yet (rules need at least 3-6 trades).
@@ -133,3 +140,5 @@ _Reviewed Thu 17 Dec: the Bot A odds raise (0.64→0.66) was undone a third time
 > Review (Fri 18 Dec): Bot A's odds raise reverted again - same old 8/16, -2.72 EUR trades as earlier days, no new evidence. Zalando skip and Bot B's 0.68->0.70 kept.
 
 > Review (Mon 21 Dec): Bot A odds raise reverted again - same old 8/16, -2.72 EUR trades, Bot A made no trades today. Bot A stays at 0.64.
+
+> Review (Mon 28 Dec): Zalando skip renewed to 4 Jan on the same old 1/3, -8.93 EUR evidence - kept, since skipping a stock only lowers risk. No odds or size changes.
