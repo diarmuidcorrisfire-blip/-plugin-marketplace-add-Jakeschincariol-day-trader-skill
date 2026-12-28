@@ -105,5 +105,36 @@
    "note": "User Mon 21 Dec 2026 ~21:50 CET: 'when Deutsche Bank hits positive real money will be given' - when the 0 (break-even) alert fires, the push should also remind the user of this plan: they sell DBK themselves, and the money funds real-money bots (first EUR 1,000 to the best proven bot, Momentum by current results, after the user approves). Still place NO sell order on DBK - the user sells."
   },
   "user_open_orders": []
+ },
+ "alphabet_2026_12_28": {
+  "note": "User Mon 28 Dec 2026: 'a bot for every letter', proper titles, learn off each other. Line-up in autopilot/alphabet.py (TITLES); Bot G2 is now N, Swing is W, Momentum US is U, Lab team is L, the DAX overnight test is O, Asia bots P/Q, gold watch V, day bots T/X/Y, new Z Team Captain. K stays reserved for the girlfriend's bot. Old experiments retired: old paper.py, team-vs-solo.",
+  "titles": {
+   "A": "Breakout - German/Dutch stocks breaking their first-hour high, held up to 3 days",
+   "B": "Pullback - buys a dip back into an uptrend (watch)",
+   "C": "Bigger Win - breakout held up to 10 days for a 4x target",
+   "D": "Red-Day Leader - when most stocks are red, buys the strongest one",
+   "E": "Uptrend Dip - buys a 2% drop in an uptrend stock (watch)",
+   "F": "S&P Trend - S&P 500 fund: in on a 20-day high, out on a 10-day low",
+   "G": "Gold Calendar - gold held around the turn of each month",
+   "H": "Nasdaq + Gold - 50/50, rebalanced monthly",
+   "I": "Momentum Europe - top 10 European stocks of the past year",
+   "J": "Earnings Winners - buys a 5%+ results-day jump, holds 2 weeks",
+   "K": "Girlfriend's bot - reserved, designed in January",
+   "L": "Lab Team - the 6 night-lab strategies (gap-down recover, 7% drop ...)",
+   "M": "Market Rotation - the 3 strongest of 10 world markets, monthly",
+   "N": "Nasdaq Swing - Nasdaq CFD after a 2% day move (was G2)",
+   "O": "Overnight - DAX fund bought at the close, sold next morning",
+   "P": "Pacific - the strongest Asian fund each month",
+   "Q": "Japan Dip - Nikkei fund after a 1% down day, held 20 days",
+   "R": "Reversal - each Friday the 3 biggest 2-week fallers among strong US stocks",
+   "S": "Sectors - the 2 strongest US sectors each month",
+   "T": "Gap-and-Go - EU stock gapping up in an uptrend",
+   "U": "Momentum US - top 5 US stocks of the past year, monthly",
+   "V": "Gold Vault - gold while its 12-month trend is up (watch, failed 2026 test)",
+   "W": "Swing - EU dip-buy (RSI) above the 200-day average, up to 10 days",
+   "X": "Early Breakout - EU breakout in the first hours",
+   "Y": "Strong Close - EU stock closing near its high in an uptrend",
+   "Z": "Team Captain - backs the 3 bots in best form each week (learns from the others)"
+  }
  }
 }
