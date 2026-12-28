@@ -3,6 +3,7 @@
  "avoid": [
   "AVGO",
   "CBRS",
+  "COIN",
   "CRCL",
   "CRWV",
   "MRNA",
@@ -29,6 +30,14 @@
      "legal"
     ],
     "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech"
+   }
+  ],
+  "COIN": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Coinbase Is Down 57% in 2026 and Got Hacked on Christmas: Is It Time to Sell, or Load Up?"
    }
   ],
   "CRCL": [
