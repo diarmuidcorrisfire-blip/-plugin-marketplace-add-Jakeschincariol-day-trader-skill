@@ -3,6 +3,7 @@
  "avoid": [
   "AVGO",
   "CBRS",
+  "CEG",
   "COIN",
   "CRCL",
   "CRWV",
@@ -32,6 +33,14 @@
      "legal"
     ],
     "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech"
+   }
+  ],
+  "CEG": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Con Edison Stock Is Having Its Best Year Since 2014 While Constellation and NRG Sink"
    }
   ],
   "COIN": [
