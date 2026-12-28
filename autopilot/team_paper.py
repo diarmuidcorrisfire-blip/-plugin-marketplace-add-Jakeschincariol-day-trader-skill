@@ -36,7 +36,7 @@ from zoneinfo import ZoneInfo  # noqa: E402
 
 ROOT = Y.ROOT
 STATE = os.path.join(ROOT, "trader", "team_paper_state.json")
-START = dt.date(2027, 1, 4)
+START = dt.date(2026, 12, 28)   # user Mon 28 Dec 2026: 'have all bots go with a 1000 pretend euro starting from today' (was 4 Jan 2027)
 
 DAY_FIX = {"tr": 3.0, "hold": 3, "trend": False, "max_trades": 1, "stop": "mid", "early": True}
 D_FIX = {"tr": 3.0, "hold": 3, "trend": True, "max_trades": 1, "stop": 0.02, "early": True}
@@ -167,10 +167,10 @@ def run(start=START):
             base = hist[0]["equity_eur"] if hist else None
             eq = (b.get("last_mark") or {}).get("equity_eur") or b.get("equity_eur")
             res[name] = {"total_eur": round(eq - base, 2) if (base and eq) else 0.0, "from": f}
-    team = round(sum(v.get("total_eur", 0) for v in res.values()), 2)
+    team = round(sum(v.get("total_eur", 0) for v in res.values() if isinstance(v, dict)), 2)
     out = {"start": start.isoformat(), "updated": z.isoformat(), "team_total_eur": team, "bots": res}
     json.dump(out, open(STATE, "w"), indent=1)
-    print(json.dumps({"team_total_eur": team, **{k: v.get("total_eur") for k, v in res.items()}}))
+    print(json.dumps({"team_total_eur": team, **{k: (v.get("total_eur") if isinstance(v, dict) else v) for k, v in res.items()}}))
     return out
 
 

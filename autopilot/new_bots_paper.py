@@ -54,6 +54,13 @@ def main():
     spy = N.S("SPY")
     out["bots"]["Bot R (US weekly reversal)"] = {"rules": R_FIX, **book(*N.sim(U, spy.D, N.week_ends(spy.D),
                                                   N.stock_picks(U, R_FIX, spy), N.COST["us"], R_FIX["n"]))}
+    # Bot K "Long-term Builder" (user 28 Dec: "a guaranteed money making strat long term"): nothing is guaranteed;
+    # the closest is the whole world stock market held for years. EUR 1,000 bought at START's open, never sold.
+    w = N.S("XDWD.DE")
+    i0 = next((i for i, d in enumerate(w.D) if d >= START), None)
+    k = round(1000 * (w.C[-1] / (w.O[i0] * (1 + N.COST["eu_etf"])) - 1), 2) if i0 is not None else 0.0
+    out["bots"]["Bot K (world fund, held)"] = {"rules": "hold Xtrackers MSCI World (XDWD) from START", "total_eur": k,
+                                               "equity_eur": round(1000 + k, 2)}
     json.dump(out, open(os.path.join(N.ROOT, "trader", "new_bots_paper.json"), "w"), indent=1)
     print(json.dumps({k: v["total_eur"] for k, v in out["bots"].items()}))
 

@@ -22,7 +22,7 @@ import night_lab as L  # noqa: E402
 import night_tests as NT  # noqa: E402
 
 ROOT = Y.ROOT
-START = dt.date(2026, 12, 9)          # "last 2 weeks" from Wed 23 Dec 2026
+START = dt.date(2026, 12, 28)   # restarted Mon 28 Dec 2026 (user: all bots EUR 1,000 from today; was 9 Dec)          # "last 2 weeks" from Wed 23 Dec 2026
 NAMES = {"gapdown_fill": "Lab 1 Gap-down recover (EU)", "high52": "Lab 2 52-week high (EU)",
          "brk55": "Lab 3 55-day breakout (EU)", "down3+dip7": "Lab 4 Big drop after 3 down days (US)",
          "dip7": "Lab 5 7% one-day drop (US)", "down4": "Lab 6 4 down days in a row (US)"}

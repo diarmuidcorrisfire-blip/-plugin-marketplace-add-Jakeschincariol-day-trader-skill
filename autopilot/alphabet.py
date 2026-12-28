@@ -22,7 +22,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TR = os.path.join(ROOT, "trader")
 HIST = os.path.join(TR, "alphabet_history.json")
-Z_START = "2027-01-04"
+Z_START = "2026-12-28"   # user Mon 28 Dec 2026: every bot EUR 1,000 pretend from today
+# Bots with their own older books: their total on 28 Dec 2026 is the zero line, so every letter counts from today.
+BASE = {"U": 90.39, "I": 1.14, "O": 28.71}
 
 TITLES = {
     "A": "Breakout - German/Dutch stocks breaking their first-hour high, held up to 3 days",
@@ -35,7 +37,7 @@ TITLES = {
     "H": "Nasdaq + Gold - 50/50, rebalanced monthly",
     "I": "Momentum Europe - top 10 European stocks of the past year",
     "J": "Earnings Winners - buys a 5%+ results-day jump, holds 2 weeks",
-    "K": "Girlfriend's bot - reserved, designed in January",
+    "K": "Long-term Builder - the whole world stock market (MSCI World fund), bought and held; for the girlfriend's EUR 1,000",
     "L": "Lab Team - the 6 night-lab strategies (gap-down recover, 7% drop ...)",
     "M": "Market Rotation - the 3 strongest of 10 world markets, monthly",
     "N": "Nasdaq Swing - Nasdaq CFD after a 2% day move (was G2)",
@@ -85,7 +87,7 @@ def snapshot():
     if lab:
         out["L"] = lab.get("team_total_eur", 0.0)
     nb = (_j("new_bots_paper.json", {}) or {}).get("bots", {})
-    for k, name in (("M", "Bot M (market rotation)"), ("R", "Bot R (US weekly reversal)"), ("S", "Bot S (US sector rotation)")):
+    for k, name in (("K", "Bot K (world fund, held)"), ("M", "Bot M (market rotation)"), ("R", "Bot R (US weekly reversal)"), ("S", "Bot S (US sector rotation)")):
         if name in nb:
             out[k] = nb[name]["total_eur"]
     ga = (_j("gold_asia_paper.json", {}) or {}).get("bots", {})
@@ -95,7 +97,7 @@ def snapshot():
     o = _j("overnight_paper_state.json")
     if o:
         out["O"] = round(sum(n.get("cost_0.05pct", 0) for n in o["tracks"]["etf"]["nights"]), 2)
-    return {k: round(float(v or 0), 2) for k, v in out.items()}
+    return {k: round(float(v or 0) - BASE.get(k, 0), 2) for k, v in out.items()}
 
 
 def run(today=None):
@@ -121,7 +123,7 @@ def run(today=None):
     if dt.date.fromisoformat(today).weekday() == 4 and len(days) >= 5:
         base = days[max(0, len(days) - 21)]
         form = sorted(((snaps[today][k] - snaps[base].get(k, 0), k) for k in snaps[today]
-                       if k not in ("K", "Z", "V", "B", "E")), reverse=True)
+                       if k not in ("Z", "V", "B", "E")), reverse=True)
         z["picks"] = [k for f, k in form[:3] if f > 0]
         z["since"] = z["since"] or today
         z["last_pick"] = {"date": today, "form_eur": {k: round(f, 2) for f, k in form[:6]}}

@@ -119,7 +119,7 @@
    "H": "Nasdaq + Gold - 50/50, rebalanced monthly",
    "I": "Momentum Europe - top 10 European stocks of the past year",
    "J": "Earnings Winners - buys a 5%+ results-day jump, holds 2 weeks",
-   "K": "Girlfriend's bot - reserved, designed in January",
+   "K": "Long-term Builder - the whole world stock market (MSCI World fund), bought and held",
    "L": "Lab Team - the 6 night-lab strategies (gap-down recover, 7% drop ...)",
    "M": "Market Rotation - the 3 strongest of 10 world markets, monthly",
    "N": "Nasdaq Swing - Nasdaq CFD after a 2% day move (was G2)",
@@ -136,6 +136,7 @@
    "Y": "Strong Close - EU stock closing near its high in an uptrend",
    "Z": "Team Captain - backs the 3 bots in best form each week (learns from the others)"
   },
-  "trim": "User Mon 28 Dec 2026: 'Trim at 31 Dec review' - on 31 Dec propose keeping ~5-8 strongest bots (K and Z stay), retire the rest; user confirms before changes."
+  "trim": "User Mon 28 Dec 2026: 'Trim at 31 Dec review' - on 31 Dec propose keeping ~5-8 strongest bots (K and Z stay), retire the rest; user confirms before changes.",
+  "restart": "User Mon 28 Dec 2026: 'have all bots go with a 1000 pretend euro starting from today' - every letter counts from 28 Dec 2026 (team_paper and lab_team START moved; U/I/O zeroed via alphabet.BASE). K = Long-term Builder (world fund held) after the user asked for 'a guaranteed money making strat with 100% guarantee long term' - told them nothing is guaranteed. 10-year replay: trader/replay_az.md."
  }
 }
