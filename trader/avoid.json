@@ -1,177 +1,57 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "avoid": [
-  "ABT",
-  "ADI",
-  "AMAT",
-  "AXP",
-  "BSX",
-  "CRWD",
-  "DELL",
-  "HPE",
-  "IREN",
-  "LRCX",
-  "MDT",
-  "NKE",
-  "PLTR",
-  "RIVN",
-  "SMCI",
-  "SPCX",
-  "SPGI"
+  "CBRS",
+  "CDNS",
+  "COIN",
+  "CRCL",
+  "INTC"
  ],
  "news": {
-  "ABT": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "What Does Abbott Laboratories (ABT) Recall Mean After Its Centrifuge Fire Risk?"
-   }
-  ],
-  "ADI": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Analog Devices (ADI) Up 8.9% Since Last Earnings Report: Can It Continue?"
-   }
-  ],
-  "AMAT": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales"
-   }
-  ],
-  "AXP": [
+  "CBRS": [
    {
     "why": [
      "legal"
     ],
-    "title": "American Express Faces a Major Test Amid CEO Lawsuit"
+    "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech"
    }
   ],
-  "BSX": [
+  "CDNS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Cadence Design Systems (CDNS) Raised Revenue Guidance As Physical AI Gains Traction"
+   }
+  ],
+  "COIN": [
    {
     "why": [
      "risk"
     ],
-    "title": "Can Boston Scientific (BSX) Trade At A Discount After Recall News?"
-   }
-  ],
-  "CRWD": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "CrowdStrike (CRWD) Up 20.2% Since Last Earnings Report: Can It Continue?"
-   }
-  ],
-  "DELL": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Why Is Dell Technologies (DELL) Up 21.5% Since Last Earnings Report?"
-   }
-  ],
-  "HPE": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Hewlett Packard Enterprise (HPE) Up 20.8% Since Last Earnings Report: Can It Continue?"
-   }
-  ],
-  "IREN": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "An IREN Stock Plunge Is Taking Shares Near 52-Week Lows: How to Play IREN Here"
-   }
-  ],
-  "LRCX": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "How Far Can Lam Research Stock Crash In The Next 12 Months?"
+    "title": "Coinbase\u2019s Christmas Hack \u201cCould Be Costly.\u201d Circle Has 31% of USDC Riding on Coinbase"
    },
    {
     "why": [
-     "plunge"
+     "risk"
     ],
-    "title": "Lam Research Stock Sinks as $2.9 Billion China Risk Looms"
+    "title": "Coinbase hit by Christmas Day hack via deposit bug"
    }
   ],
-  "MDT": [
+  "CRCL": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Coinbase\u2019s Christmas Hack \u201cCould Be Costly.\u201d Circle Has 31% of USDC Riding on Coinbase"
+   }
+  ],
+  "INTC": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Why Is Medtronic (MDT) Down 2.8% Since Last Earnings Report?"
-   }
-  ],
-  "NKE": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "How Does Nike Stock Do In A Market Crash?"
-   }
-  ],
-  "PLTR": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial"
-   }
-  ],
-  "RIVN": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock."
-   },
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Rivian Needs About 25,200 Deliveries This Quarter to Hit Guidance. Should You Buy the Stock Before the Report?"
-   }
-  ],
-  "SMCI": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks"
-   }
-  ],
-  "SPCX": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Top Midday Stories: Singapore to Charge Firm in Nvidia Chip Probe; SpaceX Lifts Starlink Speed Cap in Ukraine"
-   }
-  ],
-  "SPGI": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "S&P Warns Nvidia Could Face Another Painful Downgrade"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "S&P Downgrades Nvidia Credit Rating as Jensen Huang Reveals Emergency Succession Plan"
+    "title": "Is It Better to Buy Intel Stock Before or After Its Next Earnings Report?"
    }
   ]
  },
