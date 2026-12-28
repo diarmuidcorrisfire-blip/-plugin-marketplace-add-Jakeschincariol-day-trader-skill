@@ -135,6 +135,7 @@
    "X": "Early Breakout - EU breakout in the first hours",
    "Y": "Strong Close - EU stock closing near its high in an uptrend",
    "Z": "Team Captain - backs the 3 bots in best form each week (learns from the others)"
-  }
+  },
+  "trim": "User Mon 28 Dec 2026: 'Trim at 31 Dec review' - on 31 Dec propose keeping ~5-8 strongest bots (K and Z stay), retire the rest; user confirms before changes."
  }
 }
