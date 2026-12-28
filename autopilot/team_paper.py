@@ -38,20 +38,20 @@ ROOT = Y.ROOT
 STATE = os.path.join(ROOT, "trader", "team_paper_state.json")
 START = dt.date(2026, 12, 28)   # user Mon 28 Dec 2026: 'have all bots go with a 1000 pretend euro starting from today' (was 4 Jan 2027)
 
-SIX = {"costcap": 0.10, "regime": True}   # the user's 6 rules (Mon 28 Dec 2026) - rules 1+2 on every entry; they win any conflict
+SIX = {"costcap": 0.10, "regime": True}   # user's rules 1+2 (28 Dec 2026). User: "if my new 6 makes it worse don't use, if it does do use" -> on only where the 2026 test improved: A, B, E (trader/rules6.md)
 DAY_FIX = {"tr": 3.0, "hold": 3, "trend": False, "max_trades": 1, "stop": "mid", "early": True, **SIX}
 D_FIX = {"tr": 3.0, "hold": 3, "trend": True, "max_trades": 1, "stop": 0.02, "early": True}
 SWING_FIX = {"rsi": 15, "exit": "ma5", "hold": 10, "stop": 0.08}
 G_FIX = {"rule": "turn_of_month", "before": 2, "after": 2}
 G2_FIX = {"drop": 0.02, "tgt": 0.05, "stop": 0.04, "maxd": 30}
 F_FIX = {"rule": "donchian", "n_in": 20, "n_out": 10}
-C_FIX = {"tr": 4.0, "hold": 10, "trend": True, "max_trades": 1, "stop": 0.03, "early": False, **SIX}   # round 3: 2026 test +563
+C_FIX = {"tr": 4.0, "hold": 10, "trend": True, "max_trades": 1, "stop": 0.03, "early": False}   # round 3: 2026 test +563 (rules 1+2 made it worse: off)
 B_FIX = {"sig": "pullback", "tr": 3.0, "stop": 0.03, "hold": 10, "early": False, **SIX}               # round 4 (2026 test -206): pretend watch
 # Overnight search Wed 23 Dec (4,320 versions, all EU stocks): 36 passed 2025, 8 finalists, these 3 won the 2026 test
 GAP_FIX = {"sig": "gap_go", "tr": 4.0, "stop": 0.05, "hold": 3, "trend": True, "early": True, "liq": 300}        # 2026 +340, 8/12 months up
 STRONG_FIX = {"sig": "strong_close", "tr": 4.0, "stop": 0.02, "hold": 10, "trend": True, "early": False, "liq": 300}  # 2026 +311
 EARLY_FIX = {"sig": "breakout", "tr": 1.5, "stop": 0.03, "hold": 10, "trend": False, "early": True, "liq": 300}  # 2026 +177
-D5_FIX = {"sig": "leader_red", "breadth": 0.3, "lead": 0.01, "tr": 3.0, "stop": 0.03, "hold": 10, "early": True, **SIX}  # round 5 (27 Dec): 2026 test +340; user "Fix it" 27 Dec
+D5_FIX = {"sig": "leader_red", "breadth": 0.3, "lead": 0.01, "tr": 3.0, "stop": 0.03, "hold": 10, "early": True}  # rules 1+2 made it worse (2026 +26 vs +340): off. round 5 (27 Dec): 2026 test +340; user "Fix it" 27 Dec
 E_FIX = {"sig": "dip", "dip": 0.02, "tr": 3.0, "stop": 0.05, "hold": 5, "early": False, **SIX}         # round 4 (2026 test -266): pretend watch
 
 

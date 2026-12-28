@@ -33,3 +33,10 @@ Not yet retested with rules 1-2: F, G, H, I, J, L, N, O, T, U, W, X, Y (other en
 Rules 1+2 are switched on in team_paper.py (A, B, C, D, E), botD_red.py, new_bots_paper.py (R, S, M, K) and
 gold_asia_paper.py (P, Q, V). Rule 6: trader/kill_switch.json limits for every letter, checked nightly by
 autopilot/alphabet.py; a stopped bot is frozen until the user puts its letter in "resume".
+
+## User's decision (Mon 28 Dec 2026): "if my new 6 makes it worse don't use, if it does do use"
+Judged on the clean 2026 test (current rules vs + rules 1-2):
+- **ON**: A (+284 -> +390), B (-200 -> +37), E (-266 -> 0, no trades).
+- **OFF** (worse): C (+384 -> -70), D (+340 -> +26), M (+67 -> +20), S (+118 -> -135), P (+146 -> +84), R (+521 -> +116),
+  Q (+278 -> +34), K (+459 -> +444). V tie (-222 vs -219) -> keeps its own rules.
+- Rules 3-6 (coin flip, sensitivity, out-of-sample, kill switch) stay on for every bot.

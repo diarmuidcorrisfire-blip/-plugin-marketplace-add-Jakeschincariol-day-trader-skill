@@ -18,9 +18,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gold_asia_lab as L  # noqa: E402
 
 START = dt.date(2026, 12, 28)
-BOTS = {"Bot Asia (rotation)": ({"fam": "rot", "lb": 252, "k": 1, "filt": "none", "regime": True}, "asia", 0.38),
-        "Bot Asia (Nikkei dip)": ({"fam": "dip", "d": 0.01, "hold": 20, "filt": "none", "ins": "XDJP.DE", "regime": True}, "asia", 0.38),
-        "Bot Gold (watch - failed 2026 test)": ({"fam": "absmom", "lb": 252, "filt": "none", "ins": "4GLD.DE", "regime": True}, "gold", 0.33)}
+BOTS = {"Bot Asia (rotation)": ({"fam": "rot", "lb": 252, "k": 1, "filt": "none"}, "asia", 0.38),
+        "Bot Asia (Nikkei dip)": ({"fam": "dip", "d": 0.01, "hold": 20, "filt": "none", "ins": "XDJP.DE"}, "asia", 0.38),
+        "Bot Gold (watch - failed 2026 test)": ({"fam": "absmom", "lb": 252, "filt": "none", "ins": "4GLD.DE"}, "gold", 0.33)}
 
 
 def main():
