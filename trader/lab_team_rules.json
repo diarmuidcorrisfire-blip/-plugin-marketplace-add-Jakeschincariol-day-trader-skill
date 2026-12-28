@@ -8,7 +8,9 @@
    "sig": "gapdown_fill",
    "slots": 3,
    "stop": 0.12,
-   "tr": 3
+   "tr": 3,
+   "regime": true,
+   "costcap": 0.1
   },
   "years": {
    "2017": 79.0,
@@ -21,7 +23,8 @@
    "2024": 192.6,
    "2025": 635.6,
    "2026": -78.2
-  }
+  },
+  "six_rules_note": "user rules 1+2 ON (28 Dec 2026): improved the 2026 test"
  },
  {
   "market": "eu",
@@ -32,7 +35,9 @@
    "sig": "high52",
    "slots": 1,
    "stop": "atr1.5",
-   "tr": 1
+   "tr": 1,
+   "regime": true,
+   "costcap": 0.1
   },
   "years": {
    "2017": 192.8,
@@ -45,7 +50,8 @@
    "2024": 438.5,
    "2025": -135.6,
    "2026": 132.2
-  }
+  },
+  "six_rules_note": "user rules 1+2 ON (28 Dec 2026): improved the 2026 test"
  },
  {
   "market": "eu",
@@ -69,7 +75,8 @@
    "2024": -184.7,
    "2025": 293.0,
    "2026": 1277.5
-  }
+  },
+  "six_rules_note": "user rules 1+2 OFF: made the 2026 test worse"
  },
  {
   "market": "us",
@@ -93,7 +100,8 @@
    "2024": -82.2,
    "2025": -1.2,
    "2026": 200.6
-  }
+  },
+  "six_rules_note": "user rules 1+2 OFF: made the 2026 test worse"
  },
  {
   "market": "us",
@@ -104,7 +112,9 @@
    "sig": "dip7",
    "slots": 1,
    "stop": 0,
-   "tr": 3
+   "tr": 3,
+   "regime": true,
+   "costcap": 0.1
   },
   "years": {
    "2017": 21.7,
@@ -117,7 +127,8 @@
    "2024": 320.9,
    "2025": 15.1,
    "2026": -176.3
-  }
+  },
+  "six_rules_note": "user rules 1+2 ON (28 Dec 2026): improved the 2026 test"
  },
  {
   "market": "us",
@@ -141,6 +152,7 @@
    "2024": 246.4,
    "2025": 236.7,
    "2026": 287.6
-  }
+  },
+  "six_rules_note": "user rules 1+2 OFF: made the 2026 test worse"
  }
 ]

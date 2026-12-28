@@ -39,9 +39,9 @@ def daily(sym, rng="1y"):
     q = res["indicators"]["quote"][0]
     adj = (res["indicators"].get("adjclose") or [{}])[0].get("adjclose") or q["close"]
     rows = []
-    for t, c, a, v in zip(res.get("timestamp") or [], q["close"], adj, q["volume"]):
+    for t, c, a, v, o in zip(res.get("timestamp") or [], q["close"], adj, q["volume"], q["open"]):
         if c and a:
-            rows.append((dt.datetime.fromtimestamp(t, CET).date(), a, c * (v or 0)))
+            rows.append((dt.datetime.fromtimestamp(t, CET).date(), a, c * (v or 0), o or c, c))
     return rows
 
 
@@ -69,8 +69,11 @@ def rebalance(book, today):
             data[s] = rows
     liq = sorted(data, key=lambda s: -sum(r[2] for r in data[s][-60:]) / 60)[:TOP_LIQ]
     score = sorted(((data[s][-22][1] / data[s][-253][1] - 1, s) for s in liq), reverse=True)
-    picks = [s for _, s in score[:HOLD_N]]
     old = {h["sym"] for h in book["holdings"]}
+    # user rule 2 (Mon 28 Dec 2026) ON for Bot I - it improved the 2026 test (+63 vs +9): a NEW stock may only be
+    # bought if its daily candle passes the regime filter; stocks already held may stay; empty slots stay in cash
+    import night_lab as NL
+    picks = [s for _, s in score if s in old or NL.regime_ok([r[3] for r in data[s]], [r[4] for r in data[s]], len(data[s]) - 1)][:HOLD_N]
     turnover = len(set(picks) - old) / HOLD_N
     book["equity_eur"] *= (1 - 2 * FEE * turnover)
     book["holdings"] = [{"sym": s, "t212": universe.get(s), "entry": data[s][-1][1], "weight": 1 / HOLD_N} for s in picks]
@@ -90,6 +93,7 @@ def mark(book):
         px = rows[-1][1] if rows else h.get("last", h["entry"])
         h["last"] = px
         val += h["weight"] * px / h["entry"]
+    val += max(0.0, 1 - sum(h["weight"] for h in book["holdings"]))   # empty slots are cash (regime filter)
     return book["equity_eur"] * val
 
 

@@ -213,6 +213,17 @@ def didx(ys):
     return c[ys]
 
 
+def regime_ok(O, C, i):
+    """User rule 2 on daily candles: averages up (20 > 50, close above the 20), close above the last 8 closes, and
+    today's move from the open bigger than its normal size (14-day average)."""
+    if i < 50:
+        return False
+    m20, m50 = sum(C[i - 19:i + 1]) / 20, sum(C[i - 49:i + 1]) / 50
+    if not (m20 > m50 and C[i] > m20 and C[i] > max(C[i - 8:i])):
+        return False
+    return C[i] / O[i] - 1 > sum(abs(C[k] / O[k] - 1) for k in range(i - 14, i)) / 14
+
+
 def sim(v, record=False):
     """One version over all 10 years -> list of (exit_date, eur)."""
     data, F, breadth, cands, dates, mk = G["data"], G["F"], G["breadth"], G["cands"], G["dates"], G["mk"]
@@ -269,11 +280,16 @@ def sim(v, record=False):
             if ys in held or not filt(F[(ys, i)], b_):
                 continue
             tk, D, O, H, L, C, V = data[ys]
+            if v.get("regime") and not regime_ok(O, C, i):       # user rule 2 (28 Dec 2026) on daily candles
+                continue
             e = C[i] * (1 + fee)
             if isinstance(v["stop"], str):                      # trader-exit's atr:K stop
                 st = e * (1 - float(v["stop"][3:]) * F[(ys, i)][22])
             else:
                 st = e * (1 - v["stop"]) if v["stop"] else None
+            tax = Y.code_tax(tk) if mk == "eu" else 0.0
+            if v.get("costcap") and st and (2 * (fee + 0.0005) + tax) * e > v["costcap"] * (e - st):   # user rule 1
+                continue
             tg = (e + v["tr"] * (e - st)) if (st and v["tr"]) else (e * (1 + 0.05 * v["tr"]) if v["tr"] else None)
             pos.append({"ys": ys, "i": i, "i0": i, "stop": st, "tgt": tg, "qty": size / e,
                         "tax": Y.code_tax(tk) if mk == "eu" else 0.0})

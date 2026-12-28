@@ -42,7 +42,7 @@ SIX = {"costcap": 0.10, "regime": True}   # user's rules 1+2 (28 Dec 2026). User
 DAY_FIX = {"tr": 3.0, "hold": 3, "trend": False, "max_trades": 1, "stop": "mid", "early": True, **SIX}
 D_FIX = {"tr": 3.0, "hold": 3, "trend": True, "max_trades": 1, "stop": 0.02, "early": True}
 SWING_FIX = {"rsi": 15, "exit": "ma5", "hold": 10, "stop": 0.08}
-G_FIX = {"rule": "turn_of_month", "before": 2, "after": 2}
+G_FIX = {"rule": "turn_of_month", "before": 2, "after": 2, "regime": True}   # user rule 2 ON: 2026 0 vs -60 (28 Dec 2026)
 G2_FIX = {"drop": 0.02, "tgt": 0.05, "stop": 0.04, "maxd": 30}
 F_FIX = {"rule": "donchian", "n_in": 20, "n_out": 10}
 C_FIX = {"tr": 4.0, "hold": 10, "trend": True, "max_trades": 1, "stop": 0.03, "early": False}   # round 3: 2026 test +563 (rules 1+2 made it worse: off)
@@ -67,17 +67,17 @@ def hourly_syms(universe, tzname):
     return out
 
 
-def swing(a, z):
+def swing(a, z, v=None):
     uni = Y.load("autopilot/eu_universe.json", {})
     data = {}
     for s, t in uni.items():
         r = T.d10(s)
         if len(r) > 260:
             c = [x[4] for x in r]
-            data[s] = {"d": [x[0] for x in r], "c": c, "ma200": T.sma(c, 200), "ma5": T.sma(c, 5),
+            data[s] = {"rows": r, "d": [x[0] for x in r], "c": c, "ma200": T.sma(c, 200), "ma5": T.sma(c, 5),
                        "rsi": T.rsi(c, 3), "tax": Y.code_tax(t), "pos": {x[0]: i for i, x in enumerate(r)}}
     days = sorted({d for v in data.values() for d in v["d"] if a <= d <= z})
-    v, openp, out = SWING_FIX, [], []
+    v, openp, out = (v or SWING_FIX), [], []
     for d in days:
         still = []
         for p in openp:
@@ -94,7 +94,8 @@ def swing(a, z):
         sig = sorted((x["rsi"][x["pos"][d]], s, x["c"][x["pos"][d]]) for s, x in data.items()
                      if d in x["pos"] and x["pos"][d] >= 200 and not any(p["s"] == s for p in openp)
                      and x["rsi"][x["pos"][d]] is not None and x["rsi"][x["pos"][d]] < v["rsi"]
-                     and x["c"][x["pos"][d]] > x["ma200"][x["pos"][d]])
+                     and x["c"][x["pos"][d]] > x["ma200"][x["pos"][d]]
+                     and (not v.get("regime") or T.day_regime(x["rows"], x["pos"][d])))
         for r, s, px in sig:
             if len(openp) >= 3:
                 break

@@ -81,6 +81,19 @@ def d10(sym):
     return [(dt.datetime.fromtimestamp(r[0], tz).date(),) + tuple(r[1:]) for r in Y.fetch(sym, "10y", "1d")]
 
 
+def day_regime(b, i):
+    """User rule 2 on daily rows (d, o, h, l, c, ...): averages point up (20-day > 50-day, close above the 20-day),
+    close above the last 8 closes, and today's move from the open beats its normal size (14-day average)."""
+    if i < 50:
+        return False
+    c = [r[4] for r in b[i - 50:i + 1]]
+    m20, m50 = sum(c[-20:]) / 20, sum(c[-50:]) / 50
+    if not (m20 > m50 and c[-1] > m20 and c[-1] > max(c[-9:-1])):
+        return False
+    norm = sum(abs(b[k][4] / b[k][1] - 1) for k in range(i - 14, i) if b[k][1]) / 14
+    return bool(b[i][1]) and b[i][4] / b[i][1] - 1 > norm
+
+
 def sma(x, n):
     out = [None] * len(x)
     s = 0.0
@@ -114,7 +127,7 @@ def rsi(x, n):
 FIN_L, FIN_S = 0.065, 0.01
 
 
-def cfd_trades(b, a, z, drop, tgt, stop, maxd, trend, both, spread):
+def cfd_trades(b, a, z, drop, tgt, stop, maxd, trend, both, spread, regime=False):
     c = [r[4] for r in b]
     ma = sma(c, 200)
     out, op = [], None
@@ -144,6 +157,8 @@ def cfd_trades(b, a, z, drop, tgt, stop, maxd, trend, both, spread):
             continue
         chg = cl / c[i - 1] - 1
         up = ma[i] and cl > ma[i]
+        if regime and not day_regime(b, i):      # user rule 2 as an entry rule
+            continue
         if chg <= -drop and (trend == "off" or up):
             op = {"s": "long", "e": cl, "d": d}
         elif both and chg >= drop and ma[i] and cl < ma[i]:

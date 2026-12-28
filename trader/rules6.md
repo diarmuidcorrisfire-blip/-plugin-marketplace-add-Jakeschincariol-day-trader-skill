@@ -40,3 +40,23 @@ Judged on the clean 2026 test (current rules vs + rules 1-2):
 - **OFF** (worse): C (+384 -> -70), D (+340 -> +26), M (+67 -> +20), S (+118 -> -135), P (+146 -> +84), R (+521 -> +116),
   Q (+278 -> +34), K (+459 -> +444). V tie (-222 vs -219) -> keeps its own rules.
 - Rules 3-6 (coin flip, sensitivity, out-of-sample, kill switch) stay on for every bot.
+
+## Overnight retest of the other bots (Mon 28 Dec 2026, user asleep: "keep the scanning going")
+Same test: current rules vs + rules 1-2 since 2017 (daily candles), judged on the clean 2026 year.
+
+| Bot | Current (since 2017 / 2026) | + rules 1-2 (since 2017 / 2026) | Decision |
+|---|---|---|---|
+| **O** Overnight DAX (live overnight book) | -1,584 / -143 | -94 / +12 | **ON** - only buys on strong days |
+| **I** Momentum Europe | +1,918 / +9 | +1,664 / +63 | **ON** (new stocks must pass; held ones stay) |
+| **J** Earnings Winners | +1,835 / -49 | +770 / -10 | **ON** - better 2026, but less over 10 years (flag) |
+| **G** Gold Calendar | +433 / -60 | +102 / 0 | **ON** - avoided 2026, but less over 10 years (flag) |
+| **L** Lab Team (per strategy) | gap-down -123/-30, 52wk-high +2,045/+10, 7% drop +494/-258 | +438/+155, +2,832/+354, 0/0 | **ON for those 3** |
+| L | 55-day breakout +6,124/+971, 3-down+dip +1,458/+196, 4-down +877/+270 | +2,373/+342, 0/0, 0/0 | OFF for those 3 |
+| **U** Momentum US | +7,832 / +412 | +2,775 / +150 | OFF |
+| **F** S&P Trend | +416 / +7 | +133 / -25 | OFF |
+| **N** Nasdaq Swing | +1,042 / +16 | +73 / 0 | OFF |
+| **W** Swing | +233 / +190 | 0 / 0 | OFF (rule 2 blocks every dip) |
+| **H** Nasdaq + Gold | fixed 50/50 monthly rebalance - no entry signal | n/a | stays as is |
+L total with the per-strategy choice, 2026: about +324 (all off +193, all on +142).
+Rule 1 (cost filter) changed nothing for daily bots with wide stops (N 4%, W 8%, L 12%): costs are far below 10% of those.
+T, X, Y (hourly, ~900 EU stocks): retest running.

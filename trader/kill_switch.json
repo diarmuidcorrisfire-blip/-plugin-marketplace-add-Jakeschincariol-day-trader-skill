@@ -86,24 +86,24 @@
    "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
   },
   "O": {
-   "worst_tested_drop_eur": 131.9,
-   "limit_eur": 197.85,
-   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+   "worst_tested_drop_eur": 122.09,
+   "limit_eur": 183.13,
+   "source": "overnight with rule 2, 2017-26"
   },
   "U": {
-   "worst_tested_drop_eur": 371.0,
-   "limit_eur": 556.5,
-   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+   "worst_tested_drop_eur": 1396.69,
+   "limit_eur": 2095.03,
+   "source": "US momentum (own rules), 2018-26 replay"
   },
   "I": {
-   "worst_tested_drop_eur": 233.0,
-   "limit_eur": 349.5,
-   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+   "worst_tested_drop_eur": 688.23,
+   "limit_eur": 1032.35,
+   "source": "EU momentum with rule 2, 2018-26"
   },
   "J": {
-   "worst_tested_drop_eur": 127.0,
-   "limit_eur": 190.5,
-   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+   "worst_tested_drop_eur": 160.14,
+   "limit_eur": 240.21,
+   "source": "earnings with rule 2, 2017-26"
   },
   "T": {
    "worst_tested_drop_eur": 100.0,

@@ -88,7 +88,7 @@ def trend_trades(b, a, z, v, cost_side, fin_long=0.0):
                 out.append((d[i], 1000 * (c[i] / op["e"] - 1 - 2 * cost_side - fin_long * days / 365)))
                 op = None
             continue
-        if d[i] >= a and sig_in and d[i] < z:
+        if d[i] >= a and sig_in and d[i] < z and (not v.get("regime") or T.day_regime(b, i)):
             op = {"e": c[i], "d": d[i], "peak": c[i]}
     return out
 

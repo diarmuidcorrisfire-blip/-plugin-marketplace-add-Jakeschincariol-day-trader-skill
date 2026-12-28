@@ -102,6 +102,21 @@ def stats(b):
     return out
 
 
+def regime_today(px):
+    """User rule 2 (Mon 28 Dec 2026), switched on for Bot O because it improved the test (2017-26: -94 vs -1,584;
+    2026: +12 vs -143): buy tonight only if the DAX fund's daily candle passes the regime filter, using the 17:25 price
+    as today's close."""
+    import year_tune as YT
+    r = chart(ETF, "6mo", "1d")
+    q = r["indicators"]["quote"][0]
+    rows = [(dt.datetime.fromtimestamp(t, CET).date(), o, h, l, c) for t, o, h, l, c in
+            zip(r["timestamp"], q["open"], q["high"], q["low"], q["close"]) if o and c]
+    today = dt.datetime.now(CET).date()
+    if rows and rows[-1][0] == today:
+        rows[-1] = rows[-1][:4] + (px,)
+    return bool(rows) and rows[-1][0] == today and YT.day_regime(rows, len(rows) - 1)
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "stats"
     b = load()
@@ -113,8 +128,15 @@ def main():
             print("BOT F market closed today - no buy")
         else:
             if not T["etf"]["open"]:
-                T["etf"]["open"] = {"ticker": ETF, "date": now.date().isoformat(), "price": px}
-                print(f"BOT F BOUGHT (etf) {ETF} at {px}")
+                try:
+                    ok = regime_today(px)
+                except Exception as ex:  # noqa: BLE001
+                    ok = False; print("regime check failed:", str(ex)[:80])
+                if ok:
+                    T["etf"]["open"] = {"ticker": ETF, "date": now.date().isoformat(), "price": px}
+                    print(f"BOT O BOUGHT (etf) {ETF} at {px} (regime filter passed)")
+                else:
+                    print("BOT O etf: regime filter says no tonight (user rule 2) - stays in cash")
             if not T["pick"]["open"]:
                 p = best_pick()
                 if p:

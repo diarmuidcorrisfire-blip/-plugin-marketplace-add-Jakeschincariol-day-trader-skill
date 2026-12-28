@@ -71,6 +71,15 @@ def sim(syms, up, top, v, a, z):
     fee = Y.EU_SPREAD
     days = sorted({d for _, s in syms.values() for d in s.dates if a <= d <= z})
     w0, w1 = dt.time(11, 0), (dt.time(13, 0) if v["early"] else dt.time(16, 0))
+    rg = None
+    if v.get("regime"):                      # user rule 2 (28 Dec 2026)
+        dclose = {ys: {d: s.days[d][-1][4] for d in s.dates} for ys, (_, s) in syms.items()}
+        ma20 = {}
+        for ys, m in dclose.items():
+            ds = sorted(m)
+            for i in range(20, len(ds)):
+                ma20[(ys, ds[i])] = sum(m[x] for x in ds[i - 20:i]) / 20
+        rg = T.regime_prep(syms, dclose) + (ma20,)
     out, op = [], None
     for d in days:
         if d.weekday() >= 5:
@@ -115,6 +124,10 @@ def sim(syms, up, top, v, a, z):
                     ok, r = (bars[0][1] >= pc * 1.02 and c > hi), -(bars[0][1] / pc)
                 else:                                    # "strong_close": up >= 2% on the day, at the day's high so far
                     ok, r = (c >= pc * 1.02 and c >= max(b[2] for b in done) * 0.998), -(c / pc - 1)
+                if ok and v.get("costcap") and not T.cost_ok(c, c * 1.0002 * (1 - v["stop"]), tk, "EU", v["costcap"]):
+                    ok = False
+                if ok and rg and not T.regime_ok(ys, s, d, bars, done, rg[0], rg[1], rg[2], rg[4], rg[3]):
+                    ok = False
                 if ok:
                     cands.append((r, ys, tk, c))
             if not cands:

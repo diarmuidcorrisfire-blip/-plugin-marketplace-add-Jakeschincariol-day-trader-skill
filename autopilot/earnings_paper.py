@@ -45,6 +45,26 @@ def daily(sym, rng="1mo"):
     return [(dt.datetime.fromtimestamp(t, NY).date(), a) for t, c, a in zip(res.get("timestamp") or [], q["close"], adj) if c and a]
 
 
+def regime_ok(sym, today):
+    """User rule 2 (Mon 28 Dec 2026) ON for Bot J - it improved the 2026 test (-10 vs -49): buy a results-day jump only
+    if the stock's daily candle passes the regime filter (averages up, close above the last 8 closes, a bigger move
+    than normal from the open)."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=6mo&interval=1d"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=25) as r:
+            res = json.load(r)["chart"]["result"][0]
+    except Exception:
+        return False
+    q = res["indicators"]["quote"][0]
+    rows = [(dt.datetime.fromtimestamp(t, NY).date(), o, h, l, c) for t, o, h, l, c in
+            zip(res.get("timestamp") or [], q["open"], q["high"], q["low"], q["close"]) if o and c]
+    if not rows or rows[-1][0] != today:
+        return False
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import year_tune as YT
+    return YT.day_regime(rows, len(rows) - 1)
+
+
 def reaction_day(acc):
     t = dt.datetime.fromisoformat(acc.replace("Z", "+00:00")).astimezone(NY)
     return t.date() + (dt.timedelta(1) if t.hour >= 16 else dt.timedelta(0))
@@ -114,7 +134,7 @@ def run():
         rows = daily(s)
         if rows and len(rows) >= 2 and rows[-1][0] == today:
             jump = rows[-1][1] / rows[-2][1] - 1
-            if jump >= JUMP:
+            if jump >= JUMP and regime_ok(s, today):
                 signals.append((jump, s, rows[-1][1]))
     signals.sort(reverse=True)
     for jump, s, px in signals:

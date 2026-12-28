@@ -181,6 +181,8 @@ def stock_picks(U, v, spy):
                 out.append((s.ret(i, v["lb"]), k))
             elif f == "qmom":
                 out.append((s.vol(i, 120), s.ret(i, 252, 21), k))
+            elif f == "mom":                       # plain 12-1 momentum (Bots U and I)
+                out.append((-s.ret(i, 252, 21), k))
         if f == "qmom":
             out.sort()
             calm = out[:int(len(out) * v["calm"])]
