@@ -85,7 +85,12 @@
    ]
   },
   "pick": {
-   "open": null,
+   "open": {
+    "ticker": "CON.DE",
+    "date": "2026-12-28",
+    "price": 78.48,
+    "avg60_overnight_pct": 0.258
+   },
    "nights": [
     {
      "ticker": "HEI.DE",
