@@ -106,19 +106,19 @@
    "source": "earnings with rule 2, 2017-26"
   },
   "T": {
-   "worst_tested_drop_eur": 100.0,
-   "limit_eur": 150.0,
-   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+   "worst_tested_drop_eur": 444.84,
+   "limit_eur": 667.26,
+   "source": "hourly retest Dec 2024-Dec 2026 (version that runs live)"
   },
   "X": {
-   "worst_tested_drop_eur": 100.0,
-   "limit_eur": 150.0,
-   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+   "worst_tested_drop_eur": 351.56,
+   "limit_eur": 527.34,
+   "source": "hourly retest Dec 2024-Dec 2026 (version that runs live)"
   },
   "Y": {
-   "worst_tested_drop_eur": 100.0,
-   "limit_eur": 150.0,
-   "source": "yearly replay (current rules) - rough, a true drop inside a year can be bigger"
+   "worst_tested_drop_eur": 155.69,
+   "limit_eur": 233.53,
+   "source": "hourly retest Dec 2024-Dec 2026 (version that runs live)"
   },
   "Z": {
    "worst_tested_drop_eur": 207.9,

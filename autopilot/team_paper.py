@@ -49,8 +49,8 @@ C_FIX = {"tr": 4.0, "hold": 10, "trend": True, "max_trades": 1, "stop": 0.03, "e
 B_FIX = {"sig": "pullback", "tr": 3.0, "stop": 0.03, "hold": 10, "early": False, **SIX}               # round 4 (2026 test -206): pretend watch
 # Overnight search Wed 23 Dec (4,320 versions, all EU stocks): 36 passed 2025, 8 finalists, these 3 won the 2026 test
 GAP_FIX = {"sig": "gap_go", "tr": 4.0, "stop": 0.05, "hold": 3, "trend": True, "early": True, "liq": 300}        # 2026 +340, 8/12 months up
-STRONG_FIX = {"sig": "strong_close", "tr": 4.0, "stop": 0.02, "hold": 10, "trend": True, "early": False, "liq": 300}  # 2026 +311
-EARLY_FIX = {"sig": "breakout", "tr": 1.5, "stop": 0.03, "hold": 10, "trend": False, "early": True, "liq": 300}  # 2026 +177
+STRONG_FIX = {"sig": "strong_close", "tr": 4.0, "stop": 0.02, "hold": 10, "trend": True, "early": False, "liq": 300, **SIX}  # rules 1+2 ON (28 Dec: 2026 +348 vs -257) |  # 2026 +311
+EARLY_FIX = {"sig": "breakout", "tr": 1.5, "stop": 0.03, "hold": 10, "trend": False, "early": True, "liq": 300, **SIX}  # rules 1+2 ON (28 Dec: 2026 +275 vs +189) |  # 2026 +177
 D5_FIX = {"sig": "leader_red", "breadth": 0.3, "lead": 0.01, "tr": 3.0, "stop": 0.03, "hold": 10, "early": True}  # rules 1+2 made it worse (2026 +26 vs +340): off. round 5 (27 Dec): 2026 test +340; user "Fix it" 27 Dec
 E_FIX = {"sig": "dip", "dip": 0.02, "tr": 3.0, "stop": 0.05, "hold": 5, "early": False, **SIX}         # round 4 (2026 test -266): pretend watch
 

@@ -60,3 +60,15 @@ Same test: current rules vs + rules 1-2 since 2017 (daily candles), judged on th
 L total with the per-strategy choice, 2026: about +324 (all off +193, all on +142).
 Rule 1 (cost filter) changed nothing for daily bots with wide stops (N 4%, W 8%, L 12%): costs are far below 10% of those.
 T, X, Y (hourly, ~900 EU stocks): retest running.
+
+### T, X, Y (hourly, 804 EU stocks, Dec 2024 - Dec 2026)
+| Bot | Current (total / 2026) | + rules 1-2 (total / 2026) | Decision |
+|---|---|---|---|
+| **Y** Strong Close | +417 / -257 | +717 / +348 | **ON** |
+| **X** Early Breakout | +516 / +189 | +498 / +275 | **ON** |
+| **T** Gap-and-Go | +1,165 / +491 | +589 / +81 | OFF |
+
+## Final line-up of rules 1+2 (rules 3-6 on for everyone)
+**ON (12):** A, B, E, G, I, J, O, X, Y and L's gap-down / 52-week-high / 7%-drop strategies.
+**OFF (13):** C, D, F, K, M, N, P, Q, R, S, T, U, V, W (+ L's other 3 strategies); H has no entry signal.
+Flags for the user: G and J are better in 2026 with the rules but made less over 10 years.
