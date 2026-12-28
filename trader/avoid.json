@@ -2,7 +2,6 @@
  "date": "2026-12-28",
  "avoid": [
   "CBRS",
-  "CDNS",
   "COIN",
   "CRCL",
   "CRWV",
@@ -16,14 +15,6 @@
      "legal"
     ],
     "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech"
-   }
-  ],
-  "CDNS": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Cadence Design Systems (CDNS) Raised Revenue Guidance As Physical AI Gains Traction"
    }
   ],
   "COIN": [
