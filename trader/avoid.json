@@ -1,28 +1,34 @@
 {
  "date": "2026-12-28",
  "avoid": [
+  "AVGO",
   "CBRS",
-  "COIN",
   "CRCL",
   "CRWV",
-  "INTC",
+  "MRNA",
   "ORCL"
  ],
  "news": {
+  "AVGO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance"
+   }
+  ],
   "CBRS": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Cerebras Sinks 9% as OpenAI\u2019s Reported $13.5 Billion Cash Burn and Chip Export Bill Hit AI Stocks"
+   },
    {
     "why": [
      "legal"
     ],
     "title": "Cerebras Lawsuit Highlights a $36 Billion AI Accounting Risk for Big Tech"
-   }
-  ],
-  "COIN": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Coinbase\u2019s Christmas Hack \u201cCould Be Costly.\u201d Circle Has 31% of USDC Riding on Coinbase"
    }
   ],
   "CRCL": [
@@ -47,12 +53,12 @@
     "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target"
    }
   ],
-  "INTC": [
+  "MRNA": [
    {
     "why": [
      "earnings"
     ],
-    "title": "Is It Better to Buy Intel Stock Before or After Its Next Earnings Report?"
+    "title": "Moderna, Recordati Post Positive Results for Rare Metabolic Disorder"
    }
   ],
   "ORCL": [
