@@ -6,8 +6,10 @@
   "COIN",
   "CRCL",
   "CRWV",
+  "KO",
   "MRNA",
-  "ORCL"
+  "ORCL",
+  "PEP"
  ],
  "news": {
   "AVGO": [
@@ -62,6 +64,14 @@
     "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target"
    }
   ],
+  "KO": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears"
+   }
+  ],
   "MRNA": [
    {
     "why": [
@@ -76,6 +86,14 @@
      "plunge"
     ],
     "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target"
+   }
+  ],
+  "PEP": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears"
    }
   ]
  },
