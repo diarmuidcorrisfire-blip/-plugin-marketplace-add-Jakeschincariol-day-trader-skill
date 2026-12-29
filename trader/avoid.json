@@ -1,26 +1,16 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "avoid": [
-  "AVGO",
   "CBRS",
   "CEG",
-  "COIN",
-  "CRCL",
   "CRWV",
   "KO",
+  "LLY",
   "MRNA",
   "ORCL",
   "PEP"
  ],
  "news": {
-  "AVGO": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance"
-   }
-  ],
   "CBRS": [
    {
     "why": [
@@ -43,22 +33,6 @@
     "title": "Con Edison Stock Is Having Its Best Year Since 2014 While Constellation and NRG Sink"
    }
   ],
-  "COIN": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Coinbase Is Down 57% in 2026 and Got Hacked on Christmas: Is It Time to Sell, or Load Up?"
-   }
-  ],
-  "CRCL": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Coinbase\u2019s Christmas Hack \u201cCould Be Costly.\u201d Circle Has 31% of USDC Riding on Coinbase"
-   }
-  ],
   "CRWV": [
    {
     "why": [
@@ -79,6 +53,14 @@
      "downgrade"
     ],
     "title": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears"
+   }
+  ],
+  "LLY": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance"
    }
   ],
   "MRNA": [
