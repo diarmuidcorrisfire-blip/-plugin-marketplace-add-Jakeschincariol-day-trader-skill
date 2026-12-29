@@ -5,10 +5,12 @@
   "CBRS",
   "CEG",
   "COIN",
+  "DHR",
   "KO",
   "LLY",
   "MRNA",
   "MS",
+  "NOW",
   "PEP",
   "TSLA"
  ],
@@ -45,6 +47,14 @@
     "title": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I\u2019m Buying"
    }
   ],
+  "DHR": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Does Danaher (DHR) Look Reasonable After Raised Guidance And Cash Flow?"
+   }
+  ],
   "KO": [
    {
     "why": [
@@ -77,6 +87,14 @@
     "title": "How Hard Would A Crash Hit Morgan Stanley Stock?"
    }
   ],
+  "NOW": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims"
+   }
+  ],
   "PEP": [
    {
     "why": [
@@ -100,10 +118,9 @@
   "TSLA": [
    {
     "why": [
-     "legal",
-     "risk"
+     "legal"
     ],
-    "title": "Tesla faces possible US recall as door probe reaches five models"
+    "title": "Tesla Door-Handle Probe Grows to 3.7 Million Vehicles From 174,000"
    }
   ]
  },
