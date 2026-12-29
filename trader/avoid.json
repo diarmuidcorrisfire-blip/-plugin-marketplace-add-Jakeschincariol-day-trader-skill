@@ -7,8 +7,8 @@
   "KO",
   "LLY",
   "MRNA",
-  "ORCL",
-  "PEP"
+  "PEP",
+  "TSLA"
  ],
  "news": {
   "CBRS": [
@@ -65,20 +65,20 @@
     "title": "Moderna, Recordati Post Positive Results for Rare Metabolic Disorder"
    }
   ],
-  "ORCL": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target"
-   }
-  ],
   "PEP": [
    {
     "why": [
      "downgrade"
     ],
     "title": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions"
    }
   ]
  },

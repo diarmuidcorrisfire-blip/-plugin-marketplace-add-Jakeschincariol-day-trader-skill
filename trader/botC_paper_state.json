@@ -209,6 +209,27 @@
    "r": 0.0
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-29",
+   "ticker": "HNR1d_EQ",
+   "yahoo": "HNR1.DE",
+   "opened": "2026-12-29 11:26",
+   "entry": 301.86036,
+   "stop": 0.0,
+   "target": 302.8,
+   "qty": 3.21,
+   "fx": 1.0679197311401367,
+   "replay": {
+    "target": 302.76,
+    "p_target": 0.609,
+    "p_stop": 0.389,
+    "sessions": 59,
+    "avg_eur": 0.61
+   },
+   "chg_pct": 0.07
+  }
+ },
  "backfilled_through": null
 }
