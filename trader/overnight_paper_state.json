@@ -85,12 +85,7 @@
    ]
   },
   "pick": {
-   "open": {
-    "ticker": "CON.DE",
-    "date": "2026-12-28",
-    "price": 78.48,
-    "avg60_overnight_pct": 0.258
-   },
+   "open": null,
    "nights": [
     {
      "ticker": "HEI.DE",
@@ -161,6 +156,16 @@
      "move_pct": 0.204,
      "no_cost": 2.04,
      "net": 1.04
+    },
+    {
+     "ticker": "CON.DE",
+     "bought": "2026-12-28",
+     "sold": "2026-12-29",
+     "entry": 78.48,
+     "exit": 78.37999725341797,
+     "move_pct": -0.127,
+     "no_cost": -1.27,
+     "net": -2.27
     }
    ]
   }
