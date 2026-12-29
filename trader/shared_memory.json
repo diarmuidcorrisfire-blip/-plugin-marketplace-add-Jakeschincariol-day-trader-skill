@@ -45,7 +45,7 @@
    ]
   }
  },
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "scoreboard_30d": [
   {
    "bot": "You",
@@ -55,9 +55,9 @@
   },
   {
    "bot": "Bot C",
-   "trades": 10,
-   "wins": 10,
-   "net_eur": 24.29
+   "trades": 11,
+   "wins": 11,
+   "net_eur": 27.34
   },
   {
    "bot": "Bot E",
