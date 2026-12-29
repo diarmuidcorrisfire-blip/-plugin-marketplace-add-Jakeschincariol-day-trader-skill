@@ -3,10 +3,11 @@
  "avoid": [
   "CBRS",
   "CEG",
-  "CRWV",
+  "COIN",
   "KO",
   "LLY",
   "MRNA",
+  "MS",
   "PEP",
   "TSLA"
  ],
@@ -27,12 +28,12 @@
     "title": "Con Edison Stock Is Having Its Best Year Since 2014 While Constellation and NRG Sink"
    }
   ],
-  "CRWV": [
+  "COIN": [
    {
     "why": [
-     "earnings"
+     "downgrade"
     ],
-    "title": "Nebius and CoreWeave Fall 4% as OpenAI Reportedly Misses Its Internal Fourth-Quarter Target and Burns Billions in Cash"
+    "title": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I\u2019m Buying"
    }
   ],
   "KO": [
@@ -57,6 +58,14 @@
      "earnings"
     ],
     "title": "Moderna, Recordati Post Positive Results for Rare Metabolic Disorder"
+   }
+  ],
+  "MS": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "How Hard Would A Crash Hit Morgan Stanley Stock?"
    }
   ],
   "PEP": [
@@ -92,12 +101,6 @@
      "legal"
     ],
     "title": "Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles"
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions"
    }
   ]
  },

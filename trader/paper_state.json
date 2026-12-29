@@ -1455,10 +1455,8 @@
    "closed": "2026-12-28 16:58",
    "pnl_eur": 0.116,
    "r": 0.21
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-29",
    "ticker": "DB1d_EQ",
@@ -1476,8 +1474,15 @@
     "sessions": 59,
     "avg_eur": 0.185
    },
-   "chg_pct": 0.18
+   "chg_pct": 0.18,
+   "source": "live",
+   "exit": 327.4,
+   "why": "close",
+   "closed": "2026-12-29 16:59",
+   "pnl_eur": -0.098,
+   "r": -0.23
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
