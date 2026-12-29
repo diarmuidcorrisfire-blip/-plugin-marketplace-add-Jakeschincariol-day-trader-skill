@@ -1,6 +1,7 @@
 {
  "date": "2026-12-29",
  "avoid": [
+  "ABT",
   "CBRS",
   "CEG",
   "COIN",
@@ -12,6 +13,14 @@
   "TSLA"
  ],
  "news": {
+  "ABT": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact"
+   }
+  ],
   "CBRS": [
    {
     "why": [
@@ -85,22 +94,10 @@
   "TSLA": [
    {
     "why": [
-     "legal"
-    ],
-    "title": "US dramatically expands Tesla door handle investigation to include all 5 models"
-   },
-   {
-    "why": [
      "legal",
      "risk"
     ],
     "title": "Tesla faces possible US recall as door probe reaches five models"
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles"
    }
   ]
  },
