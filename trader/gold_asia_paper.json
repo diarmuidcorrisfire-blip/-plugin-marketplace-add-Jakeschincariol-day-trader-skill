@@ -1,6 +1,6 @@
 {
  "start": "2026-12-28",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "bots": {
   "Bot Asia (rotation)": {
    "rules": {
@@ -9,11 +9,11 @@
     "k": 1,
     "filt": "none"
    },
-   "total_eur": 0,
+   "total_eur": 1.25,
    "closed_trades": 0,
    "won": 0,
    "tax_if_sold_eur": 0.0,
-   "equity_eur": 1000
+   "equity_eur": 1001.25
   },
   "Bot Asia (Nikkei dip)": {
    "rules": {
@@ -23,11 +23,11 @@
     "filt": "none",
     "ins": "XDJP.DE"
    },
-   "total_eur": 0,
+   "total_eur": 1.44,
    "closed_trades": 0,
    "won": 0,
    "tax_if_sold_eur": 0.0,
-   "equity_eur": 1000
+   "equity_eur": 1001.44
   },
   "Bot Gold (watch - failed 2026 test)": {
    "rules": {

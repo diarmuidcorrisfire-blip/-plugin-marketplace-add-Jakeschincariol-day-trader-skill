@@ -1,6 +1,6 @@
 {
  "start": "2026-12-28",
- "updated": "2026-12-28T22:37Z",
+ "updated": "2026-12-29T22:37Z",
  "bots": {
   "Lab 1 Gap-down recover (EU)": {
    "rules": {
@@ -40,16 +40,16 @@
      "bought": "2026-12-28",
      "buy_price": 39.06,
      "open": true,
-     "last_close": 39.06,
+     "last_close": 38.58,
      "stop": 36.6,
      "target": 41.55,
-     "eur": -0.6
+     "eur": -12.88
     }
    ],
    "closed_eur": 0,
-   "open_eur": -0.6,
-   "total_eur": -0.6,
-   "equity_eur": 999.4
+   "open_eur": -12.88,
+   "total_eur": -12.88,
+   "equity_eur": 987.12
   },
   "Lab 3 55-day breakout (EU)": {
    "rules": {
@@ -68,16 +68,16 @@
      "bought": "2026-12-28",
      "buy_price": 39.06,
      "open": true,
-     "last_close": 39.06,
+     "last_close": 38.58,
      "stop": 36.6,
      "target": 48.97,
-     "eur": -0.6
+     "eur": -12.88
     }
    ],
    "closed_eur": 0,
-   "open_eur": -0.6,
-   "total_eur": -0.6,
-   "equity_eur": 999.4
+   "open_eur": -12.88,
+   "total_eur": -12.88,
+   "equity_eur": 987.12
   },
   "Lab 4 Big drop after 3 down days (US)": {
    "rules": {
@@ -132,37 +132,37 @@
      "bought": "2026-12-28",
      "buy_price": 26.5,
      "open": true,
-     "last_close": 26.5,
+     "last_close": 26.47,
      "stop": 24.42,
      "target": 30.79,
-     "eur": -1.0
+     "eur": -1.37
     },
     {
      "stock": "MU",
      "bought": "2026-12-28",
      "buy_price": 746.26,
      "open": true,
-     "last_close": 746.26,
+     "last_close": 712.35,
      "stop": 687.59,
      "target": 866.96,
-     "eur": -1.0
+     "eur": -16.1
     },
     {
      "stock": "KEYS",
      "bought": "2026-12-28",
      "buy_price": 307.32,
      "open": true,
-     "last_close": 307.32,
+     "last_close": 302.36,
      "stop": 283.16,
      "target": 357.03,
-     "eur": -1.0
+     "eur": -6.36
     }
    ],
    "closed_eur": 0,
-   "open_eur": -3.0,
-   "total_eur": -3.0,
-   "equity_eur": 997.0
+   "open_eur": -23.83,
+   "total_eur": -23.83,
+   "equity_eur": 976.17
   }
  },
- "team_total_eur": -4.2
+ "team_total_eur": -49.59
 }

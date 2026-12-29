@@ -1,6 +1,6 @@
 {
  "start": "2026-12-28",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "bots": {
   "Bot S (US sector rotation)": {
    "rules": {
@@ -8,9 +8,9 @@
     "k": 2,
     "filt": "ma200"
    },
-   "total_eur": 0,
-   "equity_eur": 1000,
-   "days": 0,
+   "total_eur": 17.49,
+   "equity_eur": 1017.49,
+   "days": 2,
    "buys_all_history": 65
   },
   "Bot M (market rotation)": {
@@ -19,9 +19,9 @@
     "k": 3,
     "filt": "none"
    },
-   "total_eur": 0,
-   "equity_eur": 1000,
-   "days": 0,
+   "total_eur": 11.87,
+   "equity_eur": 1011.87,
+   "days": 2,
    "buys_all_history": 64
   },
   "Bot R (US weekly reversal)": {
@@ -33,15 +33,15 @@
     "mkt": "none",
     "liq": 100
    },
-   "total_eur": 0,
-   "equity_eur": 1000,
-   "days": 0,
-   "buys_all_history": 1035
+   "total_eur": 10.61,
+   "equity_eur": 1010.61,
+   "days": 2,
+   "buys_all_history": 1036
   },
   "Bot K (world fund, held)": {
    "rules": "hold Xtrackers MSCI World (XDWD) from START",
-   "total_eur": 0.0,
-   "equity_eur": 1000.0
+   "total_eur": 4.29,
+   "equity_eur": 1004.29
   }
  }
 }
