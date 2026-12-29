@@ -1,17 +1,17 @@
 {
  "since": "2026-12-21",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "solo": {
-  "trades": 7,
-  "won": 6,
-  "total_eur": 14.74
+  "trades": 8,
+  "won": 7,
+  "total_eur": 17.78
  },
  "team": {
-  "trades": 2,
-  "won": 2,
-  "total_eur": 5.97
+  "trades": 3,
+  "won": 3,
+  "total_eur": 9.39
  },
- "team_minus_solo_eur": -8.77,
+ "team_minus_solo_eur": -8.39,
  "skipped": {
   "doubled": 1,
   "not trending": 4,
@@ -20,7 +20,7 @@
  "next_week_sizes": {
   "Bot A": 1.0,
   "Bot B": 1.0,
-  "Bot C": 1.06,
+  "Bot C": 1.12,
   "Bot D": 1.0,
   "Bot E": 1.0
  },
@@ -38,6 +38,13 @@
    "date": "2026-12-24",
    "size": 1.5,
    "pnl_eur": 1.82
+  },
+  {
+   "bot": "Bot C",
+   "ticker": "VOW3d_EQ",
+   "date": "2026-12-29",
+   "size": 1.12,
+   "pnl_eur": 3.42
   }
  ]
 }
