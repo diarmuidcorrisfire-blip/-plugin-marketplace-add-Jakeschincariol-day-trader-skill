@@ -1,17 +1,18 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "avoid": [
   "ABT",
-  "CBRS",
-  "CEG",
   "COIN",
+  "CRWD",
   "DHR",
-  "KO",
   "LLY",
-  "MRNA",
   "MS",
+  "MU",
   "NOW",
+  "OKTA",
+  "PANW",
   "PEP",
+  "PLTR",
   "TSLA"
  ],
  "news": {
@@ -23,28 +24,20 @@
     "title": "Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact"
    }
   ],
-  "CBRS": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Cerebras Sinks 9% as OpenAI\u2019s Reported $13.5 Billion Cash Burn and Chip Export Bill Hit AI Stocks"
-   }
-  ],
-  "CEG": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Con Edison Stock Is Having Its Best Year Since 2014 While Constellation and NRG Sink"
-   }
-  ],
   "COIN": [
    {
     "why": [
      "downgrade"
     ],
     "title": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I\u2019m Buying"
+   }
+  ],
+  "CRWD": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OK"
    }
   ],
   "DHR": [
@@ -55,28 +48,12 @@
     "title": "Does Danaher (DHR) Look Reasonable After Raised Guidance And Cash Flow?"
    }
   ],
-  "KO": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears"
-   }
-  ],
   "LLY": [
    {
     "why": [
      "earnings"
     ],
     "title": "Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance"
-   }
-  ],
-  "MRNA": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Moderna, Recordati Post Positive Results for Rare Metabolic Disorder"
    }
   ],
   "MS": [
@@ -87,6 +64,20 @@
     "title": "How Hard Would A Crash Hit Morgan Stanley Stock?"
    }
   ],
+  "MU": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms \u2014 Analyst Downplays Memory Price Crash Fears"
+   },
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival"
+   }
+  ],
   "NOW": [
    {
     "why": [
@@ -95,7 +86,35 @@
     "title": "ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims"
    }
   ],
+  "OKTA": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OK"
+   }
+  ],
+  "PANW": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OK"
+   }
+  ],
   "PEP": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "PepsiCo Stock Gets a Downgrade amid \u2018Expanding Adoption of GLP-1 Medications\u2019"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "PepsiCo Stock Has Little Room to Run -- Wall Street Slaps It With a Downgrade"
+   },
    {
     "why": [
      "downgrade"
@@ -107,15 +126,29 @@
      "downgrade"
     ],
     "title": "PepsiCo Trades at 17x Earnings, Below Its 21x Average. Is Freedom Broker Wrong to Downgrade It?"
-   },
+   }
+  ],
+  "PLTR": [
    {
     "why": [
-     "downgrade"
+     "risk"
     ],
-    "title": "PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears"
+    "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OK"
    }
   ],
   "TSLA": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles"
+   },
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Tesla Stock Faces a Fresh Multimillion-Vehicle Recall Risk"
+   },
    {
     "why": [
      "legal"
