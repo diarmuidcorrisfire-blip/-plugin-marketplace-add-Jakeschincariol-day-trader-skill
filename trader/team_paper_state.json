@@ -1,7 +1,7 @@
 {
  "start": "2026-12-28",
- "updated": "2026-12-29",
- "team_total_eur": -2.87,
+ "updated": "2026-12-30",
+ "team_total_eur": 1.16,
  "bots": {
   "Bot A (day breakout)": {
    "trades": 0,
@@ -15,12 +15,12 @@
   "Bot C (hold for a bigger win)": {
    "trades": 1,
    "won": 1,
-   "closed_eur": 11.09,
+   "closed_eur": 17.77,
    "open_eur": 0.0,
    "open_positions": 0,
-   "total_eur": 11.09,
+   "total_eur": 17.77,
    "months": {
-    "2026-12": 11.09
+    "2026-12": 17.77
    }
   },
   "Bot B (pullback, watch)": {
@@ -53,23 +53,23 @@
   "Day bot: strong close (new)": {
    "trades": 1,
    "won": 0,
-   "closed_eur": -6.98,
+   "closed_eur": -8.01,
    "open_eur": 0.0,
    "open_positions": 0,
-   "total_eur": -6.98,
+   "total_eur": -8.01,
    "months": {
-    "2026-12": -6.98
+    "2026-12": -8.01
    }
   },
   "Day bot: early breakout (new)": {
    "trades": 1,
    "won": 0,
-   "closed_eur": -6.98,
+   "closed_eur": -8.01,
    "open_eur": 0.0,
    "open_positions": 0,
-   "total_eur": -6.98,
+   "total_eur": -8.01,
    "months": {
-    "2026-12": -6.98
+    "2026-12": -8.01
    }
   },
   "Bot D (leader on a red day)": {
@@ -118,13 +118,15 @@
    "months": {}
   },
   "Bot H": {
-   "trades": 0,
+   "trades": 1,
    "won": 0,
-   "closed_eur": 0,
+   "closed_eur": -0.59,
    "open_eur": 0.0,
    "open_positions": 0,
-   "total_eur": 0.0,
-   "months": {}
+   "total_eur": -0.59,
+   "months": {
+    "2026-12": -0.59
+   }
   },
   "Momentum US": {
    "total_eur": 0.0,
