@@ -4,6 +4,8 @@
   "ABT",
   "CRWD",
   "DHR",
+  "GOOG",
+  "GOOGL",
   "LLY",
   "MS",
   "MU",
@@ -39,6 +41,22 @@
     "title": "Does Danaher (DHR) Look Reasonable After Raised Guidance And Cash Flow?"
    }
   ],
+  "GOOG": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Big AI Companies Are \u201cAccumulating Power Like No One\u2019s Ever Seen Before.\u201d Alphabet and Meta Holders Should Expect Antitrust Heat"
+   }
+  ],
+  "GOOGL": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Big AI Companies Are \u201cAccumulating Power Like No One\u2019s Ever Seen Before.\u201d Alphabet and Meta Holders Should Expect Antitrust Heat"
+   }
+  ],
   "LLY": [
    {
     "why": [
@@ -61,12 +79,6 @@
      "plunge"
     ],
     "title": "MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms \u2014 Analyst Downplays Memory Price Crash Fears"
-   },
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival"
    }
   ],
   "NOW": [
@@ -133,12 +145,6 @@
      "legal"
     ],
     "title": "Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles"
-   },
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Tesla Stock Faces a Fresh Multimillion-Vehicle Recall Risk"
    }
   ]
  },
