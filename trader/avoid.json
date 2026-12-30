@@ -4,13 +4,12 @@
   "ABT",
   "CRWD",
   "DHR",
-  "GOOG",
-  "GOOGL",
   "LLY",
   "MS",
   "MU",
   "NOW",
   "OKTA",
+  "ORCL",
   "PANW",
   "PEP",
   "PLTR",
@@ -41,22 +40,6 @@
     "title": "Does Danaher (DHR) Look Reasonable After Raised Guidance And Cash Flow?"
    }
   ],
-  "GOOG": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Big AI Companies Are \u201cAccumulating Power Like No One\u2019s Ever Seen Before.\u201d Alphabet and Meta Holders Should Expect Antitrust Heat"
-   }
-  ],
-  "GOOGL": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "Big AI Companies Are \u201cAccumulating Power Like No One\u2019s Ever Seen Before.\u201d Alphabet and Meta Holders Should Expect Antitrust Heat"
-   }
-  ],
   "LLY": [
    {
     "why": [
@@ -74,6 +57,12 @@
    }
   ],
   "MU": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "Opinion: Hyperscalers Won\u2019t Pay Memory Makers \u201c$100B+ of Gross Margin.\u201d Even Talk of In-House HBM Could Sink Micron"
+   },
    {
     "why": [
      "plunge"
@@ -97,7 +86,21 @@
     "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OK"
    }
   ],
+  "ORCL": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Meta\u2019s S&P Warning vs. Oracle\u2019s Downgrade Risk: Which AI Spender Hits the Credit Wall First?"
+   }
+  ],
   "PANW": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "PANW Stock Hits Record High In Premarket \u2014 StoneX Downgrades Shares Over Capital Allocation Strategy"
+   },
    {
     "why": [
      "risk"
@@ -142,9 +145,9 @@
   "TSLA": [
    {
     "why": [
-     "legal"
+     "risk"
     ],
-    "title": "Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles"
+    "title": "Tesla Faces Potential Recall of 3.7 Million Vehicles"
    }
   ]
  },
