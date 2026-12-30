@@ -2,7 +2,6 @@
  "date": "2026-12-30",
  "avoid": [
   "ABT",
-  "COIN",
   "CRWD",
   "DHR",
   "LLY",
@@ -22,14 +21,6 @@
      "risk"
     ],
     "title": "Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact"
-   }
-  ],
-  "COIN": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I\u2019m Buying"
    }
   ],
   "CRWD": [
