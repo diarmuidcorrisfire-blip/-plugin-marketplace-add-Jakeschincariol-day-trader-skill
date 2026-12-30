@@ -4,10 +4,8 @@
   "ABT",
   "AMGN",
   "COIN",
-  "CRWD",
   "DHR",
   "GE",
-  "LLY",
   "MS",
   "NOW",
   "OKTA",
@@ -17,6 +15,7 @@
   "PLTR",
   "QCOM",
   "RIVN",
+  "SPCX",
   "TSLA"
  ],
  "news": {
@@ -41,15 +40,13 @@
     "why": [
      "risk"
     ],
-    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug"
-   }
-  ],
-  "CRWD": [
+    "title": "TAO Token Drops After Coinbase, Upbit, Bithumb Suspend TAO Deposits, Withdrawals Following $36M Hack"
+   },
    {
     "why": [
      "risk"
     ],
-    "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OK"
+    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug"
    }
   ],
   "DHR": [
@@ -66,14 +63,6 @@
      "downgrade"
     ],
     "title": "Palo Alto, GE Vernova downgraded: Wall Street's top analyst calls"
-   }
-  ],
-  "LLY": [
-   {
-    "why": [
-     "earnings"
-    ],
-    "title": "Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance"
    }
   ],
   "MS": [
@@ -176,6 +165,14 @@
      "earnings"
     ],
     "title": "Rivian Needs Its Best Quarter Ever, Plus 31%, to Hit Its Own Guidance"
+   }
+  ],
+  "SPCX": [
+   {
+    "why": [
+     "plunge"
+    ],
+    "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok"
    }
   ],
   "TSLA": [
