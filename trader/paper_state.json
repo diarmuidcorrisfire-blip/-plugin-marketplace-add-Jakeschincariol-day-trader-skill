@@ -1481,10 +1481,8 @@
    "closed": "2026-12-29 16:59",
    "pnl_eur": -0.098,
    "r": -0.23
-  }
- ],
- "open": {
-  "EU": {
+  },
+  {
    "market": "EU",
    "date": "2026-12-30",
    "ticker": "ADSd_EQ",
@@ -1502,8 +1500,15 @@
     "sessions": 59,
     "avg_eur": 0.014
    },
-   "chg_pct": 0.76
+   "chg_pct": 0.76,
+   "source": "live",
+   "exit": 165.5,
+   "why": "close",
+   "closed": "2026-12-30 14:05",
+   "pnl_eur": 0.05,
+   "r": 0.11
   }
- },
+ ],
+ "open": {},
  "backfilled_through": "2026-11-26"
 }
