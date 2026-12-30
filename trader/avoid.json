@@ -9,14 +9,12 @@
   "MS",
   "NOW",
   "OKTA",
-  "ORCL",
   "PANW",
   "PEP",
   "PLTR",
   "QCOM",
   "RIVN",
-  "SPCX",
-  "TSLA"
+  "SPCX"
  ],
  "news": {
   "ABT": [
@@ -89,14 +87,6 @@
     "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OK"
    }
   ],
-  "ORCL": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Meta\u2019s S&P Warning vs. Oracle\u2019s Downgrade Risk: Which AI Spender Hits the Credit Wall First?"
-   }
-  ],
   "PANW": [
    {
     "why": [
@@ -109,12 +99,6 @@
      "downgrade"
     ],
     "title": "Palo Alto Networks gets a rare downgrade amid \"increasingly demanding valuation\""
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "PANW Stock Hits Record High In Premarket \u2014 StoneX Downgrades Shares Over Capital Allocation Strategy"
    }
   ],
   "PEP": [
@@ -173,14 +157,6 @@
      "plunge"
     ],
     "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok"
-   }
-  ],
-  "TSLA": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Tesla Faces Potential Recall of 3.7 Million Vehicles"
    }
   ]
  },
