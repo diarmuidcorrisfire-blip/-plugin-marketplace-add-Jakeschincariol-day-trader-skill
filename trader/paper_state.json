@@ -1483,6 +1483,27 @@
    "r": -0.23
   }
  ],
- "open": {},
+ "open": {
+  "EU": {
+   "market": "EU",
+   "date": "2026-12-30",
+   "ticker": "ADSd_EQ",
+   "yahoo": "ADS.DE",
+   "opened": "2026-12-30 10:14",
+   "entry": 165.43308,
+   "stop": 164.85,
+   "target": 166.23,
+   "qty": 0.74,
+   "fx": 1.0613458156585693,
+   "replay": {
+    "target": 166.23,
+    "p_target": 0.413,
+    "p_stop": 0.586,
+    "sessions": 59,
+    "avg_eur": 0.014
+   },
+   "chg_pct": 0.76
+  }
+ },
  "backfilled_through": "2026-11-26"
 }
