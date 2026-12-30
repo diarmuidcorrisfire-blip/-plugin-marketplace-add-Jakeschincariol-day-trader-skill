@@ -2,12 +2,13 @@
  "date": "2026-12-30",
  "avoid": [
   "ABT",
+  "AMGN",
+  "COIN",
   "CRWD",
   "DHR",
   "GE",
   "LLY",
   "MS",
-  "MU",
   "NOW",
   "OKTA",
   "ORCL",
@@ -15,6 +16,7 @@
   "PEP",
   "PLTR",
   "QCOM",
+  "RIVN",
   "TSLA"
  ],
  "news": {
@@ -24,6 +26,22 @@
      "risk"
     ],
     "title": "Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact"
+   }
+  ],
+  "AMGN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Amgen (AMGN) Rose on Record Q2 Results and Guidance Raise"
+   }
+  ],
+  "COIN": [
+   {
+    "why": [
+     "risk"
+    ],
+    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug"
    }
   ],
   "CRWD": [
@@ -64,14 +82,6 @@
      "plunge"
     ],
     "title": "How Hard Would A Crash Hit Morgan Stanley Stock?"
-   }
-  ],
-  "MU": [
-   {
-    "why": [
-     "plunge"
-    ],
-    "title": "Opinion: Hyperscalers Won\u2019t Pay Memory Makers \u201c$100B+ of Gross Margin.\u201d Even Talk of In-House HBM Could Sink Micron"
    }
   ],
   "NOW": [
@@ -116,12 +126,6 @@
      "downgrade"
     ],
     "title": "PANW Stock Hits Record High In Premarket \u2014 StoneX Downgrades Shares Over Capital Allocation Strategy"
-   },
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OK"
    }
   ],
   "PEP": [
@@ -164,6 +168,14 @@
      "plunge"
     ],
     "title": "How Does Qualcomm Stock Do In A Market Crash?"
+   }
+  ],
+  "RIVN": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Rivian Needs Its Best Quarter Ever, Plus 31%, to Hit Its Own Guidance"
    }
   ],
   "TSLA": [
