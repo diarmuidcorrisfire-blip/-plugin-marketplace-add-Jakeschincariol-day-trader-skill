@@ -3,11 +3,15 @@
  "avoid": [
   "AMGN",
   "COIN",
+  "CRDO",
   "CRWV",
   "GE",
   "GEV",
   "GS",
   "HOOD",
+  "MDB",
+  "MRVL",
+  "OKTA",
   "PANW",
   "PEP",
   "PLTR",
@@ -16,7 +20,8 @@
   "SHOP",
   "SMCI",
   "TSLA",
-  "VRT"
+  "VRT",
+  "WFC"
  ],
  "news": {
   "AMGN": [
@@ -33,6 +38,14 @@
      "risk"
     ],
     "title": "TAO Token Drops After Coinbase, Upbit, Bithumb Suspend TAO Deposits, Withdrawals Following $36M Hack"
+   }
+  ],
+  "CRDO": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is Credo Technology Group (CRDO) Down 21.9% Since Last Earnings Report?"
    }
   ],
   "CRWV": [
@@ -73,6 +86,30 @@
      "earnings"
     ],
     "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volume"
+   }
+  ],
+  "MDB": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is MongoDB (MDB) Up 5.4% Since Last Earnings Report?"
+   }
+  ],
+  "MRVL": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Marvell (MRVL) Up 2.6% Since Last Earnings Report: Can It Continue?"
+   }
+  ],
+  "OKTA": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Why Is Okta (OKTA) Up 20.8% Since Last Earnings Report?"
    }
   ],
   "PANW": [
@@ -163,6 +200,14 @@
      "earnings"
     ],
     "title": "Vertiv Is Down About 50% From Its High Even After Raising Guidance. Here's What It Needs to Show in 2027."
+   }
+  ],
+  "WFC": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Wells Fargo Downgraded Freeport and Its Chairman Filed to Sell"
    }
   ]
  },
