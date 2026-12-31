@@ -1,6 +1,6 @@
 {
  "start": "2026-12-28",
- "updated": "2026-12-30T22:37Z",
+ "updated": "2026-12-31T22:37Z",
  "bots": {
   "Lab 1 Gap-down recover (EU)": {
    "rules": {
@@ -133,45 +133,43 @@
      "sold": "2026-12-30",
      "sell_price": 24.42,
      "eur": -27.13
-    }
-   ],
-   "open": [
+    },
     {
      "stock": "MU",
      "bought": "2026-12-28",
      "buy_price": 746.26,
-     "open": true,
-     "last_close": 698.22,
-     "stop": 687.59,
-     "target": 866.96,
-     "eur": -22.39
-    },
+     "sold": "2026-12-31",
+     "sell_price": 685.58,
+     "eur": -28.02
+    }
+   ],
+   "open": [
     {
      "stock": "KEYS",
      "bought": "2026-12-28",
      "buy_price": 307.32,
      "open": true,
-     "last_close": 299.63,
+     "last_close": 295.01,
      "stop": 283.16,
      "target": 357.03,
-     "eur": -9.31
+     "eur": -14.31
     },
     {
      "stock": "ASTS",
      "bought": "2026-12-30",
      "buy_price": 25.19,
      "open": true,
-     "last_close": 25.19,
+     "last_close": 24.83,
      "stop": 23.21,
      "target": 29.26,
-     "eur": -1.0
+     "eur": -5.75
     }
    ],
-   "closed_eur": -27.13,
-   "open_eur": -32.7,
-   "total_eur": -59.83,
-   "equity_eur": 940.17
+   "closed_eur": -55.15,
+   "open_eur": -20.06,
+   "total_eur": -75.21,
+   "equity_eur": 924.79
   }
  },
- "team_total_eur": -87.63
+ "team_total_eur": -103.01
 }

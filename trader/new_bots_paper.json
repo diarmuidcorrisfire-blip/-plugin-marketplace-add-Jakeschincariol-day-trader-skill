@@ -1,6 +1,6 @@
 {
  "start": "2026-12-28",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "bots": {
   "Bot S (US sector rotation)": {
    "rules": {
@@ -33,9 +33,9 @@
     "mkt": "none",
     "liq": 100
    },
-   "total_eur": 2.86,
-   "equity_eur": 1002.86,
-   "days": 3,
+   "total_eur": 0.81,
+   "equity_eur": 1000.81,
+   "days": 4,
    "buys_all_history": 1034
   },
   "Bot K (world fund, held)": {
