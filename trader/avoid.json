@@ -15,7 +15,6 @@
   "RIVN",
   "SHOP",
   "SMCI",
-  "SPCX",
   "TSLA",
   "VRT"
  ],
@@ -150,20 +149,12 @@
     "title": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme"
    }
   ],
-  "SPCX": [
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades"
-   }
-  ],
   "TSLA": [
    {
     "why": [
-     "legal"
+     "plunge"
     ],
-    "title": "Bad Timing for Tesla: Its Door Handle Probe Now Covers 3.7 Million Vehicles Across 5 Models"
+    "title": "How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026"
    }
   ],
   "VRT": [
