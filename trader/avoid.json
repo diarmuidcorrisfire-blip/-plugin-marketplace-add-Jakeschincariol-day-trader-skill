@@ -6,6 +6,8 @@
   "CRWV",
   "GE",
   "GEV",
+  "GS",
+  "HOOD",
   "PANW",
   "PEP",
   "PLTR",
@@ -56,6 +58,22 @@
      "downgrade"
     ],
     "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades"
+   }
+  ],
+  "GS": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volume"
+   }
+  ],
+  "HOOD": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volume"
    }
   ],
   "PANW": [
@@ -146,12 +164,6 @@
      "legal"
     ],
     "title": "Bad Timing for Tesla: Its Door Handle Probe Now Covers 3.7 Million Vehicles Across 5 Models"
-   },
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders"
    }
   ],
   "VRT": [
