@@ -14,6 +14,7 @@
   "OKTA",
   "PANW",
   "PEP",
+  "PG",
   "PLTR",
   "QCOM",
   "RIVN",
@@ -138,6 +139,14 @@
      "downgrade"
     ],
     "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades"
+   }
+  ],
+  "PG": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Will P&G (PG) Beat Estimates Again in Its Next Earnings Report?"
    }
   ],
   "PLTR": [
