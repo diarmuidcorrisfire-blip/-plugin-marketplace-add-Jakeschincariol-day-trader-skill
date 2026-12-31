@@ -109,6 +109,11 @@
    "said": "2026-12-28 ~09:50 CET",
    "text": "Keep them on pretend until the 31 Dec review",
    "note": "No real money to any bot before the 31 Dec review. At the review, discuss the user's choice: EUR 100 each vs EUR 500 to two bots (Claude suggested K world fund + Bot A only after a good January in pretend)."
+  },
+  "claude_cost": {
+   "eur_per_month": 22,
+   "since": "2026-12-31",
+   "rule": "User Thu 31 Dec 2026: 'It's 22 a month take it off'. Every bot result shown as money made (monthly totals, review, Friday push) also shows the figure after taking off EUR 22/month for Claude Pro (about EUR 5.08/week, EUR 0.72/day). Target: bots net about EUR 40/month after it."
   }
  },
  "alphabet_2026_12_28": {
