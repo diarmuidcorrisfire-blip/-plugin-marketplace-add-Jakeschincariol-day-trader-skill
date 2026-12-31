@@ -1,30 +1,23 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "avoid": [
-  "ABT",
   "AMGN",
   "COIN",
-  "DHR",
+  "CRWV",
   "GE",
-  "MS",
-  "NOW",
-  "OKTA",
+  "GEV",
   "PANW",
   "PEP",
   "PLTR",
   "QCOM",
   "RIVN",
-  "SPCX"
+  "SHOP",
+  "SMCI",
+  "SPCX",
+  "TSLA",
+  "VRT"
  ],
  "news": {
-  "ABT": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact"
-   }
-  ],
   "AMGN": [
    {
     "why": [
@@ -39,20 +32,14 @@
      "risk"
     ],
     "title": "TAO Token Drops After Coinbase, Upbit, Bithumb Suspend TAO Deposits, Withdrawals Following $36M Hack"
-   },
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software"
    }
   ],
-  "DHR": [
+  "CRWV": [
    {
     "why": [
-     "earnings"
+     "plunge"
     ],
-    "title": "Does Danaher (DHR) Look Reasonable After Raised Guidance And Cash Flow?"
+    "title": "CRWV Stock Heads For December Win \u2014 CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push"
    }
   ],
   "GE": [
@@ -63,28 +50,12 @@
     "title": "Palo Alto, GE Vernova downgraded: Wall Street's top analyst calls"
    }
   ],
-  "MS": [
+  "GEV": [
    {
     "why": [
-     "plunge"
+     "downgrade"
     ],
-    "title": "How Hard Would A Crash Hit Morgan Stanley Stock?"
-   }
-  ],
-  "NOW": [
-   {
-    "why": [
-     "legal"
-    ],
-    "title": "ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims"
-   }
-  ],
-  "OKTA": [
-   {
-    "why": [
-     "risk"
-    ],
-    "title": "Bill Ackman Flags \u2018Massive Global Cyber Security Problem\u2019 As Palantir Security Chief Posts Tips After Google Gemini AI Hack \u2014 CRWD, PANW, OK"
+    "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades"
    }
   ],
   "PANW": [
@@ -92,16 +63,28 @@
     "why": [
      "downgrade"
     ],
-    "title": "Palo Alto, GE Vernova downgraded: Wall Street's top analyst calls"
+    "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades"
    },
    {
     "why": [
      "downgrade"
     ],
-    "title": "Palo Alto Networks gets a rare downgrade amid \"increasingly demanding valuation\""
+    "title": "Palo Alto Networks Stock Climbs to Record High Despite Rare StoneX Downgrade"
+   },
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "StoneX Downgrades Palo Alto Networks Stock and Drops Its $400 Target"
    }
   ],
   "PEP": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades"
+   },
    {
     "why": [
      "downgrade"
@@ -113,21 +96,15 @@
      "downgrade"
     ],
     "title": "PepsiCo Stock Has Little Room to Run -- Wall Street Slaps It With a Downgrade"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "Freedom Capital Downgrades PepsiCo as Weight-Loss Drug Use Grows"
-   },
-   {
-    "why": [
-     "downgrade"
-    ],
-    "title": "PepsiCo Trades at 17x Earnings, Below Its 21x Average. Is Freedom Broker Wrong to Downgrade It?"
    }
   ],
   "PLTR": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Learn Why The Bull Case For Palantir Stock Could Change Following Guidance Raise"
+   },
    {
     "why": [
      "risk"
@@ -151,12 +128,50 @@
     "title": "Rivian Needs Its Best Quarter Ever, Plus 31%, to Hit Its Own Guidance"
    }
   ],
+  "SHOP": [
+   {
+    "why": [
+     "downgrade"
+    ],
+    "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades"
+   }
+  ],
+  "SMCI": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme"
+   }
+  ],
   "SPCX": [
    {
     "why": [
-     "plunge"
+     "downgrade"
     ],
-    "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok"
+    "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades"
+   }
+  ],
+  "TSLA": [
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "Bad Timing for Tesla: Its Door Handle Probe Now Covers 3.7 Million Vehicles Across 5 Models"
+   },
+   {
+    "why": [
+     "legal"
+    ],
+    "title": "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders"
+   }
+  ],
+  "VRT": [
+   {
+    "why": [
+     "earnings"
+    ],
+    "title": "Vertiv Is Down About 50% From Its High Even After Raising Guidance. Here's What It Needs to Show in 2027."
    }
   ]
  },
