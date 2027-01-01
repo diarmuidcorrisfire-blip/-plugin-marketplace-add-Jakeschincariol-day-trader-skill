@@ -38,6 +38,8 @@ def nice(t):
 
 rows = []
 for t in load("trader/journal.json", {"trades": []})["trades"]:
+    if "ticker" not in t or t.get("profit_after_fees_eur") is None:
+        continue  # e.g. CFD-account trades with no amount given (not visible to the Invest API)
     rows.append({"date": t["closed"][:10], "who": "You", "stock": t.get("name") or nice(t["ticker"]),
                  "cost": t.get("cost_eur"), "pnl": t["profit_after_fees_eur"]})
 for f, who in BOTS.items():

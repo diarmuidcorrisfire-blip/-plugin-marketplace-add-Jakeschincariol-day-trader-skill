@@ -51,6 +51,61 @@
     "date": "2026-12-24",
     "eur": 400.0,
     "type": "TRANSFER"
+   },
+   {
+    "date": "2026-12-26",
+    "eur": -36.0,
+    "type": "WITHDRAW"
+   },
+   {
+    "date": "2026-12-26",
+    "eur": -1.0,
+    "type": "WITHDRAW"
+   },
+   {
+    "date": "2026-12-27",
+    "eur": -300.0,
+    "type": "WITHDRAW"
+   },
+   {
+    "date": "2026-12-27",
+    "eur": 250.0,
+    "type": "TRANSFER"
+   },
+   {
+    "date": "2026-12-28",
+    "eur": -250.0,
+    "type": "WITHDRAW"
+   },
+   {
+    "date": "2026-12-28",
+    "eur": -30.0,
+    "type": "WITHDRAW"
+   },
+   {
+    "date": "2026-12-28",
+    "eur": -950.0,
+    "type": "TRANSFER"
+   },
+   {
+    "date": "2026-12-28",
+    "eur": 926.71,
+    "type": "TRANSFER"
+   },
+   {
+    "date": "2026-12-28",
+    "eur": -900.0,
+    "type": "TRANSFER"
+   },
+   {
+    "date": "2026-12-29",
+    "eur": 15.58,
+    "type": "DEPOSIT"
+   },
+   {
+    "date": "2026-12-30",
+    "eur": 11.87,
+    "type": "DEPOSIT"
    }
   ],
   "week_ending_2026-12-11": {

@@ -1,6 +1,6 @@
 # Closed trades since Mon 23 Nov 2026
 
-Only trades that were bought **and** sold. Open positions are not included. Updated Fri 25 Dec 2026.
+Only trades that were bought **and** sold. Open positions are not included. Updated Fri 01 Jan 2027.
 
 ## Week of Mon 23 Nov
 
